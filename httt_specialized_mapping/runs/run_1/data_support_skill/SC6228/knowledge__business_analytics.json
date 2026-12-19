@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+    "preferred_label": "business analytics",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6228",
+    "course_title": "E-commerce Application Development"
+  },
+  "support_context": {
+    "support_concept_origin": "Data analytics",
+    "evidence_text": "Multi-channel integration: Connecting the website with analytics tools (Google Analytics), maps, and supporting sales affiliate tools"
+  },
+  "scoring": {
+    "final_score": 0.821118,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a practical foundation for business analytics by teaching the integration of Google Analytics, which serves as a complementary capability for gathering data to solve business problems.",
+  "llm_evidence_quote": "Connecting the website with analytics tools (Google Analytics)",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

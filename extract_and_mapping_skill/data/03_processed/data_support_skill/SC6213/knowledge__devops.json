@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+    "preferred_label": "DevOps",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6213",
+    "course_title": "Advanced Java Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "collaborative project management; critical evaluation of technology stacks; debugging and troubleshooting methodology",
+    "evidence_text": "CLO: Apply modern techniques and technologies to design software solutions for specific problems"
+  },
+  "scoring": {
+    "final_score": 0.742505,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers enterprise-level software development, multithreading, and modern frameworks, which are foundational technical components that support the automation and collaborative development practices central to DevOps.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

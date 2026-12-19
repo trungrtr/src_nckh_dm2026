@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+    "preferred_label": "scientific computing",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6202_BS",
+    "course_title": "Computer Architecture"
+  },
+  "support_context": {
+    "support_concept_origin": "hardware-software co-design mindset; intellectual curiosity; technical communication",
+    "evidence_text": "Course: Computer Architecture"
+  },
+  "scoring": {
+    "final_score": 0.813189,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Understanding computer architecture, CPU performance, and memory systems is foundational for scientific computing, as it enables the optimization of algorithms and code for high-performance hardware.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

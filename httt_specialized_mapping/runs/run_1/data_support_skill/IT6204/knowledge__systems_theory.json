@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/cdd8b6b2-2fd9-453c-8d62-8a1dc6efcd49",
+    "preferred_label": "systems theory",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6204",
+    "course_title": "System Analysis and Design"
+  },
+  "support_context": {
+    "support_concept_origin": "Information technology knowledge",
+    "evidence_text": "Be proactive in gathering and processing information, updating new knowledge and software development trends"
+  },
+  "scoring": {
+    "final_score": 0.691973,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course teaches structural and behavioral analysis of systems, which provides a practical foundation for applying systems theory principles to software architecture.",
+  "llm_evidence_quote": "functional analysis, structural and behavioral systems analysis",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

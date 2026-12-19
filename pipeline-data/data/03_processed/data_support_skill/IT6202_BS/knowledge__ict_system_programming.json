@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90",
+    "preferred_label": "ICT system programming",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6202_BS",
+    "course_title": "Computer Architecture"
+  },
+  "support_context": {
+    "support_concept_origin": "complex system decomposition; efficiency-oriented mindset; systems thinking",
+    "evidence_text": "Formulate a sense of professional responsibility, a proactive learning attitude, self-research capability, the ability to update new hardware technology knowledge, and work effectively in teams"
+  },
+  "scoring": {
+    "final_score": 0.678735,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers CPU architecture, instruction sets, and low-level programming (Assembly), which are foundational for developing system-level software and understanding hardware-software interfacing.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

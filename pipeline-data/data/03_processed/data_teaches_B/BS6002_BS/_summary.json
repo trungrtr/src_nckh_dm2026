@@ -1,0 +1,98 @@
+{
+  "course_code": "BS6002_BS",
+  "course_title": "Giải tích",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 7,
+    "skill_count": 2,
+    "knowledge_count": 5,
+    "tier_distribution": {
+      "PRIMARY": 5,
+      "SECONDARY": 2,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "normalise data",
+      "esco_uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+      "confidence": 0.6708049019787542,
+      "cross_encoder_score": 0.9183441400527954,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 6,
+      "llm_reasoning": "The course content focuses on calculus and numerical methods, not on database normalization or data structure optimization."
+    },
+    {
+      "preferred_label": "think abstractly",
+      "esco_uri": "http://data.europa.eu/esco/skill/9a58cd26-58eb-4a1c-b1b6-64037fe9cfa1",
+      "confidence": 0.5676585683594814,
+      "cross_encoder_score": 0.7819020748138428,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "ACCEPT",
+      "evidence_count": 6,
+      "llm_reasoning": "The course objectives explicitly state the development of logical thinking and the application of analytical tools to model and solve problems, which requires abstract reasoning."
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "visual presentation techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+      "confidence": 0.6951055477600794,
+      "cross_encoder_score": 0.9632741212844849,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 5,
+      "llm_reasoning": "While the course covers numerical methods and functions, there is no mention of teaching visual presentation techniques or data visualization tools."
+    },
+    {
+      "preferred_label": "operational research",
+      "esco_uri": "http://data.europa.eu/esco/skill/726abd5a-d23c-44b9-abb0-f22bbe95f1d3",
+      "confidence": 0.679665153592844,
+      "cross_encoder_score": 0.9416883587837219,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 4,
+      "llm_reasoning": "The course content focuses on calculus and numerical methods rather than administrative or management decision-making processes."
+    },
+    {
+      "preferred_label": "quantitative analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/6360a934-cc87-4954-9656-b32db20592e3",
+      "confidence": 0.6413908587879881,
+      "cross_encoder_score": 0.8723112344741821,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 9,
+      "llm_reasoning": "The course explicitly covers numerical methods, mathematical modeling, and analytical tools to solve problems, which are core components of quantitative analysis."
+    },
+    {
+      "preferred_label": "state estimation",
+      "esco_uri": "http://data.europa.eu/esco/skill/d38871eb-b988-495e-8fca-345677b597a8",
+      "confidence": 0.5820511019988414,
+      "cross_encoder_score": 0.8004047870635986,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 7,
+      "llm_reasoning": "While the course covers mathematical tools like matrices and numerical methods, it does not specifically teach the domain-specific process of state estimation for energy systems."
+    },
+    {
+      "preferred_label": "mathematical modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+      "confidence": 0.5404235307468589,
+      "cross_encoder_score": 0.7267370223999023,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "ACCEPT",
+      "evidence_count": 9,
+      "llm_reasoning": "The course objectives explicitly state the development of the ability to apply analytical tools to model and solve practical problems in science and engineering."
+    }
+  ],
+  "schema_version": "3.0"
+}

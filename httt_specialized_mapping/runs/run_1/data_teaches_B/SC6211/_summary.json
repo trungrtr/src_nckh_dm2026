@@ -1,0 +1,118 @@
+{
+  "course_code": "SC6211",
+  "course_title": "Object Oriented Programming",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 5,
+    "skill_count": 2,
+    "knowledge_count": 3,
+    "tier_distribution": {
+      "PRIMARY": 5,
+      "SECONDARY": 0,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "use object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "confidence": 0.8482416515810579,
+      "cross_encoder_score": 0.9765500426292419,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches the object-oriented programming paradigm, covering core concepts like classes, objects, inheritance, and polymorphism, and requires students to implement and test programs using this methodology.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6211_MOTA_MAIN",
+          "SC6211_MUCTIEU_MT1",
+          "SC6211_CLO_L1"
+        ],
+        "quote": "The Object-Oriented Programming course provides basic knowledge and skills on the object-oriented programming methodology: concepts (class, object, data abstraction, encapsulation, inheritance, polymorphism...), object-oriented problem-solving approaches; skills in analyzing, designing, implementing, and testing programs using the object-oriented method."
+      }
+    },
+    {
+      "preferred_label": "use automatic programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "confidence": 0.7811466078809643,
+      "cross_encoder_score": 0.928566038608551,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches object-oriented programming, which involves manual coding and design. 'Automatic programming' refers to tools that generate code from specifications (e.g., model-driven engineering or code generators), which is not covered in the curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6211_MOTA_MAIN",
+          "SC6211_MUCTIEU_MT1"
+        ],
+        "quote": "The Object-Oriented Programming course provides basic knowledge and skills on the object-oriented programming methodology: concepts (class, object, data abstraction, encapsulation, inheritance, polymorphism...), object-oriented problem-solving approaches; skills in analyzing, designing, implementing, and testing programs using the object-oriented method."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "object-oriented modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "confidence": 0.8542005831509658,
+      "cross_encoder_score": 0.9903476238250732,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly covers the object-oriented paradigm, including classes, objects, inheritance, polymorphism, and the design of class diagrams, which constitutes the core of object-oriented modelling.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6211_MOTA_MAIN",
+          "SC6211_MUCTIEU_MT1",
+          "SC6211_CLO_L3"
+        ],
+        "quote": "Design or read class diagram designs and implement programs using an object-oriented approach"
+      }
+    },
+    {
+      "preferred_label": "computer programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "confidence": 0.8308051589575323,
+      "cross_encoder_score": 0.9708132743835449,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly covers the core principles of computer programming within the object-oriented paradigm, including analysis, design, implementation, and testing, which aligns with the ESCO definition.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6211_MOTA_MAIN",
+          "SC6211_MUCTIEU_MT1",
+          "SC6211_CLO_L1"
+        ],
+        "quote": "The Object-Oriented Programming course provides basic knowledge and skills on the object-oriented programming methodology: concepts (class, object, data abstraction, encapsulation, inheritance, polymorphism...), object-oriented problem-solving approaches; skills in analyzing, designing, implementing, and testing programs using the object-oriented method."
+      }
+    },
+    {
+      "preferred_label": "interfacing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+      "confidence": 0.8336663583205507,
+      "cross_encoder_score": 0.9797690510749817,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches object-oriented programming techniques (classes, inheritance, polymorphism). While it mentions 'device-independent input/output streams', this refers to standard language I/O libraries, not the broader architectural 'interfacing techniques' between models and components as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6211_MUCTIEU_MT1"
+        ],
+        "quote": "Design or read class diagram designs and implement programs using an object-oriented approach; Design and implement problems related to operator overloading, function overloading, and device-independent input/output streams."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

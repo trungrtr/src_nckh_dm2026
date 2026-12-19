@@ -1,0 +1,2427 @@
+{
+  "course_code": "SC6222_BS",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96",
+          "skill_label": "compose description for web elements",
+          "skill_description": "Create texts to convey the message of a web element, such as images or frames, even in cases when it cannot be displayed to the user.",
+          "concept_type": "skill",
+          "score_rrf": 0.2565547923168122,
+          "score_rerank": 0.9628916382789612,
+          "combined_score": 0.8216242690865314,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "Web API design",
+            "Web API",
+            "RESTful Web Services",
+            "XML",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "DOM"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "Web API design"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). While it involves data representation and API development, there is no evidence of teaching the specific skill of composing descriptions for web elements (e.g., alt text, accessibility labels, or metadata for non-textual web content).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9",
+          "skill_label": "develop with cloud services",
+          "skill_description": "Write code that interacts with cloud services by using APIs, SDKs, and cloud CLI. Write code for serverless applications, translate functional requirements into application design, implement application design into application code.",
+          "concept_type": "skill",
+          "score_rrf": 0.22099498625225317,
+          "score_rerank": 0.9653066992759705,
+          "combined_score": 0.8164443566712271,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "requirements analysis",
+            "Web API development",
+            "Web API",
+            "DOM",
+            "Web API applications",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "Web API client applications",
+            "XML",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "requirements analysis",
+              "Web API development"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "DOM"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "requirements analysis",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "software system integration architectures",
+              "DOM"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON",
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON",
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON",
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 3,
+          "esco_extract_rank": 85,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers Web API development and integration, which are related to cloud services, but the curriculum does not explicitly teach cloud-specific development (e.g., cloud SDKs, cloud CLI, or serverless application architecture).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2b34764d-637c-48f5-aa70-31e15c965db6",
+          "skill_label": "operate open source software",
+          "skill_description": "Operate Open Source software, knowing the main Open Source models, licensing schemes, and the coding practices commonly adopted in the production of Open Source software.",
+          "concept_type": "skill",
+          "score_rrf": 0.2282685715127001,
+          "score_rerank": 0.9492343664169312,
+          "combined_score": 0.805041207436085,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software system integration",
+            "Web API applications",
+            "cross-platform integration",
+            "software system integration architectures",
+            "Web API client applications",
+            "Software System Integration",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "DOM"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications",
+              "cross-platform integration"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications",
+              "cross-platform integration"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 24,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches integration technologies like XML and RESTful Web Services, but there is no evidence that it covers open source software models, licensing schemes, or open source development practices.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.24963149442943203,
+          "score_rerank": 0.9257453083992004,
+          "combined_score": 0.7905225456052468,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software system integration",
+            "XSD",
+            "Web API applications",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "Web API client applications",
+            "Software System Integration",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "XSD",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 60,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). It does not contain any instructional content, learning outcomes, or modules related to ICT safety, personal data protection, or digital identity protection.",
+        "llm_evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1",
+          "SC6222_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Trang bị cho sinh viên các khái niệm, phương pháp, kỹ thuật và công nghệ tiên tiến như XML, XSD, XSLT, JSON, DOM và Web API trong tích hợp hệ thống phần mềm."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fcbb3a90-cdde-49ff-9ecc-8e2c0a6dfca2",
+          "skill_label": "collect cyber defence data",
+          "skill_description": "Collect data for cyber defence using various data collection tools. Data may be gathered from a number of internal or external sources such as online trade records, DNS request logs, email servers' logs, digital communications packet capturing, deep web resources, etc.",
+          "concept_type": "skill",
+          "score_rrf": 0.20845565587983333,
+          "score_rerank": 0.8567084074020386,
+          "combined_score": 0.7270578570975976,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "JSON",
+            "software system integration",
+            "Web API",
+            "Web API design",
+            "cross-platform integration",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "Software System Integration",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "DOM"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "JSON",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "JSON",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "cross-platform integration"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "JSON",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs",
+              "cross-platform integration"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON",
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON",
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON",
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 61,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches Web API development and integration. It does not cover cyber defence, network security, or the collection of data for cyber defence purposes (e.g., logs, packet capturing, or threat intelligence).",
+        "llm_evidence_ids": [
+          "SC6222_BS_MUCTIEU_G2",
+          "SC6222_BS_CLO_L2"
+        ],
+        "llm_evidence_quote": "Phát triển kỹ năng phân tích yêu cầu, thiết kế, xây dựng Web API hoàn chỉnh và phát triển ứng dụng gọi Web API để tích hợp với nhiều nền tảng khác nhau."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+          "skill_label": "Ajax Framework",
+          "skill_description": "The Ajax software development environments which provide specific features and components that support and guide web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5474246540494454,
+          "score_rerank": 0.9555155038833618,
+          "combined_score": 0.8738973339165785,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web API development",
+            "Web APIs",
+            "Web API",
+            "software system integration",
+            "Web API applications",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "Web API client applications",
+            "Software System Integration",
+            "XML",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web API development",
+              "Web APIs"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications",
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML",
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers JSON and DOM, which are components used in Ajax, it does not teach the Ajax framework itself as a software development environment or its specific features for web application development.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L1",
+          "SC6222_BS_BAIHOC_L06"
+        ],
+        "llm_evidence_quote": "Giải thích được các khái niệm, kiến trúc và công nghệ tích hợp hệ thống phần mềm gồm XML, XSD, XSLT, JSON, DOM và RESTful Web Service."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+          "skill_label": "World Wide Web Consortium standards",
+          "skill_description": "The standards, technical specifications and guidelines developed by the international organisation World Wide Web Consortium (W3C) which allow the design and development of web applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4238218378979017,
+          "score_rerank": 0.9662672877311707,
+          "combined_score": 0.8577781977645169,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web API development",
+            "Web API design",
+            "Web API",
+            "XSD",
+            "Web API applications",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "Web APIs",
+            "Web API client applications",
+            "XML",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "DOM",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web API development",
+              "Web API design"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "XSD"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs",
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML",
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM",
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM",
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM",
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 5,
+          "esco_extract_rank": 34,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches W3C standards such as XML, XSD, XSLT, JSON, and DOM, which are foundational W3C specifications used for data representation and transformation in web applications.",
+        "llm_evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1",
+          "SC6222_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Equips students with advanced concepts, methods, techniques, and technologies such as XML, XSD, XSLT, JSON, DOM, and Web API for software system integration."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+          "skill_label": "ICT architectural frameworks",
+          "skill_description": "The set of requirements that describe an information system's architecture.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.32970948875865863,
+          "score_rerank": 0.9825275540351868,
+          "combined_score": 0.8519639409798813,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "requirements analysis",
+            "software system integration",
+            "Web APIs",
+            "Web API",
+            "Web API applications",
+            "software system integration architectures",
+            "cross-platform integration",
+            "Software System Integration",
+            "XML",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "DOM",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "requirements analysis",
+              "software system integration",
+              "Web APIs"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "software system integration",
+              "Web API"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "requirements analysis",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "cross-platform integration",
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML",
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM",
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM",
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM",
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 2,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software system integration architectures and technologies (RESTful Web Services), which are core components of ICT architectural frameworks for distributed systems.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+          "skill_label": "levels of software testing",
+          "skill_description": "The levels of testing in the software development process, such as unit testing, integration testing, system testing and acceptance testing.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3330770390940383,
+          "score_rerank": 0.9816163778305054,
+          "combined_score": 0.851908510083212,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software system integration",
+            "cross-platform integration",
+            "requirements analysis",
+            "Web API applications",
+            "software system integration architectures",
+            "XSLT",
+            "Web API client applications",
+            "Software System Integration",
+            "XSD",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "cross-platform integration",
+              "requirements analysis",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures",
+              "XSLT"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "cross-platform integration",
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 42,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software integration and API development. While it involves testing APIs (as part of development), it does not provide instruction on the broader knowledge area of 'levels of software testing' (unit, integration, system, acceptance) as a formal methodology.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
+          "skill_label": "web analytics",
+          "skill_description": "The characteristics, tools and techniques for measurement, collection, analysis and reporting of web data to get information on the users' behaviour and to improve the performance of a website.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.33242137268593774,
+          "score_rerank": 0.9797514081001282,
+          "combined_score": 0.8502854010172901,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "software system integration",
+            "Web API",
+            "Web API design",
+            "Web API applications",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "XML",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 6,
+          "esco_extract_rank": 35,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). Web analytics involves the measurement and analysis of user behavior on websites, which is outside the scope of this curriculum.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+          "skill_label": "mobile device software frameworks",
+          "skill_description": "The API (Application Program Interfaces), such as Android, iOS, windows phone which enables programmers to quickly and easily write applications for mobile devices.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.47869796718100655,
+          "score_rerank": 0.9244275689125061,
+          "combined_score": 0.8352816485662062,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web API design",
+            "Web API development",
+            "Web APIs",
+            "Web API",
+            "software system integration",
+            "Web API applications",
+            "software system integration architectures",
+            "RESTful Web Services",
+            "Web API client applications",
+            "Software System Integration",
+            "XML",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web API design",
+              "Web API development",
+              "Web APIs"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures",
+              "RESTful Web Services"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications",
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML",
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches Web API development and integration, which is a backend/middleware technology. It does not teach mobile device software frameworks (e.g., Android SDK, iOS frameworks) specifically.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L2"
+        ],
+        "llm_evidence_quote": "Design and develop complete Web APIs and Web API client applications for cross-platform integration to meet practical requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+          "skill_label": "web based collaborative platforms",
+          "skill_description": "Online tools which facilitate communication and collaboration among Internet users in real time. Platforms with a range of functionalities created to facilitate organisational team work or promote productive workflow among other features.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3398881133493713,
+          "score_rerank": 0.9739460349082947,
+          "combined_score": 0.84713445059651,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "software system integration",
+            "Web API",
+            "Web API design",
+            "cross-platform integration",
+            "Web API applications",
+            "RESTful Web Services",
+            "software system integration architectures",
+            "Web API client applications",
+            "Software System Integration",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "DOM"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "cross-platform integration",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs",
+              "cross-platform integration",
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 4,
+          "esco_extract_rank": 38,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers technical integration standards and protocols. It does not teach web-based collaborative platforms (e.g., Slack, Trello, SharePoint) as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/778ca7ad-6c5d-4868-9b96-a7777dca799c",
+          "skill_label": "ICT help platforms",
+          "skill_description": "The platforms for delivering help systems for operating systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.37193142455874734,
+          "score_rerank": 0.9628419280052185,
+          "combined_score": 0.8446598273159244,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software system integration",
+            "Web APIs",
+            "Web API",
+            "cross-platform integration",
+            "Web API applications",
+            "software system integration architectures",
+            "Software System Integration",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "software system integration",
+              "Web APIs"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "software system integration",
+              "Web API"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "cross-platform integration",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "cross-platform integration",
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 10,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). There is no evidence that the course teaches ICT help platforms or help systems for operating systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+          "skill_label": "web services",
+          "skill_description": "XML-based information systems that allows for direct interactions between applications through Internet. It is a set of protocols for transferring data between applications and systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.38271495337081435,
+          "score_rerank": 0.940924882888794,
+          "combined_score": 0.829282896985198,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "XML",
+            "Web API",
+            "Web API applications",
+            "RESTful Web Services",
+            "Web API client applications",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSD",
+            "XSLT",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "XML"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "XML"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "XML"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications",
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 82,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches RESTful Web Services and the integration of software systems using various protocols and data formats, which aligns with the ESCO definition of web services.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L1",
+          "SC6222_BS_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+          "skill_label": "software metrics",
+          "skill_description": "The metrics that measure a characteristic of the software system in order to determine the development of the software and evaluate it.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2539831413180627,
+          "score_rerank": 0.9910526871681213,
+          "combined_score": 0.8436387779981096,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software system integration",
+            "Web APIs",
+            "Web API applications",
+            "software system integration architectures",
+            "Web API client applications",
+            "Software System Integration",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "software system integration",
+              "Web APIs"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 15,
+          "dense_rank": 20,
+          "esco_extract_rank": 19,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on integration technologies and API development. It does not cover software metrics, which are used to measure characteristics of software systems for evaluation or development tracking.",
+        "llm_evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Equips students with advanced concepts, methods, techniques, and technologies such as XML, XSD, XSLT, JSON, DOM, and Web API for software system integration."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4840338b-ac6c-486a-be1d-9ddfe00b8bdf",
+          "skill_label": "Spiral development",
+          "skill_description": "The spiral development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3003559898412085,
+          "score_rerank": 0.8589550256729126,
+          "combined_score": 0.7472352185065718,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web API development",
+            "software system integration",
+            "XSD",
+            "Web API design",
+            "Web API applications",
+            "software system integration architectures",
+            "Web API client applications",
+            "Software System Integration",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "XSLT",
+            "DOM"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web API development",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "XSD",
+              "software system integration"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "XSD",
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 16,
+          "dense_rank": 24,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs) and API development. There is no evidence in the curriculum that the spiral development methodology is taught or applied.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+          "skill_label": "XQuery",
+          "skill_description": "The computer language XQuery is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2829094198245792,
+          "score_rerank": 0.8356192111968994,
+          "combined_score": 0.7250772529224354,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "Web API development",
+            "JSON",
+            "Web API",
+            "XSLT",
+            "Web API design",
+            "Web API construction",
+            "RESTful Web Services",
+            "XSD",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "Web API development",
+              "JSON"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "XSLT"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "Web API construction"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "XSLT"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 17,
+          "dense_rank": 2,
+          "esco_extract_rank": 58,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers XML, XSD, and XSLT, these are taught in the context of data exchange and system integration, not as a database query language like XQuery. There is no mention of XQuery in the curriculum.",
+        "llm_evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+          "skill_label": "SPARQL",
+          "skill_description": "The computer language SPARQL is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2652896536737264,
+          "score_rerank": 0.8483319282531738,
+          "combined_score": 0.7317234733372844,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "XML",
+            "Web API",
+            "XSLT",
+            "XSD",
+            "Web API design",
+            "RESTful Web Services",
+            "Web API client applications",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "XML"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API",
+              "XSLT",
+              "XSD"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services",
+              "XSLT",
+              "XSD"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs",
+              "Web API client applications"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML",
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 12,
+          "esco_extract_rank": 34,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course does not cover semantic web technologies or the SPARQL query language. The curriculum is focused on standard Web API integration and data formats like XML and JSON.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+          "skill_label": "Drupal",
+          "skill_description": "The open-source web-based software system written in PHP, used for creating, editing, publishing and archiving blogs, articles, web pages or press releases, which requires a higher level of technical understanding of HTML, CSS and PHP.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.22232686773847937,
+          "score_rerank": 0.8570183515548706,
+          "combined_score": 0.7300800547915924,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L10",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "Web API development",
+            "Web API",
+            "Web API design",
+            "Web API applications",
+            "RESTful Web Services",
+            "Software System Integration",
+            "XML",
+            "RESTful Web Service",
+            "Web API Development",
+            "Web API Consumer Applications",
+            "DOM"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs",
+              "Web API development"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "Web API"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API design",
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "RESTful Web Services"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XML"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L10": [
+              "Web API Development"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "DOM"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "DOM"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 19,
+          "dense_rank": 19,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). Drupal is a specific content management system (CMS) framework not covered in the curriculum. The evidence provided lists the technologies taught, none of which include Drupal.",
+        "llm_evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Trang bị cho sinh viên các khái niệm, phương pháp, kỹ thuật và công nghệ tiên tiến như XML, XSD, XSLT, JSON, DOM và Web API trong tích hợp hệ thống phần mềm."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272",
+          "skill_label": "operating systems",
+          "skill_description": "The features, restrictions, architectures and other characteristics of operating systems such Linux, Windows, MacOS, etc.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.22000698498955434,
+          "score_rerank": 0.8365798592567444,
+          "combined_score": 0.7132652844033064,
+          "evidence_ids": [
+            "SC6222_BS_MOTA_MAIN",
+            "SC6222_BS_MUCTIEU_G1",
+            "SC6222_BS_MUCTIEU_G2",
+            "SC6222_BS_CLO_L1",
+            "SC6222_BS_CLO_L2",
+            "SC6222_BS_BAIHOC_L01",
+            "SC6222_BS_BAIHOC_L02",
+            "SC6222_BS_BAIHOC_L09",
+            "SC6222_BS_BAIHOC_L11",
+            "SC6222_BS_BAIHOC_L12",
+            "SC6222_BS_BAIHOC_L13",
+            "SC6222_BS_BAIHOC_L03",
+            "SC6222_BS_BAIHOC_L04",
+            "SC6222_BS_BAIHOC_L05",
+            "SC6222_BS_BAIHOC_L06",
+            "SC6222_BS_BAIHOC_L07",
+            "SC6222_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Web APIs",
+            "XSD",
+            "Web API applications",
+            "software system integration architectures",
+            "Software System Integration",
+            "RESTful Web Service",
+            "Web API Consumer Applications",
+            "XSLT",
+            "JSON"
+          ],
+          "evidence_mentions": {
+            "SC6222_BS_MOTA_MAIN": [
+              "Web APIs"
+            ],
+            "SC6222_BS_MUCTIEU_G1": [
+              "XSD"
+            ],
+            "SC6222_BS_MUCTIEU_G2": [
+              "Web API applications"
+            ],
+            "SC6222_BS_CLO_L1": [
+              "software system integration architectures"
+            ],
+            "SC6222_BS_CLO_L2": [
+              "Web APIs"
+            ],
+            "SC6222_BS_BAIHOC_L01": [
+              "Software System Integration"
+            ],
+            "SC6222_BS_BAIHOC_L02": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L09": [
+              "RESTful Web Service"
+            ],
+            "SC6222_BS_BAIHOC_L11": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L12": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L13": [
+              "Web API Consumer Applications"
+            ],
+            "SC6222_BS_BAIHOC_L03": [
+              "XSD"
+            ],
+            "SC6222_BS_BAIHOC_L04": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L05": [
+              "XSLT"
+            ],
+            "SC6222_BS_BAIHOC_L06": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L07": [
+              "JSON"
+            ],
+            "SC6222_BS_BAIHOC_L08": [
+              "JSON"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 49,
+          "esco_extract_rank": 15,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software integration, Web APIs, and data formats (XML, JSON). While these technologies run on operating systems, the course does not teach the features, architectures, or characteristics of operating systems themselves. The evidence is insufficient to establish support for this knowledge area.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,2290 @@
+{
+  "course_code": "SC6219",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+          "skill_label": "design application interfaces",
+          "skill_description": "Create and program application interfaces, their operations, inputs and outputs and underlying types.",
+          "concept_type": "skill",
+          "score_rrf": 0.17414715555387855,
+          "score_rerank": 0.9801068305969238,
+          "combined_score": 0.8189148955883149,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "basic applications on the Android platform",
+            "interface building tools",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches UI design and development for Android applications through modules L01 and L02, and objective MT2, which covers the application of interface building tools.",
+        "llm_evidence_ids": [
+          "SC6219_MUCTIEU_MT2",
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Vận dụng được các công cụ xây dựng giao diện, chương trình và tạo lập máy áo trong triển khai thử nghiệm chương trình di động trên Android."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+          "skill_label": "design user interface",
+          "skill_description": "Create software or device components which enable interaction between humans and systems or machines, using appropriate techniques, languages and tools so as to streamline interaction while using the system or machine.",
+          "concept_type": "skill",
+          "score_rrf": 0.1705352386379959,
+          "score_rerank": 0.9791867733001709,
+          "combined_score": 0.817456466367736,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Mobile device programming fundamentals",
+            "UI design and event handling",
+            "programming knowledge on mobile devices",
+            "interface building tools",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "Mobile device programming fundamentals",
+              "UI design and event handling"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the creation of user interfaces for mobile applications, which is a specific application of user interface design within the context of Android development.",
+        "llm_evidence_ids": [
+          "SC6219_MUCTIEU_MT2",
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Vận dụng được các công cụ xây dựng giao diện, chương trình và tạo lập máy áo trong triển khai thử nghiệm chương trình di động trên Android."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/85616cc4-98bf-4355-9cf1-72ff11752848",
+          "skill_label": "develop ICT device driver",
+          "skill_description": "Create a software program that controls the working of an ICT device and its interaction with other applications.",
+          "concept_type": "skill",
+          "score_rrf": 0.16888542074919705,
+          "score_rerank": 0.9784957766532898,
+          "combined_score": 0.8165737054724712,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Mobile device programming fundamentals",
+            "programming knowledge on mobile devices",
+            "interface building tools",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "Mobile device programming fundamentals"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on mobile application development (user-facing apps), not the development of low-level ICT device drivers (kernel-level software that controls hardware).",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd",
+          "skill_label": "design interaction model",
+          "skill_description": "Design and develop an interaction model. Design a multi-turn conversation, use built-in intents and slots, handle unexpected conversational requests or responses, design multi-modal skills using one or more service interfaces (for example, audio, video, and gadgets).",
+          "concept_type": "skill",
+          "score_rrf": 0.18901047374876662,
+          "score_rerank": 0.9506782293319702,
+          "combined_score": 0.7983446782153296,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L10",
+            "SC6219_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "programming knowledge on mobile devices",
+            "interface building tools",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Intents",
+            "Menus",
+            "SQLite Database Interaction",
+            "Intent"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Intents",
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ],
+            "SC6219_BAIHOC_L06": [
+              "Intent"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches Android UI design and event handling, which are technical implementation tasks. It does not cover the design of interaction models, multi-turn conversations, or multi-modal service interfaces as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02",
+          "SC6219_BAIHOC_L03",
+          "SC6219_BAIHOC_L04",
+          "SC6219_BAIHOC_L05",
+          "SC6219_BAIHOC_L06"
+        ],
+        "llm_evidence_quote": "English: Introduction to Mobile Programming and Android UI Design"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+          "skill_label": "develop data processing applications",
+          "skill_description": "Create a customised software for processing data by selecting and using the appropriate computer programming language in order for an ICT system to produce demanded output based on expected input.",
+          "concept_type": "skill",
+          "score_rrf": 0.19564349165068914,
+          "score_rerank": 0.9451967477798462,
+          "combined_score": 0.7952860965540148,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "mobile programming on the Android operating system platform",
+            "Data and database operations",
+            "basic applications on the Android platform",
+            "programming knowledge on mobile devices",
+            "mobile programs on Android",
+            "interface building tools",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "File Data Storage",
+            "SQLite Databases"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "mobile programming on the Android operating system platform",
+              "Data and database operations"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform",
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android",
+              "interface building tools"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches students to implement software solutions on Android, specifically covering data storage (files) and database interaction (SQLite), which constitutes the development of data processing applications within the mobile context.",
+        "llm_evidence_ids": [
+          "SC6219_CLO_L1",
+          "SC6219_CLO_L2",
+          "SC6219_BAIHOC_L07",
+          "SC6219_BAIHOC_L08",
+          "SC6219_BAIHOC_L09",
+          "SC6219_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "English: Implement simple problems using the core components of mobile programming on the Android platform."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.21572559523780344,
+          "score_rerank": 0.9206395745277405,
+          "combined_score": 0.7796567786697531,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10",
+            "SC6219_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Mobile device programming fundamentals",
+            "virtual machines",
+            "interface building tools",
+            "professional responsibility and ethics in software construction and production",
+            "professional ethics",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Intents",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction",
+            "Intent"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "Mobile device programming fundamentals"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "virtual machines",
+              "interface building tools"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L3": [
+              "professional ethics"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Intents"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ],
+            "SC6219_BAIHOC_L06": [
+              "Intent"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 60,
+          "dense_rank": 33,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course mentions compliance with laws and professional ethics, it does not teach ICT safety (personal protection, data protection, digital identity protection, or security measures). The evidence refers to professional conduct rather than technical ICT safety protocols.",
+        "llm_evidence_ids": [
+          "SC6219_CLO_L3",
+          "SC6219_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "English: Apply a systems approach to deploy software solutions on the Android platform ensuring user goals, compliance with laws, and professional ethics."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6ad40ca3-dc34-4442-b23f-0b1b28936f56",
+          "skill_label": "maintain responsive design",
+          "skill_description": "Ensure that the website runs on the latest technology and is multi-platform compatible and mobile-friendly.",
+          "concept_type": "skill",
+          "score_rrf": 0.18527424941526954,
+          "score_rerank": 0.8268960118293762,
+          "combined_score": 0.698571659346555,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course supports responsive design by teaching Android UI design and development practices, which are essential for creating mobile-friendly interfaces on the Android platform.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "English: A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform: - Mobile device programming fundamentals; - UI design and event handling"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+          "skill_label": "mobile device software frameworks",
+          "skill_description": "The API (Application Program Interfaces), such as Android, iOS, windows phone which enables programmers to quickly and easily write applications for mobile devices.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4121506920164457,
+          "score_rerank": 0.9789386987686157,
+          "combined_score": 0.8655810974181818,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Mobile device programming fundamentals",
+            "basic applications on Android mobile devices",
+            "programming knowledge on mobile devices",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "professional responsibility and ethics in software construction and production",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "SQLite Databases"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "Mobile device programming fundamentals",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices",
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming",
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches mobile programming on the Android platform, which is a primary example of a mobile device software framework as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_MUCTIEU_MT1",
+          "SC6219_CLO_L1"
+        ],
+        "llm_evidence_quote": "English: A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+          "skill_label": "software UI design patterns",
+          "skill_description": "The reusable solutions and formalised best practices to solve common user interface tasks in software development and design.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.38306264243591737,
+          "score_rerank": 0.9839344620704651,
+          "combined_score": 0.8637600981435556,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "basic applications on Android mobile devices",
+            "basic applications on the Android platform",
+            "interface building tools",
+            "mobile programs on Android",
+            "professional responsibility and ethics in software construction and production",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "File Data Storage"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools",
+              "mobile programs on Android"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches UI design and event handling for Android, but there is no evidence that it teaches formal 'software UI design patterns' (reusable architectural solutions). The evidence only mentions UI design and development practice, which is insufficient to establish the teaching of design patterns.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea",
+          "skill_label": "mobile operating systems",
+          "skill_description": "The features, restrictions, architectures and other characteristics of operating systems designed to run on mobile devices, such as Android or iOS.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3425370727173145,
+          "score_rerank": 0.9781087636947632,
+          "combined_score": 0.8509944254992735,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "mobile programming on the Android operating system platform",
+            "basic applications on Android mobile devices",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "App UI Development",
+            "App UI Event Handling",
+            "Menus",
+            "SQLite Databases"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "mobile programming on the Android operating system platform",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the architecture, programming fundamentals, and characteristics of the Android mobile operating system, which is a primary example of a mobile operating system.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d8829a1d-dbde-435b-b921-29d6462f35c9",
+          "skill_label": "Android (mobile operating systems)",
+          "skill_description": "The system software Android consists of features, restrictions, architectures and other characteristics of operating systems designed to run on mobile devices.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.33040031500208045,
+          "score_rerank": 0.9672004580497742,
+          "combined_score": 0.8398404294402355,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "mobile programming on the Android operating system platform",
+            "basic applications on Android mobile devices",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "App UI Event Handling"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "mobile programming on the Android operating system platform",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum is entirely focused on Android development, covering its features, UI design, and programming characteristics as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cf532795-a1fd-43bd-8407-6e43f877e6e3",
+          "skill_label": "mobile device management",
+          "skill_description": "The methods for managing the use of mobile devices within an organisation, while ensuring security.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20933484798016475,
+          "score_rerank": 0.97906094789505,
+          "combined_score": 0.8251157279120731,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Mobile device programming fundamentals",
+            "programming knowledge on mobile devices",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "Mobile device programming fundamentals"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches mobile application development (programming), not mobile device management (MDM). MDM involves organizational policies, security governance, and device lifecycle management, which are not covered in the syllabus.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform: - Mobile device programming fundamentals; - UI design and event handling; - Data and database operations."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/778ca7ad-6c5d-4868-9b96-a7777dca799c",
+          "skill_label": "ICT help platforms",
+          "skill_description": "The platforms for delivering help systems for operating systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.31108803894947684,
+          "score_rerank": 0.9660308361053467,
+          "combined_score": 0.8350422766741727,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10",
+            "SC6219_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "mobile programming on the Android operating system platform",
+            "Mobile device programming fundamentals",
+            "basic applications on Android mobile devices",
+            "basic applications on the Android platform",
+            "interface building tools",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction",
+            "Intent"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "mobile programming on the Android operating system platform",
+              "Mobile device programming fundamentals",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools",
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming",
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ],
+            "SC6219_BAIHOC_L06": [
+              "Intent"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 10,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on mobile application development and programming on the Android platform. There is no evidence that the course teaches ICT help platforms or help systems for operating systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.300875544428157,
+          "score_rerank": 0.9678338766098022,
+          "combined_score": 0.8344422101734732,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10",
+            "SC6219_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "Mobile device programming fundamentals",
+            "basic applications on the Android platform",
+            "interface building tools",
+            "professional responsibility and ethics in software construction and production",
+            "core components of mobile programming on the Android platform",
+            "software solutions on the Android platform",
+            "professional ethics",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "Intents",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction",
+            "Intent"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling",
+              "Mobile device programming fundamentals"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform",
+              "professional ethics"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus",
+              "Intents"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ],
+            "SC6219_BAIHOC_L06": [
+              "Intent"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 4,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course mentions a 'systems approach' in CLO L3, this refers to the deployment of software solutions on Android, not the teaching of formal software design methodologies like Scrum, V-model, or Waterfall as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6219_CLO_L3"
+        ],
+        "llm_evidence_quote": "Vận dụng phương pháp tiếp cận hệ thống để triển khai giải pháp phần mềm trên nền tầng Android"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56",
+          "skill_label": "software interaction design",
+          "skill_description": "The methodologies for designing interaction between users and a software product or service to satisfy the needs and preferences of most of the people who will interface with the product and to simplify the communication between product and user such as Goal-oriented design.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20829959078684643,
+          "score_rerank": 0.9795259237289429,
+          "combined_score": 0.8252806571405236,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L10",
+            "SC6219_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "Data and database operations",
+            "basic applications on the Android platform",
+            "programming knowledge on mobile devices",
+            "interface building tools",
+            "professional responsibility and ethics in software construction and production",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "SQLite Database Interaction",
+            "Intent"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling",
+              "Data and database operations"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform",
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ],
+            "SC6219_BAIHOC_L06": [
+              "Intent"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 3,
+          "esco_extract_rank": 45,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers Android UI design and event handling (L01, L03, L04), which constitutes the practical application of software interaction design principles for mobile interfaces.",
+        "llm_evidence_ids": [
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Giới thiệu về lập trình di động và thiết kế giao diện trên Android"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.28038513932400405,
+          "score_rerank": 0.9541903734207153,
+          "combined_score": 0.8194293266013731,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "Mobile device programming fundamentals",
+            "programming knowledge on mobile devices",
+            "interface building tools",
+            "professional responsibility and ethics in software construction and production",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "professional ethics",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Intents",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling",
+              "Mobile device programming fundamentals"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform",
+              "professional ethics"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Intents"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 9,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on mobile application development and programming fundamentals on the Android platform. Prototyping development as a specific software design methodology is not taught; the course covers implementation and deployment of applications, not the prototyping model.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+          "skill_label": "business ICT systems",
+          "skill_description": "The software packages, hardware devices and new technologies used in supporting business processes such as enterprise resource planning (ERP), customer relationship management (CRM), mobile devices and network solutions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1715066862122035,
+          "score_rerank": 0.9684865474700928,
+          "combined_score": 0.8090905752185149,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic applications on Android mobile devices",
+            "Mobile device programming fundamentals",
+            "programming knowledge on mobile devices",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "virtual machines",
+            "professional responsibility and ethics in software construction and production",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Mobile Programming",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "basic applications on Android mobile devices",
+              "Mobile device programming fundamentals"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices",
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android",
+              "virtual machines"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Mobile Programming"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 20,
+          "esco_extract_rank": 47,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches mobile programming, which is explicitly listed as a business ICT system technology in the ESCO description. By teaching the development of mobile applications on Android, the course provides knowledge of this specific business ICT system.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_CLO_L3"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e2d0daae-2aa1-40cc-99e2-b340b02f97d3",
+          "skill_label": "product data management",
+          "skill_description": "The use of software to track all information concerning a product such as technical specifications, drawings, design specifications, and production costs.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21877419015945473,
+          "score_rerank": 0.8677167296409607,
+          "combined_score": 0.7379282217446596,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_MUCTIEU_MT3",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "Data and database operations",
+            "programming knowledge on mobile devices",
+            "virtual machines",
+            "professional responsibility and ethics in software construction and production",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "Mobile Programming",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling",
+              "Data and database operations"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "programming knowledge on mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "virtual machines"
+            ],
+            "SC6219_MUCTIEU_MT3": [
+              "professional responsibility and ethics in software construction and production"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design",
+              "Mobile Programming"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 22,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers database interaction (SQLite) for mobile applications, which is a technical implementation task. Product data management refers to the use of software to track product specifications, drawings, and production costs throughout a lifecycle, which is not covered by this course.",
+        "llm_evidence_ids": [
+          "SC6219_BAIHOC_L09",
+          "SC6219_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Interacting with SQLite Databases"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+          "skill_label": "web based collaborative platforms",
+          "skill_description": "Online tools which facilitate communication and collaboration among Internet users in real time. Platforms with a range of functionalities created to facilitate organisational team work or promote productive workflow among other features.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1872216714164258,
+          "score_rerank": 0.8695075511932373,
+          "combined_score": 0.7330503752378751,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L10",
+            "SC6219_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "UI design and event handling",
+            "basic applications on the Android platform",
+            "interface building tools",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Intents",
+            "File Data Storage",
+            "SQLite Database Interaction",
+            "Intent"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "UI design and event handling"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "interface building tools"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Intents"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ],
+            "SC6219_BAIHOC_L06": [
+              "Intent"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 54,
+          "dense_rank": 12,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on Android mobile application development, UI design, and local data storage. There is no evidence of teaching web-based collaborative platforms or tools for organizational team workflow.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4e6d2538-a48e-48a7-8dad-14b067cfcb8b",
+          "skill_label": "TripleStore",
+          "skill_description": "The RDF store or TripleStore is a database used for storage and retrieval of Resource Description Framework triples (subject-predicate-object data entities) which can be accessed by semantic queries.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1737036942732327,
+          "score_rerank": 0.8502985835075378,
+          "combined_score": 0.7149796056606769,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Data and database operations",
+            "basic applications on Android mobile devices",
+            "basic applications on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "App UI Event Handling",
+            "File Data Storage",
+            "SQLite Databases",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "Data and database operations",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 42,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches interaction with SQLite, which is a relational database management system. It does not cover RDF stores, TripleStores, or semantic web technologies.",
+        "llm_evidence_ids": [
+          "SC6219_BAIHOC_L09",
+          "SC6219_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Interacting with SQLite Databases"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+          "skill_label": "web services",
+          "skill_description": "XML-based information systems that allows for direct interactions between applications through Internet. It is a set of protocols for transferring data between applications and systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16814770122025977,
+          "score_rerank": 0.8481857776641846,
+          "combined_score": 0.7121781623753997,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic applications on Android mobile devices",
+            "UI design and event handling",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "File Data Storage",
+            "SQLite Database Interaction"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "basic applications on Android mobile devices",
+              "UI design and event handling"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L10": [
+              "SQLite Database Interaction"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 5,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers local Android development, UI, and local data storage (files/SQLite). There is no evidence of teaching web services, XML-based information systems, or network-based application interaction protocols.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+          "skill_label": "WildFly",
+          "skill_description": "The open-source application server JBoss is a Linux based platform which supports Java applications and large websites.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24734638914064444,
+          "score_rerank": 0.8120663166046143,
+          "combined_score": 0.6991223311118204,
+          "evidence_ids": [
+            "SC6219_MOTA_MAIN",
+            "SC6219_MUCTIEU_MT1",
+            "SC6219_MUCTIEU_MT2",
+            "SC6219_CLO_L1",
+            "SC6219_CLO_L2",
+            "SC6219_CLO_L3",
+            "SC6219_BAIHOC_L01",
+            "SC6219_BAIHOC_L02",
+            "SC6219_BAIHOC_L03",
+            "SC6219_BAIHOC_L04",
+            "SC6219_BAIHOC_L05",
+            "SC6219_BAIHOC_L07",
+            "SC6219_BAIHOC_L08",
+            "SC6219_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "mobile programming on the Android operating system platform",
+            "basic applications on Android mobile devices",
+            "basic applications on the Android platform",
+            "mobile programs on Android",
+            "core components of mobile programming on the Android platform",
+            "mobile devices based on the Android platform",
+            "software solutions on the Android platform",
+            "Android UI Design",
+            "App UI Development",
+            "Event Handling in App User Interfaces",
+            "App UI Event Handling",
+            "Menus",
+            "File Data Storage",
+            "SQLite Databases"
+          ],
+          "evidence_mentions": {
+            "SC6219_MOTA_MAIN": [
+              "mobile programming on the Android operating system platform",
+              "basic applications on Android mobile devices"
+            ],
+            "SC6219_MUCTIEU_MT1": [
+              "basic applications on the Android platform"
+            ],
+            "SC6219_MUCTIEU_MT2": [
+              "mobile programs on Android"
+            ],
+            "SC6219_CLO_L1": [
+              "core components of mobile programming on the Android platform"
+            ],
+            "SC6219_CLO_L2": [
+              "mobile devices based on the Android platform"
+            ],
+            "SC6219_CLO_L3": [
+              "software solutions on the Android platform"
+            ],
+            "SC6219_BAIHOC_L01": [
+              "Android UI Design"
+            ],
+            "SC6219_BAIHOC_L02": [
+              "App UI Development"
+            ],
+            "SC6219_BAIHOC_L03": [
+              "Event Handling in App User Interfaces"
+            ],
+            "SC6219_BAIHOC_L04": [
+              "App UI Event Handling"
+            ],
+            "SC6219_BAIHOC_L05": [
+              "Menus"
+            ],
+            "SC6219_BAIHOC_L07": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L08": [
+              "File Data Storage"
+            ],
+            "SC6219_BAIHOC_L09": [
+              "SQLite Databases"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 27,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses exclusively on Android mobile application development. WildFly (formerly JBoss) is a Java application server for enterprise environments, which is not part of the Android development curriculum provided.",
+        "llm_evidence_ids": [
+          "SC6219_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      }
+    ]
+  }
+}

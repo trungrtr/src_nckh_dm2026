@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+    "preferred_label": "business ICT systems",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6267",
+    "course_title": "Major Project"
+  },
+  "support_context": {
+    "support_concept_origin": "Corporate internship",
+    "evidence_text": "enhance personal and team responsibility during the execution of specialized projects, preparing for internships and graduation theses"
+  },
+  "scoring": {
+    "final_score": 0.696185,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course requires the design and implementation of information systems, which provides a practical foundation for understanding the application of business ICT systems in real-world contexts.",
+  "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,151 @@
+{
+  "ma_hoc_phan": "SC6271",
+  "hoc_phan": {
+    "ma_hoc_phan": "SC6271",
+    "ten_vi": "Kiến trúc hướng dịch vụ",
+    "ten_en": "Service-Oriented Software Development",
+    "so_tin_chi_tong": null,
+    "mo_ta_tom_tat": "Nội dung học phần bao gồm các kiến thức cơ bản như kiến trúc hướng dịch vụ, các mô hình giao tiếp giữa các dịch vụ (đồng bộ và bất đồng bộ), thiết kế và xây dựng RESTful API, quản lý dữ liệu và kết nối dịch vụ, xác thực và bảo mật dịch vụ, tích hợp và tiêu thụ dịch vụ, cũng như kiến trúc Microservices và cơ chế đăng ký – khai phá dịch vụ (Service Registry). Bên cạnh đó, học phần còn đề cập đến các vấn đề thực tiễn trong triển khai và vận hành dịch vụ như container hóa, giám sát, kiểm thử, logging và quản lý giao tiếp giữa các dịch vụ trong môi trường phân tán. Học phần được thiết kế theo định hướng kết hợp chặt chế giữa lý thuyết và thực hành, trong đó sinh viên sẽ trực tiếp xây dựng, tích hợp, kiểm thử và triển khai các dịch vụ trên những công nghệ phổ biến hiện nay."
+  },
+  "muc_tieu_hoc_phan": [
+    {
+      "ma_muc_tieu": "4.1",
+      "loai_muc_tieu": "KIEN_THUC",
+      "noi_dung": "Trang bị cho sinh viên kiến thức nền tàng và nâng cao về kiến trúc hướng dịch vụ và Microservices, bao gồm nguyên lý thiết kế, mô hình giao tiếp giữa các dịch vụ và các chuẩn phổ biến trong phát triển dịch vụ. Sinh viên hiểu được cách xây dựng, tích hợp, bảo mật và vận hành các dịch vụ trong hệ thống phần mềm phân tán. Đồng thời, sinh viên nằm được các vấn đề phi chức năng quan trọng như khả năng mở rộng, tính sẵn sàng và độ tin cậy của hệ thống dịch vụ.",
+      "so_ctdt": []
+    },
+    {
+      "ma_muc_tieu": "4.2",
+      "loai_muc_tieu": "KY_NANG",
+      "noi_dung": "Rèn luyện cho sinh viên kỹ năng thiết kế và xây dựng RESTful API, quản lý dữ liệu và tích hợp nhiều dịch vụ độc lập trong cùng một hệ thống.",
+      "so_ctdt": []
+    },
+    {
+      "ma_muc_tieu": null,
+      "loai_muc_tieu": "KY_NANG",
+      "noi_dung": "Sinh viên có khả năng sử dụng các công cụ hỗ trợ phát triển, kiểm thử, triển khai và giám sát dịch vụ trong môi trường thực tế. Ngoài ra, sinh viên phát triển kỹ năng làm việc nhóm, phân tích yêu cầu và giải quyết các vấn đề phát sinh trong hệ thống phần mềm hướng dịch vụ.",
+      "so_ctdt": []
+    },
+    {
+      "ma_muc_tieu": null,
+      "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+      "noi_dung": "Hình thành cho sinh viên thái độ học tập chủ động, nghiệm túc và có trách nhiệm trong việc xây dựng và vận hành các dịch vụ phần mềm. Sinh viên nhận thức được tầm quan trọng của bảo mật, an toàn dữ liệu và tuân thủ các chuẩn kỹ thuật trong phát triển hệ thống phân tán. Đồng thời, sinh viên có ý thức hợp tác, chia sẻ và chịu trách nhiệm đối với sản phẩm chung trong các hoạt động làm việc nhóm và dự án cuối học phần.",
+      "so_ctdt": []
+    }
+  ],
+  "clo": [
+    {
+      "ma_cdr_goc": "L1",
+      "noi_dung": "Trình bày được các nguyên lý, mô hình và công nghệ cơ bản của kiến trúc hướng dịch vụ.",
+      "pi_so": [
+        "PI5.1",
+        "PI6.1"
+      ],
+      "muc_do": "T"
+    },
+    {
+      "ma_cdr_goc": "L2",
+      "noi_dung": "Triển khai được được giải pháp trong xây dựng, tích hợp và kiểm thử các dịch vụ phần mềm độc lập.",
+      "pi_so": [
+        "PI5.2",
+        "PI 6.2"
+      ],
+      "muc_do": "TU"
+    },
+    {
+      "ma_cdr_goc": "L3",
+      "noi_dung": "Vận dụng được các kỹ thuật xây dựng hệ thống dịch vụ triển khai được hệ thống phần mềm trong môi trường thực tiễn.",
+      "pi_so": [
+        "PI5.2",
+        "PI6.2",
+        "PI6.3"
+      ],
+      "muc_do": "TU"
+    }
+  ],
+  "bai_hoc": [
+    {
+      "so_thu_tu": "1",
+      "ten_bai": "Tổng quan về Kiến trúc hướng dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1"
+      ]
+    },
+    {
+      "so_thu_tu": "2",
+      "ten_bai": "Giao tiếp giữa các dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1"
+      ]
+    },
+    {
+      "so_thu_tu": "3",
+      "ten_bai": "Thực hành - Thiết kế và xây dựng RESTful API",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1",
+        "L2"
+      ]
+    },
+    {
+      "so_thu_tu": "4",
+      "ten_bai": "Thực hành - Quản lý dữ liệu và kết nối dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1",
+        "L2"
+      ]
+    },
+    {
+      "so_thu_tu": "5",
+      "ten_bai": "Dịch vụ xác thực và bảo mật",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ]
+    },
+    {
+      "so_thu_tu": "6",
+      "ten_bai": "Thực hành - Tích hợp và tiêu thụ dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "null"
+      ]
+    },
+    {
+      "so_thu_tu": "7",
+      "ten_bai": "Thực hành - Thao tác với Microservices và Service Registry",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ]
+    },
+    {
+      "so_thu_tu": "8",
+      "ten_bai": "Triển khai và vận hành dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L3"
+      ]
+    },
+    {
+      "so_thu_tu": "9",
+      "ten_bai": "Thực hành - Kiểm thử và giám sát dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L3"
+      ]
+    },
+    {
+      "so_thu_tu": "10",
+      "ten_bai": "Quản lý giao tiếp giữa các dịch vụ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L3"
+      ]
+    }
+  ],
+  "content_hash": "f5f4c08a2a0b4529ebfef9c045495b5d"
+}

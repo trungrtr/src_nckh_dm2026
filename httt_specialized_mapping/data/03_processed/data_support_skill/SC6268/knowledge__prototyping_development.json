@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+    "preferred_label": "Prototyping development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6268",
+    "course_title": "Bussiness Analysis"
+  },
+  "support_context": {
+    "support_concept_origin": "System logic thinking",
+    "evidence_text": "Apply tools (such as UML, BPMN, requirements management software) and system logic thinking to model processes, specify requirements, and design business solutions for real-world IT projects"
+  },
+  "scoring": {
+    "final_score": 0.630321,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides the foundational system logic and modeling techniques (UML, BPMN) necessary to design business solutions, which complements the prototyping development process by providing the requirements and process models that prototypes are built to validate.",
+  "llm_evidence_quote": "Apply tools (such as UML, BPMN, requirements management software) and system logic thinking to model processes, specify requirements, and design business solutions for real-world IT projects.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

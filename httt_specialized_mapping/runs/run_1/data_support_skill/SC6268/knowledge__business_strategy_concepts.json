@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/bd698bbe-7003-4508-b422-46c2ff4d5e95",
+    "preferred_label": "business strategy concepts",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6268",
+    "course_title": "Bussiness Analysis"
+  },
+  "support_context": {
+    "support_concept_origin": "System logic thinking",
+    "evidence_text": "Apply tools (such as UML, BPMN, requirements management software) and system logic thinking to model processes, specify requirements, and design business solutions for real-world IT projects"
+  },
+  "scoring": {
+    "final_score": 0.727936,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course explicitly introduces business strategies as a core component of the business analysis curriculum, providing the foundational terminology and conceptual framework for business strategy.",
+  "llm_evidence_quote": "The course equips students with basic concepts of business analysis, strategies, analysis phases",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

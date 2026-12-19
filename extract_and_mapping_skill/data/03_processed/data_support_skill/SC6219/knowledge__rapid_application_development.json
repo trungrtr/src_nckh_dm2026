@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+    "preferred_label": "Rapid application development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6219",
+    "course_title": "Mobile application development"
+  },
+  "support_context": {
+    "support_concept_origin": "complex problem decomposition; debugging and troubleshooting methodology; iterative development process",
+    "evidence_text": "Course: Mobile application development"
+  },
+  "scoring": {
+    "final_score": 0.744407,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Mobile development on Android often utilizes iterative and rapid cycles for testing and deployment, providing a practical environment to apply rapid application development methodologies.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

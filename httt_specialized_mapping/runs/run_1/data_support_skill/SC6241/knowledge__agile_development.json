@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+    "preferred_label": "Agile development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6241",
+    "course_title": "Software Testing"
+  },
+  "support_context": {
+    "support_concept_origin": "Agile; DevOps",
+    "evidence_text": "Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD"
+  },
+  "scoring": {
+    "final_score": 0.75,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course establishes the role of testing within the Agile framework, providing the necessary conceptual foundation for understanding Agile development methodologies.",
+  "llm_evidence_quote": "Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

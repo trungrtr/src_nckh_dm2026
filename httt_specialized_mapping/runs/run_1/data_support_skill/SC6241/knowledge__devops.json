@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+    "preferred_label": "DevOps",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6241",
+    "course_title": "Software Testing"
+  },
+  "support_context": {
+    "support_concept_origin": "DevOps",
+    "evidence_text": "Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD"
+  },
+  "scoring": {
+    "final_score": 0.793062,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundational understanding of the DevOps model as a context for software testing, which is a prerequisite for applying DevOps practices in software development.",
+  "llm_evidence_quote": "Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/b16200f4-4f39-4b8b-aa9d-3568054d6bdb",
+    "preferred_label": "Open source model",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6220",
+    "course_title": "Open Source Software"
+  },
+  "support_context": {
+    "support_concept_origin": "Intellectual property law",
+    "evidence_text": "build a sense of strict compliance with regulations on intellectual property and professional ethics"
+  },
+  "scoring": {
+    "final_score": 0.629995,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides the fundamental principles of open-source software design and construction, which serves as a foundation for understanding the open source model.",
+  "llm_evidence_quote": "The course provides students with basic knowledge of open-source software, principles of use, open-source publishing, and principles in design, construction, testing, and open-source programming.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

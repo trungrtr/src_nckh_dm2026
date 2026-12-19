@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+    "preferred_label": "data science",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6236",
+    "course_title": "Data Mining and Applications"
+  },
+  "support_context": {
+    "support_concept_origin": "Data analysis",
+    "evidence_text": "Course: Data Mining and Applications"
+  },
+  "scoring": {
+    "final_score": 0.809345,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course covers core data mining techniques and the transformation of raw data into information, providing a foundational knowledge base for the broader field of data science.",
+  "llm_evidence_quote": "The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

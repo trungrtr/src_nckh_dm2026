@@ -1,0 +1,217 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/23ac233d-84ad-4517-b0f5-8ca19ba2614e",
+    "preferred_label": "monitor developments in field of expertise",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "BS6020_BS",
+    "course_title": "Quan hệ lao động",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7270485728147583,
+    "cross_encoder_score": 0.9448680877685547,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "ACCEPT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course includes evaluating current employment status and labor relation models, which requires monitoring developments in the field."
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "The course provides in-depth knowledge of the relationship between employers, employees, and employment. It equips students with basic and systematic theoretical and practical knowledge of labor relations in Vietnam, such as an overview of labor relations; the roles of actors in labor relations; and the socio-economic impacts on labor relations and employment. It helps students proactively engage in the professional world after graduation.",
+      "meta": {
+        "matched_mention": "employment relations"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "Provide students with fundamental and systematic knowledge of the theory and practice of labor relations in Vietnam, including the roles of main actors and the impact of socio-economic factors on labor relations and employment.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "labor relations practice"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Develop skills to analyze and evaluate the relationship between employers and employees, and apply knowledge to address issues arising in labor relations and employment.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "labor relations analysis"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": null,
+      "text": "Execute the job interview process proficiently and meet the demands of the modern labor market.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "modern labor market"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "Nature and Attributes of Labor Relations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "attributes of labor relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "Factors Influencing Labor Relations and Principles in Labor Relations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "labor relations factors"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "Content, Forms of Expression, and Classification of Labor Relations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "classification of labor relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "Subjects in Labor Relations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "subjects in labor relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "Mechanisms of Labor Relations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "mechanisms of labor relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "Mechanisms of Labor Relations + Regular Test 1",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "mechanisms of labor relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "Mechanisms of Labor Relations Regular Test 1",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "mechanisms of labor relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "Employment and Job Creation for Workers + Regular Test 2",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Employment"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L14",
+      "text": "Labor Relations in Some Countries around the World",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Labor Relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L15",
+      "text": "Labor Relations in Some Countries around the World (continued)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Labor Relations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L16",
+      "text": "Employment and Job Creation for Workers",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Employment"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L17",
+      "text": "Employment and Job Creation for Workers (continued)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Employment"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 7,
+      "dense_rank": 4,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

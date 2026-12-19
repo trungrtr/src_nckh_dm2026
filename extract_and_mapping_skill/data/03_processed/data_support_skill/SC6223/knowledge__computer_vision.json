@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+    "preferred_label": "computer vision",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6223",
+    "course_title": "Discrete Mathematics"
+  },
+  "support_context": {
+    "support_concept_origin": "algorithmic thinking; computational complexity awareness",
+    "evidence_text": "Apply algorithms to a number of practical problems"
+  },
+  "scoring": {
+    "final_score": 0.617696,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Computer vision relies heavily on graph theory, algorithms, and logical structures taught in Discrete Mathematics to process and analyze spatial data and image structures.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

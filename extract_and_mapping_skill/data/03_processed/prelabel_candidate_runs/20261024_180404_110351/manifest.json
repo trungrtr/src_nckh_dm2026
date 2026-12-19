@@ -1,0 +1,34 @@
+{
+  "run_id": "20261024_180404_110351",
+  "curriculum": {
+    "code": "7480104",
+    "name": "Information Systems"
+  },
+  "scope": {
+    "courses_listed": 117,
+    "courses_with_complete_contracts": 60,
+    "courses_missing_contracts": 57,
+    "course_filter_disabled_to_include_all_curriculum_groups": true
+  },
+  "purpose": "Candidate generation before human assignment of TEACHES or SUPPORTS labels.",
+  "relation_label_assignment_performed": false,
+  "relation_label_column": "relation_label",
+  "allowed_relation_labels": [
+    "TEACHES",
+    "SUPPORTS",
+    "NONE",
+    "UNCERTAIN"
+  ],
+  "cut_points": {
+    "teaches": "after extraction, hybrid retrieval/fusion and cross-encoder reranking; before LLM verification and post-processing relation assignment",
+    "supports": "after support-concept extraction, three-channel retrieval, RRF fusion and multi-signal ranking; before support verification and relation assignment"
+  },
+  "files": {
+    "review_csv": "prelabel_candidates.csv",
+    "provenance_json": "candidate_provenance.json",
+    "unavailable_courses_csv": "unavailable_courses.csv",
+    "stages_directory": "stages"
+  },
+  "courses": [],
+  "candidate_count": 0
+}

@@ -1,0 +1,3257 @@
+{
+  "course_code": "SC6200",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.39581812011432344,
+          "score_rerank": 0.9731412529945374,
+          "combined_score": 0.8576766264184946,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "secure cryptography",
+            "data encryption algorithms",
+            "digital signatures",
+            "secure encryption",
+            "data decryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "computing systems/information systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "secure cryptography",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital signatures",
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption",
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity",
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems",
+              "computing systems/information systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches cybersecurity principles and the implementation of protective measures (encryption, digital signatures) for information systems, which directly maps to the core of ICT safety.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_CLO_L3"
+        ],
+        "llm_evidence_quote": "Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e5beeff8-7c98-490a-ae2c-16fbb6a87305",
+          "skill_label": "manage keys for data protection",
+          "skill_description": "Select appropriate authentication and authorization mechanisms. Design, implement and troubleshoot key management and use. Design and implement a data encryption solution for data at rest and data in transit.",
+          "concept_type": "skill",
+          "score_rrf": 0.2553688655688135,
+          "score_rerank": 0.9824420809745789,
+          "combined_score": 0.8370274378934258,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "data encryption algorithms",
+            "secure encryption",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice",
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers key management and distribution (L07) and trains students in implementing encryption algorithms and digital signatures, which are fundamental to managing keys for data protection.",
+        "llm_evidence_ids": [
+          "SC6200_MUCTIEU_MT2",
+          "SC6200_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Trains students in skills for implementing encryption algorithms, data decryption, and electronic signatures."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/df329d70-87b0-466b-a214-3431f36e2a5e",
+          "skill_label": "protect ICT devices",
+          "skill_description": "Protect devices and digital content, and understand risks and threats in digital environments. Know about safety and security measures and have due regard to reliability and privacy. Make use of tools and methods which maximise security of ICT devices and information by controlling access, such as passwords, digital signatures, biometry, and protecting systems such as firewall, antivirus, spam filters.",
+          "concept_type": "skill",
+          "score_rrf": 0.27123479405127515,
+          "score_rerank": 0.983626663684845,
+          "combined_score": 0.841148289758131,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "digital signatures",
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "computing systems/information systems",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "digital signatures",
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital signatures",
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice",
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "computing systems/information systems",
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches specific methods (encryption, digital signatures) used to control access and protect information, which are key components of protecting ICT devices and data.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "students are capable of executing data encryption and decryption algorithms, and using electronic signatures to authenticate information transmitted and received over the network."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/86d2e2ea-1ba2-4aa6-b465-8a1f9abc81b8",
+          "skill_label": "apply information security policies",
+          "skill_description": "Implement policies, methods and regulations for data and information security in order to respect confidentiality, integrity and availability principles.",
+          "concept_type": "skill",
+          "score_rrf": 0.205600873272071,
+          "score_rerank": 0.987130343914032,
+          "combined_score": 0.8308244497856399,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "information authentication",
+            "secure encryption",
+            "data decryption",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the implementation of cryptographic methods (encryption, digital signatures) which are fundamental technical components of information security policies regarding confidentiality and integrity.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "Rèn luyện cho sinh viên các kỹ năng cải đặt các thuật toán mã hóa, giải mã dữ liệu và chữ ký điện tử."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/33a82b83-c838-4889-ae62-fae1317481eb",
+          "skill_label": "protect personal data and privacy",
+          "skill_description": "Protect personal data and privacy in digital environments. Understand how to use and share personally identifiable information while being able to protect oneself and others from damages. Understand that digital services use a “Privacy policy” to inform how personal data is used.",
+          "concept_type": "skill",
+          "score_rrf": 0.21365684830855047,
+          "score_rerank": 0.9814478158950806,
+          "combined_score": 0.8278896223777746,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "data encryption algorithms",
+            "digital signatures",
+            "secure encryption",
+            "data decryption",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital signatures",
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 16,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on cryptographic algorithms and technical security mechanisms. It does not provide instruction on personal data protection, privacy regulations, or privacy policies as defined in the ESCO competency.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8181aa4c-42bc-4036-a3d2-5cb6bbb34239",
+          "skill_label": "handle cybersecurity incidents",
+          "skill_description": "Detect, identify, analyze, and respond, to cybersecurity incidents in an organization's systems or network. It involves incident response plans such as intrusion detection systems, log analysis, and documenting detailed information about potential incidents.",
+          "concept_type": "skill",
+          "score_rrf": 0.15269035821808424,
+          "score_rerank": 0.970607578754425,
+          "combined_score": 0.8070241346471569,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "secure encryption",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "fundamental principles of cybersecurity",
+            "cybersecurity incidents",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice",
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity incidents"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the CLO mentions 'handling cybersecurity incidents', the course content (syllabus modules) is strictly limited to cryptographic theory and implementation. There is no evidence of teaching incident response plans, intrusion detection, or log analysis.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2"
+        ],
+        "llm_evidence_quote": "tham gia làm việc nhóm hiệu quả trong quá trình phân tích, vận hành và xử lý các tinh huống an ninh mạng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ec85cc63-4e24-4631-bf92-8789db2605c0",
+          "skill_label": "maintain database security",
+          "skill_description": "Master a wide variety of information security controls in order to pursue maximal database protection.",
+          "concept_type": "skill",
+          "score_rrf": 0.16069097376784927,
+          "score_rerank": 0.985080897808075,
+          "combined_score": 0.8202029130000298,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication",
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 12,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on cryptographic algorithms and digital signatures, which are security mechanisms, but it does not provide instruction on database-specific security controls, management, or protection.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6833e58b-eceb-4599-9375-1b7e6ec64087",
+          "skill_label": "ensure information security",
+          "skill_description": "Ensure that the information gathered during surveillance or investigations remains in the hands of those authorised to receive and use it, and does not fall into enemy or otherwise non-authorised individuals' hands.",
+          "concept_type": "skill",
+          "score_rrf": 0.19221583078214569,
+          "score_rerank": 0.9766601324081421,
+          "combined_score": 0.8197712720829429,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "secure cryptography",
+            "secure encryption",
+            "data decryption",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity knowledge",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication",
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks",
+              "cybersecurity knowledge"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 21,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches cryptographic methods (encryption, digital signatures) as protective measures for information systems, which directly contributes to ensuring information security.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Áp dụng kiến thức an ninh mạng để triển khai các biện pháp bảo vệ hệ thống thông tin, hệ thống điện toán và mạng máy tính"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/114c9698-c999-4369-8498-81bf641fe871",
+          "skill_label": "establish an ICT security prevention plan",
+          "skill_description": "Define a comprehensive and proactive strategy for managing information and communication technology (ICT) security risks by establishing a set of measures and responsibilities to ensure the confidentiality, integrity and availability of information. Implement policies to prevent data breaches, detect and respond to unauthorised access to systems and resources, including up-to-date security applications and employee education.",
+          "concept_type": "skill",
+          "score_rrf": 0.19601839010981698,
+          "score_rerank": 0.975284218788147,
+          "combined_score": 0.8194310530524811,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "computing systems/information systems",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice",
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "computing systems/information systems",
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes learning outcomes related to analyzing, evaluating, and proposing comprehensive cybersecurity solutions, which supports the development of ICT security prevention planning skills.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L3"
+        ],
+        "llm_evidence_quote": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab49f767-296b-47d5-af56-0b4a69515b03",
+          "skill_label": "maintain ICT identity management",
+          "skill_description": "Administer identification, authentication and authorisation of individuals within a system and control their access to resources by associating user rights and restrictions with the established identity.",
+          "concept_type": "skill",
+          "score_rrf": 0.14679792336946917,
+          "score_rerank": 0.9679506421089172,
+          "combined_score": 0.8037200983610278,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "digital authentication",
+            "information authentication",
+            "electronic signatures",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "digital authentication",
+              "information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital authentication"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "electronic signatures"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches digital authentication and the use of digital signatures, which are core components of maintaining ICT identity management. The course objectives and description confirm that students learn to use these tools to authenticate information.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN",
+          "SC6200_MUCTIEU_MT1",
+          "SC6200_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "Học phần trang bị cho sinh viên các kiến thức về mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/69cfc5ed-6569-4aca-a4cc-fd782ba51d9c",
+          "skill_label": "implement ICT risk management",
+          "skill_description": "Develop and implement procedures for identifying, assessing, treating and mitigating ICT risks, such as hacks or data leaks, according to the company's risk strategy, procedures and policies. Analyse and manage security risks and incidents. Recommend measures to improve digital security strategy.",
+          "concept_type": "skill",
+          "score_rrf": 0.1488816713242804,
+          "score_rerank": 0.983965277671814,
+          "combined_score": 0.8169485564023072,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "information authentication",
+            "digital signatures",
+            "digital authentication",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital signatures",
+              "digital authentication"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 14,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers cybersecurity solutions, it focuses on cryptographic implementation rather than the broader organizational ICT risk management lifecycle (identifying, assessing, treating, and mitigating risks according to strategy/policy). The evidence is insufficient to claim the teaching of a full ICT risk management framework.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L3"
+        ],
+        "llm_evidence_quote": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT; điều phối nhóm, quản trị và vận hành an toàn hệ thống điện toán/hệ thống thông tin đáp ứng yêu cầu của người sử dụng và tổ chức."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fe1c2b32-7fe9-4668-affa-07ff658a68cf",
+          "skill_label": "identify ICT security risks",
+          "skill_description": "Apply methods and techniques to identify potential security threats, security breaches and risk factors using ICT tools for surveying ICT systems, analysing risks, vulnerabilities and threats and evaluating contingency plans.",
+          "concept_type": "skill",
+          "score_rrf": 0.14678266863415065,
+          "score_rerank": 0.9835193753242493,
+          "combined_score": 0.8161720339862296,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity knowledge",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks",
+              "cybersecurity knowledge"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 7,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches cryptographic techniques to protect systems, but it does not teach the specific skill of identifying ICT security risks (surveying systems, analyzing vulnerabilities, and evaluating contingency plans). The evidence focuses on implementation and incident handling rather than the identification/assessment phase of risk management.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2"
+        ],
+        "llm_evidence_quote": "Áp dụng kiến thức an ninh mạng để triển khai các biện pháp bảo vệ hệ thống thông tin, hệ thống điện toán và mạng máy tính, tham gia làm việc nhóm hiệu quả trong quá trình phân tích, vận hành và xử lý các tinh huống an ninh mạng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d3286405-49f8-4e8a-8046-a4376b4e7963",
+          "skill_label": "manage cloud data and storage",
+          "skill_description": "Create and manage cloud data retention. Identify and implement data protection, encryption, and capacity planning needs.",
+          "concept_type": "skill",
+          "score_rrf": 0.1548475720573956,
+          "score_rerank": 0.9814189672470093,
+          "combined_score": 0.8161046882090865,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "data encryption algorithms",
+            "secure encryption",
+            "data decryption",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on cryptographic principles, algorithms, and digital signatures. While it covers encryption, it does not teach cloud-specific data management, retention policies, or cloud capacity planning.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3579208e-49b3-4ce4-98e7-20e41b1ce8d4",
+          "skill_label": "develop information security strategy",
+          "skill_description": "Create company strategy related to the safety and security of information in order to maximise information integrity, availability and data privacy.",
+          "concept_type": "skill",
+          "score_rrf": 0.1758673572841296,
+          "score_rerank": 0.9758589267730713,
+          "combined_score": 0.815860612875283,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "information authentication",
+            "secure encryption",
+            "data decryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption",
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 13,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches technical cryptographic implementation and general cybersecurity solutions, but it does not cover the strategic, organizational, or policy-level development of information security strategies.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L3"
+        ],
+        "llm_evidence_quote": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/acf0a78c-f4e3-4bd9-a5cc-9cf4791b3b95",
+          "skill_label": "implement a virtual private network",
+          "skill_description": "Create an encrypted connection between private networks, such as different local networks of a company, over the internet to ensure that only authorized users can access it and that the data cannot be intercepted.",
+          "concept_type": "skill",
+          "score_rrf": 0.17740611958777938,
+          "score_rerank": 0.9613208770751953,
+          "combined_score": 0.8045379255777122,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption algorithms",
+            "secure encryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 86,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the underlying cryptographic mechanisms (encryption, digital signatures) that enable VPNs, but it does not teach the implementation, configuration, or management of Virtual Private Network (VPN) technology itself.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c13fb093-5ffb-491a-b8b7-fa2d42a57e2e",
+          "skill_label": "implement cloud security and compliance",
+          "skill_description": "Implement and manage security policies and access controls on cloud. Differentiate between the roles and responsibilities within the shared responsibility model.",
+          "concept_type": "skill",
+          "score_rrf": 0.15230553849499745,
+          "score_rerank": 0.8212936520576477,
+          "combined_score": 0.6874960293451177,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice",
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 14,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on cryptography, digital signatures, and authentication. While these are security measures, the course does not cover cloud-specific security, cloud compliance, or the shared responsibility model required by the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
+          "skill_label": "ICT encryption",
+          "skill_description": "The conversion of electronic data into a format which is readable only by authorized parties which use key encryption techniques, such as Public Key Infrastructure (PKI) and Secure Socket Layer (SSL).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3848151911143319,
+          "score_rerank": 0.9781497120857239,
+          "combined_score": 0.8594828078914456,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "data encryption algorithms",
+            "secure encryption",
+            "digital signatures",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the core knowledge of ICT encryption, including symmetric-key and public-key cryptography, which are the fundamental techniques for data protection and authentication.",
+        "llm_evidence_ids": [
+          "SC6200_MUCTIEU_MT1",
+          "SC6200_BAIHOC_L04",
+          "SC6200_BAIHOC_L05"
+        ],
+        "llm_evidence_quote": "The course equips students with knowledge of secure encryption, digital signatures, and digital authentication."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5898d99a-62a4-4e10-a2e3-0d815ce44248",
+          "skill_label": "cyber attack counter-measures",
+          "skill_description": "Methods, technologies and techniques used to defend (detect, monitor and recover) against cyber attacks. These cyber attacks include several attack vectors such as malware, denial of service (DoS) attacks and phishing. Intrusion prevention systems (IPS), firewall, antivirus, intrusion detection systems (IDS), cybersecurity training, backup, Information Security Management System (ISM), multi-factor authentication and employ awareness, are some examples of the methods used.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.38385201475310926,
+          "score_rerank": 0.9840391278266907,
+          "combined_score": 0.8640017052119745,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "secure cryptography",
+            "data encryption algorithms",
+            "digital authentication",
+            "secure encryption",
+            "digital signatures",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "fundamental principles of cybersecurity",
+            "cybersecurity knowledge",
+            "cybersecurity incidents",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication",
+              "secure cryptography",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital authentication",
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice",
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity knowledge",
+              "cybersecurity incidents",
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 7,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course teaches cryptography as a protective measure, it does not cover the broad range of cyber attack counter-measures defined in the ESCO competency, such as firewalls, IDS/IPS, antivirus, or incident response management systems.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L2"
+        ],
+        "llm_evidence_quote": "Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5acf6408-e084-4202-9442-ffcf0119811c",
+          "skill_label": "security threats",
+          "skill_description": "Types of cyber or physical security threats to public and private security such as unauthorised entry, aggressive behaviour, molestation, robbery, theft, hacking, malware, phishing, identity theft, assault, kidnapping, murder and public demonstration.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3247442899367476,
+          "score_rerank": 0.9783323407173157,
+          "combined_score": 0.8476147305612021,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "data encryption and decryption algorithms",
+            "secure encryption",
+            "digital signatures",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "cybersecurity incidents",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography",
+              "data encryption and decryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity",
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity incidents",
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 2,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses exclusively on cryptography, digital signatures, and authentication. It does not cover the broad spectrum of security threats defined in the ESCO competency, such as physical security, robbery, theft, or social engineering (phishing/identity theft).",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides knowledge related to secure cryptography, digital signatures, and digital authentication."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
+          "skill_label": "cyber security",
+          "skill_description": "The methods and best practices that protect ICT systems, networks, computers, devices, services, processes and people against unauthorised access, modification and/or denial of service of assets.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2477450129398841,
+          "score_rerank": 0.9857379198074341,
+          "combined_score": 0.8381393384339241,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "data decryption",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity knowledge",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms",
+              "data decryption"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks",
+              "cybersecurity knowledge"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 1,
+          "esco_extract_rank": 20,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches fundamental principles of cybersecurity and the application of protective measures for information systems, which aligns with the core definition of the cybersecurity knowledge competency.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L1",
+          "SC6200_CLO_L2",
+          "SC6200_CLO_L3"
+        ],
+        "llm_evidence_quote": "English: Recognize and explain the fundamental principles of cybersecurity... Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks... Analyze, evaluate, and propose comprehensive cybersecurity solutions for IT systems"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1c2978b8-bb0d-4249-9c23-877571a4dffa",
+          "skill_label": "cloud security and compliance",
+          "skill_description": "Cloud security and compliance concepts, including shared responsibility model, cloud access management capabilities, and resources for security support.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.27330941650586044,
+          "score_rerank": 0.988400936126709,
+          "combined_score": 0.8453826322025393,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "data encryption algorithms",
+            "secure encryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "cybersecurity knowledge",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity knowledge"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 5,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum is focused on general cryptography and information security principles. There is no evidence of instruction regarding cloud-specific security, cloud access management, or the shared responsibility model.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a4346013-a967-4a58-a533-6b32ad1364c5",
+          "skill_label": "data protection",
+          "skill_description": "The principles, ethical issues, regulations and protocols of data protection.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2751861270661306,
+          "score_rerank": 0.9727457165718079,
+          "combined_score": 0.8332337986706724,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data encryption and decryption algorithms",
+            "data encryption algorithms",
+            "secure encryption",
+            "digital signatures",
+            "data decryption",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "data encryption and decryption algorithms",
+              "data encryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "data decryption",
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on cryptographic mechanisms (encryption, digital signatures, authentication) rather than the broader principles, regulations, and protocols of data protection (e.g., GDPR, privacy frameworks, data lifecycle management).",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2ddb1226-1117-4eb4-ae65-3a2f5a5a3c80",
+          "skill_label": "ICT network security risks",
+          "skill_description": "The security risk factors, such as hardware and software components, devices, interfaces and policies in ICT networks, risk assessment techniques that can be applied to assess the severity and the consequences of security threats and contingency plans for each security risk factor.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2692522959024498,
+          "score_rerank": 0.9857725501060486,
+          "combined_score": 0.8424684992653289,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "data encryption and decryption algorithms",
+            "secure encryption",
+            "digital signatures",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography",
+              "data encryption and decryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity",
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 7,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches cryptographic techniques, which are tools for security, but it does not provide instruction on the broader scope of ICT network security risk factors, risk assessment techniques, or contingency planning for network infrastructure.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7f27f1ff-2e17-4b69-990e-c23334478313",
+          "skill_label": "assessment of risks and threats",
+          "skill_description": "The security documentation and any security-related communications and information.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.194069123877698,
+          "score_rerank": 0.9855703115463257,
+          "combined_score": 0.8272700740126002,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "secure encryption",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "cybersecurity knowledge",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity knowledge"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 17,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers cryptographic implementation, not the management of security documentation, security-related communications, or the formal assessment of risks and threats as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+          "skill_label": "digital systems",
+          "skill_description": "Systems to store, process and spread information in digital form. They are hardware, software and networks, as well as the ways in which these can be employed.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.27649128861727346,
+          "score_rerank": 0.9631922841072083,
+          "combined_score": 0.8258520850092212,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "digital signatures",
+            "electronic signatures",
+            "electronic signatures for information authentication",
+            "digital authentication",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "computing systems/information systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "digital signatures",
+              "electronic signatures",
+              "electronic signatures for information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital signatures",
+              "digital authentication"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "electronic signatures",
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity",
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems",
+              "computing systems/information systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches fundamental cryptographic systems (symmetric, public-key, hash functions) which are core components of digital systems for information security, processing, and transmission.",
+        "llm_evidence_ids": [
+          "SC6200_MUCTIEU_MT1",
+          "SC6200_CLO_L2"
+        ],
+        "llm_evidence_quote": "The course equips students with knowledge of secure encryption, digital signatures, and digital authentication."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+          "skill_label": "web application security threats",
+          "skill_description": "The attacks, vectors, emergent threats on websites, web applications and web services, the rankings of their severity identified by dedicated communities such as OWASP.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.28867000644818275,
+          "score_rerank": 0.9719542860984802,
+          "combined_score": 0.8352974301684208,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "secure cryptography",
+            "data encryption and decryption algorithms",
+            "secure encryption",
+            "digital signatures",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "cybersecurity incidents",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "secure cryptography",
+              "data encryption and decryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity",
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity incidents",
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 31,
+          "dense_rank": 4,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on cryptography and general information security principles. There is no evidence of instruction regarding web-specific application security threats or OWASP-related vulnerabilities.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+          "skill_label": "tools for software configuration management",
+          "skill_description": "The software programs to perform configuration identification, control, status accounting and audit, such as CVS, ClearCase, Subversion, GIT and TortoiseSVN perform this management.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1482018055109853,
+          "score_rerank": 0.8667038083076477,
+          "combined_score": 0.7230034077483153,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "digital authentication",
+            "electronic signatures for information authentication",
+            "digital signatures",
+            "encryption algorithms",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "cybersecurity incidents",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "digital authentication",
+              "electronic signatures for information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital authentication",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity incidents"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 46,
+          "dense_rank": 63,
+          "esco_extract_rank": 21,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum covers cryptographic algorithms and key management, but does not include instruction on software configuration management tools or version control systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2891f0dc-4426-4a9a-8fbb-db4fb0a66f91",
+          "skill_label": "Nessus",
+          "skill_description": "The computer program Nessus is a specialised ICT tool which tests security weaknesses of the system for potentially unauthorised access to system information, developed by the software company Tenable Network Security.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.14363097835899116,
+          "score_rerank": 0.8587794303894043,
+          "combined_score": 0.7157497399833217,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "digital authentication",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "cybersecurity knowledge",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication",
+              "digital authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital authentication"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity knowledge",
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 37,
+          "dense_rank": 42,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on the theoretical and practical implementation of cryptographic algorithms and security principles. There is no evidence that the specific software tool 'Nessus' is taught or used in the curriculum.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/baf1fadb-975a-42be-9744-d8ba02304d09",
+          "skill_label": "Samurai Web Testing Framework",
+          "skill_description": "The linux environment Samurai Web Testing Framework is a specialised penetration testing tool which tests security weaknesses of websites for potentially unauthorised access.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19860826244799176,
+          "score_rerank": 0.8343824148178101,
+          "combined_score": 0.7072275843438465,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "data encryption and decryption algorithms",
+            "digital authentication",
+            "digital signatures",
+            "encryption algorithms",
+            "electronic signatures",
+            "fundamental principles of cybersecurity",
+            "cybersecurity knowledge",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication",
+              "data encryption and decryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital authentication",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms",
+              "electronic signatures"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "cybersecurity knowledge",
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 29,
+          "dense_rank": 28,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers cryptography and information security fundamentals but does not include instruction or practice with the 'Samurai Web Testing Framework'.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+          "skill_label": "ICT security legislation",
+          "skill_description": "The set of legislative rules that safeguards information technology, ICT networks and computer systems and legal consequences which result from their misuse. Regulated measures include firewalls, intrusion detection, anti-virus software and encryption.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.37222930296728823,
+          "score_rerank": 0.7620852589607239,
+          "combined_score": 0.6841140677620368,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information authentication",
+            "secure cryptography",
+            "electronic signatures for information authentication",
+            "secure encryption",
+            "digital signatures",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "professional, legal, and ethical responsibilities in cybersecurity practice",
+            "protective measures for information systems, computing systems, and computer networks",
+            "computing systems/information systems",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "information authentication",
+              "secure cryptography",
+              "electronic signatures for information authentication"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "secure encryption",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity",
+              "professional, legal, and ethical responsibilities in cybersecurity practice"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks"
+            ],
+            "SC6200_CLO_L3": [
+              "computing systems/information systems",
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 4,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes the identification of legal and ethical responsibilities in cybersecurity practice within its learning outcomes, which directly supports the knowledge area of ICT security legislation.",
+        "llm_evidence_ids": [
+          "SC6200_CLO_L1"
+        ],
+        "llm_evidence_quote": "Recognize and explain the fundamental principles of cybersecurity, the role of teamwork, and identify professional, legal, and ethical responsibilities in cybersecurity practice."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+          "skill_label": "Kali Linux",
+          "skill_description": "The Kali Linux tool is a penetration testing tool which tests security weaknesses of the systems for potentially unauthorised access to system information by information gathering, vulnerability analysis and wireless and passwords attacks.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2744399299161052,
+          "score_rerank": 0.764790952205658,
+          "combined_score": 0.6667207477477475,
+          "evidence_ids": [
+            "SC6200_MOTA_MAIN",
+            "SC6200_MUCTIEU_MT1",
+            "SC6200_MUCTIEU_MT2",
+            "SC6200_CLO_L1",
+            "SC6200_CLO_L2",
+            "SC6200_CLO_L3",
+            "SC6200_BAIHOC_L01",
+            "SC6200_BAIHOC_L02",
+            "SC6200_BAIHOC_L06",
+            "SC6200_BAIHOC_L07",
+            "SC6200_BAIHOC_L03",
+            "SC6200_BAIHOC_L04",
+            "SC6200_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "electronic signatures for information authentication",
+            "information authentication",
+            "data encryption and decryption algorithms",
+            "digital authentication",
+            "digital signatures",
+            "encryption algorithms",
+            "fundamental principles of cybersecurity",
+            "protective measures for information systems, computing systems, and computer networks",
+            "cybersecurity knowledge",
+            "cybersecurity solutions for IT systems",
+            "Security Overview",
+            "Mathematical Foundations for Cryptography",
+            "Hash Functions and Digital Signatures",
+            "Key Management and Distribution in Cryptography",
+            "Classical Cryptography",
+            "Symmetric-Key Cryptography",
+            "Public-Key Cryptography"
+          ],
+          "evidence_mentions": {
+            "SC6200_MOTA_MAIN": [
+              "electronic signatures for information authentication",
+              "information authentication",
+              "data encryption and decryption algorithms"
+            ],
+            "SC6200_MUCTIEU_MT1": [
+              "digital authentication",
+              "digital signatures"
+            ],
+            "SC6200_MUCTIEU_MT2": [
+              "encryption algorithms"
+            ],
+            "SC6200_CLO_L1": [
+              "fundamental principles of cybersecurity"
+            ],
+            "SC6200_CLO_L2": [
+              "protective measures for information systems, computing systems, and computer networks",
+              "cybersecurity knowledge"
+            ],
+            "SC6200_CLO_L3": [
+              "cybersecurity solutions for IT systems"
+            ],
+            "SC6200_BAIHOC_L01": [
+              "Security Overview"
+            ],
+            "SC6200_BAIHOC_L02": [
+              "Mathematical Foundations for Cryptography"
+            ],
+            "SC6200_BAIHOC_L06": [
+              "Hash Functions and Digital Signatures"
+            ],
+            "SC6200_BAIHOC_L07": [
+              "Key Management and Distribution in Cryptography"
+            ],
+            "SC6200_BAIHOC_L03": [
+              "Classical Cryptography"
+            ],
+            "SC6200_BAIHOC_L04": [
+              "Symmetric-Key Cryptography"
+            ],
+            "SC6200_BAIHOC_L05": [
+              "Public-Key Cryptography"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 15,
+          "dense_rank": 15,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on the theoretical and practical implementation of cryptographic algorithms (encryption, decryption, digital signatures). There is no evidence that the course teaches or utilizes Kali Linux, which is a specific penetration testing distribution. The course content is domain-specific to cryptography and does not cover the broader scope of penetration testing tools or vulnerability analysis platforms.",
+        "llm_evidence_ids": [
+          "SC6200_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số."
+      }
+    ]
+  }
+}

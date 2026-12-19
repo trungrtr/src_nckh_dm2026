@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+    "preferred_label": "Prototyping development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6222_BS",
+    "course_title": "Tích hợp hệ thống phần mềm"
+  },
+  "support_context": {
+    "support_concept_origin": "abstract modeling; debugging and troubleshooting methodology; interoperability mindset",
+    "evidence_text": "Demonstrate proactiveness, a high sense of responsibility, and the ability to self-research and apply integration technology solutions to meet practical software development demands"
+  },
+  "scoring": {
+    "final_score": 0.687547,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course involves designing and building Web APIs to meet practical requirements, which often involves iterative prototyping of service interfaces and data structures to ensure system compatibility.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

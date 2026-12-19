@@ -1,0 +1,82 @@
+{
+  "course_code": "SC6014",
+  "concept_tags": [
+    {
+      "text": "Databases",
+      "normalized": "databases",
+      "loai": "foundational"
+    },
+    {
+      "text": "Basic programming",
+      "normalized": "basic programming",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Computer foundations",
+      "normalized": "computer foundations",
+      "loai": "foundational"
+    },
+    {
+      "text": "Teamwork skills",
+      "normalized": "teamwork skills",
+      "loai": "interpersonal"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6014",
+      "concept_tag": "databases",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6014",
+      "concept_tag": "basic programming",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6014",
+      "concept_tag": "computer foundations",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6014",
+      "concept_tag": "teamwork skills",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "computer foundations",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "esco_label": "ICT software specifications",
+      "confidence": 0.73528,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2",
+      "esco_label": "software components libraries",
+      "confidence": 0.559308,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "computer foundations",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.49989,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.49989,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 4,
+    "total_has_concept_edges": 4,
+    "total_evidence_for_edges": 4
+  }
+}

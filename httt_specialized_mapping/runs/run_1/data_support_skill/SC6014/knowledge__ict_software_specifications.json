@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+    "preferred_label": "ICT software specifications",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6014",
+    "course_title": "Foundation Project"
+  },
+  "support_context": {
+    "support_concept_origin": "Computer foundations",
+    "evidence_text": "Course: Foundation Project"
+  },
+  "scoring": {
+    "final_score": 0.73528,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundation in planning and building information systems, which requires understanding the characteristics and operations of software products and technology platforms.",
+  "llm_evidence_quote": "Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

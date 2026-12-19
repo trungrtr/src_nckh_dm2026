@@ -1,0 +1,2717 @@
+{
+  "course_code": "SC6208_BS",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "preferred_label": "design application interfaces",
+      "skill_type": "skill/competence",
+      "confidence": 0.8194789306132738,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "application programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "algorithm flowchart design; modular programming techniques"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "application programming"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Control Structures\nVietnamese: Các cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Pointers"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Input"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Pointers"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9809576272964478
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "quote": "Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations."
+      },
+      "llm_reasoning": "The course teaches general programming techniques, algorithm design, and application programming. However, 'design application interfaces' specifically refers to the creation of UI/UX components, inputs, and outputs for software. The course evidence focuses on backend logic, data structures, and file handling, not the design of application interfaces."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "preferred_label": "develop data processing applications",
+      "skill_type": "skill/competence",
+      "confidence": 0.8119926350070985,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "programming languages; application programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "application programming"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types; algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9463267922401428
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO2",
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "quote": "Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files."
+      },
+      "llm_reasoning": "The course explicitly teaches students to write programs to solve practical problems using various programming constructs, which aligns with the ESCO definition of creating customized software for processing data to produce demanded output."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "preferred_label": "use data processing techniques",
+      "skill_type": "skill/competence",
+      "confidence": 0.8132571401100358,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "basic data types; basic data structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "algorithm analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques; arrays"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing; File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing; File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9755492210388184
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files."
+      },
+      "llm_reasoning": "The ESCO skill 'use data processing techniques' refers to gathering, storing, updating, and representing data using charts and statistical diagrams. While the course teaches data structures (arrays, strings) and file handling, it does not cover data gathering, statistical representation, or the broader data processing lifecycle described in the ESCO competency."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+      "preferred_label": "establish data processes",
+      "skill_type": "skill/competence",
+      "confidence": 0.7957194724156726,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "algorithmic flowchart design; basic data structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "algorithm analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Input"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9546441435813904
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO2",
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "quote": "Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin."
+      },
+      "llm_reasoning": "The course explicitly teaches algorithmic design and programming techniques (functions, arrays, pointers, files) to solve practical problems, which directly maps to the ESCO skill of using algorithmic processes to create information."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "preferred_label": "use logic programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.7658145546405687,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "programming languages; application programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "application programming"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Input; Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 25,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8792725801467896
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course focuses on imperative/procedural programming fundamentals (arrays, pointers, functions, files). There is no evidence of teaching logic programming paradigms or languages like Prolog or Datalog."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "preferred_label": "use scripting programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.7680283733150047,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "programming languages; application programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "application programming"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "files"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Expressions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": 19,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8879261612892151
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course covers general programming techniques and data structures. It does not explicitly teach scripting languages or the specific skill of automating operations via interpreted scripting environments."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+      "preferred_label": "use concurrent programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.7624809783949208,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "programming languages; application programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "file operations; application programming"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "functions"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 9,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9016014337539673
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course covers sequential programming techniques (control structures, functions, arrays). There is no evidence of teaching concurrent programming, parallel processes, or thread management."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+      "preferred_label": "utilise machine learning",
+      "skill_type": "skill/competence",
+      "confidence": 0.7317754986613533,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "application programming; algorithmic flowchart design"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques; algorithm flowchart design"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "application programming; algorithm analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Input"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 27,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 11,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.870857834815979
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MOTA_MAIN",
+          "SC6208_BS_MUCTIEU_G1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course focuses on fundamental programming techniques (control structures, arrays, pointers, functions). It does not cover machine learning techniques, algorithms, or their application for pattern recognition, prediction, or data extraction."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+      "preferred_label": "data models",
+      "skill_type": "knowledge",
+      "confidence": 0.839962968681634,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "basic data structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "algorithm analysis; functions"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "control structures; data types"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques; control statements"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Control Structures\nVietnamese: Các cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures; Variables; Input"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 19,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9907822012901306
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course explicitly teaches fundamental data structures (arrays, strings, pointers) and how to structure data elements within a programming context, which constitutes the core knowledge of data modeling at a foundational level."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+      "preferred_label": "documentation types",
+      "skill_type": "knowledge",
+      "confidence": 0.8117004287659471,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "basic data types; control structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "functions"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types; control structures"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "control statements; functions"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Control Structures\nVietnamese: Các cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Pointers"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Variables; Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Pointers"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9702264666557312
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MOTA_MAIN",
+          "SC6208_BS_MUCTIEU_G1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course covers programming techniques and algorithm design but does not include instruction on documentation types, product life cycles, or the characteristics of internal/external documentation."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+      "preferred_label": "algorithms",
+      "skill_type": "knowledge",
+      "confidence": 0.7954949076873966,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "basic data types; algorithmic flowchart design; basic statements"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "basic data structures; algorithm flowchart design"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "file operations; algorithm analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types; algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Control Structures\nVietnamese: Các cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Output; Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9298959374427795
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course explicitly teaches algorithm flowchart design and fundamental programming techniques, which are core components of the knowledge of algorithms."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+      "preferred_label": "data warehouse",
+      "skill_type": "knowledge",
+      "confidence": 0.8063605138289113,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "basic data types; basic data structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "arrays; functions"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types; control structures"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "files; control statements"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Control Structures\nVietnamese: Các cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 13,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9673395752906799
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files."
+      },
+      "llm_reasoning": "The course covers basic file handling and data structures, but it does not teach data warehouse concepts, architectures, or analytical reporting systems."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/7482a123-e801-48de-9733-262125671410",
+      "preferred_label": "task algorithmisation",
+      "skill_type": "knowledge",
+      "confidence": 0.8058615762461765,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "algorithmic flowchart design"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques; algorithm flowchart design"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "algorithm analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 35,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 61,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9628550410270691
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design"
+      },
+      "llm_reasoning": "The course explicitly teaches algorithm flowchart design as a core component of its curriculum, which is the fundamental technique for converting process descriptions into step-by-step sequences."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "preferred_label": "computer programming",
+      "skill_type": "knowledge",
+      "confidence": 0.7377746971076515,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "programming languages"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques; basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "application programming"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "functions; algorithm flowchart design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Programming Techniques with Arrays\nVietnamese: Kỹ thuật lập trình với mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Arrays"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Expressions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; String Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8270617723464966
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G2",
+          "SC6208_BS_CLO_CLO2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin."
+      },
+      "llm_reasoning": "The course explicitly teaches core computer programming principles, including algorithm design, data structures (arrays, pointers, strings), and application programming, which are fundamental components of the computer programming knowledge area."
+    },
+    {
+      "course_code": "SC6208_BS",
+      "course_title": "Kỹ thuật lập trình",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "preferred_label": "ICT software specifications",
+      "skill_type": "knowledge",
+      "confidence": 0.705165813484523,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems. Through this course, students develop the ability to analyze and solve problems intuitively based on the nature of each problem. Additionally, students learn to apply the acquired knowledge and programming techniques to solve practical problems across various fields, contributing to enhanced logical thinking and programming skills.\nVietnamese: Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế. Thông qua học phần này, sinh viên có khả năng phân tích và giải quyết vấn đề theo cách tiếp cận trực quan, dựa trên bản chất của từng bài toán. Bên cạnh đó, sinh viên biết vận dụng được những kiến thức và kỹ thuật lập trình đã học để giải quyết các bài toán thực tế trong nhiều lĩnh vực khác nhau, góp phần nâng cao tư duy logic và kỹ năng lập trình.",
+          "meta": {
+            "matched_mention": "application programming; basic data structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language.\nVietnamese: Cung cấp kiến thức nền tảng về thiết kế lưu đồ thuật toán, các cấu trúc dữ liệu cơ bản (mảng, xâu ký tự, con trỏ), tệp tin và các kỹ thuật lập trình theo mô đun sử dụng ngôn ngữ lập trình.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "modular programming techniques; basic data structures"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations.\nVietnamese: Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "file operations; application programming; functions"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO1",
+          "text": "English: Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files.\nVietnamese: Trình bày được các kiến thức cơ bản về thiết kế lưu đồ thuật toán, kiểu dữ liệu, cấu trúc điều khiển, hàm, mảng, con trỏ, xâu ký tự và tệp tin.",
+          "meta": {
+            "muc_do": "H",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data types; control structures"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "CLO2",
+          "text": "English: Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files.\nVietnamese: Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "programming techniques; control statements"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Programming Fundamentals\nVietnamese: Căn bản về lập trình",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Control Structures\nVietnamese: Các cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Programming Techniques with Functions\nVietnamese: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: String Processing, Pointers, and File Handling Techniques\nVietnamese: Kỹ thuật xử lý xâu ký tự, con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; Pointers"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practice: Variables / Expressions / Input / Output / Control Structures\nVietnamese: Thực hành: Biến/ Biểu thức/ Nhập/ Xuất/ Cấu trúc điều khiển",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Variables; Control Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: Programming Techniques with Functions\nVietnamese: Thực hành: Kỹ thuật lập trình với hàm",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Programming Techniques with Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Array Processing Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý mảng",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Array Processing Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: String Processing, Pointers, and File Handling Techniques\nVietnamese: Thực hành: Kỹ thuật xử lý xâu ký tự và con trỏ và tệp tin",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "File Handling Techniques; Pointers"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 18,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8322718739509583
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      "llm_reasoning": "The course provides foundational knowledge on the characteristics and operations of software components (data types, control structures, functions, arrays, pointers, files), which directly supports the understanding of ICT software specifications as defined in the ESCO competency."
+    }
+  ]
+}

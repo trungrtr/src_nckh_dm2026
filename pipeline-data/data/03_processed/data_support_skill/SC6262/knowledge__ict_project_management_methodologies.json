@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+    "preferred_label": "ICT project management methodologies",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6262",
+    "course_title": "Advanced PHP Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "quality assurance mindset; technical project management",
+    "evidence_text": "Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development"
+  },
+  "scoring": {
+    "final_score": 0.860946,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course requires students to design, implement, and deploy a complete web application, which necessitates the application of software development lifecycle methodologies often used in ICT project management.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

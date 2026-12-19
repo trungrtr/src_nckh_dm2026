@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+    "preferred_label": "software frameworks",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6241",
+    "course_title": "Software Testing"
+  },
+  "support_context": {
+    "support_concept_origin": "Agile; DevOps",
+    "evidence_text": "Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD"
+  },
+  "scoring": {
+    "final_score": 0.576027,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course explicitly covers the use of automation frameworks, which complements the broader knowledge of software frameworks used in development.",
+  "llm_evidence_quote": "Students will learn how to set up testing environments, use automation frameworks, and write test scripts for APIs, user interfaces, and system performance.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

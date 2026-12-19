@@ -1,0 +1,285 @@
+{
+  "course_code": "IT6204",
+  "course_title": "System Analysis and Design",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 24,
+    "skill_count": 9,
+    "knowledge_count": 15,
+    "tier_distribution": {
+      "PRIMARY": 24,
+      "SECONDARY": 0,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "design information system",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "confidence": 0.7983183354646313,
+      "cross_encoder_score": 0.9917142987251282,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 15,
+      "llm_reasoning": "The course content explicitly includes data design, class design, structural and behavioral analysis, and proposing system design solutions."
+    },
+    {
+      "preferred_label": "create software design",
+      "esco_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+      "confidence": 0.7946771771914385,
+      "cross_encoder_score": 0.9932823181152344,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course covers requirements elicitation and building software solution designs, technical design documentation, and class/data/user interface design."
+    },
+    {
+      "preferred_label": "translate requirements into visual design",
+      "esco_uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+      "confidence": 0.7771199965778426,
+      "cross_encoder_score": 0.9782896637916565,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 18,
+      "llm_reasoning": "The course content explicitly includes user interface design and structural and behavioral systems analysis using UML diagrams."
+    },
+    {
+      "preferred_label": "interact with users to gather requirements",
+      "esco_uri": "http://data.europa.eu/esco/skill/a8797f21-1af0-4c5e-98ca-bf1442929363",
+      "confidence": 0.777091085122875,
+      "cross_encoder_score": 0.9973512887954712,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course content explicitly mentions techniques for system investigation and requirements elicitation, requirements gathering, and the 'System Requirements Specification' lesson."
+    },
+    {
+      "preferred_label": "design interaction model",
+      "esco_uri": "http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd",
+      "confidence": 0.7776024267238085,
+      "cross_encoder_score": 0.9901553392410278,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers user interface design, but there is no mention of designing multi-turn conversational models, built-in intents, slots, or multi-modal conversational skills as described."
+    },
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.7746391211950123,
+      "cross_encoder_score": 0.9921351671218872,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "While the course covers user interface design and system design, it does not explicitly mention creating and programming application interfaces (APIs), their operations, inputs, outputs, and underlying types."
+    },
+    {
+      "preferred_label": "create database diagrams",
+      "esco_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+      "confidence": 0.7664051263511901,
+      "cross_encoder_score": 0.9762753844261169,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course content explicitly includes data design and class and data design lessons, which involve developing structural and database models."
+    },
+    {
+      "preferred_label": "align software with system architectures",
+      "esco_uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
+      "confidence": 0.7743574168593215,
+      "cross_encoder_score": 0.9901835322380066,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers system analysis, design, and modeling, but there is no mention of aligning software with overarching system architectures."
+    },
+    {
+      "preferred_label": "use software design patterns",
+      "esco_uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+      "confidence": 0.7315365109524685,
+      "cross_encoder_score": 0.9171973466873169,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "Although the course teaches software design, there is no explicit mention of using software design patterns."
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "software design methodologies",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "confidence": 0.8574677380818392,
+      "cross_encoder_score": 0.98863285779953,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 19,
+      "llm_reasoning": "The course covers system analysis and design, UML diagrams, class, data, and UI design, but does not explicitly teach methodologies such as Scrum, V-model, and Waterfall."
+    },
+    {
+      "preferred_label": "Prototyping development",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "confidence": 0.8432714519788131,
+      "cross_encoder_score": 0.9784128069877625,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 20,
+      "llm_reasoning": "While user interface design is mentioned, the prototyping development model as a specific software methodology is not explicitly covered in the course content."
+    },
+    {
+      "preferred_label": "software UI design patterns",
+      "esco_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+      "confidence": 0.8067695056675828,
+      "cross_encoder_score": 0.9834538102149963,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course content includes user interface design, but does not explicitly mention teaching software UI design patterns."
+    },
+    {
+      "preferred_label": "Rapid application development",
+      "esco_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+      "confidence": 0.8217520923053468,
+      "cross_encoder_score": 0.9831379652023315,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 20,
+      "llm_reasoning": "The course content covers systems analysis and design, UML diagrams, requirements elicitation, and interface/data design, but does not explicitly mention teaching the Rapid Application Development (RAD) methodology."
+    },
+    {
+      "preferred_label": "Agile development",
+      "esco_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+      "confidence": 0.8206293420899567,
+      "cross_encoder_score": 0.9802363514900208,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 20,
+      "llm_reasoning": "The provided course content focuses on the software development life cycle, requirements elicitation, UML modeling, and structural/behavioral analysis, but makes no mention of Agile development methodologies."
+    },
+    {
+      "preferred_label": "incremental development",
+      "esco_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+      "confidence": 0.810904346846812,
+      "cross_encoder_score": 0.9781501889228821,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 19,
+      "llm_reasoning": "The course content outlines system analysis, UML diagrams, and class/data/UI design, but does not cover the incremental development model explicitly."
+    },
+    {
+      "preferred_label": "system design",
+      "esco_uri": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+      "confidence": 0.7880618458100078,
+      "cross_encoder_score": 0.9957243204116821,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 17,
+      "llm_reasoning": "The course content explicitly includes class design, data design, user interface design, and proposing system design solutions using UML modeling language."
+    },
+    {
+      "preferred_label": "software metrics",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "confidence": 0.7994505564525404,
+      "cross_encoder_score": 0.9906718730926514,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 18,
+      "llm_reasoning": "There is no mention of software metrics or measuring characteristics of software systems in the course content."
+    },
+    {
+      "preferred_label": "solution deployment",
+      "esco_uri": "http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b",
+      "confidence": 0.7784790121278456,
+      "cross_encoder_score": 0.9770310521125793,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course content focuses on analysis and design (requirements, UML modeling, class/data/UI design) and does not cover solution deployment or installation technologies."
+    },
+    {
+      "preferred_label": "ICT architectural frameworks",
+      "esco_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+      "confidence": 0.7933750125704584,
+      "cross_encoder_score": 0.9865505695343018,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 17,
+      "llm_reasoning": "The course covers structural and behavioral systems analysis, class design, data design, and technical design documentation which relate to system architecture and requirements."
+    },
+    {
+      "preferred_label": "iterative development",
+      "esco_uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+      "confidence": 0.7915800887804281,
+      "cross_encoder_score": 0.976187527179718,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 15,
+      "llm_reasoning": "The course content mentions the software development life cycle generally, but does not explicitly teach or mention iterative development methodologies."
+    },
+    {
+      "preferred_label": "Waterfall development",
+      "esco_uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+      "confidence": 0.789956380258262,
+      "cross_encoder_score": 0.9587281942367554,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 19,
+      "llm_reasoning": "There is no mention of the waterfall development model in the provided course description, objectives, CLOs, or lessons."
+    },
+    {
+      "preferred_label": "Spiral development",
+      "esco_uri": "http://data.europa.eu/esco/skill/4840338b-ac6c-486a-be1d-9ddfe00b8bdf",
+      "confidence": 0.7878204873140928,
+      "cross_encoder_score": 0.9466884136199951,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers the software development life cycle, requirements elicitation, UML modeling, and design, but does not explicitly mention the spiral development methodology."
+    },
+    {
+      "preferred_label": "DevOps",
+      "esco_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "confidence": 0.7849422940589822,
+      "cross_encoder_score": 0.9781318306922913,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 19,
+      "llm_reasoning": "DevOps concepts such as collaboration between programmers and operations, and automation, are not covered in the course content."
+    },
+    {
+      "preferred_label": "engineering processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+      "confidence": 0.7816079483275078,
+      "cross_encoder_score": 0.9941533207893372,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches systems analysis and design processes, software development life cycle, functional/structural/behavioral analysis, and technical design documentation."
+    }
+  ],
+  "schema_version": "3.0"
+}

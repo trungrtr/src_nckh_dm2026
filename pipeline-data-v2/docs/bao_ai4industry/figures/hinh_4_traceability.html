@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Hinh 4 Neo4j Traceability</title>
+    <style>
+        body { margin: 0; padding: 10px; background: white; }
+        svg { display: block; margin: auto; }
+    </style>
+</head>
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 990" width="1680" height="990" style="background-color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <!-- Filter bóng đổ mềm mại cao cấp -->
+    <filter id="card-shadow" x="-5%" y="-5%" width="112%" height="114%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="active-shadow" x="-8%" y="-8%" width="118%" height="120%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#D97706" flood-opacity="0.25"/>
+    </filter>
+    <filter id="badge-shadow" x="-10%" y="-10%" width="120%" height="125%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+
+    <!-- Mũi tên chỉ hướng quan hệ Neo4j -->
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1E40AF" />
+    </marker>
+    <marker id="arrow-sky" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7" />
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0D9488" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706" />
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7C3AED" />
+    </marker>
+
+    <!-- Gradient trang trí -->
+    <linearGradient id="grad-header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="grad-highway" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== HEADER BÀI BÁO ==================== -->
+  <rect x="25" y="14" width="1630" height="64" rx="8" fill="url(#grad-header)" />
+  <text x="50" y="41" font-size="17" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">
+    HÌNH 4. ĐƯỜNG TRUY VẾT THỰC TẾ TRÍCH XUẤT TỪ CƠ SỞ DỮ LIỆU ĐỒ THỊ NEO4J (EXPLAINABILITY &amp; PROVENANCE)
+  </text>
+  <text x="50" y="62" font-size="12" font-weight="400" fill="#94A3B8">
+    Minh họa chuỗi truy vết từ Học phần 'Hệ cơ sở dữ liệu' (IT6204) → CLO_02 &amp; Bài 04 → ConceptTag 'database normalization' → KyNangESCO → NgheNghiepESCO 'Database Administrator' (ISCO 2521)
+  </text>
+  <rect x="1465" y="29" width="175" height="34" rx="17" fill="#1E3A8A" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="1483" cy="46" r="5.5" fill="#38BDF8"/>
+  <text x="1498" y="51" font-size="12" font-weight="700" fill="#E0F2FE">Neo4j Provenance View</text>
+
+  <!-- ==================== 3 TẦNG NỀN (ARCHITECTURAL LANES) ==================== -->
+  <!-- Tầng 1: CTĐT IUH -->
+  <rect x="25" y="90" width="510" height="640" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4" />
+  <rect x="35" y="98" width="490" height="32" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+  <circle cx="54" cy="114" r="5.5" fill="#2563EB" />
+  <text x="68" y="119" font-size="12" font-weight="700" fill="#1E3A8A">TẦNG 1: CẤU TRÚC ĐỀ CƯƠNG CTĐT (IUH CURRICULUM)</text>
+
+  <!-- Tầng 2: Cầu nối Khái niệm & Minh chứng -->
+  <rect x="555" y="90" width="490" height="640" rx="10" fill="#FDFBF7" stroke="#FDE68A" stroke-width="1.4" />
+  <rect x="565" y="98" width="470" height="32" rx="6" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1" />
+  <circle cx="584" cy="114" r="5.5" fill="#D97706" />
+  <text x="598" y="119" font-size="12" font-weight="700" fill="#92400E">TẦNG 2: CẦU NỐI KHÁI NIỆM &amp; MINH CHỨNG (CONCEPT BRIDGE)</text>
+
+  <!-- Tầng 3: Chuẩn ESCO -->
+  <rect x="1065" y="90" width="590" height="640" rx="10" fill="#FBFBFE" stroke="#DDD6FE" stroke-width="1.4" />
+  <rect x="1075" y="98" width="570" height="32" rx="6" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1" />
+  <circle cx="1094" cy="114" r="5.5" fill="#7C3AED" />
+  <text x="1108" y="119" font-size="12" font-weight="700" fill="#5B21B6">TẦNG 3: CHUẨN KỸ NĂNG &amp; NGHỀ NGHIỆP ESCO (EUROPEAN STANDARDS)</text>
+
+  <!-- ==================== CÁC ĐƯỜNG KẾT NỐI (EDGES / ARROWS) ==================== -->
+
+  <!-- HIGHWAY EDGE: HocPhan -> KyNangESCO (TEACHES_KNOWLEDGE) đường cong mềm mại phía trên -->
+  <!-- Chạy ở khoảng Y = 165, hoàn toàn tách biệt với tiêu đề tầng ở Y = 130 và các thẻ nốt ở Y = 200+ -->
+  <path d="M 480 230 C 650 162, 880 162, 1085 240" fill="none" stroke="url(#grad-highway)" stroke-width="3.2" stroke-dasharray="6,4" marker-end="url(#arrow-emerald)"/>
+  <!-- Badge cho HIGHWAY EDGE: Đặt chính giữa khoảng trống an toàn -->
+  <g transform="translate(775, 168)" filter="url(#badge-shadow)">
+    <rect x="-165" y="-14" width="330" height="28" rx="14" fill="#065F46" stroke="#34D399" stroke-width="1.5"/>
+    <text x="0" y="4.5" font-size="11" font-weight="700" fill="#ECFDF5" text-anchor="middle">
+      [:TEACHES_KNOWLEDGE {tier: 'PRIMARY', score: 0.892}]
+    </text>
+  </g>
+
+  <!-- Edge 1: HocPhan -> CLO (HAS_CLO) -->
+  <path d="M 290 325 L 290 375" fill="none" stroke="#0284C7" stroke-width="2.6" marker-end="url(#arrow-sky)"/>
+  <g transform="translate(290, 350)" filter="url(#badge-shadow)">
+    <rect x="-56" y="-11" width="112" height="22" rx="11" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1"/>
+    <text x="0" y="4.5" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">[:HAS_CLO]</text>
+  </g>
+
+  <!-- Edge 2: HocPhan -> Bai (HAS_LESSON) cong vòng xuống dưới -->
+  <path d="M 160 325 C 135 400, 135 480, 170 545" fill="none" stroke="#0D9488" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+  <g transform="translate(142, 435)" filter="url(#badge-shadow)">
+    <rect x="-60" y="-11" width="120" height="22" rx="11" fill="#CCFBF1" stroke="#2DD4BF" stroke-width="1"/>
+    <text x="0" y="4.5" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">[:HAS_LESSON]</text>
+  </g>
+
+  <!-- Edge 3: CLO_02 -> ConceptTag (HAS_CONCEPT - primary) -->
+  <path d="M 485 440 C 525 440, 545 420, 580 415" fill="none" stroke="#D97706" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+  <g transform="translate(535, 420)" filter="url(#badge-shadow)">
+    <rect x="-60" y="-11" width="120" height="22" rx="11" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+    <text x="0" y="4.5" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="middle">[:HAS_CONCEPT]</text>
+  </g>
+
+  <!-- Edge 4: Bai_04 -> ConceptTag (HAS_CONCEPT - supporting) -->
+  <path d="M 485 605 C 530 605, 550 510, 580 465" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+  <g transform="translate(536, 545)" filter="url(#badge-shadow)">
+    <rect x="-60" y="-11" width="120" height="22" rx="11" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+    <text x="0" y="4.5" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="middle">[:HAS_CONCEPT]</text>
+  </g>
+
+  <!-- Edge 5: ConceptTag -> KyNangESCO (EVIDENCE_FOR) -->
+  <path d="M 985 425 C 1025 425, 1045 360, 1085 335" fill="none" stroke="#059669" stroke-width="3" marker-end="url(#arrow-emerald)"/>
+  <g transform="translate(1036, 385)" filter="url(#badge-shadow)">
+    <rect x="-70" y="-13" width="140" height="26" rx="13" fill="#D1FAE5" stroke="#10B981" stroke-width="1.2"/>
+    <text x="0" y="4.5" font-size="10.5" font-weight="700" fill="#047857" text-anchor="middle">[:EVIDENCE_FOR]</text>
+  </g>
+
+  <!-- Edge 6: NgheNghiepESCO -> KyNangESCO (REQUIRES_ESSENTIAL) -->
+  <path d="M 1360 525 L 1360 435" fill="none" stroke="#7C3AED" stroke-width="3" marker-end="url(#arrow-purple)"/>
+  <g transform="translate(1360, 480)" filter="url(#badge-shadow)">
+    <rect x="-82" y="-13" width="164" height="26" rx="13" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1.2"/>
+    <text x="0" y="4.5" font-size="10.5" font-weight="700" fill="#6D28D9" text-anchor="middle">[:REQUIRES_ESSENTIAL]</text>
+  </g>
+
+  <!-- ==================== CÁC NỐT ĐỒ THỊ (GRAPH NODES) ==================== -->
+
+  <!-- NODE 1: HocPhan (IT6204) -->
+  <g transform="translate(70, 175)" filter="url(#card-shadow)">
+    <rect width="420" height="144" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
+    <!-- Header Node -->
+    <path d="M 0 8 Q 0 0 8 0 L 412 0 Q 420 0 420 8 L 420 38 L 0 38 Z" fill="#1E40AF"/>
+    <circle cx="20" cy="19" r="10" fill="#3B82F6"/>
+    <text x="20" y="23" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">HP</text>
+    <text x="38" y="24" font-size="13" font-weight="700" fill="#FFFFFF">Node: (:HocPhan)</text>
+    <rect x="306" y="8" width="104" height="22" rx="4" fill="#1D4ED8"/>
+    <text x="358" y="23" font-size="11" font-weight="700" fill="#DBEAFE" text-anchor="middle">Mã: IT6204</text>
+    <!-- Body -->
+    <text x="18" y="60" font-size="14.5" font-weight="700" fill="#0F172A">Hệ cơ sở dữ liệu (Database Systems)</text>
+    <text x="18" y="80" font-size="12" fill="#475569">Tín chỉ: <tspan font-weight="700" fill="#1E293B">3.0 (45 tiết lý thuyết &amp; thực hành)</tspan> | Học kỳ: <tspan font-weight="700">5</tspan></text>
+    <text x="18" y="99" font-size="12" fill="#475569">Khối kiến thức: <tspan font-weight="600" fill="#1E40AF">Cơ sở ngành (Bắt buộc / Compulsory)</tspan></text>
+    <line x1="18" y1="109" x2="402" y2="109" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Tags -->
+    <rect x="18" y="116" width="95" height="19" rx="3" fill="#EFF6FF"/>
+    <text x="65" y="129.5" font-size="10" font-weight="600" fill="#2563EB" text-anchor="middle">11 Bài học (Lessons)</text>
+    <rect x="120" y="116" width="85" height="19" rx="3" fill="#EFF6FF"/>
+    <text x="162" y="129.5" font-size="10" font-weight="600" fill="#2563EB" text-anchor="middle">3 CLOs (CĐR)</text>
+    <rect x="212" y="116" width="142" height="19" rx="3" fill="#EFF6FF"/>
+    <text x="283" y="129.5" font-size="10" font-weight="600" fill="#2563EB" text-anchor="middle">50 Kỹ năng ESCO khớp</text>
+  </g>
+
+  <!-- NODE 2: CLO (CLO_02) -->
+  <g transform="translate(70, 380)" filter="url(#card-shadow)">
+    <rect width="420" height="130" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+    <!-- Header Node -->
+    <path d="M 0 8 Q 0 0 8 0 L 412 0 Q 420 0 420 8 L 420 36 L 0 36 Z" fill="#0284C7"/>
+    <circle cx="20" cy="18" r="10" fill="#0369A1"/>
+    <text x="20" y="22" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">CLO</text>
+    <text x="38" y="23" font-size="13" font-weight="700" fill="#FFFFFF">Node: (:CLO)</text>
+    <rect x="312" y="7" width="98" height="22" rx="4" fill="#0369A1"/>
+    <text x="361" y="22" font-size="11" font-weight="700" fill="#E0F2FE" text-anchor="middle">CLO_02</text>
+    <!-- Body -->
+    <text x="18" y="56" font-size="13" font-weight="700" fill="#0369A1">Chuẩn đầu ra học phần 02 (Learning Outcome)</text>
+    <text x="18" y="76" font-size="12" fill="#334155">
+      "Thiết kế và <tspan font-weight="700" fill="#D97706">chuẩn hóa lược đồ cơ sở dữ liệu quan hệ</tspan>
+    </text>
+    <text x="18" y="94" font-size="12" fill="#334155">
+      đạt các dạng chuẩn 1NF, 2NF, 3NF và BCNF."
+    </text>
+    <!-- Badges Bloom -->
+    <rect x="18" y="103" width="138" height="19" rx="3" fill="#E0F2FE"/>
+    <text x="87" y="116.5" font-size="10" font-weight="700" fill="#0284C7" text-anchor="middle">Bloom: L3 (Vận dụng)</text>
+    <rect x="165" y="103" width="125" height="19" rx="3" fill="#F1F5F9"/>
+    <text x="227" y="116.5" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">Chỉ số PI: PI 1.2</text>
+  </g>
+
+  <!-- NODE 3: Bai / Lesson (Bài 04) -->
+  <g transform="translate(70, 545)" filter="url(#card-shadow)">
+    <rect width="420" height="130" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8"/>
+    <!-- Header Node -->
+    <path d="M 0 8 Q 0 0 8 0 L 412 0 Q 420 0 420 8 L 420 36 L 0 36 Z" fill="#0D9488"/>
+    <circle cx="20" cy="18" r="10" fill="#0F766E"/>
+    <text x="20" y="22" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">BAI</text>
+    <text x="38" y="23" font-size="13" font-weight="700" fill="#FFFFFF">Node: (:Bai / :Lesson)</text>
+    <rect x="312" y="7" width="98" height="22" rx="4" fill="#0F766E"/>
+    <text x="361" y="22" font-size="11" font-weight="700" fill="#CCFBF1" text-anchor="middle">Bài 04 (L04)</text>
+    <!-- Body -->
+    <text x="18" y="56" font-size="13" font-weight="700" fill="#0F766E">Chuẩn hóa cơ sở dữ liệu quan hệ</text>
+    <text x="18" y="76" font-size="12" fill="#334155">
+      "Các khái niệm phụ thuộc hàm, khóa, và thuật toán phân rã
+    </text>
+    <text x="18" y="94" font-size="12" fill="#334155">
+      bảo toàn thông tin đạt dạng chuẩn 3NF và BCNF."
+    </text>
+    <!-- Badges -->
+    <rect x="18" y="103" width="120" height="19" rx="3" fill="#CCFBF1"/>
+    <text x="78" y="116.5" font-size="10" font-weight="700" fill="#0D9488" text-anchor="middle">Thời lượng: 7 tiết</text>
+    <rect x="146" y="103" width="150" height="19" rx="3" fill="#F1F5F9"/>
+    <text x="221" y="116.5" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">Lý thuyết 4h + TH 3h</text>
+  </g>
+
+  <!-- NODE 4: ConceptTag (database normalization) -->
+  <g transform="translate(585, 320)" filter="url(#active-shadow)">
+    <rect width="410" height="220" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+    <!-- Header Node -->
+    <path d="M 0 8 Q 0 0 8 0 L 402 0 Q 410 0 410 8 L 410 38 L 0 38 Z" fill="#D97706"/>
+    <circle cx="20" cy="19" r="10" fill="#B45309"/>
+    <text x="20" y="23" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">TAG</text>
+    <text x="38" y="24" font-size="13.5" font-weight="700" fill="#FFFFFF">Node: (:ConceptTag)</text>
+    <rect x="262" y="8" width="138" height="22" rx="4" fill="#B45309"/>
+    <text x="331" y="23" font-size="10.5" font-weight="700" fill="#FEF3C7" text-anchor="middle">Bridge Concept</text>
+    <!-- Body -->
+    <text x="18" y="65" font-size="16.5" font-weight="800" fill="#92400E">"database normalization"</text>
+    <text x="18" y="85" font-size="12.5" font-weight="600" fill="#451A03">Chuẩn hóa cơ sở dữ liệu quan hệ</text>
+    <!-- Details box -->
+    <rect x="14" y="96" width="382" height="74" rx="5" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="24" y="115" font-size="11" font-weight="700" fill="#B45309">Minh chứng trích xuất từ đề cương (Evidence):</text>
+    <text x="24" y="133" font-size="11" fill="#78350F">"Áp dụng chuẩn hóa quan hệ (1NF→3NF/BCNF) nhằm</text>
+    <text x="24" y="151" font-size="11" fill="#78350F">loại bỏ dị thường cập nhật và tối ưu cấu trúc bảng."</text>
+    <!-- Provenance metadata tags -->
+    <rect x="14" y="180" width="185" height="24" rx="3" fill="#FEF3C7"/>
+    <text x="106" y="196" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">LLM Constrained JSON (T=0)</text>
+    <rect x="208" y="180" width="188" height="24" rx="3" fill="#FEF3C7"/>
+    <text x="302" y="196" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">Type: direct_extraction</text>
+  </g>
+
+  <!-- NODE 5: KyNangESCO (normalize relational database) -->
+  <g transform="translate(1090, 220)" filter="url(#card-shadow)">
+    <rect width="540" height="205" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <!-- Header Node -->
+    <path d="M 0 8 Q 0 0 8 0 L 532 0 Q 540 0 540 8 L 540 38 L 0 38 Z" fill="#059669"/>
+    <circle cx="20" cy="19" r="10" fill="#047857"/>
+    <text x="20" y="23" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">SK</text>
+    <text x="38" y="24" font-size="13.5" font-weight="700" fill="#FFFFFF">Node: (:KyNangESCO)</text>
+    <rect x="365" y="8" width="165" height="22" rx="4" fill="#047857"/>
+    <text x="447" y="23" font-size="10.5" font-weight="700" fill="#ECFDF5" text-anchor="middle">ESCO Skill / Competence</text>
+    <!-- Body -->
+    <text x="18" y="65" font-size="15.5" font-weight="800" fill="#065F46">"normalize relational database"</text>
+    <text x="18" y="85" font-size="12" fill="#334155">
+      Mô tả: <tspan fill="#047857" font-weight="600">Áp dụng các kỹ thuật chuẩn hóa để tổ chức bảng CSDL quan hệ.</tspan>
+    </text>
+    <text x="18" y="104" font-size="11" fill="#64748B">
+      URI: <tspan font-family="Consolas, monospace" fill="#0F172A">esco:skill/07889c08-7220-47c8-96f7-6068fbea00dc</tspan>
+    </text>
+    <!-- Badges -->
+    <rect x="18" y="117" width="168" height="25" rx="4" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <text x="102" y="133.5" font-size="10.5" font-weight="700" fill="#047857" text-anchor="middle">Tier: PRIMARY (S_final=0.892)</text>
+
+    <rect x="194" y="117" width="168" height="25" rx="4" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="278" y="133.5" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">Domain: ICT-D1 Databases</text>
+
+    <rect x="370" y="117" width="152" height="25" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="446" y="133.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">Reuse: Sector-specific</text>
+
+    <!-- Cross-Encoder verification status -->
+    <rect x="18" y="152" width="504" height="34" rx="4" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1"/>
+    <circle cx="34" cy="169" r="6" fill="#16A34A"/>
+    <text x="48" y="173" font-size="11" font-weight="600" fill="#166534">
+      Xác thực thẩm định: Cross-Encoder score = 0.892 &gt; Ngưỡng 0.75 | Đạt chuẩn đối sánh
+    </text>
+  </g>
+
+  <!-- NODE 6: NgheNghiepESCO (database administrator) -->
+  <g transform="translate(1090, 525)" filter="url(#card-shadow)">
+    <rect width="540" height="185" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+    <!-- Header Node -->
+    <path d="M 0 8 Q 0 0 8 0 L 532 0 Q 540 0 540 8 L 540 38 L 0 38 Z" fill="#7C3AED"/>
+    <circle cx="20" cy="19" r="10" fill="#6D28D9"/>
+    <text x="20" y="23" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">OC</text>
+    <text x="38" y="24" font-size="13.5" font-weight="700" fill="#FFFFFF">Node: (:NgheNghiepESCO)</text>
+    <rect x="375" y="8" width="155" height="22" rx="4" fill="#6D28D9"/>
+    <text x="452" y="23" font-size="11" font-weight="700" fill="#EDE9FE" text-anchor="middle">ISCO-08: 2521</text>
+    <!-- Body -->
+    <text x="18" y="66" font-size="16.5" font-weight="800" fill="#5B21B6">"database administrator"</text>
+    <text x="18" y="88" font-size="13" font-weight="600" fill="#4C1D95">Quản trị viên cơ sở dữ liệu (Database Administrator - DBA)</text>
+    <text x="18" y="108" font-size="12" fill="#475569">
+      Phân loại: <tspan font-weight="600">ISCO 252 — Chuyên viên CSDL và Hệ thống Mạng</tspan>
+    </text>
+    <!-- Metrics -->
+    <rect x="18" y="120" width="240" height="48" rx="5" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+    <text x="28" y="138" font-size="11" font-weight="600" fill="#6D28D9">Độ phủ kỹ năng thiết yếu:</text>
+    <text x="28" y="157" font-size="15" font-weight="800" fill="#7C3AED">Cov_ess = 74.6% <tspan font-size="11" font-weight="500" fill="#475569">(50/67 kỹ năng)</tspan></text>
+
+    <rect x="268" y="120" width="254" height="48" rx="5" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+    <text x="278" y="138" font-size="11" font-weight="600" fill="#6D28D9">Vai trò học phần IT6204:</text>
+    <text x="278" y="156" font-size="11.5" font-weight="700" fill="#1E3A8A">Đáp ứng trực tiếp 18 kỹ năng core DBA</text>
+  </g>
+
+  <!-- ==================== BOTTOM INSPECTOR PANEL (CYPHER QUERY & RATIONALE) ==================== -->
+  <rect x="25" y="750" width="1630" height="215" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Tab Title Inspector -->
+  <rect x="25" y="750" width="1630" height="34" rx="8" fill="#1E293B"/>
+  <circle cx="46" cy="767" r="5" fill="#EF4444"/>
+  <circle cx="64" cy="767" r="5" fill="#F59E0B"/>
+  <circle cx="82" cy="767" r="5" fill="#10B981"/>
+  <text x="105" y="772" font-size="12" font-weight="700" fill="#94A3B8" font-family="Consolas, monospace">
+    Neo4j Cypher Execution Console &amp; Pedagogical Audit Inspector
+  </text>
+
+  <!-- Left: Cypher Query Code -->
+  <rect x="40" y="795" width="790" height="155" rx="6" fill="#0B0F19" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="816" font-size="11" font-weight="700" fill="#38BDF8" font-family="Consolas, monospace">// 1. Truy vấn kiểm tra chuỗi truy vết đầy đủ từ Học phần đến Chuẩn nghề nghiệp</text>
+  <text x="56" y="836" font-size="11.5" fill="#F8FAFC" font-family="Consolas, monospace">
+    <tspan fill="#F43F5E" font-weight="700">MATCH</tspan> path = (hp:<tspan fill="#38BDF8">HocPhan</tspan> {ma_hoc_phan: <tspan fill="#FCD34D">'IT6204'</tspan>})
+  </text>
+  <text x="56" y="854" font-size="11.5" fill="#F8FAFC" font-family="Consolas, monospace">
+    &nbsp;&nbsp;-[:<tspan fill="#38BDF8">HAS_CLO</tspan>]-&gt;(clo:<tspan fill="#38BDF8">CLO</tspan> {clo_id: <tspan fill="#FCD34D">'CLO_02'</tspan>})
+  </text>
+  <text x="56" y="872" font-size="11.5" fill="#F8FAFC" font-family="Consolas, monospace">
+    &nbsp;&nbsp;-[:<tspan fill="#F59E0B">HAS_CONCEPT</tspan>]-&gt;(ct:<tspan fill="#F59E0B">ConceptTag</tspan> {normalized: <tspan fill="#FCD34D">'database normalization'</tspan>})
+  </text>
+  <text x="56" y="890" font-size="11.5" fill="#F8FAFC" font-family="Consolas, monospace">
+    &nbsp;&nbsp;-[:<tspan fill="#10B981">EVIDENCE_FOR</tspan> {confidence: <tspan fill="#A7F3D0">0.892</tspan>}]-&gt;(s:<tspan fill="#10B981">KyNangESCO</tspan>)
+  </text>
+  <text x="56" y="908" font-size="11.5" fill="#F8FAFC" font-family="Consolas, monospace">
+    &nbsp;&nbsp;&lt;-[:<tspan fill="#A855F7">REQUIRES_ESSENTIAL</tspan>]-(o:<tspan fill="#A855F7">NgheNghiepESCO</tspan> {code: <tspan fill="#FCD34D">'2521'</tspan>})
+  </text>
+  <text x="56" y="928" font-size="11.5" fill="#F8FAFC" font-family="Consolas, monospace">
+    <tspan fill="#F43F5E" font-weight="700">RETURN</tspan> path, hp.ten_vi, clo.noi_dung_vi, ct.text, s.preferred_label, o.preferred_label
+  </text>
+
+  <!-- Right: Pedagogical Provenance & QA Explanation -->
+  <rect x="850" y="795" width="790" height="155" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="870" y="819" font-size="13" font-weight="700" fill="#38BDF8">
+    GIẢI THÍCH SƯ PHẠM VÀ MINH CHỨNG KIỂM ĐỊNH CHẤT LƯỢNG (ABET / AUN-QA)
+  </text>
+  <text x="870" y="842" font-size="11.5" fill="#E2E8F0">
+    • <tspan font-weight="700" fill="#FFFFFF">Tính minh bạch hoàn toàn (End-to-End Transparency):</tspan> Thay vì chỉ đưa ra tỷ lệ độ phủ dạng số tĩnh
+  </text>
+  <text x="882" y="860" font-size="11.5" fill="#CBD5E1">
+    hộp đen, đồ thị tri thức Neo4j cho phép truy ngược chính xác kỹ năng 'normalize relational database' được
+  </text>
+  <text x="882" y="878" font-size="11.5" fill="#CBD5E1">
+    giảng dạy tại CLO_02 và Bài 04 của học phần IT6204 với điểm tin cậy xếp hạng sâu S_final = 0.892 (tier PRIMARY).
+  </text>
+  <text x="870" y="902" font-size="11.5" fill="#E2E8F0">
+    • <tspan font-weight="700" fill="#FCD34D">Ý nghĩa kiểm định chương trình đào tạo:</tspan> Giúp Hội đồng Khoa học và Đoàn đánh giá ngoài dễ dàng
+  </text>
+  <text x="882" y="920" font-size="11.5" fill="#CBD5E1">
+    kiểm chứng từng minh chứng văn bản, xác nhận mức độ bao phủ 74.6% của nghề Database Administrator
+  </text>
+  <text x="882" y="938" font-size="11.5" fill="#CBD5E1">
+    là hoàn toàn có căn cứ học thuật thực tế, hỗ trợ cải tiến liên tục (CQI) chương trình đào tạo đại học.
+  </text>
+</svg>
+</body>
+</html>

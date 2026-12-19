@@ -1,0 +1,217 @@
+{
+  "course_code": "SC6215",
+  "course_title": "Web programming with PHP",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 10,
+    "skill_count": 4,
+    "knowledge_count": 6,
+    "tier_distribution": {
+      "PRIMARY": 5,
+      "SECONDARY": 5,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "operate relational database management system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+      "confidence": 0.8333261453450815,
+      "cross_encoder_score": 0.944428026676178,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course explicitly teaches the integration of PHP with MySQL, covering database connectivity, SQL usage, and data processing operations, which directly maps to operating a relational database management system in a web development context.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT3",
+          "SC6215_CLO_L2"
+        ],
+        "quote": "Combine PHP with MySQL databases and web programming techniques to create data processing functions, user authentication, and user-friendly interfaces."
+      }
+    },
+    {
+      "preferred_label": "use databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+      "confidence": 0.7904535193020217,
+      "cross_encoder_score": 0.8869418501853943,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 21,
+      "llm_reasoning": "The course provides concrete instruction on using SQL within PHP applications to query and modify data, supporting the skill of using databases in a structured environment.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT3",
+          "SC6215_BAIHOC_L11",
+          "SC6215_BAIHOC_L12"
+        ],
+        "quote": "Combine PHP with MySQL databases and web programming techniques to create data processing functions"
+      }
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.7648692912536506,
+      "cross_encoder_score": 0.8676241636276245,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches the use of PHP to develop dynamic web applications that process data from databases, which directly supports the development of data processing applications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT3",
+          "SC6215_CLO_L2"
+        ],
+        "quote": "Apply the PHP language to design, program, and deploy dynamic web applications that meet practical requirements. Combine PHP with MySQL databases and web programming techniques to create data processing functions"
+      }
+    },
+    {
+      "preferred_label": "design database in the cloud",
+      "esco_uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+      "confidence": 0.7288001710772458,
+      "cross_encoder_score": 0.8356320858001709,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 22,
+      "llm_reasoning": "The course supports the skill of designing databases by teaching the integration of PHP with MySQL databases, including connection techniques and implementing database operations, which are foundational to web-based database design.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT3",
+          "SC6215_CLO_L2",
+          "SC6215_BAIHOC_L13",
+          "SC6215_BAIHOC_L14"
+        ],
+        "quote": "Combine PHP with MySQL databases and web programming techniques to create data processing functions"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "PHP",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "confidence": 0.8938891447798073,
+      "cross_encoder_score": 0.9118854999542236,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 23,
+      "llm_reasoning": "The course explicitly teaches PHP programming, covering syntax, control structures, and application development, which aligns with the ESCO knowledge definition for PHP.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT1",
+          "SC6215_CLO_L1"
+        ],
+        "quote": "Equips students with knowledge of server-side web programming using the PHP language, including syntax, control structures, form processing, session management, and MySQL database connectivity."
+      }
+    },
+    {
+      "preferred_label": "database management systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "confidence": 0.8796245629553215,
+      "cross_encoder_score": 0.9514887928962708,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 24,
+      "llm_reasoning": "The course explicitly teaches database management system connectivity and operations using MySQL within the context of PHP web applications, covering the creation and management of database interactions as defined in the ESCO knowledge scope.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT1",
+          "SC6215_BAIHOC_L10",
+          "SC6215_BAIHOC_L11",
+          "SC6215_BAIHOC_L13",
+          "SC6215_BAIHOC_L14"
+        ],
+        "quote": "Trang bị cho sinh viên kiến thức về lập trình web phía máy chủ bằng ngôn ngữ PHP, bao gồm cú pháp, cấu trúc điều khiển, xử lý biểu mẫu, quản lý phiên làm việc và kết nối cơ sở dữ liệu MySQL."
+      }
+    },
+    {
+      "preferred_label": "web programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+      "confidence": 0.8630038543770026,
+      "cross_encoder_score": 0.9746313095092773,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 23,
+      "llm_reasoning": "The course curriculum is entirely focused on web programming, specifically using PHP to build dynamic web applications, which aligns directly with the ESCO definition of web programming.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT1",
+          "SC6215_MUCTIEU_MT3",
+          "SC6215_CLO_L1",
+          "SC6215_CLO_L2"
+        ],
+        "quote": "Trang bị cho sinh viên kiến thức về lập trình web phía máy chủ bằng ngôn ngữ PHP, bao gồm cú pháp, cấu trúc điều khiển, xử lý biểu mẫu, quản lý phiên làm việc và kết nối cơ sở dữ liệu MySQL."
+      }
+    },
+    {
+      "preferred_label": "resource description framework query language",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "confidence": 0.8639546751921353,
+      "cross_encoder_score": 0.9586633443832397,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 24,
+      "llm_reasoning": "The course teaches SQL for relational database management (MySQL). It does not cover the Resource Description Framework (RDF) or the SPARQL query language.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_BAIHOC_L11",
+          "SC6215_BAIHOC_L12"
+        ],
+        "quote": "Using SQL in PHP Applications"
+      }
+    },
+    {
+      "preferred_label": "SPARQL",
+      "esco_uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+      "confidence": 0.7899546620989756,
+      "cross_encoder_score": 0.8634902834892273,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 23,
+      "llm_reasoning": "The course teaches SQL for relational database management (MySQL). SPARQL is a query language for RDF data (semantic web/graph databases), which is distinct from the relational SQL taught in this course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_BAIHOC_L11"
+        ],
+        "quote": "English: Using SQL in PHP Applications"
+      }
+    },
+    {
+      "preferred_label": "tools for ICT test automation",
+      "esco_uri": "http://data.europa.eu/esco/skill/7557f0f4-b8bc-4ac0-b91e-222ab1ba744f",
+      "confidence": 0.7284741043543811,
+      "cross_encoder_score": 0.8357272148132324,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 23,
+      "llm_reasoning": "The course mentions 'testing' web applications in a general sense (MT4), which refers to functional verification or basic debugging of the developed PHP code. It does not provide instruction on specialized ICT test automation tools (e.g., Selenium, QTP, LoadRunner) as defined by the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6215_MUCTIEU_MT4"
+        ],
+        "quote": "Có khả năng làm việc độc lập hoặc theo nhóm trong việc phát triển và thử nghiệm ứng dụng web."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

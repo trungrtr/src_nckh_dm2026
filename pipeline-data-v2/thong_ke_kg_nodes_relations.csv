@@ -1,0 +1,26 @@
+entity_type,category,primary_label,alias_label,canonical_count,neo4j_count,percentage,file_source,description
+Node,Entity,ConceptTag,ConceptTag,1799,1799,42.80%,ConceptTag.csv,Khái niệm kỹ thuật công nghệ cốt lõi
+Node,Entity,Lesson,Bai,860,860,20.46%,Lesson.csv,Bài giảng chi tiết trong học phần
+Node,Entity,Skill,KyNangESCO,692,692,16.46%,Skill.csv,Kỹ năng và kiến thức ESCO
+Node,Entity,CourseObjective,MucTieuHocPhan,360,360,8.57%,CourseObjective.csv,Mục tiêu tổng quát của học phần
+Node,Entity,CLO,CLO,252,252,6.00%,CLO.csv,Chuẩn đầu ra chi tiết của học phần
+Node,Entity,Course,HocPhan,129,129,3.07%,Course.csv,Học phần thuộc chương trình đào tạo
+Node,Entity,CourseGroup,NhomHocPhan,79,79,1.88%,CourseGroup.csv,Khối kiến thức phân loại học phần
+Node,Entity,Occupation,NgheNghiepESCO,30,30,0.71%,Occupation.csv,Vị trí việc làm nghề nghiệp ESCO
+Node,Entity,Program,ChuongTrinhDaoTao,2,2,0.05%,Program.csv,Chương trình đào tạo khung chuẩn
+Relationship,Semantic,EVIDENCE_FOR,EVIDENCE_FOR,6428,6428,42.29%,rel_EVIDENCE_FOR.csv,Khái niệm kỹ thuật làm bằng chứng cho kỹ năng ESCO
+Relationship,Semantic,HAS_CONCEPT,HAS_CONCEPT,2053,2053,13.51%,rel_HAS_CONCEPT.csv,Học phần giảng dạy khái niệm công nghệ
+Relationship,Market,REQUIRES_OPTIONAL,REQUIRES_OPTIONAL,1590,1590,10.46%,rel_REQUIRES_OPTIONAL.csv,Nghề nghiệp yêu cầu kỹ năng tùy chọn
+Relationship,Curriculum,HAS_LESSON,HAS_LESSON,860,860,5.66%,rel_HAS_LESSON.csv,Học phần bao gồm bài học
+Relationship,Market,REQUIRES_ESSENTIAL,REQUIRES_ESSENTIAL,846,846,5.57%,rel_REQUIRES_ESSENTIAL.csv,Nghề nghiệp yêu cầu kỹ năng cốt lõi
+Relationship,Curriculum,SUPPORTS_CLO,SUPPORTS_CLO,640,640,4.21%,rel_SUPPORTS_CLO.csv,Bài học phục vụ chuẩn đầu ra CLO
+Relationship,Curriculum,HAS_OBJECTIVE,HAS_OBJECTIVE,360,360,2.37%,rel_HAS_OBJECTIVE.csv,Học phần quy định mục tiêu tổng quát
+Relationship,Curriculum,HAS_CLO,HAS_CLO,252,252,1.66%,rel_HAS_CLO.csv,Học phần quy định chuẩn đầu ra
+Relationship,Curriculum,BELONGS_TO,BELONGS_TO,233,233,1.53%,rel_BELONGS_TO.csv,Học phần thuộc khối kiến thức
+Relationship,Curriculum,HAS_COURSE,HAS_COURSE,233,233,1.53%,rel_HAS_COURSE.csv,Khối kiến thức quản lý học phần
+Relationship,Alignment,TEACHES_SKILL,TEACHES_SKILL,214,452,2.97%,rel_TEACHES_SKILL.csv,Học phần trang bị kỹ năng ESCO (285 dự đoán CompGCN)
+Relationship,Alignment,TEACHES_KNOWLEDGE,TEACHES_KNOWLEDGE,164,402,2.64%,rel_TEACHES_KNOWLEDGE.csv,Học phần trang bị kiến thức ESCO (284 dự đoán CompGCN)
+Relationship,Alignment,SUPPORTS_KNOWLEDGE,SUPPORTS_KNOWLEDGE,157,421,2.77%,rel_SUPPORTS_KNOWLEDGE.csv,Học phần hỗ trợ kiến thức (283 dự đoán CompGCN)
+Relationship,Curriculum,PREREQUISITE,TIEN_QUYET,39,78,0.51%,rel_PREREQUISITE.csv,Học phần tiên quyết (+ alias TIEN_QUYET)
+Relationship,Alignment,SUPPORTS_SKILL,SUPPORTS_SKILL,28,310,2.04%,rel_SUPPORTS_SKILL.csv,Học phần hỗ trợ rèn luyện kỹ năng (284 dự đoán CompGCN)
+Relationship,Curriculum,LEARN_BEFORE,HOC_TRUOC,21,42,0.28%,rel_LEARN_BEFORE.csv,Học phần học trước (+ alias HOC_TRUOC)

@@ -1,0 +1,58 @@
+{
+  "course_code": "SC6229",
+  "concept_tags": [
+    {
+      "text": "Supply Chain Management",
+      "normalized": "supply chain management",
+      "loai": "foundational"
+    },
+    {
+      "text": "Customer Relationship Management",
+      "normalized": "customer relationship management",
+      "loai": "cognitive"
+    },
+    {
+      "text": "E-business",
+      "normalized": "e-business",
+      "loai": "cognitive"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6229",
+      "concept_tag": "supply chain management",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6229",
+      "concept_tag": "customer relationship management",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6229",
+      "concept_tag": "e-business",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "supply chain management",
+      "esco_uri": "http://data.europa.eu/esco/skill/63f0aa84-5e4c-4eb6-8e8c-876d9feedf1f",
+      "esco_label": "Outsourcing model",
+      "confidence": 0.561369,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "customer relationship management",
+      "esco_uri": "http://data.europa.eu/esco/skill/9889b795-d755-41b2-8afd-2e3c87a65a38",
+      "esco_label": "use customer relationship management software",
+      "confidence": 0.353748,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 2
+  }
+}

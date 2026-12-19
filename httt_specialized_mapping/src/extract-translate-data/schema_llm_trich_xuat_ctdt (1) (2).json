@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLM trích xuất chương trình đào tạo",
+  "description": "Chỉ lấy dữ liệu xuất hiện trực tiếp trong CTĐT. Không suy luận hoặc tự tạo ID. null: không có hoặc không đọc được; []: xác nhận không có phần tử.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "chuong_trinh_dao_tao": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ma_ctdt": {"type": ["string", "null"]},
+        "ten_ctdt": {"type": ["string", "null"]},
+        "bac_dao_tao": {"type": ["string", "null"]},
+        "phien_ban": {"type": ["string", "null"]}
+      },
+      "required": ["ma_ctdt", "ten_ctdt", "bac_dao_tao", "phien_ban"]
+    },
+    "nhom_hoc_phan": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ten_nhom": {"type": ["string", "null"]},
+          "loai_nhom": {
+            "type": ["string", "null"],
+            "enum": ["BAT_BUOC", "TU_CHON", null]
+          },
+          "so_tin_chi_yeu_cau": {"type": ["number", "null"], "minimum": 0},
+          "hoc_phan": {
+            "type": ["array", "null"],
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ma_hoc_phan": {"type": ["string", "null"]},
+                "ma_in": {"type": ["string", "null"]},
+                "ten_hoc_phan": {"type": ["string", "null"]},
+                "so_tin_chi_tong": {"type": ["number", "null"], "minimum": 0},
+                "hoc_ky_goi_y": {"type": ["integer", "null"], "minimum": 1},
+                "quan_he": {
+                  "type": ["array", "null"],
+                  "description": "Quan hệ của học phần hiện tại với học phần đích.",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "loai": {
+                        "type": "string",
+                        "enum": ["TIEN_QUYET", "HOC_TRUOC"]
+                      },
+                      "ma_hoc_phan": {"type": ["string", "null"]},
+                      "ma_in": {"type": ["string", "null"]},
+                      "ten_hoc_phan": {"type": ["string", "null"]}
+                    },
+                    "required": ["loai", "ma_hoc_phan", "ma_in", "ten_hoc_phan"]
+                  }
+                }
+              },
+              "required": [
+                "ma_hoc_phan",
+                "ma_in",
+                "ten_hoc_phan",
+                "so_tin_chi_tong",
+                "hoc_ky_goi_y",
+                "quan_he"
+              ]
+            }
+          }
+        },
+        "required": ["ten_nhom", "loai_nhom", "so_tin_chi_yeu_cau", "hoc_phan"]
+      }
+    }
+  },
+  "required": ["chuong_trinh_dao_tao", "nhom_hoc_phan"]
+}

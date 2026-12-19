@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/6f8baa62-bc2b-4cc1-942b-f540c837cfa2",
+    "preferred_label": "outsourcing strategy",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6202",
+    "course_title": "Optimization"
+  },
+  "support_context": {
+    "support_concept_origin": "decision-making under constraints; strategic planning",
+    "evidence_text": "Proactively form ideas, design optimization models, and make decisions based on quantitative analysis, selecting solution methods, and evaluating results"
+  },
+  "scoring": {
+    "final_score": 0.619223,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Optimization techniques are essential for supply chain and business process modeling, which are core components of developing an effective outsourcing strategy.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+    "preferred_label": "computer engineering",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6217_BS",
+    "course_title": "Nhập môn về kỹ thuật"
+  },
+  "support_context": {
+    "support_concept_origin": "Effective study methods",
+    "evidence_text": "Proficiently apply soft skills in studying and teamwork, including time management, technical report writing, and public speaking"
+  },
+  "scoring": {
+    "final_score": 0.670905,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides foundational knowledge in hardware and software, which serves as a prerequisite for the broader discipline of computer engineering.",
+  "llm_evidence_quote": "Equip foundational knowledge of Computer Science and Information Technology, curriculum frameworks, hardware, software, information representation, and programming.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

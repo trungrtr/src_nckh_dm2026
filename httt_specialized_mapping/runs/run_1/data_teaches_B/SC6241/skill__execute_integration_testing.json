@@ -1,0 +1,289 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/ea412de3-9d7a-4943-8d8c-c6d3c7495d0e",
+    "preferred_label": "execute integration testing",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "SC6241",
+    "course_title": "Software Testing",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8830298702696846,
+    "cross_encoder_score": 0.9916616678237915,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course curriculum explicitly includes 'Integration Testing' as a module and learning objective, covering the theory and application of testing software components to evaluate their interconnection.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6241_MUCTIEU_G1",
+        "SC6241_BAIHOC_L05"
+      ],
+      "quote": "Học phần trang bị cho sinh viên các kiến thức nền tảng và chuyên sâu về kiểm thử phần mềm, bao gồm quy trình kiểm thử, kỹ thuật thiết kế kiểm thử (hộp đen, hộp trắng), kiểm thử ở các mức độ khác nhau (đơn vị, tích hợp, hệ thống, API)."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This practice-oriented course utilizes popular testing tools and environments such as JUnit, Selenium, Postman, Jenkins, and JMeter, enabling students to understand and apply both manual and automated testing. Students will learn how to set up testing environments, use automation frameworks, and write test scripts for APIs, user interfaces, and system performance. Upon completion, students will be able to design and deploy testing processes for real-world software applications, report bugs, evaluate product quality, and collaborate effectively with development teams to improve software reliability and performance.\nVietnamese: Học phần chú trọng hướng thực hành với các công cụ và môi trường kiểm thử phổ biến như JUnit, Selenium, Postman, Jenkins, và JMeter, giúp sinh viên hiểu và vận dụng được kiểm thử thủ công cũng như kiểm thử tự động. Sinh viên sẽ học cách thiết lập môi trường kiểm thử, sử dụng các framework tự động hóa, viết script kiểm thử API, giao diện người dùng và hiệu năng hệ thống. Kết thúc học phần, sinh viên có thể thiết kế và triển khai quy trình kiểm thử cho một ứng dụng phần mềm thực tế, biết cách báo cáo lỗi, đánh giá chất lượng sản phẩm, và phối hợp hiệu quả với nhóm phát triển để cải thiện độ tin cậy và hiệu năng phần mềm.",
+      "meta": {
+        "matched_mention": "manual testing; testing processes"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: The course equips students with foundational and advanced knowledge of software testing, including the testing process, test design techniques (black-box, white-box), and testing at various levels (unit, integration, system, API). Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD. Additionally, students grasp the basic concepts of test automation, performance, security, and software quality management.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức nền tảng và chuyên sâu về kiểm thử phần mềm, bao gồm quy trình kiểm thử, kỹ thuật thiết kế kiểm thử (hộp đen, hộp trắng), kiểm thử ở các mức độ khác nhau (đơn vị, tích hợp, hệ thống, API). Sinh viên hiểu vai trò của kiểm thử trong các mô hình phát triển phần mềm hiện đại như Agile, DevOps và CI/CD. Đồng thời, sinh viên nằm được các khái niệm cơ bản về tự động hóa, hiệu năng, bảo mật và quản lý chất lượng phần mềm.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "integration testing"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "English: The course helps students develop skills in requirements analysis, test case design and execution, and systematic bug tracking and management. Students gain the ability to use popular testing tools (Postman, bug tracking tools, and basic automated testing tools). Furthermore, students learn to read and analyze test results and collaborate effectively with other roles in the software development team.\nVietnamese: Học phần giúp sinh viên phát triển kỹ năng phân tích yêu cầu, thiết kế và thực thi test case, ghi nhận và quản lý lỗi một cách có hệ thống. Sinh viên có khả năng sử dụng một số công cụ kiểm thử phổ biến (Postman, công cụ quản lý lỗi, công cụ kiểm thử tự động ở mức cơ bản). Bên cạnh đó, sinh viên biết đọc, phân tích kết quả kiểm thử và phối hợp hiệu quả với các vai trò khác trong nhóm phát triển phần mềm.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "automated testing tools"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Select software testing processes, methods, and techniques. Distinguish between different types of testing and testing levels in the software development life cycle.\nVietnamese: Lựa chọn được quy trình, phương pháp và kỹ thuật kiểm thử phần mềm. Phân biệt được các loại kiểm thử và cấp độ kiểm thử trong vòng đời phát triển phần mềm.",
+      "meta": {
+        "pi_so": [
+          "PI 5.3",
+          "PI 6.1",
+          "PI 6.2"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "types of testing; software testing processes"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Execute software testing based on popular tools while performing test recording, analysis, and reporting.\nVietnamese: Thực hiện được các kiểm tra phần mềm dựa trên công cụ phổ biến đồng thời thực hiện ghi nhận, phân tích và báo cáo kiểm thử.",
+      "meta": {
+        "pi_so": [
+          "PI 5.1",
+          "PI 5.3"
+        ],
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "software testing"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L3",
+      "text": "English: Apply testing techniques to practical problems; evaluate teamwork effectiveness in complying with quality processes.\nVietnamese: Vận dụng được các kỹ thuật kiểm thử vào bài toán thực tiễn; thực hiện đánh giá hiệu quả làm việc nhóm trong việc tuân thủ quy trình chất lượng.",
+      "meta": {
+        "pi_so": [
+          "PI 2.2",
+          "PI 5.3",
+          "PI 6.2",
+          "PI 6.3",
+          "PI 6.4"
+        ],
+        "muc_do": "TU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "testing techniques"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of Testing and the Role of Testing in Software Development\nVietnamese: Tổng quan về Kiểm thử và vai trò kiểm thử trong phát triển phần mềm",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Role of Testing in Software Development"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Testing Process and Standardized Testing Documentation\nVietnamese: Quy trình kiểm thử và tài liệu kiểm thử theo chuẩn",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Testing Process"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Test Design Techniques - Black-Box Testing\nVietnamese: Kỹ thuật thiết kế kiểm thử - kiểm thử hộp đen",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Black-Box Testing; Test Design Techniques"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: White-Box Testing and Unit Testing\nVietnamese: Kiểm thử hộp trắng và kiểm thử mức đơn vị",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "White-Box Testing; Unit Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Integration Testing and System Testing\nVietnamese: Kiểm thử tích hợp và Kiểm thử hệ thống",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Integration Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: API Testing\nVietnamese: Kiểm thử API",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "API Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Automation Testing\nVietnamese: Kiểm thử tự động (Automation)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2",
+          "L3"
+        ],
+        "matched_mention": "Automation Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Performance Testing, Load Testing, and Basic Security Testing\nVietnamese: Kiểm thử hiệu năng, kiểm thử tải và kiểm thử bảo mật cơ bản",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Performance Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Testing in DevOps and CI/CD\nVietnamese: Kiểm thử trong DevOps và CI/CD",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Testing in DevOps"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Mobile Testing, Cross-Platform Testing, and Usability Testing\nVietnamese: Kiểm thử trên di động, đa nền tầng và kiểm thử khả dụng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2",
+          "L3"
+        ],
+        "matched_mention": "Mobile Testing; Cross-Platform Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Defect Management, Quality Metrics, and Emerging Trends in Testing\nVietnamese: Quản lý lỗi, đo lường chất lượng và các xu hướng mới trong kiểm thử",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Emerging Trends in Testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 2,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

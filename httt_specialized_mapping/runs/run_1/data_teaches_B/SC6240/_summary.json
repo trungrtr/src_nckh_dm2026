@@ -1,0 +1,250 @@
+{
+  "course_code": "SC6240",
+  "course_title": "Computer network",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 12,
+    "skill_count": 5,
+    "knowledge_count": 7,
+    "tier_distribution": {
+      "PRIMARY": 8,
+      "SECONDARY": 4,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "design computer network",
+      "esco_uri": "http://data.europa.eu/esco/skill/2164e860-7f20-48bc-b98c-5d9f8a561550",
+      "confidence": 0.9008126656327469,
+      "cross_encoder_score": 0.9925534129142761,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course explicitly includes learning outcomes and practical modules focused on designing network topologies and network systems, which directly aligns with the ESCO skill of developing and planning ICT networks.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      }
+    },
+    {
+      "preferred_label": "implement a virtual private network",
+      "esco_uri": "http://data.europa.eu/esco/skill/acf0a78c-f4e3-4bd9-a5cc-9cf4791b3b95",
+      "confidence": 0.8603235793618321,
+      "cross_encoder_score": 0.9757559299468994,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course covers fundamental computer network architecture, design, and administration, but there is no evidence of instruction or practice regarding the implementation of Virtual Private Networks (VPNs).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_BAIHOC_L01",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes"
+      }
+    },
+    {
+      "preferred_label": "forecast future ICT network needs",
+      "esco_uri": "http://data.europa.eu/esco/skill/8fa840f7-e66a-4370-8e6d-7d554260c31c",
+      "confidence": 0.8567701656326391,
+      "cross_encoder_score": 0.9854668378829956,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches network design for small and medium-sized enterprises, but it does not cover the specific skill of forecasting future ICT network needs, such as traffic analysis or growth estimation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L1"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      }
+    },
+    {
+      "preferred_label": "design information system",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "confidence": 0.8401165560846318,
+      "cross_encoder_score": 0.9883003234863281,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches the design of network topologies and network systems, which is a fundamental component of designing the network infrastructure layer of an information system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "English: Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      }
+    },
+    {
+      "preferred_label": "maintain ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5",
+      "confidence": 0.8483012229276037,
+      "cross_encoder_score": 0.9627810120582581,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches the administration of network systems, specifically covering user account management, resource sharing, and Windows Server administration, which are core components of maintaining an ICT system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L2",
+          "SC6240_BAIHOC_L13",
+          "SC6240_BAIHOC_L14"
+        ],
+        "quote": "trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "network engineering",
+      "esco_uri": "http://data.europa.eu/esco/skill/02058de6-4b98-449f-8a45-8588b0eb2446",
+      "confidence": 0.8850968791304135,
+      "cross_encoder_score": 0.9767783880233765,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly teaches network system design processes, network topologies, and the deployment of network services, which are central to the field of network engineering.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      }
+    },
+    {
+      "preferred_label": "network standards",
+      "esco_uri": "http://data.europa.eu/esco/skill/d78dedfc-21d2-45fd-ba05-e56b7a8865e6",
+      "confidence": 0.8832755706316748,
+      "cross_encoder_score": 0.9919101595878601,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly includes 'Network Standards' in its objectives (MT2) and dedicates a specific module (L02) to 'Network Standards and the OSI Model', confirming it teaches this knowledge.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MUCTIEU_MT2",
+          "SC6240_BAIHOC_L02"
+        ],
+        "quote": "Train students in skills to recognize network models, network architectures, network standards, and network devices."
+      }
+    },
+    {
+      "preferred_label": "business ICT systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "confidence": 0.8713035529137126,
+      "cross_encoder_score": 0.9799169898033142,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 21,
+      "llm_reasoning": "The course teaches the design and administration of network systems (a core component of business ICT systems) specifically for small and medium-sized enterprises, which directly supports the knowledge of business ICT network solutions.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      }
+    },
+    {
+      "preferred_label": "Prototyping development",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "confidence": 0.7486530793469824,
+      "cross_encoder_score": 0.8644324541091919,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 20,
+      "llm_reasoning": "The course covers network system design, but there is no evidence that it teaches or supports 'prototyping development' as a software development methodology. Prototyping in software engineering is a specific iterative design process for applications, which is outside the scope of this network infrastructure course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Practical Network System Design"
+      }
+    },
+    {
+      "preferred_label": "incremental development",
+      "esco_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+      "confidence": 0.728694084837782,
+      "cross_encoder_score": 0.8429824113845825,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers network system design, but there is no evidence that it teaches or supports 'incremental development' as a software development methodology. Incremental development is a specific software lifecycle model, which is not addressed in the provided curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Practical Network System Design"
+      }
+    },
+    {
+      "preferred_label": "data protection",
+      "esco_uri": "http://data.europa.eu/esco/skill/a4346013-a967-4a58-a533-6b32ad1364c5",
+      "confidence": 0.7092748882071062,
+      "cross_encoder_score": 0.8244408965110779,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course covers professional ethics and legal compliance in network administration, but it does not provide instruction on the specific principles, regulations, or protocols of data protection (e.g., GDPR, privacy laws, data encryption standards).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L2"
+        ],
+        "quote": "Demonstrate professional responsibility and ethics in deploying, designing, and administering basic network systems in compliance with legal principles."
+      }
+    },
+    {
+      "preferred_label": "Nessus",
+      "esco_uri": "http://data.europa.eu/esco/skill/2891f0dc-4426-4a9a-8fbb-db4fb0a66f91",
+      "confidence": 0.6925815929254139,
+      "cross_encoder_score": 0.8052305579185486,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course covers network hardware and basic administration, but there is no mention of Nessus or any specific vulnerability scanning tools used for security testing.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_BAIHOC_L09",
+          "SC6240_BAIHOC_L14"
+        ],
+        "quote": "Practical Exploration of Network Devices and Network Cable Crimping Techniques"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

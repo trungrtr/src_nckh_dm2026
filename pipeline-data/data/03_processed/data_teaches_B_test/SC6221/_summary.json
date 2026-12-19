@@ -1,0 +1,175 @@
+{
+  "course_code": "SC6221",
+  "course_title": "Numerical Methods for Programming",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 14,
+    "skill_count": 4,
+    "knowledge_count": 10,
+    "tier_distribution": {
+      "PRIMARY": 2,
+      "SECONDARY": 5,
+      "OPTIONAL": 7,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "use functional programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "confidence": 0.6743148692383797,
+      "cross_encoder_score": 0.8527616858482361,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on numerical methods and general programming implementation, but does not specify or require the use of functional programming paradigms."
+    },
+    {
+      "preferred_label": "analyse big data",
+      "esco_uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+      "confidence": 0.5916959735679148,
+      "cross_encoder_score": 0.7670649290084839,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course content covers numerical methods for mathematical problems, but does not mention big data collection, processing, or pattern identification."
+    },
+    {
+      "preferred_label": "execute analytical mathematical calculations",
+      "esco_uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+      "confidence": 0.5993459438575822,
+      "cross_encoder_score": 0.7330705523490906,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 13,
+      "llm_reasoning": null
+    },
+    {
+      "preferred_label": "use logic programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "confidence": 0.557819127353307,
+      "cross_encoder_score": 0.7132455110549927,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 11,
+      "llm_reasoning": null
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "computer programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "confidence": 0.6204374106518604,
+      "cross_encoder_score": 0.8100946545600891,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course explicitly covers implementing algorithms using programming languages, algorithm development, and applying numerical methods through computer programs."
+    },
+    {
+      "preferred_label": "software design methodologies",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "confidence": 0.6185069950045224,
+      "cross_encoder_score": 0.7685092091560364,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on numerical algorithms and implementation rather than software development lifecycle methodologies like Scrum or Waterfall."
+    },
+    {
+      "preferred_label": "mathematical modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+      "confidence": 0.596361889783799,
+      "cross_encoder_score": 0.7751396894454956,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "ACCEPT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course content explicitly mentions solving practical problems in mathematics and engineering by finding approximate solutions to equations, systems, and differential equations, which constitutes mathematical modelling."
+    },
+    {
+      "preferred_label": "MATLAB",
+      "esco_uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+      "confidence": 0.565865468104783,
+      "cross_encoder_score": 0.7119404673576355,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "While the course requires implementing numerical methods using programming languages, it does not explicitly mention MATLAB as a specific tool or environment to be taught."
+    },
+    {
+      "preferred_label": "Scala",
+      "esco_uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+      "confidence": 0.5226306928790045,
+      "cross_encoder_score": 0.6765251755714417,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course content mentions the use of 'popular programming languages' for implementation but does not explicitly name or require the use of Scala."
+    },
+    {
+      "preferred_label": "algorithms",
+      "esco_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+      "confidence": 0.5198908290426543,
+      "cross_encoder_score": 0.648740828037262,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 14,
+      "llm_reasoning": null
+    },
+    {
+      "preferred_label": "software metrics",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "confidence": 0.49035508562331753,
+      "cross_encoder_score": 0.6038740873336792,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 13,
+      "llm_reasoning": null
+    },
+    {
+      "preferred_label": "data mining",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "confidence": 0.48701345884188907,
+      "cross_encoder_score": 0.5881664156913757,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 11,
+      "llm_reasoning": null
+    },
+    {
+      "preferred_label": "incremental development",
+      "esco_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+      "confidence": 0.4443548309707308,
+      "cross_encoder_score": 0.538134753704071,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 12,
+      "llm_reasoning": null
+    },
+    {
+      "preferred_label": "deep learning",
+      "esco_uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+      "confidence": 0.4097838663473738,
+      "cross_encoder_score": 0.5006081461906433,
+      "tier": "OPTIONAL",
+      "confidence_level": "LOW",
+      "decision_status": "REVIEW",
+      "evidence_count": 12,
+      "llm_reasoning": null
+    }
+  ],
+  "schema_version": "3.0"
+}

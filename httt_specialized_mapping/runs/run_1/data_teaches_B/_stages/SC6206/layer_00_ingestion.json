@@ -1,0 +1,209 @@
+{
+  "course_code": "SC6206",
+  "stage": "layer_00_ingestion",
+  "data": {
+    "status": "VALID",
+    "course_data": {
+      "ma_hoc_phan": "SC6206",
+      "hoc_phan": {
+        "ma_hoc_phan": "SC6206",
+        "ten_vi": "Cơ sở dữ liệu",
+        "ten_en": "Database",
+        "mo_ta_tom_tat": "Học phần trang bị cho sinh viên những kiến thức nền tảng về cơ sở dữ liệu bao gồm các khái niệm cơ bản và các mô hình dữ liệu phổ biến. Nội dung học phần tập trung vào mô hình dữ liệu quan hệ với các chủ đề chính như: lược đồ quan hệ, quan hệ và bộ, khóa, các phép toán đại số quan hệ, ngôn ngữ truy vấn dữ liệu SQL, các ràng buộc toàn vẹn và phụ thuộc hàm. Bên cạnh đó, học phần còn giới thiệu hệ thống các dạng chuẩn và quy trình chuẩn hóa lược đồ quan hệ nhằm nâng cao chất lượng thiết kế cơ sở dữ liệu. Thông qua học phần, sinh viên hình thành nền tầng vững chắc cho việc phân tích, thiết kế và khai thác cơ sở dữ liệu trong các hệ thống thông tin.",
+        "mo_ta_tom_tat_en": "The course equips students with fundamental knowledge of databases, including basic concepts and popular data models. The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies. In addition, the course introduces normal forms and the process of normalizing relational schemas to improve database design quality. Through the course, students build a solid foundation for analyzing, designing, and exploiting databases in information systems.",
+        "so_tin_chi_tong": null,
+        "ctdt_memberships": [
+          {
+            "ma_ctdt": "7480201",
+            "nhom_id": "II_2",
+            "loai_nhom": "BAT_BUOC"
+          }
+        ],
+        "source_hash": "ad8569046f41dd940148339853adefc1"
+      },
+      "clo": [
+        {
+          "ma_cdr_goc": "L1",
+          "ma_clo": null,
+          "noi_dung": "Trình bày các kiến thức nền tảng về cơ sở dữ liệu, mô hình dữ liệu, mô hình quan hệ, các phép toán đại số quan hệ, ngôn ngữ SQL, tối ưu truy vấn, mô hình thực thể-liên kết và chuyển đổi ERD sang mô hình quan hệ nhằm phục vụ việc thiết kế cơ sở dữ liệu.",
+          "noi_dung_en": "Covers foundational knowledge of databases, data models, relational models, relational algebra operations, SQL, query optimization, entity-relationship modeling, and ERD-to-relational model conversion for database design.",
+          "pi_so": [
+            "PI5.1(1)",
+            "PI5.2(1)"
+          ],
+          "muc_do": "ITU",
+          "source_hash": null
+        },
+        {
+          "ma_cdr_goc": "L2",
+          "ma_clo": null,
+          "noi_dung": "Vận dụng kiến thức để xây dựng truy vấn bằng đại số quan hệ và SQL, xác định phụ thuộc hàm, khóa, và chuẩn hóa lược đồ quan hệ đến dạng chuẩn 3 nhằm hoàn thiện thiết kế cơ sở dữ liệu.",
+          "noi_dung_en": "Applies knowledge to construct queries using relational algebra and SQL, determine functional dependencies, keys, and normalize relational schemas up to the third normal form to finalize database design.",
+          "pi_so": [
+            "PI5.1(1)",
+            "PI5.2(1)PI6.1(2)"
+          ],
+          "muc_do": "ITU",
+          "source_hash": null
+        }
+      ],
+      "bai_hoc": [
+        {
+          "ten_bai": "Tổng quan về cơ sở dữ liệu và mô hình dữ liệu",
+          "ten_bai_en": "Overview of Databases and Data Models",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Các phép toán đại số quan hệ",
+          "ten_bai_en": "Relational Algebra Operations",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Sử dụng đại số quan hệ trong truy vấn dữ liệu",
+          "ten_bai_en": "Using Relational Algebra in Data Querying",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Tôi ưu hóa truy vấn",
+          "ten_bai_en": "Query Optimization",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Ngôn ngữ định nghĩa và thao tác dữ liệu",
+          "ten_bai_en": "Data Definition and Data Manipulation Languages",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Ngôn ngữ truy vấn dữ liệu",
+          "ten_bai_en": "Data Query Language",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Thiết kế CSDL và mô hình thực thể-liên kết",
+          "ten_bai_en": "Database Design and Entity-Relationship Modeling",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Chuyển mô hình thực thể-liên kết sang mô hình quan hệ",
+          "ten_bai_en": "Mapping Entity-Relationship Models to Relational Models",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Phụ thuộc hàm",
+          "ten_bai_en": "Functional Dependencies",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Các dạng chuẩn",
+          "ten_bai_en": "Normal Forms",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Chuẩn hóa quan hệ dưa trên biểu mẫu",
+          "ten_bai_en": "Relation Normalization Based on Forms",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        }
+      ],
+      "muc_tieu": [
+        {
+          "ma_muc_tieu": null,
+          "loai_muc_tieu": "KIEN_THUC",
+          "noi_dung": "Trang bị cho sinh viên kiến thức nền tảng về cơ sở dữ liệu, các mô hình dữ liệu, mô hình quan hệ, đại số quan hệ, ngôn ngữ SQL, mô hình thực thể-liên kết (ER) và quy trình chuyển đổi ERD sang mô hình quan hệ phục vụ thiết kế cơ sở dữ liệu.",
+          "noi_dung_en": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design.",
+          "so_ctdt": [],
+          "source_hash": null
+        },
+        {
+          "ma_muc_tieu": null,
+          "loai_muc_tieu": "KY_NANG",
+          "noi_dung": "Giúp sinh viên vận dụng kiến thức để xây dựng truy vấn bằng đại số quan hệ và SQL, xác định khóa và phụ thuộc hàm, thực hiện chuẩn hóa lược đồ quan hệ đến dạng chuẩn 3 nhằm hoàn thiện thiết kế cơ sở dữ liệu.",
+          "noi_dung_en": "Help students apply knowledge to build queries using relational algebra and SQL, identify keys and functional dependencies, and perform relational schema normalization up to the 3rd Normal Form to finalize database design.",
+          "so_ctdt": [],
+          "source_hash": null
+        },
+        {
+          "ma_muc_tieu": null,
+          "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+          "noi_dung": "Hình thành cho sinh viên khả năng chủ động trong phân tích yêu cầu dữ liệu, đề xuất và thực hiện thiết kế cơ sở dữ liệu ở mức cơ bản; có trách nhiệm trong quá trình học tập, làm việc cá nhân và nhóm, cũng như trong việc sử dụng và quản lý dữ liệu.",
+          "noi_dung_en": "Develop students' capability to proactively analyze data requirements, propose and execute basic database designs; foster responsibility in studying, individual and teamwork, as well as in data usage and management.",
+          "so_ctdt": [],
+          "source_hash": null
+        }
+      ],
+      "source_hashes": {
+        "hoc_phan": "ad8569046f41dd940148339853adefc1",
+        "clo": "643439f76e82fa3704f2b79ed1e9fbc1",
+        "bai_hoc": "7b031901054a4f55d9c473ecf3d7413e",
+        "muc_tieu": "0bb25f7098b0cc27a6fa976ae68f54b4"
+      }
+    },
+    "validation": {
+      "course_code": "SC6206",
+      "is_valid": true,
+      "warnings": [
+        "source_hash mismatch: {'hoc_phan': 'ad8569046f41dd940148339853adefc1', 'clo': '643439f76e82fa3704f2b79ed1e9fbc1', 'bai_hoc': '7b031901054a4f55d9c473ecf3d7413e', 'muc_tieu': '0bb25f7098b0cc27a6fa976ae68f54b4'}"
+      ],
+      "errors": []
+    }
+  }
+}

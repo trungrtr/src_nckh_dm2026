@@ -1,0 +1,236 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/1b3fc0e0-c6f9-45fc-9c6e-14bbba662979",
+    "preferred_label": "develop information standards",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "SC6268",
+    "course_title": "Bussiness Analysis",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8412104973051096,
+    "cross_encoder_score": 0.9886155724525452,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 0,
+    "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course teaches the use of industry-standard documentation (BRD, SRS) and business analysis methodologies, but it does not teach the development of information management standards or norms for an organization.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6268_MUCTIEU_MT3"
+      ],
+      "quote": "Demonstrate the ability to work independently or in a team to conceptualize the design of industry-standard business documentation (BRD, SRS); take responsibility for the accuracy and scientific validity of proposed solutions in professional activities."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: The course equips students with basic concepts of business analysis, strategies, analysis phases, and introduces techniques and tools used by a business analyst to develop an information technology project. Upon completion of the course, students can proficiently use software business analysis methods and tools, elicit needs from stakeholders; have the ability to plan analysis; manage requirements, and make evaluations to meet changes in the project.\nVietnamese: Học phần trang bị cho sinh viên các khái niệm cơ bản về phân tích nghiệp vụ, các chiến lược, giai đoạn phân tích, đồng thời giới thiệu kĩ thuật và công cụ phân tích nghiệp vụ một chuyên viên phân tích nghiệp vụ sử dụng để phát triển một dự án công nghệ thông tin. Sau khi học xong học phần sinh viên có thể sử dụng thành thạo các phương pháp và công cụ phân tích nghiệp vụ phần mềm, khai thác các nhu cầu từ các bên liên quan; có khả năng lập kế hoạch phân tích; quản lý yêu cầu và đưa ra các đánh giá để đáp ứng các thay đổi trong dự án.",
+      "meta": {
+        "matched_mention": "requirements management"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: Present and explain foundational knowledge of business analysis technology, including: the BACCM core model, the systems development life cycle, and scientific methodologies for classifying and managing software requirements.\nVietnamese: Trình bày và giải thích được các kiến thức nền tảng về công nghệ phân tích nghiệp vụ, bao gồm: Mô hình cốt lỗi BACCM, vòng đời phát triển hệ thống, và các phương pháp luận khoa học để phân loại, quản lý yêu cầu phần mềm.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "software requirements classification and management methodologies"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Apply tools (such as UML, BPMN, requirements management software) and system logic thinking to model processes, specify requirements, and design business solutions for real-world IT projects.\nVietnamese: Vận dụng được các công cụ (như UML, BPMN, các phần mềm quản lý yêu cầu) và tư duy logic hệ thống để mô hình hóa quy trình, đặc tả yêu cầu và thiết kế giải pháp nghiệp vụ cho các dự án CNTT thực tế.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "requirements management software; requirements specification"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Demonstrate the ability to work independently or in a team to conceptualize the design of industry-standard business documentation (BRD, SRS); take responsibility for the accuracy and scientific validity of proposed solutions in professional activities.\nVietnamese: Có khả năng làm việc độc lập hoặc làm việc nhóm; để hình thành ý tưởng trong thiết kế bộ tài liệu nghiệp vụ (BRD, SRS) đạt chuẩn công nghệ; chịu trách nhiệm về tính chính xác, tính khoa học của giải pháp đề xuất trong hoạt động nghề nghiệp.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "business documentation design"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Demonstrate basic knowledge of business analysis such as the BACCM framework, needs, requirements, and risks from stakeholders.\nVietnamese: Trình bày được các kiến thức cơ bản về phân tích nghiệp vụ như mô hình BACCM, các nhu cầu, yêu cầu, rủi ro từ các bên liên quan.",
+      "meta": {
+        "pi_so": [
+          "PI1.2"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "requirements"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Ability to plan business analysis and manage requirements by applying knowledge of business analysis processes and methodologies.\nVietnamese: Khả năng lập kế hoạch phân tích nghiệp vụ và quản lý các yêu cầu bằng cách vận dụng các kiến thức về quy trình, phương pháp phân tích nghiệp vụ.",
+      "meta": {
+        "pi_so": [
+          "PI1.2"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "requirements management"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L3",
+      "text": "English: Select appropriate solutions to meet business requirements using modern techniques and tools.\nVietnamese: Lựa chọn được các giải pháp nhằm đáp ứng yêu cầu nghiệp vụ bằng các kỹ thuật, công cụ hiện đại.",
+      "meta": {
+        "pi_so": [
+          "PI1.2"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "business requirements"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Requirements Elicitation from Stakeholders\nVietnamese: Thu thập yêu cầu từ các bên liên quan",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Requirements Elicitation from Stakeholders"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Practical: Developing Requirement Survey Reports\nVietnamese: Thực hành: Xây dựng tài liệu báo cáo khảo sát yêu cầu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Requirement Survey Reports"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Practical: Developing Requirements Analysis and Specification Documents\nVietnamese: Thực hành: Xây dựng tài liệu phân tích và đặc tả yêu cầu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Requirements Analysis and Specification Documents"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Business Requirements Management\nVietnamese: Quản lý yêu cầu nghiệp vụ",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Business Requirements Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Practical: Requirements Management Techniques\nVietnamese: Thực hành: Các kỹ thuật quản lý yêu cầu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Requirements Management Techniques"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Practical: Developing Prototype Design Documents\nVietnamese: Thực hành: Xây dựng tài liệu thiết kế nguyên mẫu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Prototype Design Documents"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L15",
+      "text": "English: Practical: Developing Solution Evaluation Documents\nVietnamese: Thực hành: Xây dựng tài liệu đánh giá giải pháp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Solution Evaluation Documents"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 8,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

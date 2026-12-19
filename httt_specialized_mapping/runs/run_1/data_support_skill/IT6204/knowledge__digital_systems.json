@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+    "preferred_label": "digital systems",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6204",
+    "course_title": "System Analysis and Design"
+  },
+  "support_context": {
+    "support_concept_origin": "Information technology knowledge",
+    "evidence_text": "Be proactive in gathering and processing information, updating new knowledge and software development trends"
+  },
+  "scoring": {
+    "final_score": 0.690326,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundation in understanding system structures and processing flows, which is essential for the conceptualization and application of digital systems.",
+  "llm_evidence_quote": "Apply information technology knowledge to determine system requirements, structure, and processing flow",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

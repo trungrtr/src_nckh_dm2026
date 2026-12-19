@@ -1,0 +1,214 @@
+{
+  "ma_hoc_phan": "SC6233",
+  "crawl_course_key": "COURSE_SC6233",
+  "hoc_phan": {
+    "ma_hoc_phan": "SC6233",
+    "ten_vi": "Tính toán hiệu năng cao",
+    "ten_en": "High Performance Computing (HPC)",
+    "so_tin_chi_tong": null,
+    "mo_ta_tom_tat": "Học phần Tính toán hiệu năng cao nhằm cung cấp cho sinh viên các kiến thức, kỹ thuật cơ bản để phát triển các ứng dụng HPC. Đồng thời học phần cũng cung cấp cho sinh viên các kỹ thuật xây dựng một hệ thống HPC, nhất là hệ thống HPC cluster, các kỹ thuật lập trình song song như OpenMP, MPI, GPU và tính toán lượng tử. Sau khi học xong học phần này sinh viên phải giải thích được kiến thức, kỹ thuật HPC cơ sở và áp dụng kiến thức vào giải quyết các bài toán thực tế.",
+    "mo_ta_tom_tat_en": "The High-Performance Computing course aims to provide students with basic knowledge and techniques to develop HPC applications. At the same time, the course also provides students with techniques for building an HPC system, especially HPC cluster systems, parallel programming techniques such as OpenMP, MPI, GPU, and quantum computing. After completing this course, students must be able to explain basic HPC knowledge and techniques and apply this knowledge to solve practical problems."
+  },
+  "muc_tieu_hoc_phan": [
+    {
+      "ma_muc_tieu": null,
+      "loai_muc_tieu": "KIEN_THUC",
+      "noi_dung": "Năm chắc các kiến thức, các công nghệ hiện đại về tính toán hiệu năng cao và vận dụng được vào giải quyết các bài toán thực tế.",
+      "so_ctdt": [],
+      "noi_dung_en": "Firmly grasp modern knowledge and technologies in high-performance computing and apply them to solve practical problems."
+    },
+    {
+      "ma_muc_tieu": null,
+      "loai_muc_tieu": "KY_NANG",
+      "noi_dung": "Có khả năng nghiên cứu tài liệu, thành thạo các kỹ năng về xây dựng thuật toán và đánh giá được độ phức tạp của các thuật toán; đánh giá được hiệu năng của tnhs toán hiệu năng cao với các công nghệ hiện đại; có khả năng vận dụng vào giải quyết bài toán thực tế; trình bày và bảo vệ kết quả thực hiện nhiệm vụ được phân công.",
+      "so_ctdt": [],
+      "noi_dung_en": "Have the ability to research literature, master skills in algorithm construction and evaluate algorithm complexity; evaluate the performance of high-performance computing with modern technologies; be able to apply them to solve practical problems; present and defend the results of assigned tasks."
+    },
+    {
+      "ma_muc_tieu": null,
+      "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+      "noi_dung": "Chủ động và hoàn thành nội dung thực hiện trước khi lên lớp, tham dự đủ thời gian học tập trên lớp; hiểu và thực hiện đạo đức nghề nghiệp trong sử dụng tài liệu trên không gian mạng và các tài liệu bản quyền khác.",
+      "so_ctdt": [],
+      "noi_dung_en": "Proactively complete preparatory content before class, attend class for the required duration; understand and practice professional ethics regarding the use of online resources and other copyrighted materials."
+    }
+  ],
+  "clo": [
+    {
+      "ma_cdr_goc": "L1",
+      "noi_dung": "Giải thích được một số khái niệm về mô hình, thuật toán, các công cụ và phương tiện để đo lường, phân tích hiệu suất của các ứng dụng HPC và vai trò của HPC trong thực tế.",
+      "pi_so": [
+        "PI 5.3",
+        "PI6.1"
+      ],
+      "muc_do": "T",
+      "noi_dung_en": "Explain several concepts regarding models, algorithms, tools, and methods for measuring and analyzing the performance of HPC applications, as well as the practical role of HPC."
+    },
+    {
+      "ma_cdr_goc": "L2",
+      "noi_dung": "Thiết kế thuật toán song song để giải quyết bài toán cụ thể.",
+      "pi_so": [
+        "PI5.3",
+        "PI6.1"
+      ],
+      "muc_do": "T",
+      "noi_dung_en": "Design parallel algorithms to solve specific problems."
+    },
+    {
+      "ma_cdr_goc": "L3",
+      "noi_dung": "Triển khai các thuật toán song song trong HPC vào giải quyết một số bài toán thực tế.",
+      "pi_so": [
+        "PI6.2"
+      ],
+      "muc_do": "T",
+      "noi_dung_en": "Implement parallel algorithms in HPC to solve practical problems."
+    }
+  ],
+  "bai_hoc": [
+    {
+      "ten_bai": "Bài 1: Tổng quan về HPC",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1"
+      ],
+      "ten_bai_en": "Lesson 1: Overview of HPC",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 2: Các mô hình, phương pháp và thuật toán HPC",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1"
+      ],
+      "ten_bai_en": "Lesson 2: HPC Models, Methods, and Algorithms",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 3: HPC với mô hình OpenMP (Kiểm tra TX1)",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ],
+      "ten_bai_en": "Lesson 3: HPC with the OpenMP Model (Quiz 1)",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 4: Thực hành lập trình với OpenMP",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2 L3"
+      ],
+      "ten_bai_en": "Lesson 4: Programming Practice with OpenMP",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 5: HPC với mô hình MPI và I/O song song.",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [],
+      "ten_bai_en": "Lesson 5: HPC with MPI Model and Parallel I/O",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 6: Thực hành lập trình với MPI",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2 L3"
+      ],
+      "ten_bai_en": "Lesson 6: Programming Practice with MPI",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 7: Thực hành lập trình kết hợp MPI/OpenMP (Kiểm tra TX2)",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2 L3"
+      ],
+      "ten_bai_en": "Lesson 7: Combined MPI/OpenMP Programming Practice (Quiz 2)",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 8: HPC với GPU",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ],
+      "ten_bai_en": "Lesson 8: HPC with GPU",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 9: Thực hành lập trình với GPU (Google Colab);",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2 L3"
+      ],
+      "ten_bai_en": "Lesson 9: Programming Practice with GPU (Google Colab)",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 10: HPC với mô hình tính toán cụm (Cluster), lưới (Grid), đám mây (Cloud)",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ],
+      "ten_bai_en": "Lesson 10: HPC with Cluster, Grid, and Cloud Computing Models",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 11: HPC với tính toán lượng tử",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ],
+      "ten_bai_en": "Lesson 11: HPC with Quantum Computing",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Bài 12: Thực hành HPC với tính toán lượng tử",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2 L3"
+      ],
+      "ten_bai_en": "Lesson 12: HPC Practice with Quantum Computing",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Thường xuyên 1",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L1"
+      ],
+      "ten_bai_en": "Continuous Assessment 1",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Thường xuyên 2",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2"
+      ],
+      "ten_bai_en": "Continuous Assessment 2",
+      "noi_dung_tom_tat_en": null
+    },
+    {
+      "ten_bai": "Cuối kỳ",
+      "noi_dung_tom_tat": null,
+      "ma_clo": [
+        "L2",
+        "L3"
+      ],
+      "ten_bai_en": "Final Exam",
+      "noi_dung_tom_tat_en": null
+    }
+  ],
+  "entity_ids": [
+    "SC6233:bai_hoc",
+    "SC6233:clo",
+    "SC6233:hoc_phan",
+    "SC6233:muc_tieu"
+  ],
+  "source_hashes": [
+    "905004b6cf40d40ace6c6a6bdd09d0b1"
+  ],
+  "field_provenance": {},
+  "translation_status": "translated",
+  "content_hash": "3faa9362a3ec6457853b73a68bbdde0d"
+}

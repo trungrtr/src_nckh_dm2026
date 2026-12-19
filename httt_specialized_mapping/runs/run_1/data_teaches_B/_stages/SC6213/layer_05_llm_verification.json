@@ -1,0 +1,2110 @@
+{
+  "course_code": "SC6213",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+          "skill_label": "use scripting programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code that is interpreted by the corresponding run-time environments in order to extend applications and automate common computer operations. Use programming languages which support this method such as Unix Shell scripts, JavaScript, Python and Ruby.",
+          "concept_type": "skill",
+          "score_rrf": 0.2475450324030838,
+          "score_rerank": 0.9679827094078064,
+          "combined_score": 0.8238951740068619,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 21,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on advanced Java application development, frameworks, and enterprise-level programming. It does not include instruction or practice in scripting languages (e.g., Shell, Python, Ruby) or the automation of common computer operations via scripting.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The advanced curriculum includes: advanced graphical user interface programming (advanced Swing, JavaFX), database connectivity programming (JPA, Hibernate, HQL), multithreading, network programming (sockets), and modern Java programming techniques using frameworks such as Spring, Quarkus, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+          "skill_label": "use object-oriented programming",
+          "skill_description": "Utilise specialised ICT tools for programming paradigm based on the concept of objects, which can contain data in the form of fields and code in the form of procedures. Use programming languages which support this method such as JAVA and C++.",
+          "concept_type": "skill",
+          "score_rrf": 0.3426050163649074,
+          "score_rerank": 0.8948163390159607,
+          "combined_score": 0.7843740744857501,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Database Connectivity in Spring",
+            "Spring Boot Programming",
+            "Advanced Frameworks",
+            "Quarkus Framework"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "Database Connectivity in Spring"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks",
+              "Quarkus Framework"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is explicitly centered on advanced Java programming, which is a primary object-oriented language. The curriculum covers advanced design patterns (Spring Design Patterns) and framework-based development (Spring, Hibernate), which inherently require and teach the application of object-oriented programming principles.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN",
+          "SC6213_MUCTIEU_G2"
+        ],
+        "llm_evidence_quote": "proficiency in programming with modern advanced Java technologies"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+          "skill_label": "use functional programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code which treats computation as the evaluation of mathematical functions and seeks to avoid state and mutable data. Use programming languages which support this method such as LISP, PROLOG and Haskell.",
+          "concept_type": "skill",
+          "score_rrf": 0.25917576272867815,
+          "score_rerank": 0.8987327814102173,
+          "combined_score": 0.7708213776739096,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "database connectivity programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Multithreading Techniques",
+            "Network Programming",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming",
+              "database connectivity programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java",
+              "Multithreading Techniques"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 4,
+          "esco_extract_rank": 40,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on imperative and object-oriented paradigms within the Java ecosystem. While modern Java supports some functional features, the curriculum does not explicitly teach functional programming as a paradigm, nor does it cover languages like LISP, PROLOG, or Haskell as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The advanced curriculum includes: advanced graphical user interface programming (advanced Swing, JavaFX), database connectivity programming (JPA, Hibernate, HQL), multithreading, network programming (sockets), and modern Java programming techniques using frameworks such as Spring, Quarkus, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+          "skill_label": "use automatic programming",
+          "skill_description": "Utilise specialised software tools to generate computer code from specifications, such as diagrams, structured informations or other means of describing functionality.",
+          "concept_type": "skill",
+          "score_rrf": 0.20830612908005233,
+          "score_rerank": 0.9101758003234863,
+          "combined_score": 0.7698018660747996,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 42,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches advanced Java programming and framework usage (Spring, Quarkus), but there is no evidence of teaching 'automatic programming' (code generation from specifications/diagrams/models).",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The advanced curriculum includes: advanced graphical user interface programming (advanced Swing, JavaFX), database connectivity programming (JPA, Hibernate, HQL), multithreading, network programming (sockets), and modern Java programming techniques using frameworks such as Spring, Quarkus, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+          "skill_label": "use logic programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code composed of series of sentences in logical form, expressing rules and facts about some problem domain. Use programming languages which support this method such as Prolog, Answer Set Programming and Datalog.",
+          "concept_type": "skill",
+          "score_rrf": 0.22898514532346398,
+          "score_rerank": 0.9016600847244263,
+          "combined_score": 0.7671250968442338,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "database connectivity programming",
+            "programming with modern advanced Java technologies",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Patterns",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming",
+              "database connectivity programming"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Design Patterns"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 10,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": true
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on imperative and object-oriented programming paradigms within the Java ecosystem. There is no evidence of teaching logic programming languages like Prolog, Datalog, or Answer Set Programming.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The advanced curriculum includes: advanced graphical user interface programming (advanced Swing, JavaFX), database connectivity programming (JPA, Hibernate, HQL), multithreading, network programming (sockets), and modern Java programming techniques using frameworks such as Spring, Quarkus, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+          "skill_label": "Java (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Java.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.29446709062812465,
+          "score_rerank": 0.9516568779945374,
+          "combined_score": 0.8202189205212549,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "JPA",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming",
+              "JPA"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 14,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers advanced Java programming, including frameworks (Spring, Quarkus), multithreading, and database connectivity, which directly aligns with the knowledge requirements of the Java programming competency.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN",
+          "SC6213_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "This course is part of the specialized knowledge block designed to provide students with in-depth, advanced, and modern knowledge of Java programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+          "skill_label": "web programming",
+          "skill_description": "The programming paradigm that is based on combining markup (which adds context and structure to text) and other web programming code, such as AJAX, javascript and PHP, in order to carry out appropriate actions and visualise the content.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.27841495723857823,
+          "score_rerank": 0.961409866809845,
+          "combined_score": 0.8248108848955916,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "Quarkus",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Multithreading",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Spring Web",
+            "WebFlux",
+            "Spring Boot",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming",
+              "Quarkus"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming",
+              "Multithreading"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "Spring Web",
+              "WebFlux",
+              "Spring Boot"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches modern Java web programming techniques, specifically mentioning Spring Web/WebFlux and Spring Boot, which are core technologies for web programming in the Java ecosystem.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN",
+          "SC6213_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "The advanced curriculum includes: ... modern Java programming techniques using frameworks such as Spring, Quarkus, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+          "skill_label": "SPARK",
+          "skill_description": "The Java micro framework software development environment which provide specific features and components that support and guide web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3195468345776313,
+          "score_rerank": 0.945705771446228,
+          "combined_score": 0.8204739840725087,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "JPA",
+            "modern advanced Java knowledge",
+            "real-world projects",
+            "programming with modern advanced Java technologies",
+            "software implementation",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Spring Framework",
+            "Spring Design Patterns",
+            "Spring Design Pattern Programming",
+            "Spring Web",
+            "WebFlux",
+            "Database Connectivity in Spring",
+            "Spring Boot Programming",
+            "Quarkus Framework",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "JPA"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge",
+              "real-world projects"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "JPA"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework",
+              "Spring Design Patterns"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "Spring Web",
+              "WebFlux",
+              "Database Connectivity in Spring"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Quarkus Framework",
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 2,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the Spring Framework, which is a comprehensive enterprise application framework. 'SPARK' (often referring to Apache Spark or a specific micro-framework) is not taught in this course; the evidence focuses on Spring and Quarkus.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The advanced curriculum includes: advanced graphical user interface programming (advanced Swing, JavaFX), database connectivity programming (JPA, Hibernate, HQL), multithreading, network programming (sockets), and modern Java programming techniques using frameworks such as Spring, Quarkus, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+          "skill_label": "object-oriented modelling",
+          "skill_description": "The object-oriented paradigm, which is based on classes, objects, methods and interfaces and their application in software design and analysis, programming organisation and techniques.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20270911415808626,
+          "score_rerank": 0.9645441770553589,
+          "combined_score": 0.8121771644759044,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Patterns",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Design Patterns",
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 23,
+          "esco_extract_rank": 46,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on advanced Java frameworks (Spring, Quarkus) and application-level programming. While it uses an object-oriented language, the curriculum does not explicitly teach object-oriented modelling (analysis and design paradigms) as a subject; it assumes foundational knowledge is already acquired.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "This course is part of the specialized knowledge block designed to provide students with in-depth, advanced, and modern knowledge of Java programming. It is offered after students have acquired foundational knowledge in databases, computer networking, and basic Java programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+          "skill_label": "software UI design patterns",
+          "skill_description": "The reusable solutions and formalised best practices to solve common user interface tasks in software development and design.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2749776801475757,
+          "score_rerank": 0.9264990091323853,
+          "combined_score": 0.7961947433354234,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced graphical user interface programming",
+            "sockets",
+            "real-world projects",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "User Interface Programming",
+            "Spring Design Patterns",
+            "Spring Design Pattern Programming",
+            "WebFlux",
+            "Database Connectivity in Spring",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "advanced graphical user interface programming",
+              "sockets"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "real-world projects"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Design Patterns"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "WebFlux",
+              "Database Connectivity in Spring"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes modules on Spring Design Patterns, which are a standard and formalised set of reusable solutions for software development, including UI-related patterns within the Java ecosystem.",
+        "llm_evidence_ids": [
+          "SC6213_BAIHOC_L06",
+          "SC6213_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Spring Framework, Spring Core, Spring Design Patterns"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+          "skill_label": "database management systems",
+          "skill_description": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20467200613682118,
+          "score_rerank": 0.9627448916435242,
+          "combined_score": 0.8111303145421837,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database connectivity programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "software implementation",
+            "Database Connectivity Programming",
+            "Database Connectivity",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Database Connectivity in Spring",
+            "WebFlux",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "database connectivity programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "Database Connectivity"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "Database Connectivity in Spring",
+              "WebFlux"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 7,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches database connectivity using JPA and Hibernate, which are standard ORM (Object-Relational Mapping) tools used to manage database interactions and persistence within Java applications.",
+        "llm_evidence_ids": [
+          "SC6213_BAIHOC_L02",
+          "SC6213_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Database Connectivity Programming (JPA/Hibernate/HQL)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+          "skill_label": "Rapid application development",
+          "skill_description": "The rapid application development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24813841377611506,
+          "score_rerank": 0.943547785282135,
+          "combined_score": 0.804465910980931,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Database Connectivity Programming",
+            "Database Connectivity",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Patterns",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Spring Core",
+            "Spring Web",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "Database Connectivity"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Design Patterns",
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming",
+              "Spring Core"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "Spring Web"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 25,
+          "dense_rank": 18,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course teaches modern frameworks like Spring Boot which facilitate rapid development, there is no evidence that the course teaches the 'Rapid Application Development' (RAD) methodology itself as a formal software development lifecycle model.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90",
+          "skill_label": "ICT system programming",
+          "skill_description": "The methods and tools required to develop system software, specifications of system architectures and interfacing techniques between network and system modules and components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2677547877209083,
+          "score_rerank": 0.9196714162826538,
+          "combined_score": 0.7892880905703048,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network programming",
+            "advanced graphical user interface programming",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "network programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 13,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches system-level programming concepts including multithreading and network programming (sockets) within the Java ecosystem, which are core components of ICT system programming.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN",
+          "SC6213_CLO_L1",
+          "SC6213_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Nội dung kiến thức của học phần nâng cao bao gồm: Lập trình giao diện nâng cao (Swing nâng cao, JavaFX), lập trình kết nối CSDL (JPA, Hibernate, HQL), lập trình đa lường, lập trình mạng (socket), các kỹ thuật lập trình Java hiện đại với các Framework như Spring, Quarkus, ...."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/70de94f5-9575-4edd-bca7-c797b023b9d6",
+          "skill_label": "Oracle WebLogic",
+          "skill_description": "The application server Oracle WebLogic is Java EE based application server which serves as a middle tier that links the back-end databases to the related applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.22787366262327463,
+          "score_rerank": 0.9436793327331543,
+          "combined_score": 0.8005181987111785,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "database connectivity programming",
+            "JPA",
+            "modern advanced Java knowledge",
+            "real-world projects",
+            "programming with modern advanced Java technologies",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "Database Connectivity",
+            "Network Programming with Java",
+            "Multithreading Techniques",
+            "Multithreading",
+            "Spring Framework",
+            "Spring Design Patterns",
+            "Spring Core",
+            "Spring Design Pattern Programming",
+            "WebFlux",
+            "Database Connectivity in Spring",
+            "Spring Boot Programming"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "database connectivity programming",
+              "JPA"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge",
+              "real-world projects"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming",
+              "JPA"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "Database Connectivity"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java",
+              "Multithreading Techniques"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Multithreading"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework",
+              "Spring Design Patterns"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Core",
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "WebFlux",
+              "Database Connectivity in Spring"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 3,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on Java programming frameworks like Spring, Hibernate, and Quarkus. There is no evidence that Oracle WebLogic application server is taught or used in the curriculum.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+          "skill_label": "IBM WebSphere",
+          "skill_description": "The application server IBM WebSphere provides flexible and secure Java EE runtime environments to support application infrastructure and deployments.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19906645420639116,
+          "score_rerank": 0.9470763802528381,
+          "combined_score": 0.7974743950435488,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "database connectivity programming",
+            "sockets",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "Database Connectivity Programming",
+            "Database Connectivity",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Framework",
+            "Spring Core",
+            "Spring Design Pattern Programming",
+            "WebFlux",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "database connectivity programming",
+              "sockets"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "Database Connectivity"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Core",
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "WebFlux"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 4,
+          "esco_extract_rank": 41,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on Java programming frameworks like Spring, Hibernate, and Quarkus. There is no evidence that IBM WebSphere application server is taught or used in the curriculum.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3271018715321348,
+          "score_rerank": 0.8480837941169739,
+          "combined_score": 0.7438874096000061,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced graphical user interface programming",
+            "real-world projects",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Hibernate",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Database Connectivity",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Patterns",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Spring Web",
+            "Database Connectivity in Spring",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "real-world projects"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Hibernate",
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming",
+              "Database Connectivity"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Design Patterns",
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "Spring Web",
+              "Database Connectivity in Spring"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes focused on designing software solutions and covers architectural patterns (Spring Design Patterns) and modern frameworks (Spring, Quarkus), which are integral to software design methodologies.",
+        "llm_evidence_ids": [
+          "SC6213_CLO_L1",
+          "SC6213_BAIHOC_L06"
+        ],
+        "llm_evidence_quote": "Apply modern techniques and technologies to design software solutions for specific problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+          "skill_label": "ML (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in ML.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.25745074538882273,
+          "score_rerank": 0.867756187915802,
+          "combined_score": 0.7456950994104061,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming",
+            "Advanced Frameworks",
+            "Quarkus Framework"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks",
+              "Quarkus Framework"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 36,
+          "dense_rank": 13,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on advanced Java programming, including coding, implementation of software using frameworks (Spring Boot, WebFlux), and database connectivity, which directly supports the knowledge of software development techniques.",
+        "llm_evidence_ids": [
+          "SC6213_CLO_L2",
+          "SC6213_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Implement software according to design and meet practical requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+          "skill_label": "interfacing techniques",
+          "skill_description": "The techniques that relate to interfaces between models and components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1968212881463789,
+          "score_rerank": 0.8560230135917664,
+          "combined_score": 0.7241826685026889,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L08",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced graphical user interface programming",
+            "sockets",
+            "real-world projects",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Multithreading Techniques",
+            "Network Programming with Java",
+            "Multithreading",
+            "Network Programming",
+            "Spring Design Patterns",
+            "Spring Design Pattern Programming",
+            "WebFlux",
+            "Database Connectivity in Spring",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "advanced graphical user interface programming",
+              "sockets"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "real-world projects"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Multithreading Techniques",
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Multithreading",
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Design Patterns"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L08": [
+              "WebFlux",
+              "Database Connectivity in Spring"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 52,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches interfacing techniques between application code and databases (JPA/Hibernate) and network programming (sockets), which are specific techniques for relating components and models.",
+        "llm_evidence_ids": [
+          "SC6213_BAIHOC_L02",
+          "SC6213_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Database Connectivity Programming (JPA/Hibernate/HQL)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+          "skill_label": "Python (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Python.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19562587895606015,
+          "score_rerank": 0.8662034869194031,
+          "combined_score": 0.7320879653267345,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "programming with modern advanced Java technologies",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 39,
+          "dense_rank": 37,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is exclusively focused on Java programming and its associated frameworks (Spring, Quarkus). There is no evidence of Python being taught or supported.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course is part of the specialized knowledge block designed to provide students with in-depth, advanced, and modern knowledge of Java programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+          "skill_label": "Visual Basic",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Visual Basic.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2690973479681176,
+          "score_rerank": 0.844200611114502,
+          "combined_score": 0.7291799584852251,
+          "evidence_ids": [
+            "SC6213_MOTA_MAIN",
+            "SC6213_MUCTIEU_G1",
+            "SC6213_MUCTIEU_G2",
+            "SC6213_CLO_L1",
+            "SC6213_CLO_L2",
+            "SC6213_BAIHOC_L01",
+            "SC6213_BAIHOC_L02",
+            "SC6213_BAIHOC_L03",
+            "SC6213_BAIHOC_L04",
+            "SC6213_BAIHOC_L05",
+            "SC6213_BAIHOC_L06",
+            "SC6213_BAIHOC_L07",
+            "SC6213_BAIHOC_L09",
+            "SC6213_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Java programming",
+            "advanced graphical user interface programming",
+            "modern advanced Java knowledge",
+            "programming with modern advanced Java technologies",
+            "modern techniques and technologies to design software solutions",
+            "software implementation",
+            "Advanced Graphical User Interface Programming",
+            "Database Connectivity Programming",
+            "User Interface Programming",
+            "Network Programming with Java",
+            "Network Programming",
+            "Spring Framework",
+            "Spring Design Pattern Programming",
+            "Spring Boot Programming",
+            "Advanced Frameworks"
+          ],
+          "evidence_mentions": {
+            "SC6213_MOTA_MAIN": [
+              "Java programming",
+              "advanced graphical user interface programming"
+            ],
+            "SC6213_MUCTIEU_G1": [
+              "modern advanced Java knowledge"
+            ],
+            "SC6213_MUCTIEU_G2": [
+              "programming with modern advanced Java technologies"
+            ],
+            "SC6213_CLO_L1": [
+              "modern techniques and technologies to design software solutions"
+            ],
+            "SC6213_CLO_L2": [
+              "software implementation"
+            ],
+            "SC6213_BAIHOC_L01": [
+              "Advanced Graphical User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L02": [
+              "Database Connectivity Programming"
+            ],
+            "SC6213_BAIHOC_L03": [
+              "User Interface Programming"
+            ],
+            "SC6213_BAIHOC_L04": [
+              "Network Programming with Java"
+            ],
+            "SC6213_BAIHOC_L05": [
+              "Network Programming"
+            ],
+            "SC6213_BAIHOC_L06": [
+              "Spring Framework"
+            ],
+            "SC6213_BAIHOC_L07": [
+              "Spring Design Pattern Programming"
+            ],
+            "SC6213_BAIHOC_L09": [
+              "Spring Boot Programming"
+            ],
+            "SC6213_BAIHOC_L10": [
+              "Advanced Frameworks"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 31,
+          "dense_rank": 14,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is exclusively focused on Java programming and its associated frameworks. There is no evidence of Visual Basic being taught or supported.",
+        "llm_evidence_ids": [
+          "SC6213_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course is part of the specialized knowledge block designed to provide students with in-depth, advanced, and modern knowledge of Java programming."
+      }
+    ]
+  }
+}

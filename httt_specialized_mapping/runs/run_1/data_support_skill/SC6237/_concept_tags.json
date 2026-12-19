@@ -1,0 +1,79 @@
+{
+  "course_code": "SC6237",
+  "concept_tags": [
+    {
+      "text": "Programming proficiency",
+      "normalized": "programming proficiency",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Statistical literacy",
+      "normalized": "statistical literacy",
+      "loai": "foundational"
+    },
+    {
+      "text": "Data management",
+      "normalized": "data management",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6237",
+      "concept_tag": "programming proficiency",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6237",
+      "concept_tag": "statistical literacy",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6237",
+      "concept_tag": "data management",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "data management",
+      "esco_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+      "esco_label": "data science",
+      "confidence": 0.808291,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "data management",
+      "esco_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+      "esco_label": "database",
+      "confidence": 0.653061,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "data management",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "esco_label": "data mining",
+      "confidence": 0.602966,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "statistical literacy",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "esco_label": "data mining",
+      "confidence": 0.602966,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "statistical literacy",
+      "esco_uri": "http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22",
+      "esco_label": "statistical modeling techniques",
+      "confidence": 0.478618,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 5
+  }
+}

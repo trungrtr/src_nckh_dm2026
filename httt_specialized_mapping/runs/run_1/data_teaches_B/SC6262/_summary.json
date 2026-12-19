@@ -1,0 +1,237 @@
+{
+  "course_code": "SC6262",
+  "course_title": "Advanced PHP Programming",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 11,
+    "skill_count": 3,
+    "knowledge_count": 8,
+    "tier_distribution": {
+      "PRIMARY": 9,
+      "SECONDARY": 2,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "use object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "confidence": 0.8515089451658193,
+      "cross_encoder_score": 0.9332924485206604,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 21,
+      "llm_reasoning": "The course explicitly teaches Object-Oriented Programming (OOP) in PHP through dedicated modules (L01, L02, L03) and course objectives (G1, G2) that require students to analyze and apply OOP principles in application development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L01",
+          "SC6262_BAIHOC_L03"
+        ],
+        "quote": "Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP."
+      }
+    },
+    {
+      "preferred_label": "use scripting programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "confidence": 0.8189961784272328,
+      "cross_encoder_score": 0.9293440580368042,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "PHP is a widely used server-side scripting language. The course curriculum focuses on using PHP to build web applications, which directly aligns with the ESCO definition of scripting programming for extending applications and automating operations.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MOTA_MAIN",
+          "SC6262_CLO_L1",
+          "SC6262_CLO_L3"
+        ],
+        "quote": "This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques."
+      }
+    },
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.7213246204121362,
+      "cross_encoder_score": 0.8163483738899231,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course supports the design of application interfaces through the MVC (Model-View-Controller) architecture, where the 'View' component specifically handles the interface layer. Students are required to design and develop complete web applications, which involves creating these interfaces.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G2",
+          "SC6262_MUCTIEU_MT4",
+          "SC6262_BAIHOC_L13"
+        ],
+        "quote": "Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "PHP",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "confidence": 0.8881714813969057,
+      "cross_encoder_score": 0.9351863861083984,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course explicitly covers PHP software development techniques, including OOP, MVC architecture, database connectivity, and security, which aligns with the ESCO definition of PHP knowledge.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_CLO_L1"
+        ],
+        "quote": "Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications."
+      }
+    },
+    {
+      "preferred_label": "web programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+      "confidence": 0.8818446242984688,
+      "cross_encoder_score": 0.96668541431427,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches the development of web applications using PHP, covering the full lifecycle from design to deployment, which constitutes the core of web programming as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_MT4",
+          "SC6262_CLO_L3"
+        ],
+        "quote": "Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements."
+      }
+    },
+    {
+      "preferred_label": "object-oriented modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "confidence": 0.8486554623130479,
+      "cross_encoder_score": 0.9468100070953369,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 22,
+      "llm_reasoning": "The course explicitly teaches Object-Oriented Programming (OOP) concepts, principles, and their application in PHP development, which aligns with the core of object-oriented modelling knowledge.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L01"
+        ],
+        "quote": "Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP."
+      }
+    },
+    {
+      "preferred_label": "web application security threats",
+      "esco_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+      "confidence": 0.8382791138550332,
+      "cross_encoder_score": 0.9584137201309204,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers key security principles for web applications and specifically addresses the prevention of common vulnerabilities, which constitutes the knowledge of web application security threats.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L10"
+        ],
+        "quote": "Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến."
+      }
+    },
+    {
+      "preferred_label": "JavaScript Framework",
+      "esco_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+      "confidence": 0.824664681956026,
+      "cross_encoder_score": 0.9319237470626831,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course teaches PHP frameworks (e.g., Laravel, Symfony), which are distinct from JavaScript frameworks (e.g., React, Vue, Angular). The evidence explicitly links framework usage to PHP development, not JavaScript.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2"
+        ],
+        "quote": "Gain a solid understanding of how various frameworks operate"
+      }
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.8369600587160058,
+      "cross_encoder_score": 0.9608861207962036,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course includes modules on advanced database connectivity and requires students to design and develop applications with secure database connections, which supports the knowledge of database development methodologies and tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L10"
+        ],
+        "quote": "Practice and implement secure database connection techniques"
+      }
+    },
+    {
+      "preferred_label": "database management systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "confidence": 0.8311722912964878,
+      "cross_encoder_score": 0.9493768215179443,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 21,
+      "llm_reasoning": "The course explicitly teaches advanced database connection techniques and requires students to practice and implement secure database connections, which falls under the knowledge of managing databases within web applications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L10"
+        ],
+        "quote": "Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications."
+      }
+    },
+    {
+      "preferred_label": "Rapid application development",
+      "esco_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+      "confidence": 0.72748538801091,
+      "cross_encoder_score": 0.7958296537399292,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly teaches the use of frameworks to 'accelerate the development process' and requires students to take initiative in the 'ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application', which supports the methodology of rapid application development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MOTA_MAIN",
+          "SC6262_MUCTIEU_MT4"
+        ],
+        "quote": "This is followed by knowledge and practice of professional frameworks to accelerate the development process"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

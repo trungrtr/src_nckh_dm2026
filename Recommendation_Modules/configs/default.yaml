@@ -1,0 +1,67 @@
+# configs/default.yaml — Cấu hình mặc định recsys v2
+# Các giá trị là prior, cần ablation/sensitivity analysis (mục 10).
+# Mục [CHỐT] cần xác nhận với quy chế thật.
+
+# --- Nguồn dữ liệu KG ---
+kg_dir: null  # null = dùng pipeline-data-v2 canonical (mặc định)
+
+# --- Ràng buộc kỳ ---
+term:
+  C_min: 12          # [CHỐT] tín tối thiểu/kỳ
+  C_max: 22          # [CHỐT] tín tối đa/kỳ
+  T_end: 8           # [CHỐT] kỳ cuối chương trình
+  allow_surplus: false
+
+# --- Kỹ năng & supply ---
+skill:
+  d_r:
+    TEACHES_SKILL: 1.0
+    TEACHES_KNOWLEDGE: 0.8
+    SUPPORTS_SKILL: 0.6
+    SUPPORTS_KNOWLEDGE: 0.4
+  rho:
+    done: 1.0
+    in_progress: 0.7
+    planned: 0.8
+  level_weight:
+    essential: 1.0
+    optional: 0.5
+  idf: false         # bật nếu chẩn đoán cho thấy hub bias (mục 10.1)
+
+# --- Cạnh dự đoán CompGCN ---
+edge:
+  tau_edge: 0.5      # chọn trên dev; ngưỡng xác suất sau hiệu chỉnh
+  use_predicted: true
+  pi_true: 0.1       # tỷ lệ cạnh thật trong thực tế (prior correction)
+  pi_train: 0.5      # tỷ lệ positive trong tập train (negative sampling)
+
+# --- Lọc tập ứng viên B3 ---
+eligibility:
+  epsilon: 0.01           # ngưỡng relevance tối thiểu
+  soft_epsilon: 0.04      # ngưỡng cho nhóm soft (tiếng anh, kinh tế)
+  use_skill_dedup: true   # lọc môn có skill profile quá giống nhau
+  skill_sim_threshold: 0.90  # cosine similarity ngưỡng dedup
+
+# --- Giá trị mở khóa B4b ---
+unlock:
+  beta: 0.5     # trọng số unlock trong mục tiêu
+  gamma: 0.5    # chiết khấu 1 kỳ
+  top_m: 3      # giữ top-m hậu duệ để tính U_t
+
+# --- Hàm mục tiêu ---
+objective:
+  lambda_pace: 0.1
+  lambda_soft_order: 0.1
+  lambda_load: 0.05
+  soft_order_penalty: 0.05
+
+# --- Bộ giải ---
+solver:
+  method: greedy      # greedy | milp
+  time_limit_s: 10
+  mip_gap: 1.0e-4
+  tangent_points: 8
+  seed: 0
+
+# --- Kiểm chứng ---
+gain_tolerance: 1.0e-4    # sai số I12 cho phép

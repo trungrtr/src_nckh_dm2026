@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/9bb7a97a-1a16-431e-8ea6-ad0f9f59aa0a",
+    "preferred_label": "control objectives for information and related technology",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6013",
+    "course_title": "Information Technology Project Management"
+  },
+  "support_context": {
+    "support_concept_origin": "professional accountability; risk assessment intuition; stakeholder management",
+    "evidence_text": "possess an awareness of professional ethics and a professional working attitude"
+  },
+  "scoring": {
+    "final_score": 0.600476,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers risk management, quality control, and legal compliance in IT projects, providing the foundational understanding of governance and control frameworks necessary to implement COBIT.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

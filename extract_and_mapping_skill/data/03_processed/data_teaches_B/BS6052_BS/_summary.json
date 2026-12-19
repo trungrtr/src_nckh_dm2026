@@ -1,0 +1,65 @@
+{
+  "course_code": "BS6052_BS",
+  "course_title": "Mỹ thuật đại cương",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 4,
+    "skill_count": 1,
+    "knowledge_count": 3,
+    "tier_distribution": {
+      "PRIMARY": 3,
+      "SECONDARY": 1,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "design graphics",
+      "esco_uri": "http://data.europa.eu/esco/skill/f058bf62-70d1-4f5e-be2a-8b26fac24a96",
+      "confidence": 0.7092464226261476,
+      "cross_encoder_score": 0.9870800375938416,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 2,
+      "llm_reasoning": "The course content explicitly includes 'Graphic Language and Graphic Genres' and 'Application of Graphics in Industrial Product Design', which aligns with designing graphic material."
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "industrial research and development",
+      "esco_uri": "http://data.europa.eu/esco/skill/ec6df9cb-be92-4027-80fa-83b70aabce58",
+      "confidence": 0.7081848882046156,
+      "cross_encoder_score": 0.986361026763916,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 2,
+      "llm_reasoning": "The course covers 'Principles of Industrial Design and Aesthetics for Industrial Products' and the application of these principles to create industrial products, which is a core component of industrial R&D."
+    },
+    {
+      "preferred_label": "software interaction design",
+      "esco_uri": "http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56",
+      "confidence": 0.6567458483293551,
+      "cross_encoder_score": 0.9222613573074341,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 2,
+      "llm_reasoning": "The course focuses on fine arts, industrial styling, and physical product aesthetics, but does not mention software interaction design or user-interface methodologies."
+    },
+    {
+      "preferred_label": "engineering processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+      "confidence": 0.5032708168029785,
+      "cross_encoder_score": 0.7055654525756836,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 2,
+      "llm_reasoning": "The course focuses on the aesthetic and artistic aspects of industrial design and product styling, but it does not cover the systematic engineering processes for the development and maintenance of engineering systems."
+    }
+  ],
+  "schema_version": "3.0"
+}

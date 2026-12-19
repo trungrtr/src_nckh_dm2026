@@ -1,0 +1,308 @@
+{
+  "course_code": "SC6210",
+  "course_title": ".NET Programming",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 15,
+    "skill_count": 3,
+    "knowledge_count": 12,
+    "tier_distribution": {
+      "PRIMARY": 9,
+      "SECONDARY": 6,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "use object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "confidence": 0.8467478654651348,
+      "cross_encoder_score": 0.9735283851623535,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly lists object-oriented programming as a core learning objective and includes dedicated modules (L03, L04) for teaching and practicing object-oriented programming with C#.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT2",
+          "SC6210_BAIHOC_L03",
+          "SC6210_BAIHOC_L04"
+        ],
+        "quote": "Provides foundational knowledge of Microsoft .NET technology, C# language, object-oriented programming, WPF graphical user interface development, and database access with Entity Framework Core."
+      }
+    },
+    {
+      "preferred_label": "create software design",
+      "esco_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+      "confidence": 0.7505029435711836,
+      "cross_encoder_score": 0.881248414516449,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course objectives and learning outcomes explicitly state that students are trained in the design and deployment of software applications, which supports the competency of creating software designs.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_CLO_L1"
+        ],
+        "quote": "Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core"
+      }
+    },
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.7356073607093495,
+      "cross_encoder_score": 0.8441386222839355,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course includes multiple modules (L07, L08, L09) specifically focused on GUI development using WPF, which directly supports the skill of designing application interfaces.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_BAIHOC_L07",
+          "SC6210_BAIHOC_L08",
+          "SC6210_BAIHOC_L09"
+        ],
+        "quote": "WPF Overview, GUI Development & Data Binding"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "object-oriented modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "confidence": 0.8546401170021479,
+      "cross_encoder_score": 0.9831153750419617,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly lists object-oriented programming as a core component of its curriculum, supported by specific modules (L03, L04) and course objectives (MT2, MOTA_MAIN) that define the teaching of these principles.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MOTA_MAIN",
+          "SC6210_MUCTIEU_MT2",
+          "SC6210_BAIHOC_L03"
+        ],
+        "quote": "Provides foundational knowledge of Microsoft .NET technology, C# language, object-oriented programming, WPF graphical user interface development, and database access with Entity Framework Core."
+      }
+    },
+    {
+      "preferred_label": "integrated development environment software",
+      "esco_uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+      "confidence": 0.8395489659042961,
+      "cross_encoder_score": 0.9343187212944031,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course explicitly teaches the use of professional development tools like Visual Studio, which is a primary example of an Integrated Development Environment (IDE) as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3"
+        ],
+        "quote": "Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core, applying professional development tools (Visual Studio, SQL Server)."
+      }
+    },
+    {
+      "preferred_label": "computer programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "confidence": 0.8462744528151396,
+      "cross_encoder_score": 0.9709629416465759,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches software development principles, C# programming, object-oriented programming, and application development on the .NET platform, which directly aligns with the knowledge scope of computer programming.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MOTA_MAIN",
+          "SC6210_MUCTIEU_MT1",
+          "SC6210_MUCTIEU_MT2"
+        ],
+        "quote": "This course equips students with knowledge and skills to develop applications on the Microsoft .NET platform using the C# language. Students will master object-oriented programming principles"
+      }
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.8296624957278453,
+      "cross_encoder_score": 0.9752801656723022,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches the use of Entity Framework Core for database access and manipulation, and explicitly mentions the use of SQL Server as a professional development tool, which supports the knowledge of database development tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_BAIHOC_L11"
+        ],
+        "quote": "Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core, applying professional development tools (Visual Studio, SQL Server)."
+      }
+    },
+    {
+      "preferred_label": "C#",
+      "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+      "confidence": 0.8131050721379869,
+      "cross_encoder_score": 0.916620671749115,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly lists C# as a core technology, with multiple modules dedicated to C# programming, object-oriented programming with C#, and advanced C# features.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT1",
+          "SC6210_BAIHOC_L02",
+          "SC6210_BAIHOC_L04"
+        ],
+        "quote": "Học phần giúp sinh viên nằm vững nền tàng công nghệ .NET và ngôn ngữ C#"
+      }
+    },
+    {
+      "preferred_label": "software UI design patterns",
+      "esco_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+      "confidence": 0.8093260294415922,
+      "cross_encoder_score": 0.9162335395812988,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course teaches WPF (Windows Presentation Foundation), which is a framework that inherently utilizes UI design patterns (such as MVVM - Model-View-ViewModel) for building graphical user interfaces. The curriculum includes modules on GUI development and advanced GUI application development, supporting the knowledge of UI design patterns within the context of WPF.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_BAIHOC_L07",
+          "SC6210_BAIHOC_L09"
+        ],
+        "quote": "Rèn luyện kỹ năng phân tích yêu cầu, thiết kế và triển khai ứng dụng desktop hoàn chỉnh sử dụng công nghệ WPF"
+      }
+    },
+    {
+      "preferred_label": "ICT debugging tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+      "confidence": 0.808134458664988,
+      "cross_encoder_score": 0.9238080978393555,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course teaches the use of Visual Studio and SQL Server as development tools, but does not explicitly teach the knowledge of ICT debugging tools as a general category or specific debugging toolsets like GDB or Valgrind.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3"
+        ],
+        "quote": "applying professional development tools (Visual Studio, SQL Server)"
+      }
+    },
+    {
+      "preferred_label": "database management systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "confidence": 0.817363119907069,
+      "cross_encoder_score": 0.9617781639099121,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly teaches the use of SQL Server, which is a prominent database management system, and covers data query and processing using Entity Framework Core, fulfilling the requirement for teaching knowledge of DBMS tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_BAIHOC_L11"
+        ],
+        "quote": "applying professional development tools (Visual Studio, SQL Server)"
+      }
+    },
+    {
+      "preferred_label": "Eclipse (integrated development environment software)",
+      "esco_uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+      "confidence": 0.7484365606526086,
+      "cross_encoder_score": 0.8510924577713013,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course teaches the use of Visual Studio, which is a different IDE from Eclipse. There is no evidence that Eclipse is taught or supported in this curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3"
+        ],
+        "quote": "applying professional development tools (Visual Studio, SQL Server)"
+      }
+    },
+    {
+      "preferred_label": "software metrics",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "confidence": 0.746262813492144,
+      "cross_encoder_score": 0.8635656237602234,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course focuses on software development, requirement analysis, and application design using .NET, WPF, and EF Core. While it involves software development, there is no evidence of teaching software metrics (quantitative measurement of software characteristics for evaluation/development progress) as defined by the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_CLO_L1"
+        ],
+        "quote": "Rèn luyện kỹ năng phân tích yêu cầu, thiết kế và triển khai ứng dụng desktop hoàn chỉnh sử dụng công nghệ WPF kết hợp Entity Framework Core, áp dụng các công cụ phát triển chuyên nghiệp (Visual Studio, SQL Server)."
+      }
+    },
+    {
+      "preferred_label": "ASP.NET",
+      "esco_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+      "confidence": 0.7245063430872383,
+      "cross_encoder_score": 0.83436119556427,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches .NET desktop application development using WPF and Entity Framework Core. ASP.NET is a distinct technology stack for web development within the .NET ecosystem, which is not covered in this curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT2",
+          "SC6210_BAIHOC_L07"
+        ],
+        "quote": "Cung cấp kiến thức nền tàng về công nghệ Microsoft .NET, ngôn ngữ C#, lập trình hướng đối tượng, xây dựng giao diện đồ họa WPF và truy cập cơ sở dữ liệu với Entity Framework Core."
+      }
+    },
+    {
+      "preferred_label": "DevOps",
+      "esco_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "confidence": 0.7307028735026521,
+      "cross_encoder_score": 0.8319018483161926,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers software development, teamwork, and professional ethics. However, it does not teach DevOps methodologies, which involve specific practices like CI/CD, infrastructure as code, or automated deployment pipelines.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6210_MUCTIEU_MT4"
+        ],
+        "quote": "Hình thành ý thức tự học, làm việc nhóm hiệu quả, tuân thủ đạo đức nghề nghiệp và các quy định pháp luật (bản quyền phần mềm) trong quá trình phát triển ứng dụng."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

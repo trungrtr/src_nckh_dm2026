@@ -1,0 +1,192 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+    "preferred_label": "computer programming",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6211",
+    "course_title": "Object Oriented Programming",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8308051589575323,
+    "cross_encoder_score": 0.9708132743835449,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly covers the core principles of computer programming within the object-oriented paradigm, including analysis, design, implementation, and testing, which aligns with the ESCO definition.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6211_MOTA_MAIN",
+        "SC6211_MUCTIEU_MT1",
+        "SC6211_CLO_L1"
+      ],
+      "quote": "The Object-Oriented Programming course provides basic knowledge and skills on the object-oriented programming methodology: concepts (class, object, data abstraction, encapsulation, inheritance, polymorphism...), object-oriented problem-solving approaches; skills in analyzing, designing, implementing, and testing programs using the object-oriented method."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: The Object-Oriented Programming course provides basic knowledge and skills on the object-oriented programming methodology: concepts (class, object, data abstraction, encapsulation, inheritance, polymorphism...), object-oriented problem-solving approaches; skills in analyzing, designing, implementing, and testing programs using the object-oriented method.\nVietnamese: Học phần Lập trình hướng đối tượng cung cấp các kiến thức và kỹ năng cơ bản về phương pháp lập trình hướng đối tượng: các khái niệm (lớp, đối tượng, sự trừu tượng hóa dữ liệu, đóng gói, kế thừa, đa hình...), cách tiếp cận bài toán theo hướng đối tượng; các kỹ năng phân tích, thiết kế, cải đặt, kiểm thử chương trình theo phương pháp hướng đối tượng.",
+      "meta": {
+        "matched_mention": "object; program implementation; object-oriented programming methodology"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: Explain the fundamental knowledge of object-oriented programming, including concepts: class, object, attribute, method, inheritance, polymorphism, template. Design or read class diagram designs and implement programs using an object-oriented approach; Design and implement problems related to operator overloading, function overloading, and device-independent input/output streams.\nVietnamese: Giải thích được kiến thức cơ bản về lập trình hướng đối tượng gồm các khái niệm: lớp, đối tượng, thuộc tính, phương thức, kế thừa, tính đa hình, template. Thiết kế hoặc đọc được bản thiết kế sơ đồ lớp và cải đặt chương trình theo cách tiếp cận hướng đối tượng; Thiết kế và cải đặt được các bài toán liên quan tới chồng toán tử, chồng hàm và các dòng nhập/ xuất độc lập thiết bị.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "object; object-oriented programming"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Proficiently apply knowledge and skills in object-oriented programming and tools to solve specific problems using an object-oriented approach.\nVietnamese: Vận dụng thành thạo các kiến thức, kỹ năng về lập trình hướng đối tượng và công cụ để giải quyết một số bài toán cụ thể theo cách tiếp cận hướng đối tượng.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "object-oriented programming"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Proactively research and acquire knowledge, possess self-learning awareness and a serious attitude in practicing object-oriented programming skills.\nVietnamese: Chủ động tìm hiểu, tiếp thu kiến thức, có ý thức tự học và thái độ nghiệm túc trong việc rèn luyện kỹ năng lập trình hướng đối tượng.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "object-oriented programming"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Explain basic concepts in object-oriented programming; read simple class diagrams; implement classes, class diagrams, relationships between classes, and implement and test programs.\nVietnamese: Giải thích được các khái niệm cơ bản trong lập trình hướng đối tượng; đọc được sơ đồ lớp đơn giản; cải đặt được các lớp, các sơ đồ lớp, mối quan hệ giữa các lớp, cải đặt và kiểm thử các chương trình.",
+      "meta": {
+        "pi_so": [
+          "PI 2.1PI 5.1PI 5.2"
+        ],
+        "muc_do": "TU",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "object-oriented programming; program implementation"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Perform operator overloading techniques in object-oriented programming; perform specific techniques in object-oriented programming such as: virtual methods, abstract base classes, templates.\nVietnamese: Thực hiện được các kỹ thuật nạp chồng toán từ trong lập trình hướng đối tượng; thực hiện được các kỹ thuật đặc thù trong lập trình hướng đối tượng như: phương thức áo, lớp cơ sở trừu tượng, khuôn mẫu.",
+      "meta": {
+        "pi_so": [
+          "PI 2.1PI 5.1PI 5.2"
+        ],
+        "muc_do": "TU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "object-oriented programming; abstract base classes"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L3",
+      "text": "English: Design simple class diagrams using object-oriented approaches.\nVietnamese: Thiết kế được theo hướng đối tượng các sơ đồ lớp đơn giản.",
+      "meta": {
+        "pi_so": [
+          "PI 5.1"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "class diagrams"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Class Definition and Usage\nVietnamese: Định nghĩa và sử dụng lớp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1 L3"
+        ],
+        "matched_mention": "class usage"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Constructors, Destructors, the 'this' Pointer, and Inheritance\nVietnamese: Phương thức khởi tạo, phương thức hủy, con trở this và quan hệ kế thừa",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1 L3"
+        ],
+        "matched_mention": "constructors"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Virtual Functions, Polymorphism, Templates, and Exceptions\nVietnamese: Phương thức ảo, tính đa hình, khuôn mẫu và biệt lệ",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2 L4"
+        ],
+        "matched_mention": "virtual functions"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Constructors, Destructors, and Private Attribute Access\nVietnamese: Phương thức khởi tạo, phương thức hủy, truy cập thuộc tính riêng tư.",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "constructors"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 2,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": 3,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

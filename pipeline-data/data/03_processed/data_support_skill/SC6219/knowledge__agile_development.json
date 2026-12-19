@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+    "preferred_label": "Agile development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6219",
+    "course_title": "Mobile application development"
+  },
+  "support_context": {
+    "support_concept_origin": "complex problem decomposition; debugging and troubleshooting methodology; iterative development process",
+    "evidence_text": "Course: Mobile application development"
+  },
+  "scoring": {
+    "final_score": 0.628079,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course involves building and deploying software applications, which provides a practical context for applying software development methodologies like Agile.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

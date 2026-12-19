@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+    "preferred_label": "software architecture models",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6262",
+    "course_title": "Advanced PHP Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "Model-View-Controller architecture",
+    "evidence_text": "Objectives: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP"
+  },
+  "scoring": {
+    "final_score": 0.790852,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundational understanding of the MVC architectural pattern, which is a specific software architecture model used to structure software systems.",
+  "llm_evidence_quote": "applies the Model - View - Controller (MVC) pattern to organize project structures",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

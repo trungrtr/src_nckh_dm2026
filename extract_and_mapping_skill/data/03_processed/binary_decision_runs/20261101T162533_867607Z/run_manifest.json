@@ -1,0 +1,26 @@
+{
+  "run_id": "20261101T162533_867607Z",
+  "status": "interrupted",
+  "started_at_utc": "2026-11-01T16:25:34.363097+00:00",
+  "source_run": "D:\\NCKH_2026\\src\\extract_and_mapping_skill\\data\\03_processed\\strict_review_runs\\20261025_001110_025951",
+  "benchmark_dir": "D:\\NCKH_2026\\src\\extract_and_mapping_skill\\data\\03_processed\\strict_review_runs\\20261024_204657_036300",
+  "candidate_count": 233,
+  "course_codes": [
+    "BS6019_BS",
+    "BS6042_BS",
+    "IT6204",
+    "IT6218",
+    "SC6013",
+    "SC6200",
+    "SC6206",
+    "SC6229",
+    "SC6237",
+    "SC6241"
+  ],
+  "decision_prompt_version": "binary-evidence-gated-v1",
+  "decision_model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "benchmark_labels_sent_to_model": false,
+  "interrupted_at_utc": "2026-11-01T16:26:47.917295+00:00",
+  "error": "Stopped before completion to correct course-level context in the benchmark replay harness."
+}

@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+    "preferred_label": "scientific computing",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6217_BS",
+    "course_title": "Nhập môn về kỹ thuật"
+  },
+  "support_context": {
+    "support_concept_origin": "interdisciplinary mindset",
+    "evidence_text": "teamwork skills, as well as the ability to determine professional responsibilities based on ethics and law"
+  },
+  "scoring": {
+    "final_score": 0.819284,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course provides fundamental knowledge of computer science and the IT discipline, which serves as the necessary theoretical foundation for scientific computing.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

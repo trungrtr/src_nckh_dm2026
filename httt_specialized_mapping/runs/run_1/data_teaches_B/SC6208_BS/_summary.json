@@ -1,0 +1,303 @@
+{
+  "course_code": "SC6208_BS",
+  "course_title": "Kỹ thuật lập trình",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 15,
+    "skill_count": 8,
+    "knowledge_count": 7,
+    "tier_distribution": {
+      "PRIMARY": 10,
+      "SECONDARY": 5,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.8194789306132738,
+      "cross_encoder_score": 0.9809576272964478,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches general programming techniques, algorithm design, and application programming. However, 'design application interfaces' specifically refers to the creation of UI/UX components, inputs, and outputs for software. The course evidence focuses on backend logic, data structures, and file handling, not the design of application interfaces.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "quote": "Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations."
+      }
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.8119926350070985,
+      "cross_encoder_score": 0.9463267922401428,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches students to write programs to solve practical problems using various programming constructs, which aligns with the ESCO definition of creating customized software for processing data to produce demanded output.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO2",
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "quote": "Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files."
+      }
+    },
+    {
+      "preferred_label": "use data processing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "confidence": 0.8132571401100358,
+      "cross_encoder_score": 0.9755492210388184,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The ESCO skill 'use data processing techniques' refers to gathering, storing, updating, and representing data using charts and statistical diagrams. While the course teaches data structures (arrays, strings) and file handling, it does not cover data gathering, statistical representation, or the broader data processing lifecycle described in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files."
+      }
+    },
+    {
+      "preferred_label": "establish data processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+      "confidence": 0.7957194724156726,
+      "cross_encoder_score": 0.9546441435813904,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches algorithmic design and programming techniques (functions, arrays, pointers, files) to solve practical problems, which directly maps to the ESCO skill of using algorithmic processes to create information.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO2",
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "quote": "Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin."
+      }
+    },
+    {
+      "preferred_label": "use logic programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "confidence": 0.7658145546405687,
+      "cross_encoder_score": 0.8792725801467896,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on imperative/procedural programming fundamentals (arrays, pointers, functions, files). There is no evidence of teaching logic programming paradigms or languages like Prolog or Datalog.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    },
+    {
+      "preferred_label": "use scripting programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "confidence": 0.7680283733150047,
+      "cross_encoder_score": 0.8879261612892151,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers general programming techniques and data structures. It does not explicitly teach scripting languages or the specific skill of automating operations via interpreted scripting environments.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    },
+    {
+      "preferred_label": "use concurrent programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+      "confidence": 0.7624809783949208,
+      "cross_encoder_score": 0.9016014337539673,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers sequential programming techniques (control structures, functions, arrays). There is no evidence of teaching concurrent programming, parallel processes, or thread management.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    },
+    {
+      "preferred_label": "utilise machine learning",
+      "esco_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+      "confidence": 0.7317754986613533,
+      "cross_encoder_score": 0.870857834815979,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on fundamental programming techniques (control structures, arrays, pointers, functions). It does not cover machine learning techniques, algorithms, or their application for pattern recognition, prediction, or data extraction.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MOTA_MAIN",
+          "SC6208_BS_MUCTIEU_G1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "data models",
+      "esco_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+      "confidence": 0.839962968681634,
+      "cross_encoder_score": 0.9907822012901306,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 10,
+      "llm_reasoning": "The course explicitly teaches fundamental data structures (arrays, strings, pointers) and how to structure data elements within a programming context, which constitutes the core knowledge of data modeling at a foundational level.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    },
+    {
+      "preferred_label": "documentation types",
+      "esco_uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+      "confidence": 0.8117004287659471,
+      "cross_encoder_score": 0.9702264666557312,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers programming techniques and algorithm design but does not include instruction on documentation types, product life cycles, or the characteristics of internal/external documentation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MOTA_MAIN",
+          "SC6208_BS_MUCTIEU_G1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    },
+    {
+      "preferred_label": "algorithms",
+      "esco_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+      "confidence": 0.7954949076873966,
+      "cross_encoder_score": 0.9298959374427795,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches algorithm flowchart design and fundamental programming techniques, which are core components of the knowledge of algorithms.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    },
+    {
+      "preferred_label": "data warehouse",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+      "confidence": 0.8063605138289113,
+      "cross_encoder_score": 0.9673395752906799,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course covers basic file handling and data structures, but it does not teach data warehouse concepts, architectures, or analytical reporting systems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files."
+      }
+    },
+    {
+      "preferred_label": "task algorithmisation",
+      "esco_uri": "http://data.europa.eu/esco/skill/7482a123-e801-48de-9733-262125671410",
+      "confidence": 0.8058615762461765,
+      "cross_encoder_score": 0.9628550410270691,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course explicitly teaches algorithm flowchart design as a core component of its curriculum, which is the fundamental technique for converting process descriptions into step-by-step sequences.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design"
+      }
+    },
+    {
+      "preferred_label": "computer programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "confidence": 0.7377746971076515,
+      "cross_encoder_score": 0.8270617723464966,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches core computer programming principles, including algorithm design, data structures (arrays, pointers, strings), and application programming, which are fundamental components of the computer programming knowledge area.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G2",
+          "SC6208_BS_CLO_CLO2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin."
+      }
+    },
+    {
+      "preferred_label": "ICT software specifications",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "confidence": 0.705165813484523,
+      "cross_encoder_score": 0.8322718739509583,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course provides foundational knowledge on the characteristics and operations of software components (data types, control structures, functions, arrays, pointers, files), which directly supports the understanding of ICT software specifications as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

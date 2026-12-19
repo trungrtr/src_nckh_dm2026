@@ -1,0 +1,3399 @@
+{
+  "course_code": "SC6228",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c1f29568-f2bb-49d2-b6c2-28748bd1629b",
+          "skill_label": "manage online content",
+          "skill_description": "Ensure the website content is up to date, organised, attractive and meets the target audience needs, the requirements of the company and international standards by checking the links, setting the publishing time framework and order.",
+          "concept_type": "skill",
+          "score_rrf": 0.38335942699701975,
+          "score_rerank": 0.9626509547233582,
+          "combined_score": 0.8467926491780905,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "online sales systems",
+            "websites",
+            "WordPress ecosystem",
+            "content presentation principles",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "order management",
+            "website security",
+            "page load speed optimization",
+            "news sites",
+            "online stores",
+            "homepages",
+            "Google Analytics",
+            "Hosting",
+            "orders",
+            "posted content",
+            "e-commerce market",
+            "content management systems",
+            "sales websites",
+            "E-commerce",
+            "WordPress Structure",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Order Management",
+            "News Integration",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems",
+              "websites"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "content presentation principles",
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods",
+              "order management"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "page load speed optimization"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "Google Analytics"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Hosting"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "orders"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "posted content"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the use of Content Management Systems (WordPress) to manage website content, including categories, articles, and commercial operations like product management, which aligns with the ESCO definition of managing online content.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT6",
+          "SC6228_MUCTIEU_MT11",
+          "SC6228_CLO_L1"
+        ],
+        "llm_evidence_quote": "Vận dụng kiến thức công nghệ và các nguyên lý của hệ thống quản lý nội dung để triển khai nhanh website bán hàng trên nền tăng thương mại điện tử."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+          "skill_label": "implement front-end website design",
+          "skill_description": "Develop website layout and enhance user experience based on provided design concepts.",
+          "concept_type": "skill",
+          "score_rrf": 0.30012652607703766,
+          "score_rerank": 0.9741337895393372,
+          "combined_score": 0.8393323368468772,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "websites",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "design process",
+            "website security",
+            "page load speed optimization",
+            "layouts",
+            "homepages",
+            "sales affiliate tools",
+            "Hosting",
+            "posted content",
+            "content management systems",
+            "sales websites",
+            "WordPress Installation",
+            "WordPress Structure",
+            "News Website Building",
+            "Plugins",
+            "E-commerce Website Building",
+            "Interface Customization",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "websites"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website",
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "page load speed optimization"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "layouts"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Hosting"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "posted content"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "WordPress Installation"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches front-end design implementation through the use of Page Builders and theme customization to create layouts and enhance user experience, which directly supports the skill of implementing front-end website design.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT8",
+          "SC6228_MUCTIEU_MT6",
+          "SC6228_CLO_L2"
+        ],
+        "llm_evidence_quote": "Sử dụng thành thạo các trình kéo thả (Page Builders) để tạo ra các trang Landing Page và trang chủ bắt mắt mà không cần can thiệp sâu vào code."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a",
+          "skill_label": "plan product management",
+          "skill_description": "Manage the scheduling of procedures which aim to maximise sales objectives, such as forecasting market trends, product placement, and sales planning.",
+          "concept_type": "skill",
+          "score_rrf": 0.3037958161023206,
+          "score_rerank": 0.9725354313850403,
+          "combined_score": 0.8387875083284965,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "inventory management",
+            "online sales systems",
+            "design process",
+            "product management",
+            "page load speed optimization",
+            "layouts",
+            "sales systems",
+            "sales affiliate tools",
+            "product categories",
+            "Commercial Operations",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "sales websites",
+            "E-commerce",
+            "E-commerce Website Building",
+            "Order Management",
+            "Adding Products",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "inventory management"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "page load speed optimization"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "layouts"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories",
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management",
+              "Adding Products"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the operational aspects of product management within an e-commerce context, specifically covering product categories, inventory, and order management using WooCommerce, which constitutes the core of the ESCO skill.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT4",
+          "SC6228_MUCTIEU_MT11",
+          "SC6228_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Am hiểu về WooCommerce: Giải thích được quy trình quản lý sản phẩm, đơn hàng, kho bãi và các phương thức thanh toán/vận chuyển trực tuyến."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ef64005d-75bc-4597-8ed6-717edec5e55e",
+          "skill_label": "enhance website visibility",
+          "skill_description": "Promote the website to users, business partners and search engines. Optimise the website exposure to search engines, send out emails, determine pricing and policies and conduct marketing actions.",
+          "concept_type": "skill",
+          "score_rrf": 0.31011324625401043,
+          "score_rerank": 0.9696322679519653,
+          "combined_score": 0.8377284636123743,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "websites",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "website security",
+            "page load speed optimization",
+            "news sites",
+            "sales systems",
+            "homepages",
+            "sales affiliate tools",
+            "Domain",
+            "Commercial Operations",
+            "posted content",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "sales websites",
+            "E-commerce",
+            "WordPress Themes",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Adding Products",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "websites"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "page load speed optimization"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Domain"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "posted content"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Adding Products"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 49,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches SEO-standard website structure (MT3) and integration with analytics tools (MT9), which are core components of enhancing website visibility and search engine optimization.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT3",
+          "SC6228_MUCTIEU_MT9"
+        ],
+        "llm_evidence_quote": "Understanding content presentation principles for news sites and the structure of an SEO-standard E-commerce website."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6ad40ca3-dc34-4442-b23f-0b1b28936f56",
+          "skill_label": "maintain responsive design",
+          "skill_description": "Ensure that the website runs on the latest technology and is multi-platform compatible and mobile-friendly.",
+          "concept_type": "skill",
+          "score_rrf": 0.30727769217092504,
+          "score_rerank": 0.9414432048797607,
+          "combined_score": 0.8146101023379937,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "websites",
+            "Plugins",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "website security",
+            "page load speed optimization",
+            "interactive features",
+            "online stores",
+            "homepages",
+            "Multi-channel integration",
+            "Hosting",
+            "posted content",
+            "technology knowledge",
+            "content management systems",
+            "information technology principles",
+            "sales websites",
+            "WordPress Installation",
+            "WordPress Structure",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Interface Customization",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "websites"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "Plugins"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "page load speed optimization"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "Multi-channel integration"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Hosting"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "posted content"
+            ],
+            "SC6228_CLO_L1": [
+              "technology knowledge",
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles",
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "WordPress Installation"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of Page Builders for interface customization (MT8) and page load speed optimization (MT5), which are essential for maintaining responsive, modern, and performant web designs.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT8",
+          "SC6228_MUCTIEU_MT5"
+        ],
+        "llm_evidence_quote": "Sử dụng thành thạo các trình kéo thả (Page Builders) để tạo ra các trang Landing Page và trang chủ bắt mắt mà không cần can thiệp sâu vào code."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.43195651096828885,
+          "score_rerank": 0.8885192275047302,
+          "combined_score": 0.797206684197442,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "automated payment configuration",
+            "websites",
+            "online sales systems",
+            "news sites",
+            "design process",
+            "online payment methods",
+            "product management",
+            "website security",
+            "social media sharing",
+            "interactive features",
+            "online stores",
+            "Page Builders",
+            "sales affiliate tools",
+            "data storage",
+            "Commercial Operations",
+            "customer information security",
+            "e-commerce market",
+            "technology knowledge",
+            "content management systems",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Installation",
+            "WordPress Themes",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Order Management",
+            "Interface Customization",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types",
+              "automated payment configuration"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "websites",
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "news sites",
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods",
+              "product management"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "social media sharing",
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "technology knowledge",
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce",
+              "WordPress Installation"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 26,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers basic website security methods and customer information security (MT5, MT12), which directly supports the ICT safety competency regarding data and security measures.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT5",
+          "SC6228_MUCTIEU_MT12"
+        ],
+        "llm_evidence_quote": "Hiểu các phương pháp bảo mật website cơ bản và kỹ thuật tối ưu hóa tốc độ tải trang cho trang TMĐT."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a0bf9b9d-e53f-418c-a839-5d99eff718fe",
+          "skill_label": "conduct search engine optimisation",
+          "skill_description": "Execute optimal marketing research and strategies on search engine processes, also known as search engine marketing (SEM), in order to increase online traffic and website exposure.",
+          "concept_type": "skill",
+          "score_rrf": 0.28189054478082126,
+          "score_rerank": 0.8673527240753174,
+          "combined_score": 0.7502602882164182,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "e-commerce applications",
+            "online sales systems",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "WooCommerce",
+            "website security",
+            "page load speed optimization",
+            "news sites",
+            "online stores",
+            "homepages",
+            "Google Analytics",
+            "Commercial Operations",
+            "posted content",
+            "e-commerce market",
+            "content management systems",
+            "sales websites",
+            "E-commerce",
+            "WordPress Themes",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Order Management",
+            "Adding Products",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types",
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods",
+              "WooCommerce"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "page load speed optimization"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "online stores",
+              "WooCommerce"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "Google Analytics"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "posted content"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management",
+              "Adding Products"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 2,
+          "esco_extract_rank": 73,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes the study of SEO-standard website structures as part of its design process, which supports the skill of conducting search engine optimization.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Năm vững quy trình thiết kế: Hiểu các nguyên tắc trình bày nội dung cho trang tin tức và cấu trúc của một website bán hàng (E-commerce) chuẩn SEO."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/628664ec-a63b-4486-8d65-02aba81c82a0",
+          "skill_label": "ICT sales methodologies",
+          "skill_description": "The practices used in the ICT sector to promote and sell products, services or applications such as SPIN Selling, Conceptual Selling and SNAP Selling.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.49571037620071495,
+          "score_rerank": 0.987700343132019,
+          "combined_score": 0.8893023497457583,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "e-commerce applications",
+            "commercial processes",
+            "online sales systems",
+            "content presentation principles",
+            "design process",
+            "product management",
+            "e-commerce sites",
+            "website security",
+            "layouts",
+            "sales systems",
+            "Page Builders",
+            "sales affiliate tools",
+            "data storage",
+            "Commercial Operations",
+            "intellectual property regulations",
+            "customer information security",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "technology knowledge",
+            "content management systems",
+            "sales websites",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Installation",
+            "WordPress Themes",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Adding Products",
+            "Order Management",
+            "Interface Customization",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "e-commerce applications",
+              "commercial processes"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "content presentation principles",
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites",
+              "website security"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "layouts"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "intellectual property regulations",
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites",
+              "technology knowledge",
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites",
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce",
+              "WordPress Installation"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Adding Products",
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on technical development and e-commerce application deployment (WordPress/WooCommerce), not on ICT sales methodologies like SPIN, Conceptual, or SNAP selling.",
+        "llm_evidence_ids": [
+          "SC6228_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên kiến thức và kỹ năng thực hành chuyên sâu trong việc phát triển ứng dụng thương mại điện tử trên nền tảng WordPress."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ba1b0441-a6b8-4e57-8ccc-871012f63e42",
+          "skill_label": "trading software",
+          "skill_description": "The finance and trading integrated software solutions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.48570786745820926,
+          "score_rerank": 0.9715467691421509,
+          "combined_score": 0.8743789888053626,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "e-commerce applications",
+            "online sales systems",
+            "Plugins",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "product management",
+            "online payment methods",
+            "e-commerce sites",
+            "interactive features",
+            "sales systems",
+            "online stores",
+            "Landing Pages",
+            "Page Builders",
+            "sales affiliate tools",
+            "System Administration",
+            "Commercial Operations",
+            "product categories",
+            "customer information security",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "content management systems",
+            "sales websites",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Structure",
+            "News Website Building",
+            "WooCommerce",
+            "E-commerce Website Building",
+            "Adding Products",
+            "Order Management",
+            "News Integration",
+            "Interface Customization",
+            "Website Optimization",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "Plugins",
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Landing Pages",
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations",
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites",
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites",
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "WooCommerce",
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Adding Products",
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration",
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization",
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches e-commerce website development using WordPress and WooCommerce, which are content management and e-commerce platforms, not finance and trading integrated software solutions.",
+        "llm_evidence_ids": [
+          "SC6228_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên kiến thức và kỹ năng thực hành chuyên sâu trong việc phát triển ứng dụng thương mại điện tử trên nền tảng WordPress."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d6d3fee7-47e2-47f4-a0ec-6c75f28c6abd",
+          "skill_label": "product comprehension",
+          "skill_description": "The offered products, their functionalities, properties and legal and regulatory requirements.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.35634033274006033,
+          "score_rerank": 0.9780818223953247,
+          "combined_score": 0.8537335244642719,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "commercial processes",
+            "online sales systems",
+            "Themes",
+            "content presentation principles",
+            "news sites",
+            "product management",
+            "online payment methods",
+            "e-commerce sites",
+            "interactive features",
+            "social media sharing",
+            "sales systems",
+            "online stores",
+            "Landing Pages",
+            "sales affiliate tools",
+            "Domain",
+            "data storage",
+            "product categories",
+            "intellectual property regulations",
+            "e-commerce market",
+            "technology knowledge",
+            "e-commerce sales websites",
+            "sales websites",
+            "E-commerce",
+            "WordPress Themes",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Adding Products",
+            "Order Management",
+            "News Integration",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "commercial processes"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "Themes"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "content presentation principles",
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "interactive features",
+              "social media sharing"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Landing Pages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Domain",
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "intellectual property regulations"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "technology knowledge",
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Adding Products",
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the management of products, inventory, and commercial processes within the WooCommerce platform, which constitutes product comprehension in an e-commerce context.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT4",
+          "SC6228_MUCTIEU_MT11"
+        ],
+        "llm_evidence_quote": "Am hiểu về WooCommerce: Giải thích được quy trình quản lý sản phẩm, đơn hàng, kho bãi và các phương thức thanh toán/vận chuyển trực tuyến."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.37127671656601047,
+          "score_rerank": 0.963922381401062,
+          "combined_score": 0.8453932484340517,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "CMS system",
+            "inventory management",
+            "commercial processes",
+            "online sales systems",
+            "WordPress ecosystem",
+            "news sites",
+            "design process",
+            "inventory",
+            "online payment methods",
+            "e-commerce sites",
+            "interactive features",
+            "sales systems",
+            "online stores",
+            "Page Builders",
+            "Google Analytics",
+            "sales affiliate tools",
+            "data storage",
+            "product categories",
+            "customer information security",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "content management systems",
+            "sales websites",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Structure",
+            "News Website Building",
+            "Plugins",
+            "E-commerce Website Building",
+            "Order Management",
+            "Interface Customization",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "CMS system",
+              "inventory management",
+              "commercial processes"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "news sites",
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "inventory",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites",
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "Google Analytics",
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites",
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites",
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on website development, CMS management, and e-commerce operations (WooCommerce). It does not cover data warehousing, data marts, or analytical data storage systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e5609f89-0daf-40bb-bd6b-94f5d7498131",
+          "skill_label": "ICT market",
+          "skill_description": "The processes, stakeholders and the dynamics of the chain of goods and services in the ICT market sector.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.29502786479680393,
+          "score_rerank": 0.9790312647819519,
+          "combined_score": 0.8422305847849224,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "commercial processes",
+            "online sales systems",
+            "SEO-standard E-commerce website",
+            "news sites",
+            "product management",
+            "online payment methods",
+            "e-commerce sites",
+            "social media sharing",
+            "sales systems",
+            "online stores",
+            "sales affiliate tools",
+            "Domain",
+            "data storage",
+            "Commercial Operations",
+            "product categories",
+            "intellectual property regulations",
+            "e-commerce market",
+            "technology knowledge",
+            "e-commerce sales websites",
+            "information technology principles",
+            "E-commerce",
+            "E-commerce Website Building",
+            "News Integration"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "commercial processes"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website",
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "social media sharing"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Domain",
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations",
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "intellectual property regulations"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "technology knowledge",
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course provides an overview of e-commerce, it does not teach the dynamics, stakeholders, or chain of goods and services within the broader ICT market sector; it focuses on technical implementation of websites.",
+        "llm_evidence_ids": [
+          "SC6228_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Overview of E-commerce and WordPress Installation"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e6b8f934-7f35-4dc6-9a64-f6c43acdc00b",
+          "skill_label": "software components suppliers",
+          "skill_description": "The suppliers who can deliver the required software components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4002030517377785,
+          "score_rerank": 0.9666019678115845,
+          "combined_score": 0.8533221845968233,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "commercial processes",
+            "e-commerce applications",
+            "online sales systems",
+            "Plugins",
+            "WordPress ecosystem",
+            "design process",
+            "SEO-standard E-commerce website",
+            "product management",
+            "online payment methods",
+            "e-commerce sites",
+            "social media sharing",
+            "sales systems",
+            "online stores",
+            "Page Builders",
+            "sales affiliate tools",
+            "System Administration",
+            "product categories",
+            "customer information security",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "sales websites",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Themes",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Adding Products",
+            "Order Management",
+            "News Integration",
+            "Website Deployment",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "commercial processes",
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "Plugins",
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "design process",
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "social media sharing"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites",
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Adding Products",
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Deployment",
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 6,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on using WordPress and WooCommerce to build websites. It does not provide instruction on identifying, evaluating, or managing software component suppliers (e.g., vendors of third-party libraries, APIs, or software modules).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a846cb9e-c152-41e7-bd34-45e7ff941e3b",
+          "skill_label": "legal requirements of ICT products",
+          "skill_description": "The international regulations related to the development and use of ICT products.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4080782609127201,
+          "score_rerank": 0.961131751537323,
+          "combined_score": 0.8505210534124024,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "commercial processes",
+            "website types",
+            "online sales systems",
+            "SEO-standard E-commerce website",
+            "product management",
+            "online payment methods",
+            "e-commerce sites",
+            "categories",
+            "interactive features",
+            "sales systems",
+            "online stores",
+            "Page Builders",
+            "sales affiliate tools",
+            "Domain",
+            "data storage",
+            "product categories",
+            "intellectual property regulations",
+            "customer information security",
+            "e-commerce market",
+            "technology knowledge",
+            "content management systems",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Structure",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Adding Products",
+            "Order Management",
+            "News Integration",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "commercial processes",
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "categories",
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Domain",
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "intellectual property regulations",
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "technology knowledge",
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Adding Products",
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 3,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning objectives regarding compliance with intellectual property regulations and customer information security, which are core legal requirements for ICT products in an e-commerce context.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT12"
+        ],
+        "llm_evidence_quote": "Tuân thủ các quy định về sở hữu trí tuệ (giao diện, hình ảnh), bảo mật thông tin khách hàng và có trách nhiệm với nội dung đăng tải."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b011c8b4-76e1-4bbc-8bb9-1d205e7b618a",
+          "skill_label": "market analysis",
+          "skill_description": "The field of market analysis and research and its particular research methods.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.27039259418410605,
+          "score_rerank": 0.9786148071289062,
+          "combined_score": 0.8369703645399463,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "commercial processes",
+            "e-commerce applications",
+            "online sales systems",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "product management",
+            "online payment methods",
+            "e-commerce sites",
+            "categories",
+            "social media sharing",
+            "sales systems",
+            "homepages",
+            "sales affiliate tools",
+            "System Administration",
+            "product categories",
+            "intellectual property regulations",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "sales websites",
+            "information technology principles",
+            "E-commerce",
+            "WooCommerce",
+            "E-commerce Website Building"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "commercial processes",
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management",
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "categories",
+              "social media sharing"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "intellectual property regulations"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites",
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "WooCommerce",
+              "E-commerce Website Building"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 5,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers technical implementation (WordPress, WooCommerce, SEO structure) and system administration. While it mentions 'market demands' in MT13, it does not teach the methodology of market analysis or research.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+          "skill_label": "web application security threats",
+          "skill_description": "The attacks, vectors, emergent threats on websites, web applications and web services, the rankings of their severity identified by dedicated communities such as OWASP.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.37211544648045775,
+          "score_rerank": 0.9523921608924866,
+          "combined_score": 0.8363368180100809,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "e-commerce applications",
+            "website types",
+            "websites",
+            "online sales systems",
+            "WordPress ecosystem",
+            "news sites",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "website security",
+            "e-commerce sites",
+            "online stores",
+            "homepages",
+            "sales affiliate tools",
+            "System Administration",
+            "product categories",
+            "customer information security",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Themes",
+            "WordPress Structure",
+            "News Website Building",
+            "Plugins",
+            "WooCommerce",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "e-commerce applications",
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "websites",
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "news sites",
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes",
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "WooCommerce"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning objectives regarding basic website security methods, which directly addresses the knowledge of web application security threats and protection.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT5"
+        ],
+        "llm_evidence_quote": "English: Knowledge of security and optimization: Understanding basic website security methods and page load speed optimization techniques for e-commerce sites.\nVietnamese: Kiến thức về bảo mật & tối ưu: Hiểu các phương pháp bảo mật website cơ bản và kỹ thuật tối ưu hóa tốc độ tải trang cho trang TMĐT."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+          "skill_label": "business ICT systems",
+          "skill_description": "The software packages, hardware devices and new technologies used in supporting business processes such as enterprise resource planning (ERP), customer relationship management (CRM), mobile devices and network solutions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3384330345395973,
+          "score_rerank": 0.9585689902305603,
+          "combined_score": 0.8345417990923678,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "commercial processes",
+            "CMS system",
+            "e-commerce applications",
+            "online sales systems",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "product management",
+            "e-commerce sites",
+            "sales systems",
+            "online stores",
+            "Page Builders",
+            "sales affiliate tools",
+            "System Administration",
+            "customer feedback",
+            "Commercial Operations",
+            "customer information security",
+            "e-commerce market",
+            "content management systems",
+            "technology knowledge",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Structure",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Order Management",
+            "News Integration"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "commercial processes",
+              "CMS system",
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "customer feedback",
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems",
+              "technology knowledge"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "News Integration"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 2,
+          "esco_extract_rank": 29,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of WooCommerce as a business ICT system for managing e-commerce processes (inventory, orders, payments), which falls under the scope of business ICT systems.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT4",
+          "SC6228_MUCTIEU_MT7"
+        ],
+        "llm_evidence_quote": "English: Understanding WooCommerce: Explaining the management process of products, orders, inventory, and online payment/shipping methods.\nVietnamese: Am hiểu về WooCommerce: Giải thích được quy trình quản lý sản phẩm, đơn hàng, kho bãi và các phương thức thanh toán/vận chuyển trực tuyến."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+          "skill_label": "ICT security legislation",
+          "skill_description": "The set of legislative rules that safeguards information technology, ICT networks and computer systems and legal consequences which result from their misuse. Regulated measures include firewalls, intrusion detection, anti-virus software and encryption.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3248825366555125,
+          "score_rerank": 0.8664290308952332,
+          "combined_score": 0.7581197320472891,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "e-commerce applications",
+            "online sales systems",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "website security",
+            "e-commerce sites",
+            "categories",
+            "social media sharing",
+            "sales systems",
+            "news",
+            "online stores",
+            "homepages",
+            "sales affiliate tools",
+            "Domain",
+            "System Administration",
+            "product categories",
+            "customer information security",
+            "e-commerce market",
+            "content management systems",
+            "information technology principles",
+            "E-commerce",
+            "WordPress Structure",
+            "News Website Building",
+            "Plugins",
+            "E-commerce Website Building",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "categories",
+              "social media sharing"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems",
+              "news",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Domain",
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "E-commerce"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 25,
+          "dense_rank": 11,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers compliance with intellectual property and customer information security regulations, which supports the knowledge of ICT security legislation and related legal responsibilities.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT12"
+        ],
+        "llm_evidence_quote": "English: Complying with intellectual property regulations (interfaces, images), customer information security, and being responsible for posted content.\nVietnamese: Tuân thủ các quy định về sở hữu trí tuệ (giao diện, hình ảnh), bảo mật thông tin khách hàng và có trách nhiệm với nội dung đăng tải."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/071233c4-ad2b-4f50-b79f-768d2231163e",
+          "skill_label": "domain name service",
+          "skill_description": "Naming database which maps internet domain names to Internet Protocol (IP) addresses. The Domain Name System allows internet users to utilise names such as website titles instead of remembering numeric IP addresses used by computers to locate a concrete website.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2791311365988263,
+          "score_rerank": 0.8534621000289917,
+          "combined_score": 0.7385959073429587,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "website types",
+            "websites",
+            "WordPress ecosystem",
+            "SEO-standard E-commerce website",
+            "inventory",
+            "website security",
+            "e-commerce sites",
+            "news sites",
+            "homepages",
+            "maps",
+            "Domain",
+            "product categories",
+            "intellectual property regulations",
+            "e-commerce market",
+            "e-commerce sales websites",
+            "sales websites",
+            "WordPress Structure",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Website Optimization",
+            "Website Deployment"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "website types"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "websites"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "WordPress ecosystem"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "inventory"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security",
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "maps"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "Domain"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "intellectual property regulations"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "sales websites"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization",
+              "Website Deployment"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the deployment of websites to the internet, which inherently requires understanding and configuring domain names (DNS) to map website titles to hosting environments.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT10"
+        ],
+        "llm_evidence_quote": "System Administration: Having the ability to deploy websites from a practice environment to the internet (Hosting/Domain) and manage data storage."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8fa510d0-a8a6-4932-a361-00f8442cfe23",
+          "skill_label": "Wireshark",
+          "skill_description": "The Wireshark tool is a penetration testing tool which evaluates security weaknesses, analysing network protocols through deep protocol inspection, live capture, display filters, offline analysis, VoIP analysis, protocol decryption.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.29910499619795256,
+          "score_rerank": 0.8654699325561523,
+          "combined_score": 0.7521969452845124,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "e-commerce applications",
+            "online sales systems",
+            "Plugins",
+            "open-source code structure",
+            "news sites",
+            "design process",
+            "online payment methods",
+            "website security",
+            "interactive features",
+            "news",
+            "online stores",
+            "Page Builders",
+            "sales affiliate tools",
+            "System Administration",
+            "customer feedback",
+            "customer information security",
+            "e-commerce market",
+            "content management systems",
+            "information technology principles",
+            "WordPress Installation",
+            "WordPress Structure",
+            "News Website Building",
+            "E-commerce Website Building",
+            "Order Management",
+            "Interface Customization",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "e-commerce applications"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "Plugins",
+              "open-source code structure"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "news sites",
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "news sites",
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "news",
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "System Administration"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "customer feedback"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "WordPress Installation"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 43,
+          "dense_rank": 44,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on WordPress development, e-commerce management, and basic website security/optimization. There is no evidence that the course teaches or uses Wireshark for network protocol analysis or penetration testing.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+          "skill_label": "software UI design patterns",
+          "skill_description": "The reusable solutions and formalised best practices to solve common user interface tasks in software development and design.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2839074723185418,
+          "score_rerank": 0.8485898971557617,
+          "combined_score": 0.7356534121883178,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT13",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interfaces",
+            "commercial processes",
+            "WordPress",
+            "online sales systems",
+            "open-source code structure",
+            "Themes",
+            "design process",
+            "SEO-standard E-commerce website",
+            "online payment methods",
+            "page load speed optimization",
+            "e-commerce sites",
+            "layouts",
+            "news sites",
+            "online stores",
+            "Interface Customization",
+            "homepages",
+            "sales affiliate tools",
+            "product categories",
+            "e-commerce market",
+            "content management systems",
+            "e-commerce sales websites",
+            "information technology principles",
+            "WordPress Themes",
+            "WordPress Structure",
+            "News Website Building",
+            "Plugins",
+            "E-commerce Website Building",
+            "Website Optimization"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "interfaces",
+              "commercial processes"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "WordPress",
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "open-source code structure",
+              "Themes"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "design process",
+              "SEO-standard E-commerce website"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "online payment methods"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "page load speed optimization",
+              "e-commerce sites"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "layouts",
+              "news sites"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "online stores"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Interface Customization",
+              "homepages"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "product categories"
+            ],
+            "SC6228_MUCTIEU_MT13": [
+              "e-commerce market"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems",
+              "e-commerce sales websites"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes",
+              "WordPress Structure"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "WordPress",
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "Plugins"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Optimization"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 4,
+          "esco_extract_rank": 26,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches content presentation principles and interface customization using Page Builders, which involves applying UI design patterns for news and e-commerce layouts.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT3",
+          "SC6228_MUCTIEU_MT8"
+        ],
+        "llm_evidence_quote": "Mastering the design process: Understanding content presentation principles for news sites and the structure of an SEO-standard E-commerce website."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3071719953184975,
+          "score_rerank": 0.8539035320281982,
+          "combined_score": 0.7445572246862582,
+          "evidence_ids": [
+            "SC6228_MOTA_MAIN",
+            "SC6228_MUCTIEU_MT1",
+            "SC6228_MUCTIEU_MT2",
+            "SC6228_MUCTIEU_MT3",
+            "SC6228_MUCTIEU_MT4",
+            "SC6228_MUCTIEU_MT5",
+            "SC6228_MUCTIEU_MT6",
+            "SC6228_MUCTIEU_MT7",
+            "SC6228_MUCTIEU_MT8",
+            "SC6228_MUCTIEU_MT9",
+            "SC6228_MUCTIEU_MT10",
+            "SC6228_MUCTIEU_MT11",
+            "SC6228_MUCTIEU_MT12",
+            "SC6228_CLO_L1",
+            "SC6228_CLO_L2",
+            "SC6228_BAIHOC_L01",
+            "SC6228_BAIHOC_L03",
+            "SC6228_BAIHOC_L04",
+            "SC6228_BAIHOC_L05",
+            "SC6228_BAIHOC_L07",
+            "SC6228_BAIHOC_L08",
+            "SC6228_BAIHOC_L09",
+            "SC6228_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interfaces",
+            "commercial processes",
+            "online sales systems",
+            "open-source code structure",
+            "design process",
+            "product management",
+            "website security",
+            "layouts",
+            "interactive features",
+            "sales systems",
+            "Interface Customization",
+            "Page Builders",
+            "sales affiliate tools",
+            "data storage",
+            "Commercial Operations",
+            "customer information security",
+            "content management systems",
+            "information technology principles",
+            "WordPress Installation",
+            "WordPress Themes",
+            "News Website Building",
+            "PHP Programming",
+            "E-commerce Website Building",
+            "Order Management",
+            "Website Security"
+          ],
+          "evidence_mentions": {
+            "SC6228_MOTA_MAIN": [
+              "interfaces",
+              "commercial processes"
+            ],
+            "SC6228_MUCTIEU_MT1": [
+              "online sales systems"
+            ],
+            "SC6228_MUCTIEU_MT2": [
+              "open-source code structure"
+            ],
+            "SC6228_MUCTIEU_MT3": [
+              "design process"
+            ],
+            "SC6228_MUCTIEU_MT4": [
+              "product management"
+            ],
+            "SC6228_MUCTIEU_MT5": [
+              "website security"
+            ],
+            "SC6228_MUCTIEU_MT6": [
+              "layouts",
+              "interactive features"
+            ],
+            "SC6228_MUCTIEU_MT7": [
+              "sales systems"
+            ],
+            "SC6228_MUCTIEU_MT8": [
+              "Interface Customization",
+              "Page Builders"
+            ],
+            "SC6228_MUCTIEU_MT9": [
+              "sales affiliate tools"
+            ],
+            "SC6228_MUCTIEU_MT10": [
+              "data storage"
+            ],
+            "SC6228_MUCTIEU_MT11": [
+              "Commercial Operations"
+            ],
+            "SC6228_MUCTIEU_MT12": [
+              "customer information security"
+            ],
+            "SC6228_CLO_L1": [
+              "content management systems"
+            ],
+            "SC6228_CLO_L2": [
+              "information technology principles"
+            ],
+            "SC6228_BAIHOC_L01": [
+              "WordPress Installation"
+            ],
+            "SC6228_BAIHOC_L03": [
+              "WordPress Themes"
+            ],
+            "SC6228_BAIHOC_L04": [
+              "News Website Building"
+            ],
+            "SC6228_BAIHOC_L05": [
+              "PHP Programming"
+            ],
+            "SC6228_BAIHOC_L07": [
+              "E-commerce Website Building"
+            ],
+            "SC6228_BAIHOC_L08": [
+              "Order Management"
+            ],
+            "SC6228_BAIHOC_L09": [
+              "Interface Customization"
+            ],
+            "SC6228_BAIHOC_L10": [
+              "Website Security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 24,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course supports the knowledge of prototyping development by teaching the design process, layout construction, and interface customization (using Page Builders) to build functional e-commerce and news websites. This aligns with the methodology of designing software systems and applications as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6228_MUCTIEU_MT3",
+          "SC6228_MUCTIEU_MT8",
+          "SC6228_CLO_L2"
+        ],
+        "llm_evidence_quote": "Mastering the design process: Understanding content presentation principles for news sites and the structure of an SEO-standard E-commerce website."
+      }
+    ]
+  }
+}

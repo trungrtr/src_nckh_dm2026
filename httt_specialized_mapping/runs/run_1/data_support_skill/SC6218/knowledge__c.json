@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+    "preferred_label": "C#",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6218",
+    "course_title": "Game application development"
+  },
+  "support_context": {
+    "support_concept_origin": "C# programming; Object-oriented programming",
+    "evidence_text": "Objectives: Equips learners with foundational knowledge of processes for building and developing game applications"
+  },
+  "scoring": {
+    "final_score": 0.767828,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The Unity platform uses C# as its primary scripting language; therefore, developing and deploying games on this platform provides a foundational environment for applying C# knowledge.",
+  "llm_evidence_quote": "finalize the deployment of a 2D game product on the Unity platform",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

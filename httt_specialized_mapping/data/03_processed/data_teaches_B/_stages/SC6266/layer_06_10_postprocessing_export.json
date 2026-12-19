@@ -1,0 +1,1419 @@
+{
+  "course_code": "SC6266",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "preferred_label": "use scripting programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.8590929413770739,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "advanced Python programming knowledge; GUI programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Apply the software development process to solve practical problems using Python.\nVietnamese: Vận dụng được quy trình phát triển phần mềm để giải quyết vấn đề thực tế bằng Python.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: GUI Programming – Part 1\nVietnamese: Lập trình GUI – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: GUI Programming – Part 2\nVietnamese: Lập trình GUI – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practice: GUI Programming\nVietnamese: Thực hành: Lập trình GUI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practice: Comprehensive Exercises\nVietnamese: Thực hành: Bài tập tổng hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Comprehensive Exercises"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9732099175453186
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_CLO_L1",
+          "SC6266_CLO_L2"
+        ],
+        "quote": "Utilize advanced Python programming knowledge to solve programming requirements."
+      },
+      "llm_reasoning": "The course focuses on advanced Python programming, which is explicitly listed in the ESCO description as a language supporting scripting and automation. The CLOs confirm the application of these skills to solve programming requirements."
+    },
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+      "preferred_label": "create database diagrams",
+      "skill_type": "skill/competence",
+      "confidence": 0.7823452727475241,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "database programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: GUI Programming – Part 1\nVietnamese: Lập trình GUI – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: GUI Programming – Part 2\nVietnamese: Lập trình GUI – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practice: GUI Programming\nVietnamese: Thực hành: Lập trình GUI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 11,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9373871088027954
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_BAIHOC_L05",
+          "SC6266_BAIHOC_L06"
+        ],
+        "quote": "Lập trình cơ sở dữ liệu – Phần 1"
+      },
+      "llm_reasoning": "The course covers 'Database Programming' (interacting with databases via code), which is distinct from 'creating database diagrams' (database design/modeling). There is no evidence of teaching database modeling or diagramming tools."
+    },
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "preferred_label": "use logic programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.789376701675302,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "advanced Python programming knowledge; GUI programming; database programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Apply the software development process to solve practical problems using Python.\nVietnamese: Vận dụng được quy trình phát triển phần mềm để giải quyết vấn đề thực tế bằng Python.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: GUI Programming – Part 1\nVietnamese: Lập trình GUI – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: GUI Programming – Part 2\nVietnamese: Lập trình GUI – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practice: GUI Programming\nVietnamese: Thực hành: Lập trình GUI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": 16,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9032276272773743
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_BAIHOC_L01"
+        ],
+        "quote": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python"
+      },
+      "llm_reasoning": "The course focuses on Object-Oriented Programming, GUI, and Database programming in Python. There is no evidence of teaching logic programming paradigms or languages such as Prolog, Answer Set Programming, or Datalog."
+    },
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "preferred_label": "use object-oriented programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.7696467342648291,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "advanced Python programming knowledge; database programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Apply the software development process to solve practical problems using Python.\nVietnamese: Vận dụng được quy trình phát triển phần mềm để giải quyết vấn đề thực tế bằng Python.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Programming with XML and JSON\nVietnamese: Lập trình với XML và JSON",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "XML and JSON"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: GUI Programming – Part 1\nVietnamese: Lập trình GUI – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: GUI Programming – Part 2\nVietnamese: Lập trình GUI – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: XML and JSON\nVietnamese: Thực hành: XML và",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "XML and JSON"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practice: GUI Programming\nVietnamese: Thực hành: Lập trình GUI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8576532006263733
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_BAIHOC_L01"
+        ],
+        "quote": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python"
+      },
+      "llm_reasoning": "The course explicitly includes a module on Object-Oriented Programming with Python, which directly supports the skill of using object-oriented programming paradigms."
+    },
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+      "preferred_label": "use query languages",
+      "skill_type": "skill/competence",
+      "confidence": 0.7546386140510037,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "database programming; advanced Python programming skills"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Apply the software development process to solve practical problems using Python.\nVietnamese: Vận dụng được quy trình phát triển phần mềm để giải quyết vấn đề thực tế bằng Python.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Programming with XML and JSON\nVietnamese: Lập trình với XML và JSON",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "XML and JSON"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: XML and JSON\nVietnamese: Thực hành: XML và",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "XML and JSON"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 18,
+        "dense_rank": 15,
+        "esco_extract_skill_rank": 12,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.899608314037323
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_MOTA_MAIN",
+          "SC6266_BAIHOC_L05",
+          "SC6266_BAIHOC_L06",
+          "SC6266_BAIHOC_L09"
+        ],
+        "quote": "After completing this course, learners will be able to build GUI applications to display and interact with database systems."
+      },
+      "llm_reasoning": "The course explicitly includes modules on database programming and practical exercises for interacting with databases, which supports the skill of using query languages to retrieve and manipulate data within Python applications."
+    },
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "preferred_label": "Python (computer programming)",
+      "skill_type": "knowledge",
+      "confidence": 0.8394088123289445,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "advanced Python programming knowledge; database programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Apply the software development process to solve practical problems using Python.\nVietnamese: Vận dụng được quy trình phát triển phần mềm để giải quyết vấn đề thực tế bằng Python.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: GUI Programming – Part 1\nVietnamese: Lập trình GUI – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: GUI Programming – Part 2\nVietnamese: Lập trình GUI – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practice: GUI Programming\nVietnamese: Thực hành: Lập trình GUI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 9,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9588955640792847
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_MOTA_MAIN",
+          "SC6266_CLO_L1",
+          "SC6266_CLO_L2"
+        ],
+        "quote": "The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming."
+      },
+      "llm_reasoning": "The course title and learning outcomes explicitly state the teaching of advanced Python programming knowledge, covering core paradigms like OOP and practical application areas like GUI and database programming."
+    },
+    {
+      "course_code": "SC6266",
+      "course_title": "Advanced Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "preferred_label": "computer programming",
+      "skill_type": "knowledge",
+      "confidence": 0.7458954354616171,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming. After completing this course, learners will be able to build GUI applications to display and interact with database systems.\nVietnamese: Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu. Sauk hi học xong học phần này, người học có khả năng xây dựng các ứng dụng GUI để hiển thị và tương tác với các hệ thống cơ sở dữ liệu.",
+          "meta": {
+            "matched_mention": "advanced Python programming knowledge; GUI programming; database programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Utilize advanced Python programming knowledge to solve programming requirements.\nVietnamese: Sử dụng được các kiến thức lập trình Python nâng cao để giải quyết các yêu cầu trong lập trình.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced Python programming knowledge"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply advanced Python programming skills to solve basic problems.\nVietnamese: Vận dụng được các kỹ năng lập trình Python nâng cao để giải quyết các bài toán cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "advanced Python programming skills"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Apply the software development process to solve practical problems using Python.\nVietnamese: Vận dụng được quy trình phát triển phần mềm để giải quyết vấn đề thực tế bằng Python.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "software development process; Python"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Programming with XML and JSON\nVietnamese: Lập trình với XML và JSON",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "XML and JSON"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: GUI Programming – Part 1\nVietnamese: Lập trình GUI – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: GUI Programming – Part 2\nVietnamese: Lập trình GUI – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Database Programming – Part 1\nVietnamese: Lập trình cơ sở dữ liệu – Phần 1",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Database Programming – Part 2\nVietnamese: Lập trình cơ sở dữ liệu – Phần 2",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practice: XML and JSON\nVietnamese: Thực hành: XML và",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "XML and JSON"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practice: GUI Programming\nVietnamese: Thực hành: Lập trình GUI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "GUI Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practice: Database Programming\nVietnamese: Thực hành: Lập trình DB",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2L3"
+            ],
+            "matched_mention": "Database Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 13,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8321691751480103
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6266_CLO_L1",
+          "SC6266_CLO_L3",
+          "SC6266_BAIHOC_L01"
+        ],
+        "quote": "Utilize advanced Python programming knowledge to solve programming requirements."
+      },
+      "llm_reasoning": "The course covers core programming paradigms (Object-Oriented Programming) and software development processes, which directly supports the knowledge of computer programming techniques and principles."
+    }
+  ]
+}

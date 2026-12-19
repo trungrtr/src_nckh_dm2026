@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+    "preferred_label": "data science",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6019",
+    "course_title": "Machine Learning"
+  },
+  "support_context": {
+    "support_concept_origin": "Data analysis; Software development processes",
+    "evidence_text": "Apply software development processes to build computer-based machine learning solutions"
+  },
+  "scoring": {
+    "final_score": 0.643123,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides the foundational machine learning algorithms and techniques necessary to perform data science tasks such as forecasting and pattern analysis.",
+  "llm_evidence_quote": "The course provides students with fundamental machine learning methods, including algorithms, techniques, and implementations. On this basis, students can design learning systems and conduct deeper research into specific problems such as diagnosis and forecasting.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,3310 @@
+{
+  "course_code": "IT6204",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2c28fc20-8a60-4311-8899-5ef8729c05b3",
+          "skill_label": "design process",
+          "skill_description": "Identify the workflow and resource requirements for a particular process, using a variety of tools such as process simulation software, flowcharting and scale models.",
+          "concept_type": "skill",
+          "score_rrf": 0.4036182721485232,
+          "score_rerank": 0.9951783418655396,
+          "combined_score": 0.8768663279221364,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09",
+            "IT6204_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "system investigation and requirements elicitation techniques",
+            "systems analysis and design",
+            "analysis and design in software development",
+            "requirements elicitation process",
+            "requirements gathering process",
+            "class design process",
+            "data design process",
+            "analysis and design process",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "processing flow",
+            "software design tools",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design",
+            "Comprehensive Exercise"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "system investigation and requirements elicitation techniques",
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "requirements elicitation process",
+              "requirements gathering process"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements",
+              "processing flow"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ],
+            "IT6204_BAIHOC_L10": [
+              "Comprehensive Exercise"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 28,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the system analysis and design process, requiring students to apply this process, use modeling tools (UML), and produce technical design documentation, which aligns with the ESCO definition of identifying workflows and requirements for a process.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4"
+        ],
+        "llm_evidence_quote": "Vận dụng quy trình phân tích thiết kế, sử dụng các công cụ thiết kế phần mềm và ngôn ngữ UML để mô hình hóa một hệ thống phần mềm cụ thể, xây dựng tài liệu thiết kế kỹ thuật và thiết kế giải pháp phần mềm phù hợp yêu cầu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+          "skill_label": "design information system",
+          "skill_description": "Define the architecture, composition, components, modules, interfaces and data for integrated information systems (hardware, software and network), based on system requirements and specifications.",
+          "concept_type": "skill",
+          "score_rrf": 0.4038123521583079,
+          "score_rerank": 0.9922189712524414,
+          "combined_score": 0.8745376474336148,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "system investigation and requirements elicitation techniques",
+            "systems analysis and design",
+            "analysis and design in software development",
+            "requirements elicitation process",
+            "structural analysis",
+            "data design process",
+            "analysis and design process",
+            "technical design documentation",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "information technology knowledge",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "system investigation and requirements elicitation techniques",
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "requirements elicitation process",
+              "structural analysis"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "technical design documentation"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements",
+              "information technology knowledge"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the full lifecycle of information system design, including requirements elicitation, functional/structural analysis, and data/interface design, which directly maps to the ESCO skill of defining architecture, components, and data for information systems.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4"
+        ],
+        "llm_evidence_quote": "Vận dụng quy trình phân tích thiết kế, sử dụng các công cụ thiết kế phần mềm và ngôn ngữ UML để mô hình hóa một hệ thống phần mềm cụ thể, xây dựng tài liệu thiết kế kỹ thuật và thiết kế giải pháp phần mềm phù hợp yêu cầu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+          "skill_label": "create software design",
+          "skill_description": "Transpose a series of requirements into a clear and organised software design.",
+          "concept_type": "skill",
+          "score_rrf": 0.36610768015178985,
+          "score_rerank": 0.9914683103561401,
+          "combined_score": 0.8663961843152701,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09",
+            "IT6204_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "system investigation and requirements elicitation techniques",
+            "systems analysis and design",
+            "analysis and design in software development",
+            "requirements elicitation process",
+            "requirements gathering process",
+            "class design process",
+            "data design process",
+            "analysis and design process",
+            "software design tools",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Structural Analysis Using Class Diagrams",
+            "Class and Data Design",
+            "User Interface Design",
+            "Comprehensive Exercise"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "system investigation and requirements elicitation techniques",
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "requirements elicitation process",
+              "requirements gathering process"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ],
+            "IT6204_BAIHOC_L10": [
+              "Comprehensive Exercise"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches students to transpose system requirements into organized designs using UML and design tools, fulfilling the requirement to create software designs.",
+        "llm_evidence_ids": [
+          "IT6204_CLO_L3"
+        ],
+        "llm_evidence_quote": "Đề xuất giải pháp thiết kế hệ thống sử dụng ngôn ngữ mô hình hóa UMLvà các công cụ thiết kế phần mềm."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+          "skill_label": "design user interface",
+          "skill_description": "Create software or device components which enable interaction between humans and systems or machines, using appropriate techniques, languages and tools so as to streamline interaction while using the system or machine.",
+          "concept_type": "skill",
+          "score_rrf": 0.34729446763660277,
+          "score_rerank": 0.9922771453857422,
+          "combined_score": 0.8632806098359144,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "user interface design",
+            "analysis and design in software development",
+            "use case diagram",
+            "user interface design process",
+            "software design tools",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "user interface design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes 'user interface design' in its description and learning objectives (MT3), and dedicates a specific module (L09) to this topic, fulfilling the requirement for teaching the skill.",
+        "llm_evidence_ids": [
+          "IT6204_MOTA_MAIN",
+          "IT6204_MUCTIEU_MT3",
+          "IT6204_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Trình bày được quy trình thiết kế lớp, thiết kế dữ liệu và thiết kế giao diện"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a8797f21-1af0-4c5e-98ca-bf1442929363",
+          "skill_label": "interact with users to gather requirements",
+          "skill_description": "Communicate with users to identify their requirements and collect them. Define all relevant user requirements and document them in an understandable and logical way for further analysis and specification.",
+          "concept_type": "skill",
+          "score_rrf": 0.27785577719493715,
+          "score_rerank": 0.9977860450744629,
+          "combined_score": 0.8537999914985578,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L09",
+            "IT6204_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "system investigation and requirements elicitation techniques",
+            "analysis and design in software development",
+            "requirements elicitation process",
+            "requirements gathering process",
+            "user interface design process",
+            "analysis and design process",
+            "technical design documentation",
+            "system analysis and design activities",
+            "models and documentation",
+            "design solutions",
+            "system requirements",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "User Interface Design",
+            "Comprehensive Exercise"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "system investigation and requirements elicitation techniques"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "requirements elicitation process",
+              "requirements gathering process"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "technical design documentation"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation",
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ],
+            "IT6204_BAIHOC_L10": [
+              "Comprehensive Exercise"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum includes requirements elicitation and gathering as a core component of the system analysis process, supported by specific learning objectives (MT2) and a dedicated module (L02).",
+        "llm_evidence_ids": [
+          "IT6204_MOTA_MAIN",
+          "IT6204_MUCTIEU_MT2",
+          "IT6204_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Trình bày được quy trình khảo sát, thu thập yêu cầu, phân tích chức năng, cấu trúc và hành vi của hệ thống"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+          "skill_label": "translate requirements into visual design",
+          "skill_description": "Develop visual design from given specifications and requirements, based on the analysis of the scope and target audience. Create a visual representation of ideas such as logos, website graphics, digital games and layouts.",
+          "concept_type": "skill",
+          "score_rrf": 0.34648778413948017,
+          "score_rerank": 0.9782895445823669,
+          "combined_score": 0.8519291924937896,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "user interface design",
+            "analysis and design in software development",
+            "functional analysis",
+            "requirements gathering process",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "system design solutions",
+            "software design tools",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "user interface design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "functional analysis",
+              "requirements gathering process"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions",
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches students to translate system requirements into visual models (UML diagrams) and technical design documentation, which constitutes the core of translating requirements into visual design in a software engineering context.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4",
+          "IT6204_CLO_L3"
+        ],
+        "llm_evidence_quote": "Vận dụng quy trình phân tích thiết kế, sử dụng các công cụ thiết kế phần mềm và ngôn ngữ UML để mô hình hóa một hệ thống phần mềm cụ thể"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+          "skill_label": "create database diagrams",
+          "skill_description": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.3442369842476018,
+          "score_rerank": 0.9762753844261169,
+          "combined_score": 0.8498677043904139,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "class design",
+            "data design",
+            "analysis and design in software development",
+            "UML diagrams",
+            "class diagram",
+            "class design process",
+            "data design process",
+            "software design tools",
+            "system analysis and design activities",
+            "software design process",
+            "models and documentation",
+            "system structure",
+            "software systems analysis and design",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "class design",
+              "data design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "UML diagrams",
+              "class diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 4,
+          "esco_extract_rank": 93,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the creation of database design models and structural diagrams (class diagrams) as part of the system analysis and design process, which is the core of creating database diagrams.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT2",
+          "IT6204_MUCTIEU_MT4",
+          "IT6204_BAIHOC_L05",
+          "IT6204_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Trình bày được quy trình khảo sát, thu thập yêu cầu, phân tích chức năng, cấu trúc và hành vi của hệ thống thông qua các biểu đồ UML: biểu đồ use case, biểu đồ lớp, biểu đồ trình tự, biểu trạng thái và biểu đồ hoạt động."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7364cc39-b9c0-449f-9416-57723e2fd9c4",
+          "skill_label": "use methodologies for user-centered design",
+          "skill_description": "Use design methodologies in which the needs, wishes and limitations of end users of a product, service or process are given extensive attention at each stage of the design process.",
+          "concept_type": "skill",
+          "score_rrf": 0.2709717104985094,
+          "score_rerank": 0.996094286441803,
+          "combined_score": 0.8510697712531443,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "user interface design",
+            "analysis and design in software development",
+            "use case diagram",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "system design solutions",
+            "software design tools",
+            "software systems analysis and design",
+            "System Functional Analysis Using Use Case Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "user interface design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions",
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 3,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers user interface design, there is no evidence that it teaches specific user-centered design methodologies (such as persona development, usability testing, or iterative user feedback loops) as defined in the ESCO competency.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+          "skill_label": "design application interfaces",
+          "skill_description": "Create and program application interfaces, their operations, inputs and outputs and underlying types.",
+          "concept_type": "skill",
+          "score_rrf": 0.3182026004802623,
+          "score_rerank": 0.9921351671218872,
+          "combined_score": 0.8573486537935623,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "user interface design",
+            "analysis and design in software development",
+            "use case diagram",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "software design tools",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "system structure",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "user interface design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions",
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 15,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes specific modules and learning objectives focused on user interface design, which constitutes the design of application interfaces within the scope of system analysis and design.",
+        "llm_evidence_ids": [
+          "IT6204_MOTA_MAIN",
+          "IT6204_MUCTIEU_MT3",
+          "IT6204_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Trình bày được quy trình thiết kế lớp, thiết kế dữ liệu và thiết kế giao diện"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
+          "skill_label": "align software with system architectures",
+          "skill_description": "Put system design and technical specifications in line with software architecture in order to ensure the integration and interoperability between components of the system.",
+          "concept_type": "skill",
+          "score_rrf": 0.31868194185341997,
+          "score_rerank": 0.9913131594657898,
+          "combined_score": 0.8567869159433158,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "system investigation and requirements elicitation techniques",
+            "systems analysis and design",
+            "analysis and design in software development",
+            "structural analysis",
+            "class design process",
+            "user interface design process",
+            "technical design documentation",
+            "software system modeling",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "system investigation and requirements elicitation techniques",
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "structural analysis"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "technical design documentation",
+              "software system modeling"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the process of modeling software systems using UML and software design tools to meet requirements, which is the core of aligning software design with system architecture.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4",
+          "IT6204_CLO_L3"
+        ],
+        "llm_evidence_quote": "Apply the analysis and design process, use software design tools and the UML language to model a specific software system, and build technical design documentation and software solution designs meeting requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd",
+          "skill_label": "design interaction model",
+          "skill_description": "Design and develop an interaction model. Design a multi-turn conversation, use built-in intents and slots, handle unexpected conversational requests or responses, design multi-modal skills using one or more service interfaces (for example, audio, video, and gadgets).",
+          "concept_type": "skill",
+          "score_rrf": 0.27261153152365614,
+          "score_rerank": 0.9901553392410278,
+          "combined_score": 0.8466465776975535,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "user interface design",
+            "analysis and design in software development",
+            "use case diagram",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "processing flow",
+            "system design solutions",
+            "software systems analysis and design",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "user interface design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "processing flow"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general system analysis and design (UML, requirements, class/data design). It does not cover the specific domain of interaction models, multi-turn conversations, or multi-modal service interfaces as defined in the ESCO competency.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/385479b7-5da5-4367-9763-0d15b41bb65b",
+          "skill_label": "provide user documentation",
+          "skill_description": "Develop and organise the distribution of structured documents to assist people using a particular product or system, such as written or visual information about an application system and how to use it.",
+          "concept_type": "skill",
+          "score_rrf": 0.2777744673715278,
+          "score_rerank": 0.9854534268379211,
+          "combined_score": 0.8439176349446424,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09",
+            "IT6204_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "user interface design",
+            "use case diagram",
+            "user interface design process",
+            "technical design documentation",
+            "system analysis and design activities",
+            "software design process",
+            "models and documentation",
+            "system requirements",
+            "software design tools",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design",
+            "Comprehensive Exercise"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "user interface design"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "technical design documentation"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ],
+            "IT6204_BAIHOC_L10": [
+              "Comprehensive Exercise"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 2,
+          "esco_extract_rank": 73,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives explicitly include building technical design documentation and modeling, which constitutes a significant part of providing structured documentation for a system.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4",
+          "IT6204_MUCTIEU_MT9"
+        ],
+        "llm_evidence_quote": "build technical design documentation and software solution designs meeting requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72",
+          "skill_label": "integrate system components",
+          "skill_description": "Select and use integration techniques and tools to plan and implement integration of hardware and software modules and components in a system.",
+          "concept_type": "skill",
+          "score_rrf": 0.2298061767286165,
+          "score_rerank": 0.995236337184906,
+          "combined_score": 0.8421503050936481,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "system investigation and requirements elicitation techniques",
+            "systems analysis and design",
+            "use case diagram",
+            "functional analysis",
+            "user interface design process",
+            "software design tools",
+            "software system modeling",
+            "system analysis and design activities",
+            "software design process",
+            "models and documentation",
+            "design solutions",
+            "system requirements",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "system investigation and requirements elicitation techniques",
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram",
+              "functional analysis"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "software design tools",
+              "software system modeling"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation",
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools",
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on system analysis, requirements elicitation, and modeling using UML. While it covers structural and behavioral analysis, there is no evidence of teaching the integration of hardware and software modules or components, which is the core of this skill.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+          "skill_label": "provide software testing documentation",
+          "skill_description": "Describe software testing procedures to technical team and analysis of test outcomes to users and clients in order to inform them about state and efficiency of software.",
+          "concept_type": "skill",
+          "score_rrf": 0.2858694334146473,
+          "score_rerank": 0.9810001850128174,
+          "combined_score": 0.8419740346931834,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "system investigation and requirements elicitation techniques",
+            "analysis and design in software development",
+            "state machine diagram",
+            "requirements gathering process",
+            "technical design documentation",
+            "software design tools",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "models and documentation",
+            "system requirements",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Comprehensive Exercise"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "system investigation and requirements elicitation techniques"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "state machine diagram",
+              "requirements gathering process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "technical design documentation",
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L10": [
+              "Comprehensive Exercise"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 11,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers system analysis and design documentation, but it does not include software testing procedures, test outcome analysis, or reporting on the state and efficiency of software, which are the requirements for this skill.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+          "skill_label": "use software design patterns",
+          "skill_description": "Utilise reusable solutions, formalised best practices, to solve common ICT development tasks in software development and design.",
+          "concept_type": "skill",
+          "score_rrf": 0.29837852312271174,
+          "score_rerank": 0.9697527885437012,
+          "combined_score": 0.8354779354595033,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "analysis and design in software development",
+            "use case diagram",
+            "class design process",
+            "data design process",
+            "analysis and design process",
+            "software solution designs",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "software design tools",
+            "software systems analysis and design",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software solution designs"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches system analysis, UML modeling, and general design processes (class, data, UI). It does not explicitly teach software design patterns (e.g., GoF patterns, architectural patterns) as reusable solutions for development tasks.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5687782722568393,
+          "score_rerank": 0.98863285779953,
+          "combined_score": 0.9046619406909919,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "system investigation and requirements elicitation techniques",
+            "analysis and design in software development",
+            "software development life cycle",
+            "structural analysis",
+            "UML diagrams",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "software solution designs",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "processing flow",
+            "software design tools",
+            "UML modeling language",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "system investigation and requirements elicitation techniques"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development",
+              "software development life cycle"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "structural analysis",
+              "UML diagrams"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software solution designs"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements",
+              "processing flow"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools",
+              "UML modeling language"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches software analysis and design methodologies, including UML modeling and system design processes, which are core components of software design methodologies.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4",
+          "IT6204_CLO_L3"
+        ],
+        "llm_evidence_quote": "Vận dụng quy trình phân tích thiết kế, sử dụng các công cụ thiết kế phần mềm và ngôn ngữ UML để mô hình hóa một hệ thống phần mềm cụ thể, xây dựng tài liệu thiết kế kỹ thuật và thiết kế giải pháp phần mềm phù hợp yêu cầu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+          "skill_label": "software UI design patterns",
+          "skill_description": "The reusable solutions and formalised best practices to solve common user interface tasks in software development and design.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.47087513185501495,
+          "score_rerank": 0.9834536910057068,
+          "combined_score": 0.8809379791755685,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "user interface design",
+            "system investigation and requirements elicitation techniques",
+            "analysis and design in software development",
+            "software development life cycle",
+            "use case diagram",
+            "UML diagrams",
+            "user interface design process",
+            "analysis and design process",
+            "software solution designs",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "processing flow",
+            "system design solutions",
+            "software design tools",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "user interface design",
+              "system investigation and requirements elicitation techniques"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development",
+              "software development life cycle"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram",
+              "UML diagrams"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software solution designs"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "processing flow"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions",
+              "software design tools"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers 'User Interface Design' (L09), there is no evidence that it teaches specific 'UI design patterns' (reusable solutions/best practices for UI tasks). The evidence only mentions the general design process.",
+        "llm_evidence_ids": [
+          "IT6204_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Thiết kế giao diện người dùng"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+          "skill_label": "incremental development",
+          "skill_description": "The incremental development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.44190906994017737,
+          "score_rerank": 0.9781501889228821,
+          "combined_score": 0.8709019651263412,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "structural and behavioral systems analysis",
+            "analysis and design in software development",
+            "state machine diagram",
+            "use case diagram",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "software system modeling",
+            "software design tools",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "models and documentation",
+            "system structure",
+            "UML modeling language",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "structural and behavioral systems analysis"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "state machine diagram",
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software system modeling",
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions",
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools",
+              "UML modeling language",
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 10,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software analysis and design, but there is no evidence in the provided learning outcomes or modules that it specifically teaches the 'incremental development' methodology.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+          "skill_label": "system design",
+          "skill_description": "The process of defining the architecture for different components and modules of a system, as well as the relevant data, for satisfying specific requirements.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.364188975394238,
+          "score_rerank": 0.9957243204116821,
+          "combined_score": 0.8694172514081934,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "class design",
+            "systems analysis and design",
+            "analysis and design in software development",
+            "requirements elicitation process",
+            "structural analysis",
+            "class design process",
+            "data design process",
+            "analysis and design process",
+            "system analysis and design activities",
+            "software design process",
+            "design solutions",
+            "system requirements",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "class design",
+              "systems analysis and design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "requirements elicitation process",
+              "structural analysis"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system requirements"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches system design through the application of UML modeling, requirements analysis, and structural/behavioral design, as evidenced by multiple learning outcomes and objectives.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT4",
+          "IT6204_CLO_L3"
+        ],
+        "llm_evidence_quote": "Apply the analysis and design process, use software design tools and the UML language to model a specific software system, and build technical design documentation and software solution designs meeting requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+          "skill_label": "systems development life-cycle",
+          "skill_description": "The sequence of steps, such as planning, creating, testing and deploying and the models for the development and life-cycle management of a system.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3404956570453499,
+          "score_rerank": 0.9971421360969543,
+          "combined_score": 0.8658128402866335,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "system investigation and requirements elicitation techniques",
+            "analysis and design in software development",
+            "software development life cycle",
+            "sequence diagram",
+            "state machine diagram",
+            "UML diagrams",
+            "class design process",
+            "user interface design process",
+            "software system modeling",
+            "software solution designs",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "models and documentation",
+            "system structure",
+            "processing flow",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "system investigation and requirements elicitation techniques"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development",
+              "software development life cycle"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "sequence diagram",
+              "state machine diagram",
+              "UML diagrams"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "software system modeling",
+              "software solution designs"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure",
+              "processing flow"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the software development life cycle (SDLC) as a foundational framework for the analysis and design activities taught throughout the curriculum.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Explain the role of analysis and design in the software development life cycle;"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4852020952119121,
+          "score_rerank": 0.9784128069877625,
+          "combined_score": 0.8797706646325925,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "structural and behavioral systems analysis",
+            "analysis and design in software development",
+            "software development life cycle",
+            "use case diagram",
+            "class design process",
+            "user interface design process",
+            "analysis and design process",
+            "software design tools",
+            "software system modeling",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "processing flow",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Structural Analysis Using Class Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "structural and behavioral systems analysis"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development",
+              "software development life cycle"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software design tools",
+              "software system modeling"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "processing flow"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools",
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 9,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on system analysis and design methodologies (UML, requirements, structural/behavioral analysis) but does not provide evidence of teaching the 'Prototyping development model' as a specific methodology.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+          "skill_label": "iterative development",
+          "skill_description": "The iterative development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4210095530698046,
+          "score_rerank": 0.976187527179718,
+          "combined_score": 0.8651519323577355,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "structural and behavioral systems analysis",
+            "analysis and design in software development",
+            "state machine diagram",
+            "use case diagram",
+            "class design process",
+            "data design process",
+            "analysis and design process",
+            "software system modeling",
+            "software design tools",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "models and documentation",
+            "system structure",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Structural Analysis Using Class Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "structural and behavioral systems analysis"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "state machine diagram",
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "class design process",
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software system modeling",
+              "software design tools"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions",
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools",
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 22,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on system analysis and design methodologies, including UML modeling and requirements specification, but does not explicitly teach the iterative development model as a specific methodology.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+          "skill_label": "software architecture models",
+          "skill_description": "The set of structures and models needed to understand or describe the software system, including the software elements, the relations between them and the properties of both elements and relations.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3253019116136745,
+          "score_rerank": 0.9921960830688477,
+          "combined_score": 0.8588172487778131,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "structural and behavioral systems analysis",
+            "software development life cycle",
+            "analysis and design in software development",
+            "structural analysis",
+            "UML diagrams",
+            "user interface design process",
+            "software system modeling",
+            "software solution designs",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "models and documentation",
+            "system structure",
+            "software design tools",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "structural and behavioral systems analysis"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "software development life cycle",
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "structural analysis",
+              "UML diagrams"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "software system modeling",
+              "software solution designs"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure"
+            ],
+            "IT6204_CLO_L3": [
+              "software design tools",
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 1,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of various UML diagrams (class, sequence, state, etc.) to model the structure and behavior of software systems, which directly constitutes teaching software architecture models.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT2",
+          "IT6204_MUCTIEU_MT4"
+        ],
+        "llm_evidence_quote": "Explain the process of elicitation, requirements gathering, functional, structural, and behavioral analysis of a system using UML diagrams: use case diagram, class diagram, sequence diagram, state machine diagram, and activity diagram."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+          "skill_label": "engineering processes",
+          "skill_description": "The systematic approach to the development and maintenance of engineering systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.34033943805237904,
+          "score_rerank": 0.9941533207893372,
+          "combined_score": 0.8633905442419455,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT7",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L02",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "structural and behavioral systems analysis",
+            "analysis and design in software development",
+            "structural analysis",
+            "use case diagram",
+            "user interface design process",
+            "analysis and design process",
+            "software system modeling",
+            "system analysis and design activities",
+            "software development trends",
+            "software design process",
+            "design solutions",
+            "system structure",
+            "system design solutions",
+            "software systems analysis and design",
+            "system requirements specification",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "User Interface Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "structural and behavioral systems analysis"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "structural analysis",
+              "use case diagram"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "user interface design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software system modeling"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT7": [
+              "software development trends"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "design solutions"
+            ],
+            "IT6204_CLO_L1": [
+              "system structure"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L02": [
+              "system requirements specification"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L09": [
+              "User Interface Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 38,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the systematic process of software analysis and design, including requirements gathering, modeling, and documentation, which aligns with the definition of engineering processes for software systems.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_G1",
+          "IT6204_MUCTIEU_MT4"
+        ],
+        "llm_evidence_quote": "Apply the analysis and design process, use software design tools and the UML language to model a specific software system, and build technical design documentation and software solution designs meeting requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+          "skill_label": "data engineering",
+          "skill_description": "The process of developing and constructing systems for implementing data collection and analysis at large scale.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.30173422383415316,
+          "score_rerank": 0.9945251941680908,
+          "combined_score": 0.8559670001013033,
+          "evidence_ids": [
+            "IT6204_MOTA_MAIN",
+            "IT6204_MUCTIEU_G1",
+            "IT6204_MUCTIEU_MT2",
+            "IT6204_MUCTIEU_MT3",
+            "IT6204_MUCTIEU_MT4",
+            "IT6204_MUCTIEU_MT6",
+            "IT6204_MUCTIEU_MT8",
+            "IT6204_MUCTIEU_MT9",
+            "IT6204_CLO_L1",
+            "IT6204_CLO_L3",
+            "IT6204_BAIHOC_L01",
+            "IT6204_BAIHOC_L03",
+            "IT6204_BAIHOC_L04",
+            "IT6204_BAIHOC_L05",
+            "IT6204_BAIHOC_L06",
+            "IT6204_BAIHOC_L07",
+            "IT6204_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "systems analysis and design",
+            "data design",
+            "analysis and design in software development",
+            "functional analysis",
+            "requirements gathering process",
+            "data design process",
+            "analysis and design process",
+            "software system modeling",
+            "system analysis and design activities",
+            "software design process",
+            "models and documentation",
+            "information technology knowledge",
+            "system design solutions",
+            "software systems analysis and design",
+            "System Functional Analysis Using Use Case Diagrams",
+            "System Business Analysis Using Activity Diagrams",
+            "System Structural Analysis Using Class Diagrams",
+            "Object Interaction Analysis Using Sequence Diagrams",
+            "Object State Analysis Using State Diagrams",
+            "Class and Data Design"
+          ],
+          "evidence_mentions": {
+            "IT6204_MOTA_MAIN": [
+              "systems analysis and design",
+              "data design"
+            ],
+            "IT6204_MUCTIEU_G1": [
+              "analysis and design in software development"
+            ],
+            "IT6204_MUCTIEU_MT2": [
+              "functional analysis",
+              "requirements gathering process"
+            ],
+            "IT6204_MUCTIEU_MT3": [
+              "data design process"
+            ],
+            "IT6204_MUCTIEU_MT4": [
+              "analysis and design process",
+              "software system modeling"
+            ],
+            "IT6204_MUCTIEU_MT6": [
+              "system analysis and design activities"
+            ],
+            "IT6204_MUCTIEU_MT8": [
+              "software design process"
+            ],
+            "IT6204_MUCTIEU_MT9": [
+              "models and documentation"
+            ],
+            "IT6204_CLO_L1": [
+              "information technology knowledge"
+            ],
+            "IT6204_CLO_L3": [
+              "system design solutions"
+            ],
+            "IT6204_BAIHOC_L01": [
+              "software systems analysis and design"
+            ],
+            "IT6204_BAIHOC_L03": [
+              "System Functional Analysis Using Use Case Diagrams"
+            ],
+            "IT6204_BAIHOC_L04": [
+              "System Business Analysis Using Activity Diagrams"
+            ],
+            "IT6204_BAIHOC_L05": [
+              "System Structural Analysis Using Class Diagrams"
+            ],
+            "IT6204_BAIHOC_L06": [
+              "Object Interaction Analysis Using Sequence Diagrams"
+            ],
+            "IT6204_BAIHOC_L07": [
+              "Object State Analysis Using State Diagrams"
+            ],
+            "IT6204_BAIHOC_L08": [
+              "Class and Data Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software systems analysis and design (UML modeling, requirements, and UI/data design). While it covers 'data design' in the context of software architecture and class modeling, it does not teach 'data engineering' as defined by ESCO, which involves large-scale data collection and analysis systems (e.g., ETL pipelines, big data infrastructure, or data warehousing). The evidence provided relates to application-level data modeling, not data engineering.",
+        "llm_evidence_ids": [
+          "IT6204_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Trình bày được quy trình thiết kế lớp, thiết kế dữ liệu và thiết kế giao diện"
+      }
+    ]
+  }
+}

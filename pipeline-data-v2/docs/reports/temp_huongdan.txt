@@ -1,0 +1,332 @@
+Tôi sẽ đọc file docx trước, vì nội dung của nó chưa có trong ngữ cảnh.Có một lưu ý trước: file 
+bao1_rut_gon_bo_sung_KG.docx
+ thực ra là bản thảo 
+WasteWise-IoT
+, chủ đề khác hẳn. Tôi coi nó là khuôn cấu trúc và văn phong của nhóm: không claim "đầu tiên", đo từng lớp riêng, ghi rõ giới hạn, đánh dấu 
+[CẦN BỔ SUNG]
+. Nếu nó không phải khuôn mẫu thì bảo tôi.
+1. Bài báo nên viết về gì
+Có hai hướng, và chọn một. Tôi chọn hướng A.
+Hướng A (nên chọn):
+ xây KG chương trình đào tạo liên kết ESCO, đánh giá chất lượng ánh xạ học phần → kỹ năng, và dùng KG để phân tích độ phủ năng lực theo 30 nghề.
+Hướng B (không nên):
+ làm thêm student model initialization như bài Grubišić. Hướng này cần dữ liệu sinh viên mà mày không có.
+Luận điểm trung tâm:
+ LLM đề xuất khái niệm và ứng viên, còn quyết định cuối (xác nhận cạnh, phân tầng, độ phủ) do các bước xếp hạng, ngưỡng và quy tắc Cypher kiểm soát được và truy vết được. Đây là cùng tinh thần "để logic cho tầng hình thức" của bài legal.
+Tên gợi ý:
+ 
+Xây dựng đồ thị tri thức chương trình đào tạo liên kết chuẩn kỹ năng ESCO bằng LLM và truy xuất lai: ánh xạ học phần–kỹ năng và phân tích độ phủ nghề nghiệp (trường hợp ngành HTTT)
+.
+Ba đóng góp, ở mức hệ thống:
+Pipeline ánh xạ có bằng chứng: CLO/bài học → concept → ESCO, gồm hybrid retrieval, CrossEncoder rerank và xác thực. Mỗi cạnh 
+TEACHES_*
+ mang theo 
+evidence_sources
+, 
+matched_mentions
+ và điểm.
+Lược đồ KG tách ba tầng: cấu trúc CTĐT, chuẩn ESCO, và tầng cầu nối 
+ConceptTag
+/
+EVIDENCE_FOR
+. Tầng cầu nối cho phép truy vết CLO → bài → concept → kỹ năng.
+Lớp quy tắc Cypher cho phân tầng cạnh, độ phủ và khoảng trống kỹ năng của 30 nghề, cùng đánh giá riêng từng lớp.
+Không claim:
+ thuật toán retrieval mới, "độ chính xác tuyệt đối", suy diễn Description Logic (Neo4j không có HermiT), hay "đầu tiên trên thế giới".
+2. Hai bài tham khảo đóng vai trò khác nhau
+Bài legal (HUST)
+ là khuôn phương pháp, và có thể mượn gần như nguyên cấu trúc:
+Chuỗi LLM extraction → populate KG → tầng quy tắc hình thức → đánh giá so với baseline rule-based và LLM thuần.
+Cách chunk có ngữ cảnh (prefix) và gold standard hai người chú thích kèm Cohen's κ.
+Phần limitations trung thực.
+Chỗ phải làm khác: bài legal dùng DL equivalent-class axioms trên OWL, còn mày dùng property graph. Gọi lớp của mày là "quy tắc suy diễn bằng Cypher". Mày còn yếu hơn ở điểm gold standard, nên phải làm chặt hơn: họ chỉ có 290 mệnh đề và 2 sinh viên chú thích, mà multi-label κ chỉ 0,577.
+Bài student model (Grubišić)
+ không phải lõi. Nó hợp để:
+Đặt trong Related Work: đồ thị miền kiến thức, "representative subset" bằng longest path trong từng graph unit.
+Đặt trong Future Work: từ KG của mày (đồ thị 
+TIEN_QUYET
+ + kỹ năng) chọn tập kỹ năng đại diện cho bài test đầu vào.
+Đừng trích nó như bằng chứng đã kiểm chứng. Bảng 2 của họ cho thấy phân bố AC-ware (6,1,5,3,4) và giảng viên (0,1,11,6,1) lệch nhau khá nhiều. Họ kết luận "không khác biệt" từ p = 0,1518 với n = 33, nên kiểm định thiếu power. Không bác bỏ được H0 không có nghĩa là hai cách tương đương.
+3. Cần sửa trong tài liệu pipeline trước khi viết
+Layer 5 mâu thuẫn:
+ phần Purpose nói LLM cross-check, phần Components ghi "Chuyên gia / LLM Queue", còn tên layer là Human-in-the-loop. Trong bài phải chốt một trong ba: LLM-judge, người, hay lai. Nếu là lai thì báo cáo tỷ lệ mẫu do người duyệt.
+Gemini vừa trích xuất vừa xác thực
+ nên có nguy cơ tự xác nhận. Dùng model khác cho verification, hoặc báo cáo bằng người trên mẫu.
+Câu overclaim
+ ("chất lượng tuyệt đối", "vô cùng ổn định") phải bỏ. Chữ "kết lai" là lỗi gõ, sửa thành "kết hợp".
+"Phễu 5 lớp"
+ không khớp Layer 00–10. Trong bài mô tả lại thành 6 giai đoạn sạch (xem 4.2).
+ESCO là tiếng Anh, đề cương là tiếng Việt:
+ bước dịch ở luồng M2/M3 là nguồn lỗi lan truyền. Phải đo riêng, hoặc đối chiếu với embedding đa ngữ.
+Giá trị 
+RERANK_THRESHOLD_*
+, 
+RRF_K
+, Top-K
+ chưa có số. Phải tune trên tập dev, không dùng tập test.
+Tiêu chí chọn 30 nghề
+ chưa nêu. Phải có (ví dụ nhóm nghề ICT liên quan HTTT) và nói rõ cách xử lý 
+essential
+ và 
+optional
+.
+4. Dàn ý tiếng Việt, chi tiết từ phần phương pháp
+4.1 Bài toán và ký hiệu.
+ CTĐT gồm tập học phần C. Mỗi học phần c có tập đơn vị bằng chứng E(c), gồm CLO, bài học và mục tiêu. ESCO gồm kỹ năng S và 30 nghề O, mỗi nghề o có Ess(o) ⊆ S và Opt(o) ⊆ S. Mục tiêu là tìm tập cạnh có trọng số T ⊆ C × S, rồi tính độ phủ:
+Cov(o) = |{s ∈ Ess(o) : ∃c, (c,s) ∈ T, tier(c,s) ≥ τ}| / |Ess(o)|
+4.2 Pipeline sáu giai đoạn.
+(1) Kiểm tra đầu vào và tạo evidence unit, có prefix ngữ cảnh (tên môn, mục tiêu).
+(2) Trích xuất concept: LLM trả JSON 
+{text, normalized, loai ∈ {teach, support}}
+. Quy tắc: không bịa, giữ thuật ngữ gốc, tách các ý.
+(3) Hybrid retrieval: BM25 và FAISS trên 
+preferred_label
+ + 
+alternative_labels
+ (+ 
+description
+), hợp nhất bằng RRF: score(k) = Σ_r 1/(RRF_K + rank_r(k)).
+(4) Rerank bằng CrossEncoder. Hai ngưỡng τ_acc và τ_rej chia ba vùng: chấp nhận, loại, vùng xám. Vùng xám chuyển sang bước 5.
+(5) Xác thực chéo: LLM-judge (model khác) trả 
+{valid, confidence, reasoning}
+. Người duyệt một mẫu phân tầng.
+(6) Hậu xử lý: gộp bằng chứng về cạnh (c, s) và tính điểm cuối
+ final = α·rerank + β·validation_conf + γ·đa dạng nguồn (CLO và Bài cùng ủng hộ thì cao hơn). Cạnh 
+TEACHES_SKILL
+ hay 
+TEACHES_KNOWLEDGE
+ được quyết định 
+tất định
+ bằng 
+skill_type
+ của ESCO, không do LLM chọn.
+4.3 Lược đồ KG.
+ Chỉ cần một bảng ba nhóm thay vì liệt kê hết:
+Cấu trúc CTĐT: 
+ChuongTrinhDaoTao
+, 
+NhomHocPhan
+, 
+HocPhan
+, 
+MucTieuHocPhan
+, 
+CLO
+, 
+Bai
+.
+Chuẩn ESCO: 
+KyNangESCO
+, 
+NgheNghiepESCO
+, 
+REQUIRES_SKILL
+.
+Cầu nối: 
+ConceptTag
+, 
+HAS_CONCEPT
+, 
+EVIDENCE_FOR
+, 
+TEACHES_*
+.
+Nhấn mạnh provenance: mỗi cạnh 
+TEACHES_*
+ mang 
+retrieval_score
+, 
+rerank_score
+, 
+validation_confidence
+, 
+evidence_sources
+, 
+matched_mentions
+, 
+llm_reasoning
+, 
+tier
+. Nói thẳng rằng 
+SUPPORTS_*
+ (luồng M5) nằm ngoài phạm vi đánh giá chính, nếu đúng như vậy.
+4.4 Lớp quy tắc Cypher
+ (đối ứng tầng DL của bài legal):
+R1 phân tầng cạnh theo điểm và số nguồn bằng chứng.
+R2 độ phủ theo nghề.
+R3 khoảng trống (kỹ năng 
+essential
+ chưa có học phần nào dạy).
+R4 kiểm tra nhất quán, ví dụ cạnh chỉ có bằng chứng từ concept 
+support
+ thì không được lên tầng cao.
+Ví dụ R2 (tên giá trị 
+tier
+ và 
+importance_type
+ cần đối chiếu dữ liệu thật):
+MATCH (o:NgheNghiepESCO {occupation_uri:$o})-[r:REQUIRES_SKILL]->(s:KyNangESCO)
+WHERE r.importance_type = 'essential'
+OPTIONAL MATCH (h:HocPhan)-[t:TEACHES_SKILL|TEACHES_KNOWLEDGE]->(s)
+WHERE t.tier IN $acceptedTiers
+WITH s, count(h) AS n
+RETURN sum(CASE WHEN n>0 THEN 1 ELSE 0 END)*1.0/count(s) AS coverage
+Một giới hạn phải ghi: Neo4j theo closed-world, nên "không có cạnh" bị hiểu là "không dạy". Bài legal có bàn open-world, mày cần bàn ngược lại.
+5. Thực nghiệm và các phần sau
+5.1 Thiết lập
+Dữ liệu:
+ bảng thống kê số học phần, CLO, bài, concept, cạnh, nghề và kỹ năng ESCO.
+Gold standard:
+ mẫu phân tầng theo học phần, ít nhất hai người chú thích độc lập, một giảng viên phân xử, báo cáo Cohen's κ. Cỡ mẫu nên cố gắng vài trăm cặp, vì bài legal chỉ 290 là bị chính họ gọi là pilot.
+Baseline:
+ B1 LLM-only (cho thẳng danh sách ESCO hoặc để tự gợi ý), B2 BM25, B3 FAISS, B4 hybrid RRF, B5 hybrid + CrossEncoder, B6 full (thêm xác thực).
+Chỉ số:
+ Recall@K và MRR cho retrieval. Precision, Recall, F1 ở mức cạnh. Chi phí duyệt tay. Khoảng tin cậy bằng bootstrap.
+Chia tập:
+ tune ngưỡng trên tập dev, khóa cấu hình rồi mới chạy test. Chia theo học phần để tránh rò rỉ giữa bài của cùng một môn.
+5.2 Kết quả
+ (mỗi mục một bảng hoặc hình)
+Retrieval: Recall@K của BM25, FAISS, hybrid.
+Ablation B1→B6.
+Tác động của bước xác thực: số cạnh bị loại, tỷ lệ cứu đúng và tỷ lệ loại nhầm.
+Thống kê KG sau khi dựng.
+Độ phủ 30 nghề:
+ heatmap nghề × nhóm kỹ năng, kèm danh sách khoảng trống lớn nhất.
+Case study truy vết:
+ một ca xuất thật từ Neo4j (CLO → Bài → ConceptTag → KyNangESCO), kèm câu Cypher.
+Phân tích lỗi: dịch sai, thuật ngữ đa nghĩa, khác mức độ tổng quát (concept quá rộng so với kỹ năng ESCO).
+5.3 Thảo luận và giới hạn.
+ Cần nói đến:
+Kết quả chỉ đúng cho một CTĐT và 30 nghề, chưa khái quát được.
+Phụ thuộc chất lượng đề cương và bước dịch.
+Hai cái "thẩm định" (LLM-judge và gold) chưa độc lập hoàn toàn.
+Độ phủ tính theo bằng chứng văn bản, không đo năng lực thật của sinh viên.
+Kiểm định thống kê và chi phí API.
+5.4 Kết luận và hướng phát triển.
+ Mở rộng sang nhiều CTĐT, tích hợp chọn kỹ năng đại diện cho test đầu vào (hướng Grubišić) khi có dữ liệu sinh viên, và so sánh với đánh giá của nhà tuyển dụng.
+6. Việc cần làm ngay
+Chốt Layer 5 là người, LLM hay lai.
+Lấy các giá trị 
+RERANK_THRESHOLD_*
+, 
+RRF_K
+, Top-K, tên model và phiên bản.
+Viết tiêu chí chọn 30 nghề.
+Tạo gold standard và đo κ.
+Chạy ablation B1–B6 và xuất độ phủ bằng Cypher.
+Tôi có thể viết trọn văn bản tiếng Việt cho Mục 3 trở đi (phương pháp, thực nghiệm, thảo luận, kết luận) theo văn phong của bản WasteWise, để trống các ô số liệu bằng 
+[CẦN BỔ SUNG]
+. Mày muốn tôi viết phần đó luôn không?
+Bố cục, tên đề xuất và Abstract
+1. Tên đề xuất
+Tôi xếp theo thứ tự ưu tiên. Tên nên nêu 
+phương pháp
+ và 
+đối tượng
+, tránh những từ không chứng minh được như "tự động hoàn toàn" hay "chính xác cao".
+Đồ thị tri thức chương trình đào tạo liên kết ESCO bằng mô hình ngôn ngữ lớn và truy xuất lai: ánh xạ học phần–kỹ năng và phân tích độ phủ nghề nghiệp (trường hợp ngành Hệ thống thông tin)
+ 
+EN: LLM-Assisted Knowledge Graph of a Curriculum Aligned with ESCO via Hybrid Retrieval: Course–Skill Mapping and Occupational Coverage Analysis for Information Systems.
+Ánh xạ có bằng chứng từ chuẩn đầu ra học phần đến kỹ năng ESCO bằng truy xuất lai, xếp hạng lại và xác thực chéo: xây dựng đồ thị tri thức trên Neo4j
+Từ đề cương đến năng lực nghề nghiệp: đồ thị tri thức truy vết được giữa chương trình đào tạo và 30 nghề ESCO
+Tôi chọn tên 1 làm bản chính. Tên 3 hợp làm tiêu đề phụ hoặc tên bài trình bày.
+2. Câu hỏi nghiên cứu
+RQ1:
+ Pipeline hybrid retrieval + CrossEncoder + xác thực chéo cải thiện chất lượng ánh xạ concept → ESCO bao nhiêu so với các baseline đơn giản hơn?
+RQ2:
+ Một lớp quy tắc Cypher (phân tầng cạnh, kiểm tra nhất quán) có làm kết quả ổn định và truy vết được hơn so với dùng đầu ra LLM trực tiếp không?
+RQ3:
+ KG cho phép trả lời những câu hỏi gì về độ phủ và khoảng trống kỹ năng của CTĐT đối với 30 nghề?
+3. Bố cục bài báo (khoảng 8–10 trang)
+Mục
+Nội dung cần viết
+Hình/Bảng
+Tóm tắt, từ khóa
+Xem phần 4 bên dưới
+–
+1. Giới thiệu
+ (~1 trang)
+Bối cảnh: CTĐT và thị trường lao động lệch pha; việc đối chiếu thủ công tốn công và khó lặp lại. Khoảng trống: ánh xạ nhãn tự động chưa có bằng chứng truy vết được. Nêu RQ1–RQ3 và 3 đóng góp. Đoạn "bài báo 
+không
+ đề xuất" (thuật toán retrieval mới, suy diễn DL).
+–
+2. Nghiên cứu liên quan
+ (~1 trang)
+(a) Ánh xạ chương trình đào tạo/đề cương sang chuẩn kỹ năng (ESCO, O*NET). (b) Hybrid retrieval, RRF, CrossEncoder. (c) LLM trích xuất thông tin kết hợp tầng hình thức (bài legal HUST). (d) KG trong giáo dục và student model (Grubišić), chỉ nêu như hướng liên quan. Kết bằng bảng so sánh các dòng nghiên cứu theo các tiêu chí: LLM, KG, bằng chứng truy vết, đánh giá cạnh.
+Bảng so sánh
+3. Phương pháp
+ (~3 trang, phần quan trọng nhất)
+3.1 Bài toán hình thức
+Ký hiệu C, E(c), S, O, Ess(o), Opt(o), tập cạnh T và công thức độ phủ Cov(o).
+–
+3.2 Tổng quan kiến trúc
+Pipeline sáu giai đoạn, nêu rõ cái gì do LLM làm và cái gì do quy tắc quyết định.
+Hình 1
+3.3 Lược đồ KG
+Ba nhóm: cấu trúc CTĐT, chuẩn ESCO, cầu nối (
+ConceptTag
+, 
+EVIDENCE_FOR
+, 
+TEACHES_*
+). Thuộc tính provenance trên cạnh.
+Hình 2, Bảng 1
+3.4 Tiền xử lý và trích xuất concept
+Evidence unit (CLO, bài), prefix ngữ cảnh, bước dịch Việt → Anh, prompt trích xuất, chuẩn hóa.
+Bảng prompt
+3.5 Truy xuất lai
+BM25 + FAISS, công thức RRF, tham số K.
+Thuật toán 1
+3.6 Xếp hạng lại và xác thực
+Điểm CrossEncoder, hai ngưỡng, vùng xám, LLM-judge (model khác), mẫu duyệt tay.
+Thuật toán 2
+3.7 Hậu xử lý
+Gộp bằng chứng, điểm cuối, phân loại skill/knowledge theo 
+skill_type
+ ESCO.
+–
+3.8 Lớp quy tắc Cypher
+Quy tắc R1–R4 (phân tầng, độ phủ, khoảng trống, nhất quán), một đoạn Cypher mẫu. Bàn về giả định closed-world.
+Bảng quy tắc
+4. Thiết lập thực nghiệm
+ (~1 trang)
+Dữ liệu (1 CTĐT HTTT, 30 nghề, tiêu chí chọn nghề). Gold standard (≥2 người chú thích, phân xử, Cohen's κ). Baseline B1–B6. Chỉ số: Recall@K, MRR, P/R/F1 ở mức cạnh, bootstrap CI. Chia dev/test theo học phần, ngưỡng tune trên dev.
+Bảng thống kê dữ liệu
+5. Kết quả và phân tích
+ (~2 trang)
+5.1 Retrieval. 5.2 Ablation. 5.3 Tác động của xác thực và chi phí duyệt tay. 5.4 Thống kê KG. 5.5 Độ phủ 30 nghề. 5.6 Case study truy vết bằng Cypher. 5.7 Phân tích lỗi.
+Bảng 3–5, Hình 3 (heatmap), Hình 4 (ca truy vết)
+6. Thảo luận và giới hạn
+ (~0,5 trang)
+Một CTĐT, 30 nghề; phụ thuộc đề cương và bước dịch; LLM-judge chưa độc lập hoàn toàn; độ phủ theo văn bản không phải năng lực thật; closed-world; chi phí API.
+–
+7. Kết luận
+ (~0,3 trang)
+Tóm tắt kết quả định lượng, nhắc lại phạm vi. Hướng phát triển: nhiều CTĐT, chọn kỹ năng đại diện cho kiểm tra đầu vào khi có dữ liệu sinh viên, đối chiếu với đánh giá của nhà tuyển dụng.
+–
+Tài liệu tham khảo
+ESCO, RRF (Cormack et al.), BM25, FAISS, Sentence-BERT/CrossEncoder, RAG (Lewis et al.), bài legal HUST, Grubišić et al. 2020, Hogan et al. (Knowledge Graphs).
+–
+Lưu ý khi viết:
+Mọi con số trong Kết quả phải đến từ lần chạy thật. Chưa có thì ghi 
+[CẦN BỔ SUNG]
+, đừng ước lượng.
+Đừng viết "chuyên gia thẩm định đảm bảo chất lượng tuyệt đối". Nếu có thẩm định người, hãy báo số người, tiêu chí và κ.
+Phần 3.8 là chỗ phân biệt bài của mày với một bài chỉ "gọi LLM rồi lưu Neo4j". Nó cần có ít nhất một thí nghiệm hoặc ví dụ cho thấy quy tắc thay đổi kết quả.
+4. Abstract đề xuất (tiếng Việt)
+Số liệu để trong dấu 
+[ ]
+, thay bằng kết quả thật trước khi nộp.
+Tóm tắt.
+ Việc đối chiếu chuẩn đầu ra của chương trình đào tạo (CTĐT) với yêu cầu kỹ năng của thị trường lao động thường được thực hiện thủ công, khó lặp lại và thiếu bằng chứng truy vết. Bài báo trình bày một quy trình xây dựng đồ thị tri thức cho CTĐT ngành Hệ thống thông tin, liên kết với danh mục kỹ năng và nghề nghiệp chuẩn Châu Âu (ESCO) trên Neo4j. Từ chuẩn đầu ra và bài học của từng học phần, mô hình ngôn ngữ lớn trích xuất các khái niệm chuyên môn; các khái niệm này được ánh xạ tới kỹ năng ESCO bằng truy xuất lai (BM25 và FAISS, hợp nhất bằng RRF), xếp hạng lại bằng CrossEncoder và xác thực chéo. Mỗi cạnh 
+TEACHES_SKILL
+ hoặc 
+TEACHES_KNOWLEDGE
+ lưu điểm số, nguồn bằng chứng và lập luận kèm theo. Một lớp quy tắc truy vấn Cypher phân tầng độ tin cậy của cạnh, kiểm tra tính nhất quán và tính độ phủ kỹ năng theo từng nghề, trong đó mô hình ngôn ngữ không trực tiếp quyết định kết quả cuối. Trên dữ liệu gồm [N] học phần và 30 nghề ESCO, so với [baseline tốt nhất], phương pháp đạt F1 ở mức cạnh [X]% (khoảng tin cậy 95%: [..]) và Recall@[K] của truy xuất là [Y]%, với độ đồng thuận người chú thích κ = [Z]. Phân tích độ phủ cho thấy CTĐT đáp ứng [A]% kỹ năng thiết yếu trung bình của 30 nghề và chỉ ra [B] nhóm khoảng trống chính. Kết quả cho thấy tính khả thi của việc xây dựng KG có truy vết trong phạm vi một CTĐT; chúng chưa cho phép khái quát sang các ngành khác, đồng thời độ phủ được đo theo nội dung đề cương chứ không phản ánh năng lực thực tế của người học.
+Từ khóa:
+ đồ thị tri thức; chương trình đào tạo; ESCO; mô hình ngôn ngữ lớn; truy xuất lai; Neo4j.
+Giải thích các lựa chọn trong abstract:
+Chỉ khẳng định những gì đo được: F1 có khoảng tin cậy, κ của người chú thích.
+Câu cuối nêu giới hạn ngay trong tóm tắt. Phản biện hiểu đó là sự trung thực, không phải điểm yếu.
+Nếu không có baseline LLM-only hay ablation thì phải bỏ cụm "so với [baseline tốt nhất]". Chưa so sánh thì không được viết như đã so sánh.
+Nếu mày gửi số liệu thật (Recall@K, F1 các cấu hình, độ phủ 30 nghề), tôi sẽ điền abstract và viết trọn Mục 3 trở đi, giữ đúng văn phong bản WasteWise.

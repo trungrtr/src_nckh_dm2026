@@ -1,0 +1,174 @@
+{
+  "course_code": "SC6212",
+  "course_title": "Java Programming",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 8,
+    "skill_count": 5,
+    "knowledge_count": 3,
+    "tier_distribution": {
+      "PRIMARY": 8,
+      "SECONDARY": 0,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "use object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "confidence": 0.9178740971567156,
+      "cross_encoder_score": 0.9794008135795593,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches object-oriented programming (OOP) in Java, covering classes, objects, encapsulation, inheritance, polymorphism, and abstraction, and requires students to apply these techniques in practical programming tasks.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.2",
+          "SC6212_BAIHOC_L03",
+          "SC6212_BAIHOC_L04"
+        ],
+        "quote": "Rèn luyện kỹ năng viết chương trình Java từ mức độ đơn giản đến trung bình, vận dụng đúng các kỹ thuật lập trình hướng đối tượng."
+      }
+    },
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.8248740634553706,
+      "cross_encoder_score": 0.979516863822937,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly includes modules on basic Graphical User Interface (GUI) programming in Java, which supports the skill of designing application interfaces.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.1",
+          "SC6212_BAIHOC_L11",
+          "SC6212_BAIHOC_L12"
+        ],
+        "quote": "At the same time, grasp the principles of building basic Java applications with graphical user interfaces."
+      }
+    },
+    {
+      "preferred_label": "use an application-specific interface",
+      "esco_uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+      "confidence": 0.8218919401797351,
+      "cross_encoder_score": 0.9754669666290283,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course teaches how to build basic Java GUI applications, but this is a specific programming task, not the general skill of using application-specific interfaces (which refers to interacting with existing, complex software interfaces). The evidence does not support the broader ESCO definition.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.1",
+          "SC6212_BAIHOC_L11"
+        ],
+        "quote": "At the same time, grasp the principles of building basic Java applications with graphical user interfaces."
+      }
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.8146149136888724,
+      "cross_encoder_score": 0.9456638693809509,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches programming techniques, data handling (arrays, collections, I/O), and database connectivity (JDBC) to implement complete applications, which directly aligns with the skill of developing data processing applications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.2",
+          "SC6212_BAIHOC_L09"
+        ],
+        "quote": "Students have the ability to analyze problems, design solutions, and implement complete Java programs."
+      }
+    },
+    {
+      "preferred_label": "use automatic programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "confidence": 0.8057869934814412,
+      "cross_encoder_score": 0.9248051643371582,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course teaches manual programming and software development in Java. There is no evidence of teaching 'automatic programming' (using tools to generate code from specifications/diagrams).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.2"
+        ],
+        "quote": "Trains skills in writing Java programs from simple to intermediate levels, properly applying object-oriented programming techniques."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "Java (computer programming)",
+      "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+      "confidence": 0.8759144592253769,
+      "cross_encoder_score": 0.9560385346412659,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly covers the syntax, principles, and libraries of Java, fulfilling the requirements for teaching the knowledge of the Java programming language.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.1",
+          "SC6212_CLO_L1"
+        ],
+        "quote": "Equips students with foundational knowledge of the Java programming language, including basic syntax, control structures, object-oriented programming, and standard libraries."
+      }
+    },
+    {
+      "preferred_label": "computer programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "confidence": 0.8613263715618434,
+      "cross_encoder_score": 0.9217235445976257,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course teaches the fundamental techniques of computer programming, including problem analysis, design, and implementation, using Java as the primary language.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.2",
+          "SC6212_CLO_L2"
+        ],
+        "quote": "Trains skills in writing Java programs from simple to intermediate levels, properly applying object-oriented programming techniques. Students have the ability to analyze problems, design solutions, and implement complete Java programs."
+      }
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.8277069913384963,
+      "cross_encoder_score": 0.9781162738800049,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches database connectivity using JDBC, which is a fundamental tool and methodology for database development and interaction within Java applications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6212_MUCTIEU_4.1",
+          "SC6212_BAIHOC_L09"
+        ],
+        "quote": "Students understand how to handle arrays, strings, collections, exceptions, input/output operations, and database connectivity using JDBC."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

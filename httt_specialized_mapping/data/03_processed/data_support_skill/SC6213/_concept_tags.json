@@ -1,0 +1,79 @@
+{
+  "course_code": "SC6213",
+  "concept_tags": [
+    {
+      "text": "Databases",
+      "normalized": "databases",
+      "loai": "foundational"
+    },
+    {
+      "text": "Computer networking",
+      "normalized": "computer networking",
+      "loai": "foundational"
+    },
+    {
+      "text": "Basic Java programming",
+      "normalized": "basic java programming",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6213",
+      "concept_tag": "databases",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6213",
+      "concept_tag": "computer networking",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6213",
+      "concept_tag": "basic java programming",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "basic java programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+      "esco_label": "WildFly",
+      "confidence": 0.630544,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+      "esco_label": "WildFly",
+      "confidence": 0.630544,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "basic java programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+      "esco_label": "query languages",
+      "confidence": 0.611685,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "computer networking",
+      "esco_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+      "esco_label": "query languages",
+      "confidence": 0.611685,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+      "esco_label": "query languages",
+      "confidence": 0.611685,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 5
+  }
+}

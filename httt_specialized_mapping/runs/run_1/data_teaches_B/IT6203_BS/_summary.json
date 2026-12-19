@@ -1,0 +1,263 @@
+{
+  "course_code": "IT6203_BS",
+  "course_title": "Nguyên lý hệ điều hành",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 13,
+    "skill_count": 10,
+    "knowledge_count": 3,
+    "tier_distribution": {
+      "PRIMARY": 12,
+      "SECONDARY": 1,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "plan product management",
+      "esco_uri": "http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a",
+      "confidence": 0.8313630262362343,
+      "cross_encoder_score": 0.9875338077545166,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on operating system principles (CPU scheduling, memory management, process management). 'Plan product management' refers to business/sales strategy and market forecasting, which is entirely unrelated to the technical domain of operating systems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1",
+          "IT6203_BS_CLO_L1"
+        ],
+        "quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      }
+    },
+    {
+      "preferred_label": "manage schedule of tasks",
+      "esco_uri": "http://data.europa.eu/esco/skill/0e1fe34b-f4e7-4642-8c8b-5a05ac3438e5",
+      "confidence": 0.8187957786924617,
+      "cross_encoder_score": 0.9881076216697693,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course teaches CPU scheduling and process management, which are fundamental forms of task scheduling within a computing system. While the ESCO skill is often used in a business context, the technical ability to manage and prioritize system tasks (processes) via scheduling algorithms is a direct application of the course content.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G2",
+          "IT6203_BS_CLO_L2"
+        ],
+        "quote": "Phân tích và tính toán được các thuật toán lập lịch CPU, giải pháp phòng ngừa và xử lý bế tắc, cũng như các kỹ thuật quản lý bộ nhớ chính, bộ nhớ ngoài và thiết bị ngoại vi."
+      }
+    },
+    {
+      "preferred_label": "manage standard enterprise resource planning system",
+      "esco_uri": "http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081",
+      "confidence": 0.8143957541606816,
+      "cross_encoder_score": 0.9736984372138977,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course teaches operating system resource management (memory, CPU, I/O). This is distinct from 'Enterprise Resource Planning' (ERP) systems, which are business software applications for managing organizational data like inventory, shipping, and payments. There is no evidence of teaching ERP software.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1",
+          "IT6203_BS_CLO_L1"
+        ],
+        "quote": "Giải thích được các khái niệm cơ bản, kiến trúc và cơ chế hoạt động của hệ điều hành, quản lý tiến trình, luồng và các nguyên lý quản lý tài nguyên hệ thống."
+      }
+    },
+    {
+      "preferred_label": "establish an Information Security Management System",
+      "esco_uri": "http://data.europa.eu/esco/skill/4918ec9a-0204-4935-8b09-b0112370daa8",
+      "confidence": 0.828191811054306,
+      "cross_encoder_score": 0.9933397173881531,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers 'system protection' in the context of OS-level access control and resource isolation. This is distinct from establishing an Information Security Management System (ISMS), which involves organizational risk management, policy frameworks, and compliance standards.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_BAIHOC_L07"
+        ],
+        "quote": "I/O Device Management and System Protection"
+      }
+    },
+    {
+      "preferred_label": "process data",
+      "esco_uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+      "confidence": 0.8197137481675391,
+      "cross_encoder_score": 0.9840615391731262,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course teaches operating system principles, including process management and resource management, but it does not teach the skill of 'processing data' as defined by ESCO (entering information into a data storage/retrieval system via scanning, manual keying, or electronic transfer).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_CLO_L1",
+          "IT6203_BS_CLO_L2"
+        ],
+        "quote": "Giải thích được các khái niệm cơ bản, kiến trúc và cơ chế hoạt động của hệ điều hành, quản lý tiến trình, luồng và các nguyên lý quản lý tài nguyên hệ thống."
+      }
+    },
+    {
+      "preferred_label": "develop ICT device driver",
+      "esco_uri": "http://data.europa.eu/esco/skill/85616cc4-98bf-4355-9cf1-72ff11752848",
+      "confidence": 0.7952593047157855,
+      "cross_encoder_score": 0.9528815746307373,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course covers the principles of I/O device management within an operating system, but it does not teach the software development skill of creating ICT device drivers.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_CLO_L2"
+        ],
+        "quote": "Phân tích và tính toán được các thuật toán lập lịch CPU, giải pháp phòng ngừa và xử lý bế tắc, cũng như các kỹ thuật quản lý bộ nhớ chính, bộ nhớ ngoài và thiết bị ngoại vi."
+      }
+    },
+    {
+      "preferred_label": "manage database",
+      "esco_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+      "confidence": 0.8057447162648911,
+      "cross_encoder_score": 0.9693910479545593,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on operating system principles (process, memory, and device management). It does not teach database design, query languages, or database management systems (DBMS), which are the core components of the 'manage database' competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      }
+    },
+    {
+      "preferred_label": "administer ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3",
+      "confidence": 0.792976322587777,
+      "cross_encoder_score": 0.9497025012969971,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "The course teaches the theoretical principles of how an operating system manages resources (CPU, memory, I/O). It does not provide instruction on the practical administration of ICT systems, such as user management, system configuration, or hardware/software installation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      }
+    },
+    {
+      "preferred_label": "manage changes in ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/1e7ed56a-6d6b-422f-962e-38543d150755",
+      "confidence": 0.7495347262039722,
+      "cross_encoder_score": 0.9004864692687988,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "The course covers operating system theory and resource management algorithms. It does not teach the professional skill of managing changes in an ICT system, such as planning upgrades, version control, or system rollback procedures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      }
+    },
+    {
+      "preferred_label": "maintain ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5",
+      "confidence": 0.7228263014009864,
+      "cross_encoder_score": 0.8630693554878235,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers fundamental aspects of operating system resource management, including process, memory, and I/O device management. This provides the necessary technical foundation for maintaining and monitoring the operational efficiency of an ICT system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_CLO_L1",
+          "IT6203_BS_CLO_L2",
+          "IT6203_BS_BAIHOC_L07"
+        ],
+        "quote": "Explain basic concepts, architecture, and operating mechanisms of operating systems, process and thread management, and system resource management principles."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "Process-based management",
+      "esco_uri": "http://data.europa.eu/esco/skill/d5a59ca8-2e91-472e-8571-d12ce4478679",
+      "confidence": 0.8364297020495641,
+      "cross_encoder_score": 0.9911113381385803,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course teaches 'process management' in the context of Operating Systems (CPU scheduling, thread management), which refers to the OS kernel's management of execution units. This is distinct from the ESCO competency 'Process-based management', which refers to a business/ICT methodology for planning and overseeing resources to meet organizational goals.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MOTA_MAIN",
+          "IT6203_BS_BAIHOC_L02"
+        ],
+        "quote": "Quản lý tiến trình (process)"
+      }
+    },
+    {
+      "preferred_label": "operating systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272",
+      "confidence": 0.8289882034644143,
+      "cross_encoder_score": 0.9726328253746033,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course explicitly covers the core architecture, principles, and management mechanisms of operating systems as defined in the ESCO competency, supported by multiple learning outcomes and syllabus modules.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1",
+          "IT6203_BS_CLO_L1"
+        ],
+        "quote": "Demonstrate foundational knowledge of operating system principles, including an overview of operating systems, process management, CPU scheduling, deadlock handling, main memory management, secondary storage, and input/output device management."
+      }
+    },
+    {
+      "preferred_label": "ICT help platforms",
+      "esco_uri": "http://data.europa.eu/esco/skill/778ca7ad-6c5d-4868-9b96-a7777dca799c",
+      "confidence": 0.8366077396237966,
+      "cross_encoder_score": 0.9776970148086548,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "The course teaches the internal architecture and resource management of operating systems. It does not cover ICT help platforms, which are user-facing support systems or help-desk software for troubleshooting OS issues.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "quote": "Demonstrate foundational knowledge of operating system principles, including an overview of operating systems, process management, CPU scheduling, deadlock handling, main memory management, secondary storage, and input/output device management."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

@@ -1,0 +1,61 @@
+{
+  "course_code": "SC6215",
+  "concept_tags": [
+    {
+      "text": "foundational programming",
+      "normalized": "foundational programming",
+      "loai": "foundational"
+    },
+    {
+      "text": "data structures",
+      "normalized": "data structures",
+      "loai": "cognitive"
+    },
+    {
+      "text": "HTML",
+      "normalized": "html",
+      "loai": "cognitive"
+    },
+    {
+      "text": "CSS",
+      "normalized": "css",
+      "loai": "cognitive"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6215",
+      "concept_tag": "foundational programming",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6215",
+      "concept_tag": "data structures",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6215",
+      "concept_tag": "html",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6215",
+      "concept_tag": "css",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "foundational programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "esco_label": "computer programming",
+      "confidence": 0.81762,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 4,
+    "total_has_concept_edges": 4,
+    "total_evidence_for_edges": 1
+  }
+}

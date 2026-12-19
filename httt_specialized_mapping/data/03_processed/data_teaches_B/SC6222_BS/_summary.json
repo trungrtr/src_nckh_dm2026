@@ -1,0 +1,242 @@
+{
+  "course_code": "SC6222_BS",
+  "course_title": "Tích hợp hệ thống phần mềm",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 12,
+    "skill_count": 2,
+    "knowledge_count": 10,
+    "tier_distribution": {
+      "PRIMARY": 9,
+      "SECONDARY": 3,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "ICT safety",
+      "esco_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+      "confidence": 0.7905225456052468,
+      "cross_encoder_score": 0.9257453083992004,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). It does not contain any instructional content, learning outcomes, or modules related to ICT safety, personal data protection, or digital identity protection.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1",
+          "SC6222_BS_CLO_L1"
+        ],
+        "quote": "Trang bị cho sinh viên các khái niệm, phương pháp, kỹ thuật và công nghệ tiên tiến như XML, XSD, XSLT, JSON, DOM và Web API trong tích hợp hệ thống phần mềm."
+      }
+    },
+    {
+      "preferred_label": "collect cyber defence data",
+      "esco_uri": "http://data.europa.eu/esco/skill/fcbb3a90-cdde-49ff-9ecc-8e2c0a6dfca2",
+      "confidence": 0.7270578570975976,
+      "cross_encoder_score": 0.8567084074020386,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches Web API development and integration. It does not cover cyber defence, network security, or the collection of data for cyber defence purposes (e.g., logs, packet capturing, or threat intelligence).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_MUCTIEU_G2",
+          "SC6222_BS_CLO_L2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích yêu cầu, thiết kế, xây dựng Web API hoàn chỉnh và phát triển ứng dụng gọi Web API để tích hợp với nhiều nền tảng khác nhau."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "Ajax Framework",
+      "esco_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "confidence": 0.8738973339165785,
+      "cross_encoder_score": 0.9555155038833618,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "While the course covers JSON and DOM, which are components used in Ajax, it does not teach the Ajax framework itself as a software development environment or its specific features for web application development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L1",
+          "SC6222_BS_BAIHOC_L06"
+        ],
+        "quote": "Giải thích được các khái niệm, kiến trúc và công nghệ tích hợp hệ thống phần mềm gồm XML, XSD, XSLT, JSON, DOM và RESTful Web Service."
+      }
+    },
+    {
+      "preferred_label": "World Wide Web Consortium standards",
+      "esco_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+      "confidence": 0.8577781977645169,
+      "cross_encoder_score": 0.9662672877311707,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches W3C standards such as XML, XSD, XSLT, JSON, and DOM, which are foundational W3C specifications used for data representation and transformation in web applications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1",
+          "SC6222_BS_CLO_L1"
+        ],
+        "quote": "Equips students with advanced concepts, methods, techniques, and technologies such as XML, XSD, XSLT, JSON, DOM, and Web API for software system integration."
+      }
+    },
+    {
+      "preferred_label": "ICT architectural frameworks",
+      "esco_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+      "confidence": 0.8519639409798813,
+      "cross_encoder_score": 0.9825275540351868,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers software system integration architectures and technologies (RESTful Web Services), which are core components of ICT architectural frameworks for distributed systems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      }
+    },
+    {
+      "preferred_label": "web analytics",
+      "esco_uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
+      "confidence": 0.8502854010172901,
+      "cross_encoder_score": 0.9797514081001282,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). Web analytics involves the measurement and analysis of user behavior on websites, which is outside the scope of this curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      }
+    },
+    {
+      "preferred_label": "mobile device software frameworks",
+      "esco_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+      "confidence": 0.8352816485662062,
+      "cross_encoder_score": 0.9244275689125061,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course teaches Web API development and integration, which is a backend/middleware technology. It does not teach mobile device software frameworks (e.g., Android SDK, iOS frameworks) specifically.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L2"
+        ],
+        "quote": "Design and develop complete Web APIs and Web API client applications for cross-platform integration to meet practical requirements."
+      }
+    },
+    {
+      "preferred_label": "web based collaborative platforms",
+      "esco_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+      "confidence": 0.84713445059651,
+      "cross_encoder_score": 0.9739460349082947,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers technical integration standards and protocols. It does not teach web-based collaborative platforms (e.g., Slack, Trello, SharePoint) as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      }
+    },
+    {
+      "preferred_label": "web services",
+      "esco_uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+      "confidence": 0.829282896985198,
+      "cross_encoder_score": 0.940924882888794,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches RESTful Web Services and the integration of software systems using various protocols and data formats, which aligns with the ESCO definition of web services.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L1",
+          "SC6222_BS_BAIHOC_L09"
+        ],
+        "quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      }
+    },
+    {
+      "preferred_label": "software metrics",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "confidence": 0.8436387779981096,
+      "cross_encoder_score": 0.9910526871681213,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course focuses on integration technologies and API development. It does not cover software metrics, which are used to measure characteristics of software systems for evaluation or development tracking.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equips students with advanced concepts, methods, techniques, and technologies such as XML, XSD, XSLT, JSON, DOM, and Web API for software system integration."
+      }
+    },
+    {
+      "preferred_label": "XQuery",
+      "esco_uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+      "confidence": 0.7250772529224354,
+      "cross_encoder_score": 0.8356192111968994,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "While the course covers XML, XSD, and XSLT, these are taught in the context of data exchange and system integration, not as a database query language like XQuery. There is no mention of XQuery in the curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_CLO_L1"
+        ],
+        "quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+      }
+    },
+    {
+      "preferred_label": "Drupal",
+      "esco_uri": "http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b",
+      "confidence": 0.7300800547915924,
+      "cross_encoder_score": 0.8570183515548706,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course focuses on software system integration technologies (XML, JSON, Web APIs). Drupal is a specific content management system (CMS) framework not covered in the curriculum. The evidence provided lists the technologies taught, none of which include Drupal.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6222_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị cho sinh viên các khái niệm, phương pháp, kỹ thuật và công nghệ tiên tiến như XML, XSD, XSLT, JSON, DOM và Web API trong tích hợp hệ thống phần mềm."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/da6393d5-a53c-4863-abc7-51f36281d74e",
+    "preferred_label": "lean project management",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6013",
+    "course_title": "Information Technology Project Management"
+  },
+  "support_context": {
+    "support_concept_origin": "decision-making under uncertainty; resource allocation mindset; time management",
+    "evidence_text": "capable of identifying and proposing solutions to control project risks, costs, time, and quality"
+  },
+  "scoring": {
+    "final_score": 0.592606,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "While the course focuses on traditional project management, it provides the fundamental knowledge of project lifecycles, resource management, and process optimization that serves as a prerequisite for understanding and applying lean methodologies.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

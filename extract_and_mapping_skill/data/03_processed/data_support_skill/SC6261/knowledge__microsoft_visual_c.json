@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+    "preferred_label": "Microsoft Visual C++",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6261",
+    "course_title": "Human - Computer Interaction"
+  },
+  "support_context": {
+    "support_concept_origin": "accessibility advocacy; visual communication",
+    "evidence_text": "Course: Human - Computer Interaction"
+  },
+  "scoring": {
+    "final_score": 0.613219,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Human-Computer Interaction involves the deployment of interactive products, which often requires the use of software development tools and IDEs like Microsoft Visual C++ to implement the designed interfaces.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,2908 @@
+{
+  "course_code": "SC6214",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+      "preferred_label": "ICT safety",
+      "skill_type": "",
+      "confidence": 0.8344304918689871,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "personal responsibility; Authentication & Authorization; Entity Framework Core"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Model-View-Controller pattern"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "user data security"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "CSS3; web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "input data validation; complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "requirements analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "storage and processing of users' personal data; security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "laws; software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Passing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9305238127708435
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_G4",
+          "SC6214_MUCTIEU_MT5",
+          "SC6214_MUCTIEU_MT12"
+        ],
+        "quote": "Master the principles of Authentication and Authorization to secure applications."
+      },
+      "llm_reasoning": "The course explicitly teaches security measures (Authentication, Authorization, data protection) and legal regulations regarding user data, which are core components of ICT safety."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "preferred_label": "design application interfaces",
+      "skill_type": "skill/competence",
+      "confidence": 0.8232589791367363,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "web application deployment"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Model-View-Controller pattern"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "developer responsibilities"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web application design, building, and operation"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application deployment; software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Layouts"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Practical Project Deployment"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9717848300933838
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT6",
+          "SC6214_CLO_L1"
+        ],
+        "quote": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling."
+      },
+      "llm_reasoning": "The course objectives explicitly include building web interfaces using modern technologies (Razor, HTML5, CSS3) and handling user inputs, which directly maps to designing and programming application interfaces."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+      "preferred_label": "web application security threats",
+      "skill_type": "knowledge",
+      "confidence": 0.8480321866365623,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "web application deployment; modern web architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Dependency Injection"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "user data security; software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces; CSS3"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development; Full-stack"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "security standards; legal regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web application design, building, and operation; web programming"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application deployment; software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Layouts"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security; Pagination"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 6,
+        "esco_extract_skill_rank": 10,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9747453927993774
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_G4",
+          "SC6214_MUCTIEU_MT12",
+          "SC6214_BAIHOC_L06",
+          "SC6214_BAIHOC_L07"
+        ],
+        "quote": "Master the principles of Authentication and Authorization to secure applications."
+      },
+      "llm_reasoning": "The course explicitly covers Authentication, Authorization, and security standards (MT12) and includes dedicated modules for 'Basic Security' (L06) and 'Advanced Security' (L07), which directly support the knowledge of web application security threats and their mitigation."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+      "preferred_label": "ASP.NET",
+      "skill_type": "knowledge",
+      "confidence": 0.8307312477207999,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "ASP.NET Core MVC; web application deployment"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core; Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "HTML5; CSS3"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "testing"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web programming; web application design, building, and operation"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "professional principles; software development processes; web application deployment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 8,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9729340076446533
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MOTA_MAIN",
+          "SC6214_MUCTIEU_G1",
+          "SC6214_MUCTIEU_G2",
+          "SC6214_MUCTIEU_G3"
+        ],
+        "quote": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC."
+      },
+      "llm_reasoning": "The course explicitly teaches ASP.NET Core, including its architecture (MVC), middleware, dependency injection, and database integration via Entity Framework Core, which directly aligns with the knowledge requirements for ASP.NET development."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "preferred_label": "resource description framework query language",
+      "skill_type": "knowledge",
+      "confidence": 0.8268002739703173,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "Entity Framework Core"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization; Model-View-Controller pattern"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core; database management"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "form handling; web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "input data validation; exception handling; complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "testing"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web programming; MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Passing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Entity Framework Core; ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Searching; Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 9,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9430620074272156
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT8"
+        ],
+        "quote": "English: Design and execute data query statements through LINQ and EF Core."
+      },
+      "llm_reasoning": "The course teaches LINQ and Entity Framework Core for relational database querying. It does not cover the Resource Description Framework (RDF) or the SPARQL query language, which are specific to semantic web technologies."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "preferred_label": "software design methodologies",
+      "skill_type": "knowledge",
+      "confidence": 0.8289690617223145,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "web application deployment; modern web architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Middleware; ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core; Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "EF Core; data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web application design, building, and operation; MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Layouts; Data Passing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Practical Project Deployment; Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 24,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9371414184570312
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_CLO_L2",
+          "SC6214_MUCTIEU_MT9"
+        ],
+        "quote": "Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế."
+      },
+      "llm_reasoning": "The course explicitly teaches modern software development processes and the full lifecycle of building a web application from requirements analysis to deployment, which constitutes the core of software design methodologies."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+      "preferred_label": "World Wide Web Consortium standards",
+      "skill_type": "knowledge",
+      "confidence": 0.837361306799476,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "modern web architecture; MVC pattern"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core; Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "EF Core; data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web application design, building, and operation; web programming; MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application deployment; software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Razor Views"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9613102674484253
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT6"
+        ],
+        "quote": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling."
+      },
+      "llm_reasoning": "The course teaches the use of HTML5 and CSS3, which are fundamental W3C standards for web application design and development."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/c4b626c1-e71c-44ec-9f88-042766f37fcc",
+      "preferred_label": "application usability",
+      "skill_type": "knowledge",
+      "confidence": 0.8344699431097501,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "web application deployment; modern web architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Middleware; ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Model-View-Controller pattern"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration; testing"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web application design, building, and operation"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application deployment; software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Razor Views"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Practical Project Deployment; Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 8,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": 19,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9636240005493164
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT6"
+        ],
+        "quote": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling."
+      },
+      "llm_reasoning": "The course teaches web interface development (Razor, HTML5, CSS3) and form handling, but does not explicitly teach the methodology of defining and measuring application usability (learnability, efficiency, usefulness) as defined by the ESCO competency."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+      "preferred_label": "ICT security legislation",
+      "skill_type": "knowledge",
+      "confidence": 0.744788747930914,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "legal regulations; modern web architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Dependency Injection"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "user data security; software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "legal regulations; security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "laws; ethics"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Razor Views"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Entity Framework Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 22,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 7,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8667160868644714
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT5",
+          "SC6214_MUCTIEU_MT12"
+        ],
+        "quote": "Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community."
+      },
+      "llm_reasoning": "The course explicitly includes objectives regarding legal regulations, software licensing, and data security standards, which supports the knowledge of ICT security legislation."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+      "preferred_label": "Waterfall development",
+      "skill_type": "knowledge",
+      "confidence": 0.7414054731979112,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "Entity Framework Core"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization; Model-View-Controller pattern"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Entity Framework Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "software licensing regulations; developer responsibilities; user data security"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "complex business logic"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application development; requirements analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web application design, building, and operation; MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "software development processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Practical Project Deployment; Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 30,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8448499441146851
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_CLO_L2"
+        ],
+        "quote": "Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements."
+      },
+      "llm_reasoning": "The course mentions 'modern software development processes' but does not provide evidence of teaching the specific 'Waterfall' methodology. Modern web development in ASP.NET Core is typically associated with Agile or iterative approaches, not Waterfall."
+    },
+    {
+      "course_code": "SC6214",
+      "course_title": "Web Programming in ASP.NET",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/5acf6408-e084-4202-9442-ffcf0119811c",
+      "preferred_label": "security threats",
+      "skill_type": "knowledge",
+      "confidence": 0.7316937461445839,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC. Upon completion, students will master modern web architecture, the MVC pattern, database operations via Entity Framework Core, user interface building with Razor, form handling and validation, user management with Authentication & Authorization, as well as developing practical applications with basic business logic. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations during the development and deployment of web applications.\nVietnamese: Học phần này cung cấp các kiến thức và kỹ năng phát triển ứng dụng web động sử dụng ASP.NET Core MVC. Hoàn thành học phần này, sinh viên sẽ nằm vững kiến trúc web hiện đại, mô hình MVC, thao tác với cơ sở dữ liệu qua Entity Framework Core, xây dựng giao diện bằng Razor, xử lý form và validation, quản lý người dùng với Authentication & Authorization, đồng thời phát triển các ứng dụng thực tế với nghiệp vụ cơ bản. Bên cạnh đó, học phần còn bồi dưỡng ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật trong quá trình phát triển và triển khai ứng dụng web.",
+          "meta": {
+            "matched_mention": "Authentication & Authorization; Entity Framework Core"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Explain the operating mechanisms of ASP.NET Core, Middleware, and Dependency Injection.\nVietnamese: Giải thích được cơ chế hoạt động của ASP.NET Core, Middleware, và Dependency Injection.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "ASP.NET Core"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically.\nVietnamese: Phân tích và áp dụng thành thạo mô hình Model-View-Controller để tổ chức mã nguồn khoa học.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "source code organization"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations, queries, and database management.\nVietnamese: Hiểu sâu về Entity Framework Core để thực hiện các thao tác ORM (Object-Relational Mapping), truy vấn và quản lý cơ sở dữ liệu.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "queries; Object-Relational Mapping"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G4",
+          "text": "English: Master the principles of Authentication and Authorization to secure applications.\nVietnamese: Năm vững nguyên lý về Authentication (Xác thực) và Authorization (Phân quyền) để bảo vệ ứng dụng.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "application security"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT5",
+          "text": "English: Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community.\nVietnamese: Hiểu các quy định về bản quyền phần mềm, bảo mật dữ liệu người dùng và trách nhiệm của lập trình viên đối với cộng đồng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "user data security; software licensing regulations"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT6",
+          "text": "English: Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling.\nVietnamese: Xây dựng giao diện web linh hoạt, tương tác cao bằng Razor Pages, HTML5, CSS3 và xử lý Form chuyên nghiệp.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT7",
+          "text": "English: Program complex business logic, control input data validation, and handle exceptions effectively.\nVietnamese: Lập trình các logic nghiệp vụ phức tạp, kiểm soát dữ liệu đầu vào (Validation) và xử lý ngoại lệ hiệu quả.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "exception handling"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT8",
+          "text": "English: Design and execute data query statements through LINQ and EF Core.\nVietnamese: Thiết kế và thực thi các câu lệnh truy vấn dữ liệu thông qua LINQ và EF Core.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data query statements"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT9",
+          "text": "English: Possess the ability to completely build a web application from requirements analysis to actual product deployment (Basic Full-stack).\nVietnamese: Có khả năng xây dựng hoàn chỉnh một ứng dụng web từ khâu phân tích yêu cầu đến khi ra sản phẩm thực tế (Full-stack cơ bản).",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "product deployment"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT10",
+          "text": "English: Possess the ability to configure, test, and deploy applications on hosting or server environments.\nVietnamese: Có khả năng cấu hình, chạy thử nghiệm và triển khai ứng dụng trên các môi trường hosting hoặc server.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "application configuration"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT12",
+          "text": "English: Apply appropriate security standards and legal regulations in storing and processing users' personal data.\nVietnamese: Áp dụng đúng các tiêu chuẩn bảo mật và quy định pháp lý trong việc lưu trữ và xử lý dữ liệu cá nhân của người dùng.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "security standards"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of web programming and the MVC architectural pattern to design, build, and operate web applications.\nVietnamese: Áp dụng kiến thức cơ bản về lập trình web và mô hình MVC để thiết kế, xây dựng và vận hành các ứng dụng web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "MVC architectural pattern"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements.\nVietnamese: Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web application deployment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview & MVC Pattern in ASP.NET Core\nVietnamese: Tổng quan & Mô hình MVC trong ASP.NET Core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "MVC Pattern in ASP.NET Core"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Razor Views, Layouts, and Data Passing\nVietnamese: Razor View, Layout và Truyền Dữ Liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Passing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: ASP.NET Core Fundamentals and Entity Framework Core\nVietnamese: Core ASP.net core và entity framework core",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "ASP.NET Core Fundamentals"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: File Upload, Searching, Pagination & Basic Security\nVietnamese: Upload file, Tìm kiểm, Phân trang & Bảo mật cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Basic Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Advanced Security & Practical Project Deployment\nVietnamese: Bảo mật nâng cao & Triển khai dự án thực tế",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Security"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT13",
+          "text": "English: Form the habit of updating new technologies within the .NET ecosystem to solve practical problems.\nVietnamese: Hình thành tới quen cập nhật công nghệ mới trong hệ sinh thái .NET để giải quyết các vấn đề phát sinh trong thực tế.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": ".NET ecosystem"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 9,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8397395014762878
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_G4",
+          "SC6214_MUCTIEU_MT12",
+          "SC6214_BAIHOC_L06",
+          "SC6214_BAIHOC_L07"
+        ],
+        "quote": "Master the principles of Authentication and Authorization to secure applications."
+      },
+      "llm_reasoning": "The course explicitly teaches security principles (Authentication, Authorization) and data protection regulations, which are fundamental to understanding and mitigating software-level security threats."
+    }
+  ]
+}

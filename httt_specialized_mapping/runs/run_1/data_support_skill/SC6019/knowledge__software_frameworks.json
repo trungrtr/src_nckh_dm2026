@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+    "preferred_label": "software frameworks",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6019",
+    "course_title": "Machine Learning"
+  },
+  "support_context": {
+    "support_concept_origin": "Software development processes",
+    "evidence_text": "Apply software development processes to build computer-based machine learning solutions"
+  },
+  "scoring": {
+    "final_score": 0.771639,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundation in using programming tools and libraries, which are the essential components of software frameworks used to deploy machine learning solutions.",
+  "llm_evidence_quote": "Skills in using programming tools and libraries to deploy, evaluate, and Ability to self-study, research documentation, and update new technologies in the field of artificial intelligence and machine learning.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272",
+    "preferred_label": "operating systems",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "IT6202_BS",
+    "course_title": "Computer Architecture"
+  },
+  "support_context": {
+    "support_concept_origin": "complex system decomposition; systems thinking",
+    "evidence_text": "Course: Computer Architecture"
+  },
+  "scoring": {
+    "final_score": 0.625354,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Understanding CPU operation, memory systems, and I/O management is critical for comprehending how operating systems manage hardware resources and provide abstractions for software.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

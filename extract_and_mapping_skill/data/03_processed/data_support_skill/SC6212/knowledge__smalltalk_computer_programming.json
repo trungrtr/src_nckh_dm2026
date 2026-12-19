@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+    "preferred_label": "Smalltalk (computer programming)",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6212",
+    "course_title": "Java Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "systematic problem decomposition; technical communication",
+    "evidence_text": "Apply Java programming techniques to solve specific problems"
+  },
+  "scoring": {
+    "final_score": 0.572855,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "By teaching object-oriented design principles and general software development logic, the course provides the conceptual framework necessary to understand and learn other object-oriented languages like Smalltalk.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

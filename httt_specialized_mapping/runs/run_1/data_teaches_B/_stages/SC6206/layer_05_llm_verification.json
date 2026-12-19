@@ -1,0 +1,3370 @@
+{
+  "course_code": "SC6206",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+          "skill_label": "operate relational database management system",
+          "skill_description": "Extract, store and verify information using database management systems based on the relational database model, which arranges data into tables of rows and columns, such as Oracle Database, Microsoft SQL Server and MySQL.",
+          "concept_type": "skill",
+          "score_rrf": 0.37880784551049157,
+          "score_rerank": 0.9919866323471069,
+          "combined_score": 0.8693508749797839,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "relational data model",
+            "databases",
+            "relational models",
+            "relational algebra",
+            "queries using relational algebra and SQL",
+            "database design",
+            "database designs",
+            "ERD-to-relational model conversion",
+            "Databases",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "relational data model",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "relational models",
+              "databases",
+              "relational algebra"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "relational models",
+              "databases",
+              "ERD-to-relational model conversion"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra",
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 23,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the relational model, relational algebra, and SQL query construction, which are the core components of operating a relational database management system.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "Help students apply knowledge to build queries using relational algebra and SQL"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+          "skill_label": "manage database",
+          "skill_description": "Apply database design schemes and models, define data dependencies, use query languages and database management systems (DBMS) to develop and manage databases.",
+          "concept_type": "skill",
+          "score_rrf": 0.3584560542873429,
+          "score_rerank": 0.9893208742141724,
+          "combined_score": 0.8631479102288064,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "database design",
+            "database designs",
+            "Data Models",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models",
+            "Functional Dependencies"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models",
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L09": [
+              "Functional Dependencies"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the full lifecycle of database management as defined in the skill: applying design schemes, defining dependencies, using query languages (SQL), and performing normalization.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "perform relational schema normalization up to the 3rd Normal Form to finalize database design"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+          "skill_label": "design database scheme",
+          "skill_description": "Draft a database scheme by following the Relational Database Management System (RDBMS) rules in order to create a logically arranged group of objects such as tables, columns and processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.33473411129049313,
+          "score_rerank": 0.9867551922798157,
+          "combined_score": 0.8563509760819512,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L09",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "database design",
+            "database designs",
+            "Databases",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Data Querying",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models",
+            "Functional Dependencies",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra",
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L09": [
+              "Functional Dependencies"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides comprehensive instruction on database design, including ER modeling, mapping to relational models, and normalization, which directly maps to the skill of drafting a database scheme.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_CLO_L1"
+        ],
+        "llm_evidence_quote": "process of converting ERDs to relational models for database design"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+          "skill_label": "use query languages",
+          "skill_description": "Retrieve information from a database or information system using computer languages designed for the retrieval of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.29036298868734906,
+          "score_rerank": 0.993834376335144,
+          "combined_score": 0.8531400988055851,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "SQL data query language",
+            "functional dependencies",
+            "database design",
+            "databases",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "query optimization",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "SQL data query language",
+              "functional dependencies"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "query optimization",
+              "databases"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the construction of queries using relational algebra and SQL, which directly maps to the ESCO skill of using query languages to retrieve information from a database.",
+        "llm_evidence_ids": [
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "Applies knowledge to construct queries using relational algebra and SQL"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+          "skill_label": "create database diagrams",
+          "skill_description": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.28985625114916874,
+          "score_rerank": 0.9934819340705872,
+          "combined_score": 0.8527567974863035,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "database design",
+            "database designs",
+            "Data Models",
+            "Databases",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Models",
+            "Relational Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models",
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models",
+              "Relational Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers entity-relationship modeling and the conversion of ERDs to relational models, which are the fundamental components of creating database diagrams for database design.",
+        "llm_evidence_ids": [
+          "SC6206_CLO_L1"
+        ],
+        "llm_evidence_quote": "entity-relationship modeling, and ERD-to-relational model conversion for database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+          "skill_label": "create data models",
+          "skill_description": "Use specific techniques and methodologies to analyse the data requirements of an organisation's business processes in order to create models for these data, such as conceptual, logical and physical models. These models have a specific structure and format.",
+          "concept_type": "skill",
+          "score_rrf": 0.2773083525634341,
+          "score_rerank": 0.9898800849914551,
+          "combined_score": 0.847365738505851,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L10",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "database design",
+            "data requirements",
+            "Data Models",
+            "Data Querying",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Models",
+            "Relational Models",
+            "Normal Forms",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements"
+            ],
+            "SC6206_CLO_L1": [
+              "data models"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models",
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L10": [
+              "Normal Forms"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 92,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the analysis of data requirements and the execution of database designs, including conceptual modeling (ERD) and logical modeling (relational schemas/normalization), which fulfills the ESCO skill of creating data models.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Develop students' capability to proactively analyze data requirements, propose and execute basic database designs"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+          "skill_label": "use databases",
+          "skill_description": "Use software tools for managing and organising data in a structured environment which consists of attributes, tables and relationships in order to query and modify the stored data.",
+          "concept_type": "skill",
+          "score_rrf": 0.2886104521511152,
+          "score_rerank": 0.9819555878639221,
+          "combined_score": 0.8432865607213608,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "SQL data query language",
+            "databases",
+            "database design",
+            "database designs",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "SQL data query language",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "databases",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "databases",
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 1,
+          "esco_extract_rank": 30,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the use of relational algebra and SQL for querying and manipulating data, which directly maps to the ESCO skill of using databases.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "Help students apply knowledge to build queries using relational algebra and SQL"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c",
+          "skill_label": "write database documentation",
+          "skill_description": "Develop documentation containing information about the database that is relevant to end users.",
+          "concept_type": "skill",
+          "score_rrf": 0.23844382803872194,
+          "score_rerank": 0.9892889261245728,
+          "combined_score": 0.8391199065074026,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "database design",
+            "database designs",
+            "Databases",
+            "Data Querying",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database design, modeling, and querying, but there is no evidence of instruction on writing technical documentation for end-users as defined by the ESCO competency.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+          "skill_label": "normalise data",
+          "skill_description": "Reduce data to their accurate core form (normal forms) in order to achieve such results as minimisation of dependency, elimination of redundancy, increase of consistency.",
+          "concept_type": "skill",
+          "score_rrf": 0.21311607648510342,
+          "score_rerank": 0.9839094281196594,
+          "combined_score": 0.8297507577927483,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L10",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "normalizing relational schemas",
+            "3rd Normal Form",
+            "relational schema normalization",
+            "data requirements",
+            "third normal form",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Relational Models",
+            "Normal Forms",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "normalizing relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "3rd Normal Form",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements"
+            ],
+            "SC6206_CLO_L1": [
+              "data models"
+            ],
+            "SC6206_CLO_L2": [
+              "third normal form"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L10": [
+              "Normal Forms"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes and modules (L10, L11) dedicated to teaching relational schema normalization, which is the core of the ESCO skill.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "perform relational schema normalization up to the 3rd Normal Form to finalize database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fda917eb-0d6a-4371-8c93-2a10bf950966",
+          "skill_label": "manage ICT semantic integration",
+          "skill_description": "Oversee integration of public or internal databases and other data, by using semantic technologies to produce structured semantic output.",
+          "concept_type": "skill",
+          "score_rrf": 0.2156187458368119,
+          "score_rerank": 0.9874953627586365,
+          "combined_score": 0.8331200393742716,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L09",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "information systems",
+            "normalizing relational schemas",
+            "database design",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Models",
+            "Functional Dependencies",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "databases",
+              "information systems",
+              "normalizing relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "databases",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "databases",
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models"
+            ],
+            "SC6206_BAIHOC_L09": [
+              "Functional Dependencies"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 18,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on relational database design, SQL, and relational algebra. It does not cover semantic technologies (e.g., RDF, OWL, SPARQL) or the integration of heterogeneous data sources required for semantic integration.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+          "skill_label": "use data processing techniques",
+          "skill_description": "Gather, process and analyse relevant data and information, properly store and update data and represent figures and data using charts and statistical diagrams.",
+          "concept_type": "skill",
+          "score_rrf": 0.2637359347426556,
+          "score_rerank": 0.9856079816818237,
+          "combined_score": 0.8412335722939901,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "normalizing relational schemas",
+            "queries using relational algebra and SQL",
+            "database design",
+            "data requirements",
+            "Data Models",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "normalizing relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements"
+            ],
+            "SC6206_CLO_L1": [
+              "data models"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 7,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches data processing techniques specifically within the context of relational databases, including querying (SQL, relational algebra) and data structuring (normalization, functional dependencies), which are core components of data processing.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "Vận dụng kiến thức để xây dựng truy vấn bằng đại số quan hệ và SQL, xác định phụ thuộc hàm, khóa, và chuẩn hóa lược đồ quan hệ đến dạng chuẩn 3 nhằm hoàn thiện thiết kế cơ sở dữ liệu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212",
+          "skill_label": "design database backup specifications",
+          "skill_description": "Specify procedures to be performed on databases which ensure the copying and archiving of data for possible restoration in case of a data loss event.",
+          "concept_type": "skill",
+          "score_rrf": 0.26181494410156086,
+          "score_rerank": 0.9827921986579895,
+          "combined_score": 0.8385967477467039,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "database design",
+            "database designs",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers database design, normalization, and querying, but does not include instruction on database administration tasks such as backup, recovery, or archiving specifications.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+          "skill_label": "design database in the cloud",
+          "skill_description": "Apply design principles for an adaptive, elastic, automated, loosely coupled databases making use of cloud infrastructure. Aim to remove any single point of failure through distributed database design.",
+          "concept_type": "skill",
+          "score_rrf": 0.26399260866758917,
+          "score_rerank": 0.9820844531059265,
+          "combined_score": 0.8384660842182591,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "normalizing relational schemas",
+            "database design",
+            "database designs",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Query Language",
+            "Database Design"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality",
+              "normalizing relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": 84,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on foundational relational database design and SQL. There is no evidence of instruction regarding cloud infrastructure, distributed database design, or adaptive/elastic database principles.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+          "skill_label": "perform data mining",
+          "skill_description": "Explore large datasets to reveal patterns using statistics, database systems or artificial intelligence and present the information in a comprehensible way.",
+          "concept_type": "skill",
+          "score_rrf": 0.21461501547677628,
+          "score_rerank": 0.9749966859817505,
+          "combined_score": 0.8229203518807556,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information systems",
+            "data models",
+            "database design",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "data requirements",
+            "Data Models",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "information systems",
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs",
+              "data requirements"
+            ],
+            "SC6206_CLO_L1": [
+              "database design",
+              "data models"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 1,
+          "esco_extract_rank": 51,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers relational database management and design, not data mining. Data mining involves pattern discovery and statistical analysis of large datasets, which is outside the scope of this foundational database course.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd",
+          "skill_label": "implement data warehousing techniques",
+          "skill_description": "Apply models and tools such as online analytical processing (OLAP) and Online transaction processing (OLTP), to integrate structured or unstructured data from sources, in order to create a central depository of historical and current data.",
+          "concept_type": "skill",
+          "score_rrf": 0.23138165220666973,
+          "score_rerank": 0.984319269657135,
+          "combined_score": 0.833731746167042,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "databases",
+            "database design",
+            "data requirements",
+            "database designs",
+            "Data Models",
+            "Databases",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements",
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "data models",
+              "database design"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models",
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 15,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers standard relational database design and SQL. It does not address data warehousing techniques, OLAP, OLTP, or the integration of data sources into a central repository.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+          "skill_label": "establish data processes",
+          "skill_description": "Use ICT tools to apply mathematical, algorithmic or other data manipulation processes in order to create information.",
+          "concept_type": "skill",
+          "score_rrf": 0.21268644031519895,
+          "score_rerank": 0.8356039524078369,
+          "combined_score": 0.7110204499893094,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "information systems",
+            "normalizing relational schemas",
+            "database design",
+            "data requirements",
+            "Data Models",
+            "Data Querying",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "information systems",
+              "normalizing relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements"
+            ],
+            "SC6206_CLO_L1": [
+              "data models"
+            ],
+            "SC6206_CLO_L2": [
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 24,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course supports the skill of establishing data processes by teaching students how to apply relational algebra and SQL to manipulate and query data, as well as how to design and normalize relational schemas, which are fundamental processes for creating and managing information in databases.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "llm_evidence_quote": "Help students apply knowledge to build queries using relational algebra and SQL, identify keys and functional dependencies, and perform relational schema normalization up to the 3rd Normal Form to finalize database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+          "skill_label": "data models",
+          "skill_description": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3818425185576884,
+          "score_rerank": 0.9913135170936584,
+          "combined_score": 0.8694193173864645,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L09",
+            "SC6206_BAIHOC_L10",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "relational schemas",
+            "relational models",
+            "database design",
+            "relational schema normalization",
+            "data requirements",
+            "database designs",
+            "entity-relationship modeling",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Entity-Relationship Modeling",
+            "Entity-Relationship Models",
+            "Relational Models",
+            "Functional Dependencies",
+            "Normal Forms",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models",
+              "relational models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements",
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "data models",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models",
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L09": [
+              "Functional Dependencies"
+            ],
+            "SC6206_BAIHOC_L10": [
+              "Normal Forms"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 27,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches data models, specifically focusing on the relational model, Entity-Relationship (ER) modeling, and the conversion between these models, which directly aligns with the ESCO knowledge definition.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_CLO_L1"
+        ],
+        "llm_evidence_quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+          "skill_label": "resource description framework query language",
+          "skill_description": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3852975118404175,
+          "score_rerank": 0.9878250360488892,
+          "combined_score": 0.8673195312071948,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "SQL data query language",
+            "data models",
+            "database design",
+            "Entity-Relationship (ER) models",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "query optimization",
+            "entity-relationship modeling",
+            "relational schemas",
+            "Data Models",
+            "Databases",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Relational Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "SQL data query language"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models",
+              "database design",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "query optimization",
+              "database design",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models",
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 4,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses exclusively on relational databases and SQL. There is no evidence of instruction regarding the Resource Description Framework (RDF) or SPARQL, which are distinct from the relational model taught in this course.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+          "skill_label": "query languages",
+          "skill_description": "The field of standardised computer languages for retrieval of information from a database and of documents containing the needed information.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3912994380628254,
+          "score_rerank": 0.9909437298774719,
+          "combined_score": 0.8710148715145427,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L09",
+            "SC6206_BAIHOC_L10",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "SQL data query language",
+            "databases",
+            "database design",
+            "Entity-Relationship (ER) models",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "query optimization",
+            "Databases",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Entity-Relationship Models",
+            "Functional Dependencies",
+            "Normal Forms",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "SQL data query language",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "databases",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "query optimization",
+              "databases"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models"
+            ],
+            "SC6206_BAIHOC_L09": [
+              "Functional Dependencies"
+            ],
+            "SC6206_BAIHOC_L10": [
+              "Normal Forms"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 2,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches relational algebra and SQL as core components of database query languages, covering both the theoretical foundation and practical application for data retrieval.",
+        "llm_evidence_ids": [
+          "SC6206_CLO_L1",
+          "SC6206_CLO_L2",
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "Trình bày các kiến thức nền tảng về cơ sở dữ liệu, mô hình dữ liệu, mô hình quan hệ, các phép toán đại số quan hệ, ngôn ngữ SQL, tối ưu truy vấn, mô hình thực thể-liên kết và chuyển đổi ERD sang mô hình quan hệ nhằm phục vụ việc thiết kế cơ sở dữ liệu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3456882367392145,
+          "score_rerank": 0.9881626963615417,
+          "combined_score": 0.8596678044370764,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "databases",
+            "relational schemas",
+            "Entity-Relationship (ER) models",
+            "database design",
+            "relational schema normalization",
+            "data requirements",
+            "database designs",
+            "entity-relationship modeling",
+            "Data Models",
+            "Databases",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Entity-Relationship Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "databases",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models",
+              "databases",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements",
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "data models",
+              "databases",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models",
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 14,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on foundational relational database design and management, not data warehousing or data mart systems, which are specialized analytical storage architectures.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần trang bị cho sinh viên những kiến thức nền tảng về cơ sở dữ liệu bao gồm các khái niệm cơ bản và các mô hình dữ liệu phổ biến. Nội dung học phần tập trung vào mô hình dữ liệu quan hệ"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+          "skill_label": "database",
+          "skill_description": "The classification of databases, that includes their purpose, characteristics, terminology, models and use such as XML databases, document-oriented databases and full text databases.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3304403468219235,
+          "score_rerank": 0.9864575266838074,
+          "combined_score": 0.8552540907114307,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "relational schemas",
+            "Entity-Relationship (ER) models",
+            "database design",
+            "database designs",
+            "entity-relationship modeling",
+            "Databases",
+            "Data Models",
+            "Data Querying",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Entity-Relationship Models",
+            "Relational Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "databases",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "databases",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "databases",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases",
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models",
+              "Relational Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 17,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides comprehensive instruction on database concepts, terminology, relational models, and design methodologies, which directly aligns with the knowledge requirements for understanding databases.",
+        "llm_evidence_ids": [
+          "SC6206_CLO_L1",
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Trình bày các kiến thức nền tảng về cơ sở dữ liệu, mô hình dữ liệu, mô hình quan hệ, các phép toán đại số quan hệ, ngôn ngữ SQL, tối ưu truy vấn, mô hình thực thể-liên kết và chuyển đổi ERD sang mô hình quan hệ nhằm phục vụ việc thiết kế cơ sở dữ liệu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+          "skill_label": "database management systems",
+          "skill_description": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3456415860519032,
+          "score_rerank": 0.9833477139472961,
+          "combined_score": 0.8558064883682176,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "SQL data query language",
+            "databases",
+            "SQL",
+            "database design",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "Databases",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "SQL data query language",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "SQL",
+              "database design",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "SQL",
+              "database design",
+              "databases"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "database design"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases",
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 4,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the foundational knowledge of database management systems, including relational models, SQL, and database design principles, which are core components of the ESCO knowledge definition.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_CLO_L1"
+        ],
+        "llm_evidence_quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+          "skill_label": "data mining",
+          "skill_description": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.35450549740159654,
+          "score_rerank": 0.9724813103675842,
+          "combined_score": 0.8488861477743868,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "data models",
+            "relational schemas",
+            "Entity-Relationship (ER) models",
+            "queries using relational algebra and SQL",
+            "data requirements",
+            "database designs",
+            "entity-relationship modeling",
+            "Databases",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Entity-Relationship Modeling",
+            "Relational Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "databases",
+              "data models",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "databases",
+              "data models",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "data requirements",
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "databases",
+              "data models",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases",
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database design, relational algebra, and SQL querying. It does not cover data mining methodologies such as machine learning, statistical analysis, or pattern extraction from large datasets.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+          "skill_label": "database development tools",
+          "skill_description": "The methodologies and tools used for creating logical and physical structure of databases, such as logical data structures, diagrams, modelling methodologies and entity-relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.318972184086819,
+          "score_rerank": 0.9892776012420654,
+          "combined_score": 0.8552165178110163,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "SQL data query language",
+            "database design",
+            "relational models",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "entity-relationship modeling",
+            "Data Models",
+            "Databases",
+            "Relational Algebra Operations",
+            "Data Querying",
+            "Relational Algebra",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relational Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality",
+              "SQL data query language"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "relational models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models",
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 25,
+          "dense_rank": 5,
+          "esco_extract_rank": 23,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the methodologies for creating logical structures, specifically entity-relationship modeling and the conversion of ERDs to relational models, which directly aligns with the ESCO definition of database development tools.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_BAIHOC_L07",
+          "SC6206_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+          "skill_label": "interfacing techniques",
+          "skill_description": "The techniques that relate to interfaces between models and components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2857696702154564,
+          "score_rerank": 0.9719975590705872,
+          "combined_score": 0.8347519812995611,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L09",
+            "SC6206_BAIHOC_L10",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "functional dependencies",
+            "integrity constraints",
+            "relational models",
+            "databases",
+            "relational schema normalization",
+            "database designs",
+            "keys",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Data Definition and Data Manipulation Languages",
+            "Entity-Relationship Modeling",
+            "Database Design",
+            "Entity-Relationship Models",
+            "Relational Models",
+            "Functional Dependencies",
+            "Normal Forms",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models",
+              "functional dependencies",
+              "integrity constraints"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models",
+              "relational models",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "functional dependencies",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "data models",
+              "relational models",
+              "databases"
+            ],
+            "SC6206_CLO_L2": [
+              "functional dependencies",
+              "keys"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Entity-Relationship Modeling",
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models",
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L09": [
+              "Functional Dependencies"
+            ],
+            "SC6206_BAIHOC_L10": [
+              "Normal Forms"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 1,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database design, relational models, and SQL. 'Interfacing techniques' in ESCO refers to the technical methods for connecting different software components or models (e.g., APIs, middleware). The course does not cover these integration or interfacing techniques.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22",
+          "skill_label": "statistical modeling techniques",
+          "skill_description": "The approaches for employing statistical analysis to dataset within the data science field. It seeks to elaborate reality predictions through statistical models and explicit assumptions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19604086508364998,
+          "score_rerank": 0.9906907081604004,
+          "combined_score": 0.8317607395450504,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_CLO_L1",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data models",
+            "relational schema normalization",
+            "entity-relationship modeling",
+            "Data Models",
+            "Data Querying",
+            "Relational Algebra",
+            "Data Definition and Data Manipulation Languages",
+            "Entity-Relationship Modeling",
+            "Entity-Relationship Models",
+            "Relational Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "data models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "relational schema normalization"
+            ],
+            "SC6206_CLO_L1": [
+              "entity-relationship modeling",
+              "data models"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Data Querying",
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models",
+              "Relational Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 5,
+          "esco_extract_rank": 47,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches database design and relational algebra, which are foundational for data management. It does not teach statistical modeling techniques (e.g., regression, predictive modeling, or statistical inference) used in data science.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+          "skill_label": "Agile development",
+          "skill_description": "The agile development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.22324835640136678,
+          "score_rerank": 0.8686953783035278,
+          "combined_score": 0.7396059739230956,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "relational data model",
+            "relational schemas",
+            "database design",
+            "Entity-Relationship (ER) models",
+            "relational schema normalization",
+            "database designs",
+            "ERD-to-relational model conversion",
+            "entity-relationship modeling",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Relational Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "relational data model",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "ERD-to-relational model conversion",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": null,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course mentions teamwork as a soft skill in MT3, but it does not teach Agile development methodology (e.g., Scrum, Kanban, iterative development cycles). Teamwork alone does not constitute Agile development.",
+        "llm_evidence_ids": [
+          "SC6206_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "foster responsibility in studying, individual and teamwork"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d9eaf831-9348-4330-a83e-b7c099cdc8f6",
+          "skill_label": "Teradata Database",
+          "skill_description": "The computer program Teradata Database is a tool for creating, updating and managing databases, developed by the software company Teradata Corporation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24575941412747265,
+          "score_rerank": 0.8611928224563599,
+          "combined_score": 0.7381061407905825,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database design quality",
+            "databases",
+            "database design",
+            "queries using relational algebra and SQL",
+            "database designs",
+            "Databases",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "database design quality",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "databases"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design",
+              "databases"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "queries using relational algebra and SQL"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Databases"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 26,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general relational database concepts, SQL, and database design. It does not provide instruction on the specific proprietary Teradata Database software or its unique management features.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+          "skill_label": "DevOps",
+          "skill_description": "The DevOps development approach is a methodology to design software systems and applications focused on the collaboration and between software programmers and other ICT professionals and automation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20616455931183286,
+          "score_rerank": 0.8351311683654785,
+          "combined_score": 0.7093378465547494,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L04",
+            "SC6206_BAIHOC_L05",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08",
+            "SC6206_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "relations and tuples",
+            "relational schemas",
+            "database design",
+            "ERDs",
+            "Entity-Relationship (ER) models",
+            "queries using relational algebra and SQL",
+            "relational schema normalization",
+            "database designs",
+            "entity-relationship modeling",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Query Optimization",
+            "Data Definition and Data Manipulation Languages",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Entity-Relationship Models",
+            "Relation Normalization Based on Forms"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "relations and tuples",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "ERDs",
+              "Entity-Relationship (ER) models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "queries using relational algebra and SQL",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "database design",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "queries using relational algebra and SQL",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L04": [
+              "Query Optimization"
+            ],
+            "SC6206_BAIHOC_L05": [
+              "Data Definition and Data Manipulation Languages"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Entity-Relationship Models"
+            ],
+            "SC6206_BAIHOC_L11": [
+              "Relation Normalization Based on Forms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 30,
+          "dense_rank": 38,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database theory, design, and SQL querying. It does not cover DevOps methodologies, software development lifecycles, or the collaboration between programmers and ICT operations.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Through the course, students build a solid foundation for analyzing, designing, and exploiting databases in information systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+          "skill_label": "Waterfall development",
+          "skill_description": "The waterfall development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21814248711593706,
+          "score_rerank": 0.7663404941558838,
+          "combined_score": 0.6567008927478944,
+          "evidence_ids": [
+            "SC6206_MOTA_MAIN",
+            "SC6206_MUCTIEU_MT1",
+            "SC6206_MUCTIEU_MT2",
+            "SC6206_MUCTIEU_MT3",
+            "SC6206_CLO_L1",
+            "SC6206_CLO_L2",
+            "SC6206_BAIHOC_L01",
+            "SC6206_BAIHOC_L02",
+            "SC6206_BAIHOC_L03",
+            "SC6206_BAIHOC_L06",
+            "SC6206_BAIHOC_L07",
+            "SC6206_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "relational data model",
+            "relational schemas",
+            "database design",
+            "relational models",
+            "relational schema normalization",
+            "database designs",
+            "ERD-to-relational model conversion",
+            "entity-relationship modeling",
+            "Data Models",
+            "Relational Algebra Operations",
+            "Relational Algebra",
+            "Data Query Language",
+            "Database Design",
+            "Entity-Relationship Modeling",
+            "Relational Models"
+          ],
+          "evidence_mentions": {
+            "SC6206_MOTA_MAIN": [
+              "relational data model",
+              "relational schemas"
+            ],
+            "SC6206_MUCTIEU_MT1": [
+              "database design",
+              "relational models"
+            ],
+            "SC6206_MUCTIEU_MT2": [
+              "database design",
+              "relational schema normalization"
+            ],
+            "SC6206_MUCTIEU_MT3": [
+              "database designs"
+            ],
+            "SC6206_CLO_L1": [
+              "ERD-to-relational model conversion",
+              "relational models",
+              "entity-relationship modeling"
+            ],
+            "SC6206_CLO_L2": [
+              "database design",
+              "relational schemas"
+            ],
+            "SC6206_BAIHOC_L01": [
+              "Data Models"
+            ],
+            "SC6206_BAIHOC_L02": [
+              "Relational Algebra Operations"
+            ],
+            "SC6206_BAIHOC_L03": [
+              "Relational Algebra"
+            ],
+            "SC6206_BAIHOC_L06": [
+              "Data Query Language"
+            ],
+            "SC6206_BAIHOC_L07": [
+              "Database Design",
+              "Entity-Relationship Modeling"
+            ],
+            "SC6206_BAIHOC_L08": [
+              "Relational Models"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 71,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers database design and normalization, but it does not teach the Waterfall software development methodology or its application in software system design.",
+        "llm_evidence_ids": [
+          "SC6206_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Through the course, students build a solid foundation for analyzing, designing, and exploiting databases in information systems."
+      }
+    ]
+  }
+}

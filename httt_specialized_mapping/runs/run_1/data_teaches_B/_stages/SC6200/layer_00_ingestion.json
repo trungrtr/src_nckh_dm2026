@@ -1,0 +1,184 @@
+{
+  "course_code": "SC6200",
+  "stage": "layer_00_ingestion",
+  "data": {
+    "status": "VALID",
+    "course_data": {
+      "ma_hoc_phan": "SC6200",
+      "hoc_phan": {
+        "ma_hoc_phan": "SC6200",
+        "ten_vi": "Mã hóa an toàn",
+        "ten_en": "Cryptography and Information Security",
+        "mo_ta_tom_tat": "Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số. Sau khi học xong học phần, sinh viên hiểu được các thuật toán mã hóa dữ liệu, chữ ký điện tử và xác thực thông tin, sinh viên có khả năng thực hiện các thuật toán mã hóa và giải mã dữ liệu, có khả năng sử dụng chữ ký điện tử để xác thực thông tin truyền và nhận qua mạng.",
+        "mo_ta_tom_tat_en": "This course provides knowledge related to secure cryptography, digital signatures, and digital authentication. After completing the course, students understand data encryption algorithms, electronic signatures, and information authentication; students are capable of executing data encryption and decryption algorithms, and using electronic signatures to authenticate information transmitted and received over the network.",
+        "so_tin_chi_tong": null,
+        "ctdt_memberships": [
+          {
+            "ma_ctdt": "7480201",
+            "nhom_id": "II_3_KIEN_THUC_BAT_BUOC",
+            "loai_nhom": "BAT_BUOC"
+          }
+        ],
+        "source_hash": "1b51c88b8f2094635de5cb68d91f23f9"
+      },
+      "clo": [
+        {
+          "ma_cdr_goc": "L1",
+          "ma_clo": null,
+          "noi_dung": "Nhận biết, giải thích được các nguyên lý cơ bản của an ninh mạng, vai trò của làm việc nhóm, đồng thời nhận định được trách nhiệm nghề nghiệp, pháp luật và đạo đức trong thực hành an ninh mạng.",
+          "noi_dung_en": "Recognize and explain the fundamental principles of cybersecurity, the role of teamwork, and identify professional, legal, and ethical responsibilities in cybersecurity practice.",
+          "pi_so": [
+            "PI 3.1",
+            "PI 4.1",
+            "PI 4.2",
+            "PI 4.3",
+            "PI 1.2",
+            "PI 8.1"
+          ],
+          "muc_do": "I, T",
+          "source_hash": null
+        },
+        {
+          "ma_cdr_goc": "L2",
+          "ma_clo": null,
+          "noi_dung": "Áp dụng kiến thức an ninh mạng để triển khai các biện pháp bảo vệ hệ thống thông tin, hệ thống điện toán và mạng máy tính, tham gia làm việc nhóm hiệu quả trong quá trình phân tích, vận hành và xử lý các tinh huống an ninh mạng.",
+          "noi_dung_en": "Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks; participate effectively in teamwork during the analysis, operation, and handling of cybersecurity incidents.",
+          "pi_so": [
+            "PI 3.2",
+            "PI 6.3"
+          ],
+          "muc_do": null,
+          "source_hash": null
+        },
+        {
+          "ma_cdr_goc": "L3",
+          "ma_clo": null,
+          "noi_dung": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT; điều phối nhóm, quản trị và vận hành an toàn hệ thống điện toán/hệ thống thông tin đáp ứng yêu cầu của người sử dụng và tổ chức.",
+          "noi_dung_en": "Analyze, evaluate, and propose comprehensive cybersecurity solutions for IT systems; coordinate teams, manage and safely operate computing systems/information systems to meet the requirements of users and organizations.",
+          "pi_so": [
+            "PI 3.3; PI 6.3",
+            "PI 6.5",
+            "PI 6.2"
+          ],
+          "muc_do": "T, U",
+          "source_hash": null
+        }
+      ],
+      "bai_hoc": [
+        {
+          "ten_bai": "Tổng quan về bảo mật.",
+          "ten_bai_en": "Overview of Security",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Cơ sở toán học cho mật mã",
+          "ten_bai_en": "Mathematical Foundations for Cryptography",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Mật mã cổ diễn",
+          "ten_bai_en": "Classical Cryptography",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Mật mã khóa đối xứng (KT TX1)",
+          "ten_bai_en": "Symmetric-Key Cryptography (KT TX1)",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Mật mã khóa công khai",
+          "ten_bai_en": "Public-Key Cryptography",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Hàm băm và chữ ký số (KT TX2)",
+          "ten_bai_en": "Hash Functions and Digital Signatures (KT TX2)",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Quản lý và phân phối khóa trong mật mã",
+          "ten_bai_en": "Key Management and Distribution in Cryptography",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Hướng dẫn BTL",
+          "ten_bai_en": "Assignment Guidelines",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2",
+            "L3"
+          ],
+          "source_hash": null
+        }
+      ],
+      "muc_tieu": [
+        {
+          "ma_muc_tieu": null,
+          "loai_muc_tieu": "KIEN_THUC",
+          "noi_dung": "Học phần trang bị cho sinh viên các kiến thức về mã hóa an toàn, chữ ký số và xác thực số.",
+          "noi_dung_en": "The course equips students with knowledge of secure encryption, digital signatures, and digital authentication.",
+          "so_ctdt": [],
+          "source_hash": null
+        },
+        {
+          "ma_muc_tieu": null,
+          "loai_muc_tieu": "KY_NANG",
+          "noi_dung": "Rèn luyện cho sinh viên các kỹ năng cải đặt các thuật toán mã hóa, giải mã dữ liệu và chữ ký điện tử.",
+          "noi_dung_en": "Trains students in skills for implementing encryption algorithms, data decryption, and electronic signatures.",
+          "so_ctdt": [],
+          "source_hash": null
+        }
+      ],
+      "source_hashes": {
+        "hoc_phan": "1b51c88b8f2094635de5cb68d91f23f9",
+        "clo": "63f681848ea76dab0e659b3764fd31fc",
+        "bai_hoc": "42312e27cfd44c496a3a98e3a9b5be5a",
+        "muc_tieu": "d18970f2c55fceed4d992e82608511aa"
+      }
+    },
+    "validation": {
+      "course_code": "SC6200",
+      "is_valid": true,
+      "warnings": [
+        "source_hash mismatch: {'hoc_phan': '1b51c88b8f2094635de5cb68d91f23f9', 'clo': '63f681848ea76dab0e659b3764fd31fc', 'bai_hoc': '42312e27cfd44c496a3a98e3a9b5be5a', 'muc_tieu': 'd18970f2c55fceed4d992e82608511aa'}"
+      ],
+      "errors": []
+    }
+  }
+}

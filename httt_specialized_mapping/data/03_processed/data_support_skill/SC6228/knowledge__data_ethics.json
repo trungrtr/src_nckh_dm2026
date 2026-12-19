@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+    "preferred_label": "data ethics",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6228",
+    "course_title": "E-commerce Application Development"
+  },
+  "support_context": {
+    "support_concept_origin": "Data analytics; Web hosting and domain management",
+    "evidence_text": "System Administration: Having the ability to deploy websites from a practice environment to the internet (Hosting/Domain) and manage data storage"
+  },
+  "scoring": {
+    "final_score": 0.581857,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course content explicitly addresses customer information security and responsibility for content, which provides a complementary foundation for understanding data ethics in an e-commerce context.",
+  "llm_evidence_quote": "Complying with intellectual property regulations (interfaces, images), customer information security, and being responsible for posted content.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

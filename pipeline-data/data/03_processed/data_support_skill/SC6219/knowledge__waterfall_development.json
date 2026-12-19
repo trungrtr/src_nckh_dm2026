@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+    "preferred_label": "Waterfall development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6219",
+    "course_title": "Mobile application development"
+  },
+  "support_context": {
+    "support_concept_origin": "adaptability to evolving technology stacks; debugging and troubleshooting methodology; iterative development process",
+    "evidence_text": "Course: Mobile application development"
+  },
+  "scoring": {
+    "final_score": 0.547477,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course focuses on software construction and deployment on the Android platform. Understanding the lifecycle of software development, including design, implementation, and testing, provides a foundational context for applying methodologies like Waterfall, even if the course does not explicitly teach the model.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

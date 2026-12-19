@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048",
+    "preferred_label": "marketing analytics",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6202",
+    "course_title": "Optimization"
+  },
+  "support_context": {
+    "support_concept_origin": "critical evaluation of trade-offs; quantitative reasoning",
+    "evidence_text": "Course: Optimization"
+  },
+  "scoring": {
+    "final_score": 0.653768,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Optimization provides the quantitative and mathematical foundation necessary for marketing analytics, such as budget allocation, ROI maximization, and resource optimization.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

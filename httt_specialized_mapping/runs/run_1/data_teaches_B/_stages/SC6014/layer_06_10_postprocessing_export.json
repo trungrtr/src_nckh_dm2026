@@ -1,0 +1,3546 @@
+{
+  "course_code": "SC6014",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "preferred_label": "design information system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8339534912777584,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 48,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9897313714027405
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_CLO_L2"
+        ],
+        "quote": "understand and apply the process of conceiving, designing, and developing an information system at an introductory level"
+      },
+      "llm_reasoning": "The course explicitly teaches the process of designing information systems through project-based learning, covering the conception, design, and development phases as stated in the course objectives and learning outcomes."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/3c76296d-4bbd-44ba-8eaa-95bf275f79b7",
+      "preferred_label": "manage ICT project",
+      "skill_type": "skill/competence",
+      "confidence": 0.8249458384908409,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "innovative and entrepreneurial thinking; information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 29,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 8,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9899699091911316
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT2",
+          "SC6014_CLO_L3"
+        ],
+        "quote": "Develop teamwork, project planning, and execution skills"
+      },
+      "llm_reasoning": "The course explicitly teaches project management skills including planning, task assignment, coordination, and execution within a project environment, which aligns with the core requirements of managing an ICT project at an introductory level."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/7adb8473-bcc6-4ff8-9850-76d945d40092",
+      "preferred_label": "analyse ICT system",
+      "skill_type": "skill/competence",
+      "confidence": 0.824550659057899,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Analysis"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 11,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 73,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9851778149604797
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_CLO_L2",
+          "SC6014_BAIHOC_L03"
+        ],
+        "quote": "understand and apply the process of conceiving, designing, and developing an information system at an introductory level"
+      },
+      "llm_reasoning": "The course explicitly teaches the process of analyzing, designing, and developing information systems through project-based learning, which aligns with the core requirements of analyzing ICT systems."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53",
+      "preferred_label": "implement ICT recovery system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8201880219079806,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 10,
+        "esco_extract_skill_rank": 71,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.988158643245697
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_CLO_L1"
+        ],
+        "quote": "plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System."
+      },
+      "llm_reasoning": "The course covers the development of basic information systems, but does not include instruction on ICT recovery systems, disaster recovery planning, or system restoration procedures."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/385479b7-5da5-4367-9763-0d15b41bb65b",
+      "preferred_label": "provide user documentation",
+      "skill_type": "skill/competence",
+      "confidence": 0.8186630413115523,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 6,
+        "esco_extract_skill_rank": 82,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9805806875228882
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_CLO_L2",
+          "SC6014_BAIHOC_L06"
+        ],
+        "quote": "Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản."
+      },
+      "llm_reasoning": "The course requires students to present project ideas and complete reports, but there is no evidence of instruction in developing or organizing technical user documentation (e.g., manuals, help guides, or system documentation for end-users) as defined by the ESCO competency."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/cbe2c304-1e7d-489a-97d9-a7d3e37a9db6",
+      "preferred_label": "apply ICT systems theory",
+      "skill_type": "skill/competence",
+      "confidence": 0.8156587239206079,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information Systems discipline foundational knowledge; conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 39,
+        "dense_rank": 15,
+        "esco_extract_skill_rank": 16,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9858095049858093
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MOTA_MAIN",
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_BAIHOC_L03"
+        ],
+        "quote": "Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới"
+      },
+      "llm_reasoning": "The course explicitly teaches 'systems thinking' (tư duy hệ thống) and the application of the CDIO (Conceive, Design, Implement, Operate) framework to information systems, which aligns with the application of ICT systems theory to design and analyze system characteristics."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72",
+      "preferred_label": "integrate system components",
+      "skill_type": "skill/competence",
+      "confidence": 0.8151690255165729,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "innovative and entrepreneurial thinking; information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Result synthesis"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 12,
+        "esco_extract_skill_rank": 10,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9823755621910095
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_CLO_L1",
+          "SC6014_BAIHOC_L03",
+          "SC6014_BAIHOC_L04"
+        ],
+        "quote": "Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở"
+      },
+      "llm_reasoning": "The course explicitly teaches the process of conceiving, designing, and implementing an information system, which involves integrating various components (programming, databases, technology platforms) as stated in the learning outcomes and modules."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/22902bf9-cc3f-495b-811a-c441e28e23f6",
+      "preferred_label": "manage project information",
+      "skill_type": "skill/competence",
+      "confidence": 0.8113617547205942,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9737167954444885
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT2",
+          "SC6014_CLO_L3",
+          "SC6014_BAIHOC_L06"
+        ],
+        "quote": "Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở."
+      },
+      "llm_reasoning": "The course requires students to manage project tasks, coordinate execution, and synthesize results into a project report, which constitutes the management of project information and communication within a team environment."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b3fc0e0-c6f9-45fc-9c6e-14bbba662979",
+      "preferred_label": "develop information standards",
+      "skill_type": "skill/competence",
+      "confidence": 0.8100470813008561,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system; Information Systems discipline foundational knowledge"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 35,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": 76,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9787609577178955
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_CLO_L1",
+          "SC6014_CLO_L2"
+        ],
+        "quote": "Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System."
+      },
+      "llm_reasoning": "The course focuses on building basic information systems and project management at an introductory level. There is no evidence that the course teaches the development of technical standards, norms, or requirements for information management."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+      "preferred_label": "create software design",
+      "skill_type": "skill/competence",
+      "confidence": 0.8051592146113504,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "programming"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Result synthesis"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 18,
+        "dense_rank": 6,
+        "esco_extract_skill_rank": 40,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9703294634819031
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_BAIHOC_L03"
+        ],
+        "quote": "Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level"
+      },
+      "llm_reasoning": "The course explicitly includes modules on 'Analysis and solution design' and learning outcomes focused on designing information systems, which directly supports the skill of creating software/system designs."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+      "preferred_label": "use software design patterns",
+      "skill_type": "skill/competence",
+      "confidence": 0.79339627695092,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "programming"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 13,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 7,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9556999802589417
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_BAIHOC_L03"
+        ],
+        "quote": "Analysis and solution design"
+      },
+      "llm_reasoning": "While the course teaches general system design, there is no evidence that it specifically teaches software design patterns (reusable solutions/formalized best practices for common ICT development tasks)."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/f17f94f1-88cb-4815-873a-2a9639f10729",
+      "preferred_label": "draft project documentation",
+      "skill_type": "skill/competence",
+      "confidence": 0.7247473911970937,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "startup idea presentation; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8617952466011047
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_CLO_L1",
+          "SC6014_CLO_L2",
+          "SC6014_BAIHOC_L06"
+        ],
+        "quote": "Result synthesis and project report completion"
+      },
+      "llm_reasoning": "The course requires students to plan, design, and present information systems or startup ideas, which inherently involves drafting project documentation, reports, and implementation plans as evidenced by the learning outcomes and the final module on report completion."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+      "preferred_label": "oversee development of software",
+      "skill_type": "skill/competence",
+      "confidence": 0.6956104971563394,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "programming; Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "startup idea presentation; innovative and entrepreneurial thinking"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 18,
+        "dense_rank": 15,
+        "esco_extract_skill_rank": 20,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8354508876800537
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_BAIHOC_L03",
+          "SC6014_BAIHOC_L04",
+          "SC6014_BAIHOC_L05"
+        ],
+        "quote": "understand and apply the process of conceiving, designing, and developing an information system at an introductory level"
+      },
+      "llm_reasoning": "The course structure covers the full lifecycle of an introductory information system project, including analysis, design, implementation, and evaluation, which supports the skill of overseeing the development of software applications."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "preferred_label": "software design methodologies",
+      "skill_type": "knowledge",
+      "confidence": 0.8400781950626465,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; databases"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information Systems discipline foundational knowledge; conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "programming; technology platforms"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 10,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9850398302078247
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1"
+        ],
+        "quote": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level"
+      },
+      "llm_reasoning": "The course teaches the general process of conceiving, designing, and developing an information system, but it does not explicitly teach 'software design methodologies' (such as Scrum, V-model, or Waterfall) as a theoretical body of knowledge."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+      "preferred_label": "iterative development",
+      "skill_type": "knowledge",
+      "confidence": 0.8238810254349719,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; computer foundations"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information Systems discipline foundational knowledge; conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building; programming"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Result synthesis"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 28,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.973471999168396
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1"
+        ],
+        "quote": "Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level"
+      },
+      "llm_reasoning": "The course explicitly teaches the process of conceiving, designing, and developing information systems through a project-based approach, which aligns with the iterative development methodology for software systems."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b",
+      "preferred_label": "solution deployment",
+      "skill_type": "knowledge",
+      "confidence": 0.8176000853258628,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "technology platforms"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "startup idea presentation; information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.963114321231842
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_BAIHOC_L04",
+          "SC6014_MUCTIEU_MT2"
+        ],
+        "quote": "Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án"
+      },
+      "llm_reasoning": "The course includes specific modules on solution implementation and project execution, which covers the practical application of deploying an information system at an introductory level."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/94dd823c-148e-4614-a6e8-99249b16357d",
+      "preferred_label": "ICT project management",
+      "skill_type": "knowledge",
+      "confidence": 0.8319806052573325,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "planning and operating a basic information systems project; information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9821335673332214
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT2",
+          "SC6014_CLO_L1",
+          "SC6014_BAIHOC_L02"
+        ],
+        "quote": "Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án"
+      },
+      "llm_reasoning": "The course explicitly teaches project planning and execution within an information systems context, covering the lifecycle from topic selection to project reporting, which aligns with the knowledge requirements for ICT project management."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "preferred_label": "Prototyping development",
+      "skill_type": "knowledge",
+      "confidence": 0.8285181845395414,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development; basic programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information Systems discipline foundational knowledge"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design; project planning and execution"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "programming; technology platforms"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design; startup idea presentation"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment; basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 6,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9753609895706177
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1"
+        ],
+        "quote": "hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở"
+      },
+      "llm_reasoning": "While the course covers the design and development of information systems, there is no specific evidence that it teaches the 'prototyping development model' as a formal methodology. The course focuses on general project development rather than the specific iterative prototyping methodology."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+      "preferred_label": "system design",
+      "skill_type": "knowledge",
+      "confidence": 0.8266294499358885,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Consolidate and integrate foundational knowledge of the Information Systems discipline to understand and apply the process of conceiving, designing, and developing an information system at an introductory level, serving as a foundation for specialized project courses.\nVietnamese: Cùng cố và tích hợp kiến thức nền tàng của ngành Hệ thống thông tin nhằm hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở, làm nền tàng cho các học phần đồ án chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "conceiving, designing, and developing an information system"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Result synthesis"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 10,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": 51,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9887838959693909
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT1",
+          "SC6014_BAIHOC_L03"
+        ],
+        "quote": "hiểu và áp dụng quy trình hình thành, thiết kế và phát triển một hệ thống thông tin ở mức cơ sở"
+      },
+      "llm_reasoning": "The course explicitly includes 'Analysis and solution design' as a module and requires students to design an information system, which directly maps to the knowledge of defining system architecture and components."
+    },
+    {
+      "course_code": "SC6014",
+      "course_title": "Foundation Project",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+      "preferred_label": "engineering processes",
+      "skill_type": "knowledge",
+      "confidence": 0.8263578769069015,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course aims to introduce students to the working environment and job requirements in the field of Information Systems, shaping ideas for information systems design and development. This course helps reinforce learners' knowledge and skills in databases, basic programming, and computer foundations. Through the course, learners develop systems thinking, discipline awareness, and CDIO competencies to confidently solve new problems; students practice teamwork skills acquired in previous courses; and gain skills in planning and operating a basic information systems project.\nVietnamese: Học phần nhằm mục đích giới thiệu cho sinh viên biết môi trường làm việc, các yêu cầu của vị trí công việc trong ngành Hệ thống thông tin, hình thành ý tưởng về thiết kế, phát triển hệ thống thông tin. Học phần này giúp cũng có các kiến thức và kỹ năng cho người học về cơ sở dữ liệu, căn bản về lập trình, nền tảng về máy tính. Thông qua học phần, người học đàn hình thành tư duy hệ thống, ý thức kỹ luật, phát triển năng lực CDIO để tự tin giải quyết các vấn đề mới; sinh viên được rèn luyện kỹ năng làm việc nhóm đã được trang bị ở các học phần trước đó; có kỹ năng lập kế hoạch và triển khai vận hành một dự án hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "matched_mention": "information systems design and development"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Develop teamwork, project planning, and execution skills; apply innovative and entrepreneurial thinking to propose, design, and present an introductory-level information system or hypothetical startup idea.\nVietnamese: Phát triển kỹ năng làm việc nhóm, lập kế hoạch và triển khai dự án; vận dụng tư duy đổi mới sáng tạo và tư duy khởi nghiệp để để xuất, thiết kế và trình bày một hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định ở mức cơ sở.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "project planning and execution; information system design"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Build self-learning and self-research capabilities, discipline, and responsibility in teamwork; initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects.\nVietnamese: Hình thành năng lực tự học, tự nghiên cứu, ý thức ký luật và trách nhiệm trong làm việc nhóm; bước đầu phát triển năng lực CDIO thông qua các hoạt động hình thành ý tưởng, thiết kế và thực hiện đồ án cơ sở ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "conception, design, and implementation of introductory discipline-specific projects"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply foundational core knowledge combined with self-study and independent research to plan and supplement specialized knowledge in programming, databases, and technology platforms to build a basic Information System.\nVietnamese: Áp dụng các kiến thức cơ sở ngành kết hợp với tự học, tự nghiên cứu để lập kế hoạch và bổ sung kiến thức chuyên môn về lập trình, cơ sở dữ liệu, nền tầng công nghệ phục vụ cho việc xây dựng một Hệ thống thông tin cơ bản.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Information System building; technology platforms"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Apply foundational industry knowledge combined with innovative and entrepreneurial thinking to propose, design, and present a hypothetical information system or startup idea with basic practicality and feasibility.\nVietnamese: Vận dụng kiến thức nền tầng ngành kết hợp tư duy đổi mới sáng tạo và tư duy khởi nghiệp để đề xuất, thiết kế và thuyết trình một ý tưởng hệ thống thông tin hoặc ý tưởng khởi nghiệp giả định có tính thực tiễn và khả thi ở mức cơ bản.",
+          "meta": {
+            "pi_so": [
+              "PI 7.2"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "information system design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Implement teamwork in a project environment to assign tasks, coordinate execution, and complete a basic-level information system.\nVietnamese: Triển khai làm việc nhóm trong môi trường dự án để phân công nhiệm vụ, phối hợp thực hiện và hoàn thiện một hệ thống thông tin ở mức cơ sở.",
+          "meta": {
+            "pi_so": [
+              "PI 7.1"
+            ],
+            "muc_do": "T, U",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "teamwork in a project environment; basic-level information system"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Topic selection and implementation plan\nVietnamese: Xác định đề tài và kế hoạch thực hiện",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "implementation plan"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Analysis and solution design\nVietnamese: Phân tích và thiết kế giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "solution design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Solution implementation\nVietnamese: Thực thi giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1; L2; L3"
+            ],
+            "matched_mention": "Solution implementation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Solution evaluation\nVietnamese: Đánh giá giải pháp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2; L3"
+            ],
+            "matched_mention": "Solution evaluation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Result synthesis and project report completion\nVietnamese: Tổng hợp kết quả và hoàn thành báo cáo đồ án",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "project report completion"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 67,
+        "dense_rank": 26,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9810989499092102
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "WEAK",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6014_MUCTIEU_MT3",
+          "SC6014_BAIHOC_L03",
+          "SC6014_BAIHOC_L04",
+          "SC6014_BAIHOC_L05"
+        ],
+        "quote": "initially develop CDIO competencies through activities involving the conception, design, and implementation of introductory discipline-specific projects."
+      },
+      "llm_reasoning": "The course explicitly teaches the CDIO (Conceive, Design, Implement, Operate) framework, which is a recognized systematic engineering process for the development of systems. The syllabus modules (L03-L05) and learning outcomes (MT3) confirm that students are taught and practice this systematic approach to engineering an information system."
+    }
+  ]
+}

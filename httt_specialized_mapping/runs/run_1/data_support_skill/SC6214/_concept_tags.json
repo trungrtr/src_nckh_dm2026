@@ -1,0 +1,55 @@
+{
+  "course_code": "SC6214",
+  "concept_tags": [
+    {
+      "text": "HTML5",
+      "normalized": "html5",
+      "loai": "cognitive"
+    },
+    {
+      "text": "CSS3",
+      "normalized": "css3",
+      "loai": "cognitive"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6214",
+      "concept_tag": "html5",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6214",
+      "concept_tag": "css3",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "css3",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.766477,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "css3",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "esco_label": "computer programming",
+      "confidence": 0.722111,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "css3",
+      "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+      "esco_label": "C#",
+      "confidence": 0.720533,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 3
+  }
+}

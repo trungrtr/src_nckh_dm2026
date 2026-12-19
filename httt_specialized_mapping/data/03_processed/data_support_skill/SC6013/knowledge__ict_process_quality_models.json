@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/fafe0b9d-dbd9-46bd-b770-26299539ce66",
+    "preferred_label": "ICT process quality models",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6013",
+    "course_title": "Information Technology Project Management"
+  },
+  "support_context": {
+    "support_concept_origin": "Professional ethics",
+    "evidence_text": "possess an awareness of professional ethics and a professional working attitude"
+  },
+  "scoring": {
+    "final_score": 0.669186,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundation in managing quality within IT projects, which is a prerequisite for understanding and applying ICT process quality models to ensure reliable outcomes.",
+  "llm_evidence_quote": "Apply knowledge of project management areas such as scope, schedule, cost, quality, risk, and human resources to plan, coordinate execution, monitor, and evaluate feasibility, legal compliance, and professional ethics in IT projects.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,401 @@
+{
+  "course_code": "SC6239",
+  "course_title": "Introduction to Software Engineering",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 20,
+    "skill_count": 11,
+    "knowledge_count": 9,
+    "tier_distribution": {
+      "PRIMARY": 14,
+      "SECONDARY": 6,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "utilise computer-aided software engineering tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+      "confidence": 0.8799393010626155,
+      "cross_encoder_score": 0.9740931987762451,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly includes learning outcomes and objectives focused on the application of software engineering tools and techniques to control software products, which aligns with the definition of utilizing CASE tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L2",
+          "SC6239_MUCTIEU_MT6"
+        ],
+        "quote": "Rèn luyện kỹ năng và nâng cao khả năng sử dụng các phương pháp, công cụ, tài liệu, kỹ thuật, các hướng dẫn/mô hình quốc tế để đảm bảo sản phẩm phần mềm đáp ứng mục tiêu của người sử dụng."
+      }
+    },
+    {
+      "preferred_label": "analyse software specifications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+      "confidence": 0.8481584342473528,
+      "cross_encoder_score": 0.972263514995575,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly teaches requirements analysis and the compilation of software requirement specification documents, which are core components of analyzing software specifications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_CLO_L3"
+        ],
+        "quote": "đồng thời phân tích yêu cầu và đề xuất giải pháp phần mềm nhằm đáp ứng mục tiêu của người sử dụng trong các bài toán thực tế."
+      }
+    },
+    {
+      "preferred_label": "create software design",
+      "esco_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+      "confidence": 0.862909093212991,
+      "cross_encoder_score": 0.9690788388252258,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly includes 'Systems Analysis and Design' as a module and requires students to analyze requirements and propose software solutions (CLO L1) and compile system design documents (CLO L3), which directly supports the creation of software design.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_CLO_L3",
+          "SC6239_BAIHOC_L03"
+        ],
+        "quote": "analyze requirements and propose software solutions to meet user objectives in practical problems."
+      }
+    },
+    {
+      "preferred_label": "execute software tests",
+      "esco_uri": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+      "confidence": 0.8481116018022155,
+      "cross_encoder_score": 0.9831058382987976,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course includes a module on 'Programming – Testing – Software Release' and explicitly lists 'testing' as a key activity in industrial software projects (MT3) and requires students to apply methods and techniques to control software products (CLO L2).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L2",
+          "SC6239_BAIHOC_L04"
+        ],
+        "quote": "Lựa chọn và vận dụng được phương pháp, công cụ, kỹ thuật để kiểm soát sản phẩm phần mềm đáp ứng mục tiêu của người sử dụng."
+      }
+    },
+    {
+      "preferred_label": "develop software prototype",
+      "esco_uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+      "confidence": 0.8392839817033084,
+      "cross_encoder_score": 0.9768037796020508,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course teaches software development processes and models (MT7) and requires students to analyze requirements and propose software solutions (L1), which inherently involves the creation of preliminary versions or models of software products as part of the industrial software project lifecycle taught in the course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_CLO_L1"
+        ],
+        "quote": "Select and apply a suitable process model for a software project that meets user objectives. Establish processes in software development projects according to the chosen model."
+      }
+    },
+    {
+      "preferred_label": "develop reporting software",
+      "esco_uri": "http://data.europa.eu/esco/skill/9d2f77af-4307-4ac5-bc50-a9980cec7e83",
+      "confidence": 0.8303234664364108,
+      "cross_encoder_score": 0.9472294449806213,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course teaches the compilation of project documentation (L3), but this is distinct from the technical skill of developing reporting software (applications designed to generate data reports). There is no evidence of teaching software development specifically for reporting applications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "quote": "Compile and effectively present key documents in practical software development projects, including: business requirement documents; software requirement specification documents; system design documents; user manuals; and team project reports."
+      }
+    },
+    {
+      "preferred_label": "develop automated software tests",
+      "esco_uri": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+      "confidence": 0.7941622752368774,
+      "cross_encoder_score": 0.9226762652397156,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "While the course covers 'testing' as a general activity in software engineering, the evidence only mentions explaining the role of testing. There is no evidence that the course teaches the specific skill of creating automated test sets using specialized languages or tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT3"
+        ],
+        "quote": "English: Explain the role of key activities in industrial software projects, such as requirements analysis, design, programming, testing, software project management, and software quality assurance."
+      }
+    },
+    {
+      "preferred_label": "provide software testing documentation",
+      "esco_uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+      "confidence": 0.7832727687699121,
+      "cross_encoder_score": 0.8812144994735718,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly requires students to compile and present key project documentation. While it does not explicitly name 'test documentation' in the list, the requirement to document software development projects and the inclusion of 'testing' as a key activity (MT3) supports the development of documentation skills relevant to the software lifecycle, including testing procedures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "quote": "English: Compile and effectively present key documents in practical software development projects, including: business requirement documents; software requirement specification documents; system design documents; user manuals; and team project reports."
+      }
+    },
+    {
+      "preferred_label": "oversee development of software",
+      "esco_uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+      "confidence": 0.7650690601464675,
+      "cross_encoder_score": 0.8466636538505554,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course supports the skill of overseeing software development by teaching students to select process models, manage key activities (requirements, design, testing, project management), and apply techniques to control software products throughout the development lifecycle.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT3",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_CLO_L2"
+        ],
+        "quote": "Lựa chọn và vận dụng được phương pháp, công cụ, kỹ thuật để kiểm soát sản phẩm phần mềm đáp ứng mục tiêu của người sử dụng."
+      }
+    },
+    {
+      "preferred_label": "use presentation software",
+      "esco_uri": "http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb",
+      "confidence": 0.7494679286518654,
+      "cross_encoder_score": 0.8726405501365662,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly requires students to compile and present key project documents (L3), which inherently involves the use of presentation software to create the required reports and project presentations.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "quote": "Biên soạn và thuyết trình hiệu quả về các tài liệu chính trong dự án phát triển phần mềm thực tế, bao gồm: tài liệu yêu cầu nghiệp vụ; tài liệu đặc tả yêu cầu phần mềm; tài liệu thiết kế hệ thống; tài liệu hướng dẫn người dùng; và báo cáo BTL."
+      }
+    },
+    {
+      "preferred_label": "align software with system architectures",
+      "esco_uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
+      "confidence": 0.7349241113412492,
+      "cross_encoder_score": 0.8441898226737976,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers systems analysis and design (L03) and requires students to analyze requirements and propose software solutions (L1), which supports the skill of aligning software design with system architectures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_BAIHOC_L03"
+        ],
+        "quote": "Giải thích và mô tả được các khái niệm cơ bản của công nghệ phần mềm trong phát triển hệ thống thông tin; các phương pháp, nguyên tắc, kỹ thuật, công cụ, mô hình và tiêu chuẩn quốc tế thuộc lĩnh vực phần mềm"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "software design methodologies",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "confidence": 0.9158599891994155,
+      "cross_encoder_score": 0.97999107837677,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly teaches software development models (L02) and requires students to select and apply these models in software projects (MT7), which constitutes the core knowledge of software design methodologies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      }
+    },
+    {
+      "preferred_label": "Agile development",
+      "esco_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+      "confidence": 0.908092610660485,
+      "cross_encoder_score": 0.9783493280410767,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly includes 'Software Development Models' (L02) and requires students to select and apply suitable process models (MT7) for software projects, which constitutes teaching the knowledge of agile and other development methodologies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      }
+    },
+    {
+      "preferred_label": "incremental development",
+      "esco_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+      "confidence": 0.8872060206371737,
+      "cross_encoder_score": 0.9710473418235779,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly covers software development models (L02) and requires students to select and apply appropriate process models (MT7, L1) for software projects, which encompasses incremental development as a standard methodology.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      }
+    },
+    {
+      "preferred_label": "Rapid application development",
+      "esco_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+      "confidence": 0.8975741569174006,
+      "cross_encoder_score": 0.9757978320121765,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course covers software development models (L02) and requires students to select and apply appropriate process models (MT7, L1), which includes Rapid Application Development (RAD) as a common software engineering methodology.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      }
+    },
+    {
+      "preferred_label": "Prototyping development",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "confidence": 0.8881040915347755,
+      "cross_encoder_score": 0.9684794545173645,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches software development models and processes (MT7, L1), which inherently includes prototyping as a standard methodology for designing software systems and applications within the software engineering lifecycle.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7"
+        ],
+        "quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      }
+    },
+    {
+      "preferred_label": "iterative development",
+      "esco_uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+      "confidence": 0.8773076813379227,
+      "cross_encoder_score": 0.9751953482627869,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course covers software development models and industrial processes (MT7, L1). Iterative development is a fundamental software engineering methodology taught as part of the process models curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7"
+        ],
+        "quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      }
+    },
+    {
+      "preferred_label": "ICT software specifications",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "confidence": 0.8715091283380145,
+      "cross_encoder_score": 0.9406337738037109,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly teaches the creation and management of software specifications, including business requirements, software requirement specifications, and system design documents, which are core components of ICT software specifications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "quote": "Biên soạn và thuyết trình hiệu quả về các tài liệu chính trong dự án phát triển phần mềm thực tế, bao gồm: tài liệu yêu cầu nghiệp vụ; tài liệu đặc tả yêu cầu phần mềm; tài liệu thiết kế hệ thống; tài liệu hướng dẫn người dùng; và báo cáo BTL."
+      }
+    },
+    {
+      "preferred_label": "systems development life-cycle",
+      "esco_uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+      "confidence": 0.7501297023748321,
+      "cross_encoder_score": 0.861841082572937,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly covers the software development life-cycle by teaching key activities (requirements, design, programming, testing) and process models (MT3, MT7, L02), which directly supports the knowledge of the systems development life-cycle.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT3",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "quote": "Explain the role of key activities in industrial software projects, such as requirements analysis, design, programming, testing, software project management, and software quality assurance."
+      }
+    },
+    {
+      "preferred_label": "tools for ICT test automation",
+      "esco_uri": "http://data.europa.eu/esco/skill/7557f0f4-b8bc-4ac0-b91e-222ab1ba744f",
+      "confidence": 0.7102758137173879,
+      "cross_encoder_score": 0.8272831439971924,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly includes 'automation' as a modern software development trend and covers 'Testing' as a key activity in the software development lifecycle. This provides a concrete partial contribution to the knowledge of tools for ICT test automation within the context of software engineering processes.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6239_MUCTIEU_MT2",
+          "SC6239_BAIHOC_L04"
+        ],
+        "quote": "Explain and describe the basic concepts of software engineering, including methods, principles, techniques, and tools, and identify modern software development trends, particularly automation, artificial intelligence, and digital transformation in software engineering"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

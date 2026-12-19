@@ -1,0 +1,301 @@
+{
+  "course_code": "SC6200",
+  "course_title": "Cryptography and Information Security",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 15,
+    "skill_count": 11,
+    "knowledge_count": 4,
+    "tier_distribution": {
+      "PRIMARY": 14,
+      "SECONDARY": 1,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "ICT safety",
+      "esco_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+      "confidence": 0.8576766264184946,
+      "cross_encoder_score": 0.9731412529945374,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches cybersecurity principles and the implementation of protective measures (encryption, digital signatures) for information systems, which directly maps to the core of ICT safety.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_CLO_L3"
+        ],
+        "quote": "Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks"
+      }
+    },
+    {
+      "preferred_label": "manage keys for data protection",
+      "esco_uri": "http://data.europa.eu/esco/skill/e5beeff8-7c98-490a-ae2c-16fbb6a87305",
+      "confidence": 0.8370274378934258,
+      "cross_encoder_score": 0.9824420809745789,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers key management and distribution (L07) and trains students in implementing encryption algorithms and digital signatures, which are fundamental to managing keys for data protection.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_MUCTIEU_MT2",
+          "SC6200_BAIHOC_L07"
+        ],
+        "quote": "Trains students in skills for implementing encryption algorithms, data decryption, and electronic signatures."
+      }
+    },
+    {
+      "preferred_label": "protect ICT devices",
+      "esco_uri": "http://data.europa.eu/esco/skill/df329d70-87b0-466b-a214-3431f36e2a5e",
+      "confidence": 0.841148289758131,
+      "cross_encoder_score": 0.983626663684845,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches specific methods (encryption, digital signatures) used to control access and protect information, which are key components of protecting ICT devices and data.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_MOTA_MAIN"
+        ],
+        "quote": "students are capable of executing data encryption and decryption algorithms, and using electronic signatures to authenticate information transmitted and received over the network."
+      }
+    },
+    {
+      "preferred_label": "apply information security policies",
+      "esco_uri": "http://data.europa.eu/esco/skill/86d2e2ea-1ba2-4aa6-b465-8a1f9abc81b8",
+      "confidence": 0.8308244497856399,
+      "cross_encoder_score": 0.987130343914032,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches the implementation of cryptographic methods (encryption, digital signatures) which are fundamental technical components of information security policies regarding confidentiality and integrity.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_MUCTIEU_MT2"
+        ],
+        "quote": "Rèn luyện cho sinh viên các kỹ năng cải đặt các thuật toán mã hóa, giải mã dữ liệu và chữ ký điện tử."
+      }
+    },
+    {
+      "preferred_label": "handle cybersecurity incidents",
+      "esco_uri": "http://data.europa.eu/esco/skill/8181aa4c-42bc-4036-a3d2-5cb6bbb34239",
+      "confidence": 0.8070241346471569,
+      "cross_encoder_score": 0.970607578754425,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "While the CLO mentions 'handling cybersecurity incidents', the course content (syllabus modules) is strictly limited to cryptographic theory and implementation. There is no evidence of teaching incident response plans, intrusion detection, or log analysis.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2"
+        ],
+        "quote": "tham gia làm việc nhóm hiệu quả trong quá trình phân tích, vận hành và xử lý các tinh huống an ninh mạng."
+      }
+    },
+    {
+      "preferred_label": "ensure information security",
+      "esco_uri": "http://data.europa.eu/esco/skill/6833e58b-eceb-4599-9375-1b7e6ec64087",
+      "confidence": 0.8197712720829429,
+      "cross_encoder_score": 0.9766601324081421,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches cryptographic methods (encryption, digital signatures) as protective measures for information systems, which directly contributes to ensuring information security.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2",
+          "SC6200_MOTA_MAIN"
+        ],
+        "quote": "Áp dụng kiến thức an ninh mạng để triển khai các biện pháp bảo vệ hệ thống thông tin, hệ thống điện toán và mạng máy tính"
+      }
+    },
+    {
+      "preferred_label": "establish an ICT security prevention plan",
+      "esco_uri": "http://data.europa.eu/esco/skill/114c9698-c999-4369-8498-81bf641fe871",
+      "confidence": 0.8194310530524811,
+      "cross_encoder_score": 0.975284218788147,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course includes learning outcomes related to analyzing, evaluating, and proposing comprehensive cybersecurity solutions, which supports the development of ICT security prevention planning skills.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L3"
+        ],
+        "quote": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT"
+      }
+    },
+    {
+      "preferred_label": "maintain ICT identity management",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab49f767-296b-47d5-af56-0b4a69515b03",
+      "confidence": 0.8037200983610278,
+      "cross_encoder_score": 0.9679506421089172,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches digital authentication and the use of digital signatures, which are core components of maintaining ICT identity management. The course objectives and description confirm that students learn to use these tools to authenticate information.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_MOTA_MAIN",
+          "SC6200_MUCTIEU_MT1",
+          "SC6200_MUCTIEU_MT2"
+        ],
+        "quote": "Học phần trang bị cho sinh viên các kiến thức về mã hóa an toàn, chữ ký số và xác thực số."
+      }
+    },
+    {
+      "preferred_label": "implement ICT risk management",
+      "esco_uri": "http://data.europa.eu/esco/skill/69cfc5ed-6569-4aca-a4cc-fd782ba51d9c",
+      "confidence": 0.8169485564023072,
+      "cross_encoder_score": 0.983965277671814,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "While the course covers cybersecurity solutions, it focuses on cryptographic implementation rather than the broader organizational ICT risk management lifecycle (identifying, assessing, treating, and mitigating risks according to strategy/policy). The evidence is insufficient to claim the teaching of a full ICT risk management framework.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L3"
+        ],
+        "quote": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT; điều phối nhóm, quản trị và vận hành an toàn hệ thống điện toán/hệ thống thông tin đáp ứng yêu cầu của người sử dụng và tổ chức."
+      }
+    },
+    {
+      "preferred_label": "identify ICT security risks",
+      "esco_uri": "http://data.europa.eu/esco/skill/fe1c2b32-7fe9-4668-affa-07ff658a68cf",
+      "confidence": 0.8161720339862296,
+      "cross_encoder_score": 0.9835193753242493,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "The course teaches cryptographic techniques to protect systems, but it does not teach the specific skill of identifying ICT security risks (surveying systems, analyzing vulnerabilities, and evaluating contingency plans). The evidence focuses on implementation and incident handling rather than the identification/assessment phase of risk management.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2"
+        ],
+        "quote": "Áp dụng kiến thức an ninh mạng để triển khai các biện pháp bảo vệ hệ thống thông tin, hệ thống điện toán và mạng máy tính, tham gia làm việc nhóm hiệu quả trong quá trình phân tích, vận hành và xử lý các tinh huống an ninh mạng."
+      }
+    },
+    {
+      "preferred_label": "develop information security strategy",
+      "esco_uri": "http://data.europa.eu/esco/skill/3579208e-49b3-4ce4-98e7-20e41b1ce8d4",
+      "confidence": 0.815860612875283,
+      "cross_encoder_score": 0.9758589267730713,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "The course teaches technical cryptographic implementation and general cybersecurity solutions, but it does not cover the strategic, organizational, or policy-level development of information security strategies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L3"
+        ],
+        "quote": "Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "ICT encryption",
+      "esco_uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
+      "confidence": 0.8594828078914456,
+      "cross_encoder_score": 0.9781497120857239,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly covers the core knowledge of ICT encryption, including symmetric-key and public-key cryptography, which are the fundamental techniques for data protection and authentication.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_MUCTIEU_MT1",
+          "SC6200_BAIHOC_L04",
+          "SC6200_BAIHOC_L05"
+        ],
+        "quote": "The course equips students with knowledge of secure encryption, digital signatures, and digital authentication."
+      }
+    },
+    {
+      "preferred_label": "cyber attack counter-measures",
+      "esco_uri": "http://data.europa.eu/esco/skill/5898d99a-62a4-4e10-a2e3-0d815ce44248",
+      "confidence": 0.8640017052119745,
+      "cross_encoder_score": 0.9840391278266907,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "While the course teaches cryptography as a protective measure, it does not cover the broad range of cyber attack counter-measures defined in the ESCO competency, such as firewalls, IDS/IPS, antivirus, or incident response management systems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L2"
+        ],
+        "quote": "Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks"
+      }
+    },
+    {
+      "preferred_label": "digital systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+      "confidence": 0.8258520850092212,
+      "cross_encoder_score": 0.9631922841072083,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches fundamental cryptographic systems (symmetric, public-key, hash functions) which are core components of digital systems for information security, processing, and transmission.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_MUCTIEU_MT1",
+          "SC6200_CLO_L2"
+        ],
+        "quote": "The course equips students with knowledge of secure encryption, digital signatures, and digital authentication."
+      }
+    },
+    {
+      "preferred_label": "ICT security legislation",
+      "esco_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+      "confidence": 0.6841140677620368,
+      "cross_encoder_score": 0.7620852589607239,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly includes the identification of legal and ethical responsibilities in cybersecurity practice within its learning outcomes, which directly supports the knowledge area of ICT security legislation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6200_CLO_L1"
+        ],
+        "quote": "Recognize and explain the fundamental principles of cybersecurity, the role of teamwork, and identify professional, legal, and ethical responsibilities in cybersecurity practice."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

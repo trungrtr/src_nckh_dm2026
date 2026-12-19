@@ -1,0 +1,151 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/da6393d5-a53c-4863-abc7-51f36281d74e",
+    "preferred_label": "lean project management",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "BS6021_BS",
+    "course_title": "Môi trường và con người",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.6545576593322788,
+    "cross_encoder_score": 0.8462496399879456,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "REJECT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course content does not include lean project management or any methodologies related to managing ICT resources."
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "The course provides general theoretical foundations on the relationship between humans and the environment. It equips students with basic measures to protect the environment and conserve resources. At the same time, it fosters a sense of responsibility in protecting the environment and conserving resources for present and future life.",
+      "meta": {
+        "matched_mention": "resource conservation"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Apply basic measures to protect the environment and conserve natural resources.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "sustainable development solutions"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G3",
+      "text": "Demonstrate a sense of responsibility in environmental protection and resource conservation in present and future life.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "resource conservation"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": null,
+      "text": "Demonstrate a responsible, proactive, and active attitude in participating in environmental protection activities and spreading an eco-friendly lifestyle.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "natural resource conservation"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": true
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "Land and Water Resources",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "land resources"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "Water and Land Resources",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "water resources; land resources"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "Energy and Mineral Resources",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "energy resources"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "Mineral and Energy Resources",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "mineral resources; energy resources"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "Forest and Wildlife Resources",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "forest resources"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "Waste and Environmental Pollution",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "waste management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 4,
+      "dense_rank": 4,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

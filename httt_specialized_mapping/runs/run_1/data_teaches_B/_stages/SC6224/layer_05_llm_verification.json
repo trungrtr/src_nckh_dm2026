@@ -1,0 +1,3476 @@
+{
+  "course_code": "SC6224",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+          "skill_label": "implement front-end website design",
+          "skill_description": "Develop website layout and enhance user experience based on provided design concepts.",
+          "concept_type": "skill",
+          "score_rrf": 0.3095267994719352,
+          "score_rerank": 0.9885072708129883,
+          "combined_score": 0.8527111765447777,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "web page design",
+            "website design and development",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "images",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the core technologies (HTML, CSS, JavaScript) and requires students to apply them to design and build web page interfaces, which directly maps to implementing front-end website design.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L1",
+          "SC6224_CLO_L5",
+          "SC6224_MUCTIEU_G2"
+        ],
+        "llm_evidence_quote": "Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96",
+          "skill_label": "compose description for web elements",
+          "skill_description": "Create texts to convey the message of a web element, such as images or frames, even in cases when it cannot be displayed to the user.",
+          "concept_type": "skill",
+          "score_rrf": 0.3337591146504396,
+          "score_rerank": 0.9779443144798279,
+          "combined_score": 0.8491072745139503,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "web interface design principles",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "images",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers basic HTML elements and tags, but there is no evidence that it teaches the specific skill of composing descriptions for web elements (e.g., alt text for accessibility or SEO purposes).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6ad40ca3-dc34-4442-b23f-0b1b28936f56",
+          "skill_label": "maintain responsive design",
+          "skill_description": "Ensure that the website runs on the latest technology and is multi-platform compatible and mobile-friendly.",
+          "concept_type": "skill",
+          "score_rrf": 0.28482638783688363,
+          "score_rerank": 0.9789724946022034,
+          "combined_score": 0.8401432732491394,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "web page design",
+            "website design and development",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers 'advanced CSS' and the 'box model', which are foundational to responsive design, there is no explicit evidence that the course teaches the maintenance of responsive design or multi-platform compatibility.",
+        "llm_evidence_ids": [
+          "SC6224_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Box model và CSS nâng cao"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+          "skill_label": "design application interfaces",
+          "skill_description": "Create and program application interfaces, their operations, inputs and outputs and underlying types.",
+          "concept_type": "skill",
+          "score_rrf": 0.2619270626571661,
+          "score_rerank": 0.9863826036453247,
+          "combined_score": 0.8414914954476931,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "images",
+            "Basic CSS formatting",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the design and construction of web interfaces using HTML, CSS, and JavaScript, which directly maps to the ESCO skill of creating and programming application interfaces.",
+        "llm_evidence_ids": [
+          "SC6224_MUCTIEU_G2",
+          "SC6224_CLO_L5"
+        ],
+        "llm_evidence_quote": "Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c1f29568-f2bb-49d2-b6c2-28748bd1629b",
+          "skill_label": "manage online content",
+          "skill_description": "Ensure the website content is up to date, organised, attractive and meets the target audience needs, the requirements of the company and international standards by checking the links, setting the publishing time framework and order.",
+          "concept_type": "skill",
+          "score_rrf": 0.20245831766578673,
+          "score_rerank": 0.9876905679702759,
+          "combined_score": 0.8306441179093781,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "website design and development",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "Event handling",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "Event handling"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 16,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on the technical design and development of web interfaces (coding), not the management of online content (e.g., content strategy, publishing schedules, or checking links).",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/062320e5-79d1-45e8-8b7e-5deeb53279a2",
+          "skill_label": "perform online data analysis",
+          "skill_description": "Analyse online experiences and online data for purposes of understanding user behaviour, triggers of online attention, and other factors that could optimise webpage development and exposure.",
+          "concept_type": "skill",
+          "score_rrf": 0.16946181427033652,
+          "score_rerank": 0.9892433881759644,
+          "combined_score": 0.8252870733948388,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "website design and development",
+            "web page interfaces",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 53,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches debugging and error handling in the context of web development (coding), which is distinct from 'online data analysis' aimed at understanding user behavior or optimizing exposure.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L3",
+          "SC6224_CLO_L4"
+        ],
+        "llm_evidence_quote": "Identify errors arising in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd",
+          "skill_label": "design interaction model",
+          "skill_description": "Design and develop an interaction model. Design a multi-turn conversation, use built-in intents and slots, handle unexpected conversational requests or responses, design multi-modal skills using one or more service interfaces (for example, audio, video, and gadgets).",
+          "concept_type": "skill",
+          "score_rrf": 0.27257840559238833,
+          "score_rerank": 0.9804469347000122,
+          "combined_score": 0.8388732288784875,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "website interfaces",
+            "embedding",
+            "forms",
+            "Box model",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "Event handling",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "embedding"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "Event handling"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 10,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the creation of web interactions and effects using JavaScript (including event handling), which directly supports the design of interaction models for web interfaces.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN",
+          "SC6224_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "create interactions and effects on web pages"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+          "skill_label": "translate requirements into visual design",
+          "skill_description": "Develop visual design from given specifications and requirements, based on the analysis of the scope and target audience. Create a visual representation of ideas such as logos, website graphics, digital games and layouts.",
+          "concept_type": "skill",
+          "score_rrf": 0.2703473787394457,
+          "score_rerank": 0.9792782068252563,
+          "combined_score": 0.8374920412080943,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "web page design",
+            "website design and development",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "images",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes determining requirements for website interfaces and applying knowledge to design practical website interfaces, which constitutes translating requirements into visual design.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L2",
+          "SC6224_CLO_L5"
+        ],
+        "llm_evidence_quote": "Determine requirements when designing website interfaces."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ef64005d-75bc-4597-8ed6-717edec5e55e",
+          "skill_label": "enhance website visibility",
+          "skill_description": "Promote the website to users, business partners and search engines. Optimise the website exposure to search engines, send out emails, determine pricing and policies and conduct marketing actions.",
+          "concept_type": "skill",
+          "score_rrf": 0.18983143590967363,
+          "score_rerank": 0.9770962595939636,
+          "combined_score": 0.8196432948571056,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "website design and development",
+            "web page interfaces",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on technical web design (HTML, CSS, JS) and interface development. There is no evidence of instruction regarding SEO, marketing, or website promotion strategies required for enhancing website visibility.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+          "skill_label": "use markup languages",
+          "skill_description": "Utilise computer languages that are syntactically distinguishable from the text, to add annotations to a document, specify layout and process types of documents such as HTML.",
+          "concept_type": "skill",
+          "score_rrf": 0.20369987724022479,
+          "score_rerank": 0.9626287817955017,
+          "combined_score": 0.8108430008844464,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "HTML hyperText markup language",
+            "CSS",
+            "web interface design principles",
+            "web page interfaces",
+            "HTML",
+            "website interfaces",
+            "web page design",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "HTML hyperText markup language",
+              "CSS"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces",
+              "CSS"
+            ],
+            "SC6224_CLO_L1": [
+              "HTML",
+              "CSS"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 57,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches HTML and CSS as core components of web design, covering elements, tags, and formatting, which directly aligns with the ESCO definition of utilizing markup languages.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L1",
+          "SC6224_BAIHOC_L01",
+          "SC6224_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Apply basic knowledge of HTML, CSS, and Javascript to web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+          "skill_label": "design information system",
+          "skill_description": "Define the architecture, composition, components, modules, interfaces and data for integrated information systems (hardware, software and network), based on system requirements and specifications.",
+          "concept_type": "skill",
+          "score_rrf": 0.1928237817163429,
+          "score_rerank": 0.9826233983039856,
+          "combined_score": 0.8246634749864571,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "forms",
+            "Basic CSS formatting",
+            "Box model"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 14,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on web page interface design, not the architecture, composition, or integration of full-scale information systems (hardware, software, and network).",
+        "llm_evidence_ids": [
+          "SC6224_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Equips learners with foundational knowledge of website design and development, along with web interface design principles."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+          "skill_label": "design user interface",
+          "skill_description": "Create software or device components which enable interaction between humans and systems or machines, using appropriate techniques, languages and tools so as to streamline interaction while using the system or machine.",
+          "concept_type": "skill",
+          "score_rrf": 0.18339820472141982,
+          "score_rerank": 0.9823169112205505,
+          "combined_score": 0.8225331699207244,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "web page interfaces",
+            "web interface design principles",
+            "website interfaces",
+            "Basic HTML elements",
+            "images",
+            "Basic CSS formatting",
+            "JavaScript basics"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives and learning outcomes explicitly state the application of knowledge to design website interfaces, which is a direct match for the ESCO skill of designing user interfaces.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L5",
+          "SC6224_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Apply knowledge to design practical website interfaces."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+          "skill_label": "use an application-specific interface",
+          "skill_description": "Understand and use interfaces particular to an application or use case.",
+          "concept_type": "skill",
+          "score_rrf": 0.18156873846921562,
+          "score_rerank": 0.9813084006309509,
+          "combined_score": 0.8213604681986039,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page interfaces",
+            "web interface design principles",
+            "website design and development",
+            "web page design",
+            "website interfaces",
+            "embedding",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles",
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "embedding"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 15,
+          "esco_extract_rank": 93,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the design and construction of web interfaces using HTML, CSS, and JavaScript, which constitutes the application-specific interface for web development.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L5",
+          "SC6224_MUCTIEU_G2"
+        ],
+        "llm_evidence_quote": "Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f058bf62-70d1-4f5e-be2a-8b26fac24a96",
+          "skill_label": "design graphics",
+          "skill_description": "Apply a variety of visual techniques in order to design graphic material. Combine graphical elements to communicate concepts and ideas.",
+          "concept_type": "skill",
+          "score_rrf": 0.23164853081287207,
+          "score_rerank": 0.96742844581604,
+          "combined_score": 0.8202724628154064,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "website design and development",
+            "web interface design principles",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "images",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript",
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on technical web development (coding interfaces) rather than graphic design techniques, visual composition, or the creation of graphic materials.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fc4fcb4b-993f-4f2c-b158-c2171ec18ed8",
+          "skill_label": "draw design sketches",
+          "skill_description": "Create rough pictures to assist in creating and communicating design concepts.",
+          "concept_type": "skill",
+          "score_rrf": 0.23030615309958627,
+          "score_rerank": 0.837141752243042,
+          "combined_score": 0.7157746324143509,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "website design and development",
+            "web page interfaces",
+            "embedding",
+            "images",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "embedding"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "images"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript",
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum focuses on the technical implementation of web pages (HTML/CSS/JS) and interface requirements, but there is no evidence of teaching the creation of rough design sketches or wireframes as a design communication tool.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6fe76a8b-4d5f-4cea-b76b-5908463fb014",
+          "skill_label": "study website behaviour patterns",
+          "skill_description": "Research, analyse and optimise business results and user experience online through the use of tracking website metric tools.",
+          "concept_type": "skill",
+          "score_rrf": 0.18795090490925007,
+          "score_rerank": 0.8425312042236328,
+          "combined_score": 0.7116151443607563,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "website design and development",
+            "web page interfaces",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on web design, interface building, and basic JavaScript interaction. It does not cover the research, analysis, or optimization of business results and user experience through tracking website metric tools, which is the core of the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/37a438f3-e28c-4e32-83c5-299f047c1dc9",
+          "skill_label": "apply tools for content development",
+          "skill_description": "Use specialised content development tools such as content and terminology management systems, translation memory systems, language checker and editors to generate, compile and transform content according to specified standards.",
+          "concept_type": "skill",
+          "score_rrf": 0.1978881835538324,
+          "score_rerank": 0.8231911659240723,
+          "combined_score": 0.6981305694500244,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "HTML hyperText markup language",
+            "web page design",
+            "CSS",
+            "website design and development",
+            "web page interfaces",
+            "Basic HTML elements",
+            "embedding",
+            "hyperlinks",
+            "forms",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "HTML hyperText markup language",
+              "web page design",
+              "CSS"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces",
+              "CSS"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design",
+              "CSS"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements",
+              "embedding"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks",
+              "forms"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 9,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of HTML, CSS, and JavaScript as tools for content development (web page design). This supports the ESCO competency by providing instruction in the technical tools used to generate and structure web content.",
+        "llm_evidence_ids": [
+          "SC6224_CLO_L1",
+          "SC6224_BAIHOC_L01",
+          "SC6224_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+          "skill_label": "JavaScript Framework",
+          "skill_description": "The JavaScript software development environments which provide specific features and components ( such as HTML generation tools, Canvas support or Visual design) that support and guide JavaScript web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4395276793924853,
+          "score_rerank": 0.9802558422088623,
+          "combined_score": 0.8721102096455869,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Javascript",
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "JavaScript",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "forms",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "Javascript",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "JavaScript",
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "Javascript",
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript",
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches basic JavaScript language syntax and objects. It does not teach JavaScript frameworks (e.g., React, Angular, Vue), which are distinct from the core language and are the specific subject of this ESCO knowledge competency.",
+        "llm_evidence_ids": [
+          "SC6224_BAIHOC_L05",
+          "SC6224_BAIHOC_L06",
+          "SC6224_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "English: JavaScript basics"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+          "skill_label": "World Wide Web Consortium standards",
+          "skill_description": "The standards, technical specifications and guidelines developed by the international organisation World Wide Web Consortium (W3C) which allow the design and development of web applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3332838465444931,
+          "score_rerank": 0.9782870411872864,
+          "combined_score": 0.8492864022587278,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "web page interfaces",
+            "web interface design principles",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "Box model",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS",
+              "Box model"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 8,
+          "esco_extract_rank": 67,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches HTML, CSS, and JavaScript, which are technologies used in web design, but there is no evidence that the course teaches W3C standards, technical specifications, or guidelines as a body of knowledge.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+          "skill_label": "web programming",
+          "skill_description": "The programming paradigm that is based on combining markup (which adds context and structure to text) and other web programming code, such as AJAX, javascript and PHP, in order to carry out appropriate actions and visualise the content.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.37453057007490365,
+          "score_rerank": 0.9622507691383362,
+          "combined_score": 0.8447067293256497,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "web page design",
+            "HTML hyperText markup language",
+            "web interface design principles",
+            "JavaScript",
+            "HTML",
+            "Javascript",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "web page design",
+              "HTML hyperText markup language"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "JavaScript",
+              "HTML"
+            ],
+            "SC6224_CLO_L1": [
+              "Javascript",
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript",
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the core components of web programming (HTML, CSS, and JavaScript) and their application in building web interfaces, which aligns with the definition of web programming.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN",
+          "SC6224_CLO_L1"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+          "skill_label": "Ajax Framework",
+          "skill_description": "The Ajax software development environments which provide specific features and components that support and guide web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4221168918255075,
+          "score_rerank": 0.96412593126297,
+          "combined_score": 0.8557241233754775,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "forms",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 4,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course teaches JavaScript, there is no evidence that it teaches the Ajax framework or its specific features and components for web application development.",
+        "llm_evidence_ids": [
+          "SC6224_BAIHOC_L05",
+          "SC6224_BAIHOC_L06",
+          "SC6224_BAIHOC_L07",
+          "SC6224_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Cơ bản về javascript"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.36642923274087846,
+          "score_rerank": 0.9746341705322266,
+          "combined_score": 0.852993182973957,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "website interfaces",
+            "Basic HTML elements",
+            "forms",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms",
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 14,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on web interface design and implementation using HTML, CSS, and JavaScript. It does not cover software design methodologies such as Scrum, V-model, or Waterfall.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+          "skill_label": "interfacing techniques",
+          "skill_description": "The techniques that relate to interfaces between models and components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2989654786115804,
+          "score_rerank": 0.9695306420326233,
+          "combined_score": 0.8354176093484147,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page interfaces",
+            "web interface design principles",
+            "HTML",
+            "web page design",
+            "website interfaces",
+            "embedding",
+            "Basic HTML elements",
+            "forms",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "Box model",
+            "Objects in JavaScript",
+            "Event handling",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "HTML",
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "embedding",
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms",
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "Event handling"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the principles and techniques for designing web interfaces, which are the primary interfaces between the user and the web application components.",
+        "llm_evidence_ids": [
+          "SC6224_MUCTIEU_G1",
+          "SC6224_CLO_L5"
+        ],
+        "llm_evidence_quote": "Equips learners with foundational knowledge of website design and development, along with web interface design principles."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
+          "skill_label": "web analytics",
+          "skill_description": "The characteristics, tools and techniques for measurement, collection, analysis and reporting of web data to get information on the users' behaviour and to improve the performance of a website.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2577752686163428,
+          "score_rerank": 0.9870957136154175,
+          "combined_score": 0.8412316246156025,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "CSS",
+            "web interface design principles",
+            "website design and development",
+            "web page interfaces",
+            "HTML",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "embedding",
+            "hyperlinks",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "CSS"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles",
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces",
+              "HTML",
+              "CSS"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design",
+              "HTML",
+              "CSS"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements",
+              "embedding"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 9,
+          "esco_extract_rank": 18,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers web design and development (HTML/CSS/JS) but does not include any content related to web analytics, user behavior measurement, or performance reporting.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+          "skill_label": "ICT architectural frameworks",
+          "skill_description": "The set of requirements that describe an information system's architecture.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.28652099328505437,
+          "score_rerank": 0.9761002063751221,
+          "combined_score": 0.8381843637571086,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page design",
+            "web page interfaces",
+            "web interface design principles",
+            "website interfaces",
+            "Basic HTML elements",
+            "forms",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page design",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms",
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 7,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on web page design (HTML, CSS, JavaScript) rather than ICT architectural frameworks, which involve the systematic requirements and structural design of complex information systems.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+          "skill_label": "web based collaborative platforms",
+          "skill_description": "Online tools which facilitate communication and collaboration among Internet users in real time. Platforms with a range of functionalities created to facilitate organisational team work or promote productive workflow among other features.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2617503738961933,
+          "score_rerank": 0.9766751527786255,
+          "combined_score": 0.8336901970021391,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "interactions and effects on web pages",
+            "web page interfaces",
+            "web interface design principles",
+            "web page design",
+            "website interfaces",
+            "embedding",
+            "hyperlinks",
+            "forms",
+            "Box model",
+            "Objects in JavaScript",
+            "regular expressions",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "interactions and effects on web pages",
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "embedding"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks",
+              "forms"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 28,
+          "dense_rank": 13,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches web interface design and development, not the use or management of web-based collaborative platforms (e.g., project management tools, real-time communication suites).",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+          "skill_label": "object-oriented modelling",
+          "skill_description": "The object-oriented paradigm, which is based on classes, objects, methods and interfaces and their application in software design and analysis, programming organisation and techniques.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23126230018409494,
+          "score_rerank": 0.9807039499282837,
+          "combined_score": 0.8308156199794461,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "web page interfaces",
+            "website design and development",
+            "web interface design principles",
+            "web page design",
+            "website interfaces",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "Box model",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "web page interfaces"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "website design and development",
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model",
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 7,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers 'Objects in JavaScript' (a language feature), it does not teach 'Object-oriented modelling' as a paradigm for software design, analysis, or architectural organization.",
+        "llm_evidence_ids": [
+          "SC6224_BAIHOC_L06"
+        ],
+        "llm_evidence_quote": "English: Objects in JavaScript"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+          "skill_label": "JavaScript",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in JavaScript.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.28475917307182036,
+          "score_rerank": 0.8365673422813416,
+          "combined_score": 0.7262057084394373,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Javascript",
+            "HTML hyperText markup language",
+            "web interface design principles",
+            "website design and development",
+            "JavaScript",
+            "CSS",
+            "web page design",
+            "Basic HTML elements",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "arrays in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "Javascript",
+              "HTML hyperText markup language"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles",
+              "website design and development"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "JavaScript",
+              "CSS"
+            ],
+            "SC6224_CLO_L1": [
+              "Javascript",
+              "CSS"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "arrays in JavaScript",
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 34,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes modules on JavaScript basics, objects, and arrays/strings, and the course description confirms that JavaScript is taught as a core component for web design.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN",
+          "SC6224_BAIHOC_L05",
+          "SC6224_BAIHOC_L06",
+          "SC6224_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be",
+          "skill_label": "JSSS",
+          "skill_description": "The computer language JSSS is a style sheet language that conveys the presentation of structured documents. These documents have to adhere to style sheets, a set of stylistic rules such as font, color and layout.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17442383554450358,
+          "score_rerank": 0.8694690465927124,
+          "combined_score": 0.7304600043830707,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "HTML hyperText markup language",
+            "CSS",
+            "web interface design principles",
+            "web page design",
+            "Basic HTML elements",
+            "forms",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "HTML hyperText markup language",
+              "CSS"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "CSS"
+            ],
+            "SC6224_CLO_L1": [
+              "CSS"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 4,
+          "esco_extract_rank": 41,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches CSS (Cascading Style Sheets), not JSSS (JavaScript Style Sheets). JSSS is a distinct, obsolete technology, and there is no evidence of it being taught.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+          "skill_label": "SPARQL",
+          "skill_description": "The computer language SPARQL is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1841609950603531,
+          "score_rerank": 0.8457117676734924,
+          "combined_score": 0.7134016131508646,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "HTML hyperText markup language",
+            "web interface design principles",
+            "web page interfaces",
+            "HTML",
+            "web page design",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "Box model",
+            "Objects in JavaScript",
+            "regular expressions",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "HTML hyperText markup language"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces",
+              "HTML"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design",
+              "HTML"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 7,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on front-end web design (HTML, CSS, JavaScript). There is no mention of SPARQL or database query languages in the curriculum.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/26fa7a33-a426-4cd5-9792-33bf668612e1",
+          "skill_label": "LESS",
+          "skill_description": "The computer language LESS is a style sheet language that conveys the presentation of structured documents. These documents have to adhere to style sheets, a set of stylistic rules such as font, color and layout.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17203922790031492,
+          "score_rerank": 0.8442090153694153,
+          "combined_score": 0.7097750578755952,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L2",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_CLO_L5",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "HTML hyperText markup language",
+            "web page design",
+            "web interface design principles",
+            "web page interfaces",
+            "website interfaces",
+            "Basic HTML elements",
+            "forms",
+            "Basic CSS formatting",
+            "advanced CSS",
+            "JavaScript basics",
+            "regular expressions",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "HTML hyperText markup language",
+              "web page design"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L2": [
+              "website interfaces"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_CLO_L5": [
+              "website interfaces"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "forms"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "advanced CSS"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 7,
+          "esco_extract_rank": 58,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on HTML, CSS, and JavaScript for web design. LESS is a specific CSS preprocessor language. The syllabus does not mention LESS, and general CSS knowledge does not equate to knowledge of the LESS preprocessor.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1",
+          "skill_label": "XQuery",
+          "skill_description": "The computer language XQuery is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the international standards organisation World Wide Web Consortium.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17080674274923752,
+          "score_rerank": 0.8438849449157715,
+          "combined_score": 0.7092693044824647,
+          "evidence_ids": [
+            "SC6224_MOTA_MAIN",
+            "SC6224_MUCTIEU_G1",
+            "SC6224_MUCTIEU_G2",
+            "SC6224_CLO_L1",
+            "SC6224_CLO_L3",
+            "SC6224_CLO_L4",
+            "SC6224_BAIHOC_L01",
+            "SC6224_BAIHOC_L02",
+            "SC6224_BAIHOC_L03",
+            "SC6224_BAIHOC_L04",
+            "SC6224_BAIHOC_L05",
+            "SC6224_BAIHOC_L06",
+            "SC6224_BAIHOC_L07",
+            "SC6224_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "HTML hyperText markup language",
+            "web interface design principles",
+            "web page interfaces",
+            "JavaScript",
+            "web page design",
+            "Basic HTML elements",
+            "hyperlinks",
+            "Basic CSS formatting",
+            "Box model",
+            "JavaScript basics",
+            "Objects in JavaScript",
+            "regular expressions",
+            "strings in JavaScript"
+          ],
+          "evidence_mentions": {
+            "SC6224_MOTA_MAIN": [
+              "HTML hyperText markup language"
+            ],
+            "SC6224_MUCTIEU_G1": [
+              "web interface design principles"
+            ],
+            "SC6224_MUCTIEU_G2": [
+              "web page interfaces",
+              "JavaScript"
+            ],
+            "SC6224_CLO_L1": [
+              "web page design"
+            ],
+            "SC6224_CLO_L3": [
+              "web page design"
+            ],
+            "SC6224_CLO_L4": [
+              "web page design"
+            ],
+            "SC6224_BAIHOC_L01": [
+              "Basic HTML elements"
+            ],
+            "SC6224_BAIHOC_L02": [
+              "hyperlinks"
+            ],
+            "SC6224_BAIHOC_L03": [
+              "Basic CSS formatting"
+            ],
+            "SC6224_BAIHOC_L04": [
+              "Box model"
+            ],
+            "SC6224_BAIHOC_L05": [
+              "JavaScript basics"
+            ],
+            "SC6224_BAIHOC_L06": [
+              "Objects in JavaScript"
+            ],
+            "SC6224_BAIHOC_L07": [
+              "regular expressions"
+            ],
+            "SC6224_BAIHOC_L08": [
+              "strings in JavaScript"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 10,
+          "esco_extract_rank": 14,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers web interface design using HTML, CSS, and JavaScript. XQuery is a specialized query language for XML data. There is no evidence in the syllabus or learning outcomes that XQuery is taught or supported.",
+        "llm_evidence_ids": [
+          "SC6224_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design."
+      }
+    ]
+  }
+}

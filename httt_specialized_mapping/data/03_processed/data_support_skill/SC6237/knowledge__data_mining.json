@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+    "preferred_label": "data mining",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6237",
+    "course_title": "Big data Analysis"
+  },
+  "support_context": {
+    "support_concept_origin": "Data management; Statistical literacy",
+    "evidence_text": "execute the data processing and analysis workflow using learned methods and tools"
+  },
+  "scoring": {
+    "final_score": 0.602966,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course covers data analysis methods that complement data mining by providing the analytical framework and preprocessing steps necessary to extract content from datasets.",
+  "llm_evidence_quote": "Next, learners are introduced to data analysis methods such as: Data preprocessing, descriptive analysis, predictive analysis, and network data analysis.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

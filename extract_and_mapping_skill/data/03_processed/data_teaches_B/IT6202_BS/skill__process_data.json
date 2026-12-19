@@ -1,0 +1,97 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+    "preferred_label": "process data",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "IT6202_BS",
+    "course_title": "Computer Architecture",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.6912384455783087,
+    "cross_encoder_score": 0.9561372399330139,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "REJECT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course focuses on computer architecture and operating system principles, not on data entry or manual/electronic data processing tasks."
+  },
+  "evidence": [
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Develop skills in analyzing and evaluating computer system performance, low-level programming (Assembly), and designing and optimizing source code based on an understanding of the underlying hardware architecture.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "memory systems"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "CPU Scheduling",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "input/output systems"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "Deadlocks",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "memory system architecture"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "Main Memory Management",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "RISC technology"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "I/O Management and System Protection",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Process Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 11,
+      "dense_rank": 5,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

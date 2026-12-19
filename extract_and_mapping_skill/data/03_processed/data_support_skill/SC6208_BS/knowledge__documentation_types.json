@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+    "preferred_label": "documentation types",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6208_BS",
+    "course_title": "Kỹ thuật lập trình"
+  },
+  "support_context": {
+    "support_concept_origin": "complexity management; technical documentation literacy",
+    "evidence_text": "Course: Kỹ thuật lập trình"
+  },
+  "scoring": {
+    "final_score": 0.5247,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course emphasizes coding conventions and software product quality, which are foundational aspects of technical documentation and maintaining codebases throughout a product's lifecycle.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

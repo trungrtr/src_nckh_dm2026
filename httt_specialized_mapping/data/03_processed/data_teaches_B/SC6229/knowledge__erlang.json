@@ -1,0 +1,236 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+    "preferred_label": "Erlang",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "SUPPORTS_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6229",
+    "course_title": "Enterprise resource planning software",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7092291493849097,
+    "cross_encoder_score": 0.8334585428237915,
+    "tier": "SECONDARY",
+    "confidence_level": "MED",
+    "mapping_result": 0,
+    "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course focuses on Enterprise Resource Planning (ERP) systems. Erlang is a functional programming language used for concurrent systems, which is entirely unrelated to the scope of this ERP course.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6229_MUCTIEU_MT1"
+      ],
+      "quote": "Understand the concept, role, structure, and operating principles of enterprise resource planning systems in businesses."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: Understand the concept, role, structure, and operating principles of enterprise resource planning systems in businesses.\nVietnamese: Hiểu được khái niệm, vai trò, cấu trúc và nguyên lý hoạt động của hệ quản trị doanh nghiệp điện tử trong doanh nghiệp.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "enterprise resource planning systems concept, role, structure, and operating principles"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Introduction to an ERP System Software\nVietnamese: Làm quen với một phần mềm hệ thống ERP.",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "ERP System Software"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Using the ERP System for Purchasing Management\nVietnamese: Sử dụng hệ thống ERP để quản lý mua hàng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System for Purchasing Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Using the ERP System for Sales Management\nVietnamese: Sử dụng hệ thống ERP để quản lý bán hàng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System for Sales Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Practical Practice in Using the ERP System for Purchasing and Sales Management\nVietnamese: Thực hành sử dụng hệ thống ERP để quản lý mua hàng và bán hàng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System for Purchasing and Sales Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Using the ERP System to Conduct E-Commerce Activities\nVietnamese: Sử dụng hệ thống ERP để thực hiện hoạt động thương mại điện tử",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System to Conduct E-Commerce Activities"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Practical Practice in Using the ERP System to Conduct E-Commerce Activities Regular Test 1\nVietnamese: Thực hành sử dụng hệ thống ERP thực hiện hoạt động thương mại điện tử Kiểm tra thường xuyên 1",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System to Conduct E-Commerce Activities"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Process of Developing a New Module on the ERP System\nVietnamese: Quy trình phát triển mô đun mới trên hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Process of Developing a New Module on the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Basic Components in an ERP System Module\nVietnamese: Các thành phần cơ bản trong một mô đun của hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Basic Components in an ERP System Module"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Steps to Build a New Module in the ERP System\nVietnamese: Các bước xây dựng một mô đun mới trong hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Steps to Build a New Module in the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Databases in the ERP System\nVietnamese: Cơ sở dữ liệu trong hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Databases in the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L13",
+      "text": "English: Practical Practice in Creating Modules in the ERP System Regular Test 2\nVietnamese: Thực hành tạo mô đun trong hệ thống ERPKiểm tra thường xuyên 2",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Creating Modules in the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L14",
+      "text": "English: Types of Views in an ERP System Module\nVietnamese: Các loại view trong một mô đun của hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Types of Views in an ERP System Module"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L15",
+      "text": "English: Practical Practice in Creating Modules and Views in the ERP System\nVietnamese: Thực hành tạo mô đun và các view trong hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Creating Modules and Views in the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 49,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "course_code": "SC6206",
+  "concept_tags": [
+    {
+      "text": "Information systems",
+      "normalized": "information systems",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6206",
+      "concept_tag": "information systems",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+      "esco_label": "digital systems",
+      "confidence": 0.832598,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+      "esco_label": "data science",
+      "confidence": 0.651978,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "esco_label": "business ICT systems",
+      "confidence": 0.620676,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ce1fe19-7f9e-4070-941d-651673a5693b",
+      "esco_label": "decision support systems",
+      "confidence": 0.600362,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 1,
+    "total_has_concept_edges": 1,
+    "total_evidence_for_edges": 4
+  }
+}

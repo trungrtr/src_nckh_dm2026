@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+    "preferred_label": "data science",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6205",
+    "course_title": "Data Structures and Algorithms"
+  },
+  "support_context": {
+    "support_concept_origin": "Mathematical analysis",
+    "evidence_text": "Course: Data Structures and Algorithms"
+  },
+  "scoring": {
+    "final_score": 0.556012,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides the fundamental algorithmic and data structure knowledge required to implement the machine learning algorithms central to data science.",
+  "llm_evidence_quote": "This course provides students with foundational knowledge of data structures (linear lists, trees, binary trees, etc.), algorithms (sorting, searching, etc.), algorithm design strategies (recursion, greedy algorithms, divide and conquer, etc.), and methods for selecting and constructing data structures for specific problems",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,89 @@
+nodes:
+  Course:
+    filename: HocPhan.csv
+    columns:
+      - ma_hoc_phan
+      - ten_vi
+      - ten_en
+      - so_tin_chi_tong
+      - mo_ta_tom_tat_vi
+      - mo_ta_tom_tat_en
+      - hoc_ky_goi_y
+      - loai_hoc_phan
+  Skill:
+    filename: KyNangESCO.csv
+    columns:
+      - skill_uri
+      - concept_type
+      - skill_type
+      - reuse_level
+      - preferred_label
+      - alternative_labels
+      - hidden_labels
+      - status
+      - modified_date
+      - in_scheme
+      - description
+      - uniskill_domain
+      - domain_reason
+  CLO:
+    filename: CLO.csv
+    columns:
+      - clo_id
+      - ma_cdr_goc
+      - noi_dung_vi
+      - noi_dung_en
+      - pi_so
+      - muc_do
+  Lesson:
+    filename: Bai.csv
+    columns:
+      - lesson_id
+      - so_thu_tu
+      - ten_bai_vi
+      - ten_bai_en
+      - noi_dung_tom_tat_vi
+      - noi_dung_tom_tat_en
+  ConceptTag:
+    filename: ConceptTag.csv
+    columns:
+      - normalized
+      - text
+      - loai
+  CourseObjective:
+    filename: MucTieuHocPhan.csv
+    columns:
+      - mucTieu_id
+      - loai_muc_tieu
+      - ma_muc_tieu
+      - noi_dung_vi
+      - noi_dung_en
+
+edges:
+  HAS_CLO:
+    filename: rel_HAS_CLO.csv
+    columns: [source_id, target_id, type]
+  HAS_CONCEPT:
+    filename: rel_HAS_CONCEPT.csv
+    columns: [source_id, target_id, type, role]
+  HAS_LESSON:
+    filename: rel_HAS_LESSON.csv
+    columns: [source_id, target_id, type]
+  HAS_OBJECTIVE:
+    filename: rel_HAS_OBJECTIVE.csv
+    columns: [source_id, target_id, type]
+  EVIDENCE_FOR:
+    filename: rel_EVIDENCE_FOR.csv
+    columns: [source_id, target_id, type, confidence, pipeline_source]
+  SUPPORTS_KNOWLEDGE:
+    filename: rel_SUPPORTS_KNOWLEDGE.csv
+    columns: [source_id, target_id, type, retrieval_score, validation_confidence, predicted, prediction_score]
+  SUPPORTS_SKILL:
+    filename: rel_SUPPORTS_SKILL.csv
+    columns: [source_id, target_id, type, retrieval_score, validation_confidence, predicted, prediction_score]
+  TEACHES_KNOWLEDGE:
+    filename: rel_TEACHES_KNOWLEDGE.csv
+    columns: [source_id, target_id, type, retrieval_score, validation_confidence, predicted, prediction_score]
+  TEACHES_SKILL:
+    filename: rel_TEACHES_SKILL.csv
+    columns: [source_id, target_id, type, retrieval_score, validation_confidence, predicted, prediction_score]

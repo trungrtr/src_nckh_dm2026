@@ -1,0 +1,96 @@
+# Environments & Virtualenvs
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+venv/
+.venv/
+.venv_test/
+.venv_test_sys/
+.venv2/
+*_venv/
+venv_*/
+ENV/
+env/
+node_modules/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.whl
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+.gemini/
+
+# OS & MS Office temp files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+~$*
+
+# Logs & caches
+logs/
+*.log
+.cache/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.tox/
+.coverage
+htmlcov/
+
+# LLM & translation caches (da sao luu rieng)
+cache/
+**/cache/
+COMPGCN/cache_translation_vi/
+
+# Large archives & backups (vuot gioi han GitHub 100MB / trung lap)
+COMPGCN.zip
+COMPGCN/data.zip
+COMPGCN_backup_old/
+COMPGCN/dataset_backup_old/
+COMPGCN/dataset_neo4j/
+COMPGCN/runs/
+**/raw/ESCO*.zip
+**/raw_files/ESCO*.zip
+**/scratch_dir/esco_raw/
+
+# Model weights, tensors & vector indexes (da sao luu rieng)
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.index
+COMPGCN/checkpoints/
+COMPGCN/checkpoints_vi/
+COMPGCN/data_processed/03_features/
+COMPGCN/data_processed/04_graph/
+COMPGCN/data_processed/05_splits/
+COMPGCN/data_processed_vi/03_features/
+COMPGCN/data_processed_vi/04_graph/
+COMPGCN/data_processed_vi/05_splits/
+
+# Intermediate/archive heavy run dumps (da sao luu rieng du lieu cot loi)
+**/data/_archive/
+**/03_processed_backup_36/
+**/strict_review_runs/
+**/pipeline_runs/
+**/prepared_stages/
+Recommendation_Modules/outputs/
+Recommendation_Modules/outputs_rerun_20261025/
+
+# Nested external dataset repo metadata
+pipeline-data/data/raw/UniSkill_dataset/

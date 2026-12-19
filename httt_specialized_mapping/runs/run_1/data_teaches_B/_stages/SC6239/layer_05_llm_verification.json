@@ -1,0 +1,4264 @@
+{
+  "course_code": "SC6239",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+          "skill_label": "utilise computer-aided software engineering tools",
+          "skill_description": "Use software tools (CASE) to support the development lifecycle, design and implementation of software and applications of high-quality that can be easily maintained.",
+          "concept_type": "skill",
+          "score_rrf": 0.5033237102080967,
+          "score_rerank": 0.9740931987762451,
+          "combined_score": 0.8799393010626155,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software engineering in information system development",
+            "design",
+            "software project management",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes and objectives focused on the application of software engineering tools and techniques to control software products, which aligns with the definition of utilizing CASE tools.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L2",
+          "SC6239_MUCTIEU_MT6"
+        ],
+        "llm_evidence_quote": "Rèn luyện kỹ năng và nâng cao khả năng sử dụng các phương pháp, công cụ, tài liệu, kỹ thuật, các hướng dẫn/mô hình quốc tế để đảm bảo sản phẩm phần mềm đáp ứng mục tiêu của người sử dụng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/978db6a1-7297-4c89-819a-47605f2c3ba8",
+          "skill_label": "manage software releases",
+          "skill_description": "Examine and approve suggested software development releases. Manage further release process.",
+          "concept_type": "skill",
+          "score_rrf": 0.4299112210132363,
+          "score_rerank": 0.9617443084716797,
+          "combined_score": 0.8553776909799911,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software engineering in information system development",
+            "software project management",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software projects"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course syllabus includes a specific module on 'Software Release' (L04), and the learning outcomes (L1, L2) emphasize the application of industrial processes and techniques to control software products, supporting the management of the release process.",
+        "llm_evidence_ids": [
+          "SC6239_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Programming – Testing – Software Release"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+          "skill_label": "analyse software specifications",
+          "skill_description": "Assess the specifications of a software product or system to be developed by identifying functional and non-functional requirements, constraints and possible sets of use cases which illustrate interactions between the software and its users.",
+          "concept_type": "skill",
+          "score_rrf": 0.3517381112544641,
+          "score_rerank": 0.972263514995575,
+          "combined_score": 0.8481584342473528,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software engineering in information system development",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches requirements analysis and the compilation of software requirement specification documents, which are core components of analyzing software specifications.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_CLO_L3"
+        ],
+        "llm_evidence_quote": "đồng thời phân tích yêu cầu và đề xuất giải pháp phần mềm nhằm đáp ứng mục tiêu của người sử dụng trong các bài toán thực tế."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+          "skill_label": "create software design",
+          "skill_description": "Transpose a series of requirements into a clear and organised software design.",
+          "concept_type": "skill",
+          "score_rrf": 0.4382301107640516,
+          "score_rerank": 0.9690788388252258,
+          "combined_score": 0.862909093212991,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software engineering in information system development",
+            "requirements analysis",
+            "software project management",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "system design documents",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "requirements analysis",
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "requirements analysis",
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "system design documents",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release",
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes 'Systems Analysis and Design' as a module and requires students to analyze requirements and propose software solutions (CLO L1) and compile system design documents (CLO L3), which directly supports the creation of software design.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_CLO_L3",
+          "SC6239_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "analyze requirements and propose software solutions to meet user objectives in practical problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a",
+          "skill_label": "execute software tests",
+          "skill_description": "Perform tests to ensure that a software product will perform flawlessly under the specified customer requirements and identify software defects (bugs) and malfunctions, using specialised software tools and testing techniques.",
+          "concept_type": "skill",
+          "score_rrf": 0.3081346558158866,
+          "score_rerank": 0.9831058382987976,
+          "combined_score": 0.8481116018022155,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "requirements analysis",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Testing",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "requirements analysis",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "requirements analysis",
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Testing"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes a module on 'Programming – Testing – Software Release' and explicitly lists 'testing' as a key activity in industrial software projects (MT3) and requires students to apply methods and techniques to control software products (CLO L2).",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L2",
+          "SC6239_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được phương pháp, công cụ, kỹ thuật để kiểm soát sản phẩm phần mềm đáp ứng mục tiêu của người sử dụng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f7e2eb04-3e50-4561-bce1-7e51a1fec308",
+          "skill_label": "define software architecture",
+          "skill_description": "Create and document the structure of software products including components, coupling and interfaces. Ensure feasibility, functionality and compatibility with existing platforms.",
+          "concept_type": "skill",
+          "score_rrf": 0.3412353924903515,
+          "score_rerank": 0.9591478109359741,
+          "combined_score": 0.8355653272468496,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software engineering in information system development",
+            "software project management",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release",
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers 'Systems Analysis and Design' (L03) and requires students to compile 'system design documents' (CLO L3), which constitutes the documentation and structural definition aspect of software architecture.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L3",
+          "SC6239_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Biên soạn và thuyết trình hiệu quả về các tài liệu chính trong dự án phát triển phần mềm thực tế, bao gồm: ... tài liệu thiết kế hệ thống"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+          "skill_label": "develop software prototype",
+          "skill_description": "Create a first incomplete or preliminary version of a piece of software application to simulate some specific aspects of the final product.",
+          "concept_type": "skill",
+          "score_rrf": 0.2892047901083389,
+          "score_rerank": 0.9768037796020508,
+          "combined_score": 0.8392839817033084,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software project management",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "software projects"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release",
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 30,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches software development processes and models (MT7) and requires students to analyze requirements and propose software solutions (L1), which inherently involves the creation of preliminary versions or models of software products as part of the industrial software project lifecycle taught in the course.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_CLO_L1"
+        ],
+        "llm_evidence_quote": "Select and apply a suitable process model for a software project that meets user objectives. Establish processes in software development projects according to the chosen model."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/be0ff6d8-5e61-4021-9c89-e40cf0b75cc6",
+          "skill_label": "measure software usability",
+          "skill_description": "Check the convenience of the software product for the end user. Identify user problems and make adjustments to improve usability practice. Collect input data on how users evaluate software products.",
+          "concept_type": "skill",
+          "score_rrf": 0.2579607715931556,
+          "score_rerank": 0.9777827262878418,
+          "combined_score": 0.8338183353489046,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software project management",
+            "software quality assurance",
+            "testing",
+            "software development process",
+            "software products",
+            "software project",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software solutions",
+            "user manuals",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "software quality assurance",
+              "testing"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "user manuals",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 8,
+          "esco_extract_rank": 63,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software testing as a general activity (MT3, L04) but does not provide specific instruction or practice in measuring software usability, which involves specific user-centric evaluation methods, identifying user problems, and collecting input data on user experience.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9d2f77af-4307-4ac5-bc50-a9980cec7e83",
+          "skill_label": "develop reporting software",
+          "skill_description": "Create reporting software and applications used for creating reports on data.",
+          "concept_type": "skill",
+          "score_rrf": 0.3626995522595685,
+          "score_rerank": 0.9472294449806213,
+          "combined_score": 0.8303234664364108,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software engineering in information system development",
+            "software project management",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "team project reports",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "software projects"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "team project reports",
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the compilation of project documentation (L3), but this is distinct from the technical skill of developing reporting software (applications designed to generate data reports). There is no evidence of teaching software development specifically for reporting applications.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "llm_evidence_quote": "Compile and effectively present key documents in practical software development projects, including: business requirement documents; software requirement specification documents; system design documents; user manuals; and team project reports."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2b34764d-637c-48f5-aa70-31e15c965db6",
+          "skill_label": "operate open source software",
+          "skill_description": "Operate Open Source software, knowing the main Open Source models, licensing schemes, and the coding practices commonly adopted in the production of Open Source software.",
+          "concept_type": "skill",
+          "score_rrf": 0.3237399648561784,
+          "score_rerank": 0.9298089742660522,
+          "combined_score": 0.8085951723840775,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software project",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software solutions",
+            "team project reports",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software projects",
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "team project reports"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 100,
+          "dense_rank": 13,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general software engineering principles, methods, and tools, but there is no evidence that it specifically teaches the operation of open source software, its licensing schemes, or open source-specific coding practices.",
+        "llm_evidence_ids": [
+          "SC6239_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: The Introduction to Software Engineering course provides students with fundamental knowledge of software engineering, including methods, principles, techniques, tools, and key activities in industrial software projects, as well as modern software development trends, particularly the application of artificial intelligence in software engineering."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73",
+          "skill_label": "develop automated software tests",
+          "skill_description": "Create software test sets in an automated manner, ​using specialised languages or tools, that can be performed by testing tools in order to save resources, gain efficiency and effectiveness in test execution.",
+          "concept_type": "skill",
+          "score_rrf": 0.2801063152255247,
+          "score_rerank": 0.9226762652397156,
+          "combined_score": 0.7941622752368774,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering",
+            "digital transformation in software engineering",
+            "testing",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software solutions",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Testing",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "testing",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "digital transformation in software engineering",
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Testing"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 10,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers 'testing' as a general activity in software engineering, the evidence only mentions explaining the role of testing. There is no evidence that the course teaches the specific skill of creating automated test sets using specialized languages or tools.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "English: Explain the role of key activities in industrial software projects, such as requirements analysis, design, programming, testing, software project management, and software quality assurance."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+          "skill_label": "provide software testing documentation",
+          "skill_description": "Describe software testing procedures to technical team and analysis of test outcomes to users and clients in order to inform them about state and efficiency of software.",
+          "concept_type": "skill",
+          "score_rrf": 0.39150584595527305,
+          "score_rerank": 0.8812144994735718,
+          "combined_score": 0.7832727687699121,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "testing",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "requirements analysis",
+            "team project reports",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Testing",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "testing",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "requirements analysis",
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "team project reports",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Testing",
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to compile and present key project documentation. While it does not explicitly name 'test documentation' in the list, the requirement to document software development projects and the inclusion of 'testing' as a key activity (MT3) supports the development of documentation skills relevant to the software lifecycle, including testing procedures.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "llm_evidence_quote": "English: Compile and effectively present key documents in practical software development projects, including: business requirement documents; software requirement specification documents; system design documents; user manuals; and team project reports."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9d1b08b3-ba1e-41f6-a466-1ac1e62eb5f0",
+          "skill_label": "conduct ICT code review",
+          "skill_description": "Examine and review systematically computer source code to identify errors in any stage of development and to improve the overall software quality.",
+          "concept_type": "skill",
+          "score_rrf": 0.25015059539209494,
+          "score_rerank": 0.9241306185722351,
+          "combined_score": 0.7893346139362072,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering",
+            "software engineering in information system development",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 27,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides a high-level overview of software engineering processes, including testing and quality assurance, but does not contain specific learning outcomes or modules dedicated to the systematic practice of conducting ICT code reviews.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+          "skill_label": "oversee development of software",
+          "skill_description": "Organise, plan and supervise the development of the applications and frameworks in order to create a software product, from the earliest planning stages to the final product test.",
+          "concept_type": "skill",
+          "score_rrf": 0.43869068533011524,
+          "score_rerank": 0.8466636538505554,
+          "combined_score": 0.7650690601464675,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software quality assurance",
+            "software project management",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software quality assurance",
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release",
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course supports the skill of overseeing software development by teaching students to select process models, manage key activities (requirements, design, testing, project management), and apply techniques to control software products throughout the development lifecycle.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT3",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_CLO_L2"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được phương pháp, công cụ, kỹ thuật để kiểm soát sản phẩm phần mềm đáp ứng mục tiêu của người sử dụng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+          "skill_label": "use software libraries",
+          "skill_description": "Utilise collections of codes and software packages which capture frequently used routines to help programmers simplify their work.",
+          "concept_type": "skill",
+          "score_rrf": 0.29555338504271517,
+          "score_rerank": 0.8857527375221252,
+          "combined_score": 0.7677128670262432,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "software project management",
+            "programming",
+            "software development process",
+            "software products",
+            "software project",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software solutions",
+            "software development projects",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "programming"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release",
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 19,
+          "dense_rank": 7,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers programming and software development, there is no evidence that it specifically teaches the use of software libraries or packages to simplify programming tasks.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb",
+          "skill_label": "use presentation software",
+          "skill_description": "Use software tools to create digital presentations which combine various elements, such as graphs, images, text and other multimedia.",
+          "concept_type": "skill",
+          "score_rrf": 0.256777442713062,
+          "score_rerank": 0.8726405501365662,
+          "combined_score": 0.7494679286518654,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "digital transformation in software engineering",
+            "software project management",
+            "testing",
+            "software products",
+            "software project",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software development projects",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "testing"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "digital transformation in software engineering",
+              "software projects"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 15,
+          "esco_extract_rank": 93,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to compile and present key project documents (L3), which inherently involves the use of presentation software to create the required reports and project presentations.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "llm_evidence_quote": "Biên soạn và thuyết trình hiệu quả về các tài liệu chính trong dự án phát triển phần mềm thực tế, bao gồm: tài liệu yêu cầu nghiệp vụ; tài liệu đặc tả yêu cầu phần mềm; tài liệu thiết kế hệ thống; tài liệu hướng dẫn người dùng; và báo cáo BTL."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
+          "skill_label": "align software with system architectures",
+          "skill_description": "Put system design and technical specifications in line with software architecture in order to ensure the integration and interoperability between components of the system.",
+          "concept_type": "skill",
+          "score_rrf": 0.297861266011056,
+          "score_rerank": 0.8441898226737976,
+          "combined_score": 0.7349241113412492,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "design",
+            "software project management",
+            "software products",
+            "software project",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "system design documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "system design documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 7,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers systems analysis and design (L03) and requires students to analyze requirements and propose software solutions (L1), which supports the skill of aligning software design with system architectures.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Giải thích và mô tả được các khái niệm cơ bản của công nghệ phần mềm trong phát triển hệ thống thông tin; các phương pháp, nguyên tắc, kỹ thuật, công cụ, mô hình và tiêu chuẩn quốc tế thuộc lĩnh vực phần mềm"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6593356324899967,
+          "score_rerank": 0.97999107837677,
+          "combined_score": 0.9158599891994155,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "design",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "system design documents",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "system design documents",
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches software development models (L02) and requires students to select and apply these models in software projects (MT7), which constitutes the core knowledge of software design methodologies.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e6b8f934-7f35-4dc6-9a64-f6c43acdc00b",
+          "skill_label": "software components suppliers",
+          "skill_description": "The suppliers who can deliver the required software components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5896187708144336,
+          "score_rerank": 0.9828002452850342,
+          "combined_score": 0.9041639503909141,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software engineering principles, processes, and tools, but there is no evidence that it teaches the specific knowledge of identifying or managing software component suppliers.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+          "skill_label": "Agile development",
+          "skill_description": "The agile development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6270657411381177,
+          "score_rerank": 0.9783493280410767,
+          "combined_score": 0.908092610660485,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "design",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "process model",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "process model"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 6,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes 'Software Development Models' (L02) and requires students to select and apply suitable process models (MT7) for software projects, which constitutes teaching the knowledge of agile and other development methodologies.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+          "skill_label": "software frameworks",
+          "skill_description": "The software development environments or tools used to improve the efficiency of new software development by providing specific features that support and guide the development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6439546639624918,
+          "score_rerank": 0.971365213394165,
+          "combined_score": 0.9058831035078305,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software project management",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 9,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course mentions 'tools' and 'techniques' in a general software engineering context, there is no evidence that it teaches the specific knowledge of software frameworks (development environments or libraries used to improve efficiency).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+          "skill_label": "incremental development",
+          "skill_description": "The incremental development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5518407358915565,
+          "score_rerank": 0.9710473418235779,
+          "combined_score": 0.8872060206371737,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "design",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "process model",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "requirements analysis",
+            "team project reports",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "process model"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "requirements analysis"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "team project reports"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers software development models (L02) and requires students to select and apply appropriate process models (MT7, L1) for software projects, which encompasses incremental development as a standard methodology.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+          "skill_label": "Rapid application development",
+          "skill_description": "The rapid application development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5846794565382968,
+          "score_rerank": 0.9757978320121765,
+          "combined_score": 0.8975741569174006,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "design",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "process model",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "process model"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 10,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software development models (L02) and requires students to select and apply appropriate process models (MT7, L1), which includes Rapid Application Development (RAD) as a common software engineering methodology.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+          "skill_label": "software metrics",
+          "skill_description": "The metrics that measure a characteristic of the software system in order to determine the development of the software and evaluate it.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6947679675306171,
+          "score_rerank": 0.9469695091247559,
+          "combined_score": 0.8965292008059282,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 4,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers software engineering processes, requirements analysis, and testing, there is no explicit evidence that it teaches software metrics (quantitative measurement of software characteristics) as a specific body of knowledge.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5666026396044194,
+          "score_rerank": 0.9684794545173645,
+          "combined_score": 0.8881040915347755,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "design",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "process model",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "process model"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software projects",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release",
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 11,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches software development models and processes (MT7, L1), which inherently includes prototyping as a standard methodology for designing software systems and applications within the software engineering lifecycle.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+          "skill_label": "iterative development",
+          "skill_description": "The iterative development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.48575701363846574,
+          "score_rerank": 0.9751953482627869,
+          "combined_score": 0.8773076813379227,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "design",
+            "software project management",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software development projects",
+            "process model",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "requirements analysis",
+            "team project reports",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "design",
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "process model"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "requirements analysis"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "team project reports"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 12,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software development models and industrial processes (MT7, L1). Iterative development is a fundamental software engineering methodology taught as part of the process models curriculum.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L1",
+          "SC6239_MUCTIEU_MT7"
+        ],
+        "llm_evidence_quote": "Lựa chọn và vận dụng được mô hình quy trình phù hợp với dự án phần mềm đáp ứng mục tiêu của người sử dụng. Thiết lập được các quy trình trong dự án phát triển phần mềm theo mô hình đã chọn."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+          "skill_label": "ICT software specifications",
+          "skill_description": "The characteristics, use and operations of various software products such as computer programmes and application software.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5950105464752287,
+          "score_rerank": 0.9406337738037109,
+          "combined_score": 0.8715091283380145,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software project management",
+            "software development process",
+            "software products",
+            "software project",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project",
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the creation and management of software specifications, including business requirements, software requirement specifications, and system design documents, which are core components of ICT software specifications.",
+        "llm_evidence_ids": [
+          "SC6239_CLO_L3"
+        ],
+        "llm_evidence_quote": "Biên soạn và thuyết trình hiệu quả về các tài liệu chính trong dự án phát triển phần mềm thực tế, bao gồm: tài liệu yêu cầu nghiệp vụ; tài liệu đặc tả yêu cầu phần mềm; tài liệu thiết kế hệ thống; tài liệu hướng dẫn người dùng; và báo cáo BTL."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+          "skill_label": "systems development life-cycle",
+          "skill_description": "The sequence of steps, such as planning, creating, testing and deploying and the models for the development and life-cycle management of a system.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.30328418158241244,
+          "score_rerank": 0.861841082572937,
+          "combined_score": 0.7501297023748321,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software project management",
+            "software quality assurance",
+            "software engineering",
+            "software development process",
+            "software products",
+            "software development projects",
+            "process model",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "system design documents",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Testing",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects",
+              "process model"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "system design documents",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Testing"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 10,
+          "esco_extract_rank": 20,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the software development life-cycle by teaching key activities (requirements, design, programming, testing) and process models (MT3, MT7, L02), which directly supports the knowledge of the systems development life-cycle.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT3",
+          "SC6239_MUCTIEU_MT7",
+          "SC6239_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Explain the role of key activities in industrial software projects, such as requirements analysis, design, programming, testing, software project management, and software quality assurance."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+          "skill_label": "SPARK",
+          "skill_description": "The Java micro framework software development environment which provide specific features and components that support and guide web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.34803934020706384,
+          "score_rerank": 0.8468344211578369,
+          "combined_score": 0.7470754049676823,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software project management",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software project management"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software engineering",
+              "digital transformation in software engineering"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 64,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides a general introduction to software engineering principles and processes but does not contain any evidence of teaching or supporting the specific SPARK Java micro framework.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+          "skill_label": "mobile device software frameworks",
+          "skill_description": "The API (Application Program Interfaces), such as Android, iOS, windows phone which enables programmers to quickly and easily write applications for mobile devices.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.25044906999807043,
+          "score_rerank": 0.8651995658874512,
+          "combined_score": 0.742249466709575,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software engineering",
+            "industrial software projects",
+            "software engineering in information system development",
+            "programming",
+            "software development process",
+            "software products",
+            "software development projects",
+            "software development activities",
+            "software projects",
+            "software development",
+            "software solutions",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Programming",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "software engineering",
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "programming"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software development projects"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software engineering",
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software development projects",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Programming"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 33,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general software engineering methodologies and industrial processes; there is no evidence of instruction or support regarding mobile device software frameworks.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/778ca7ad-6c5d-4868-9b96-a7777dca799c",
+          "skill_label": "ICT help platforms",
+          "skill_description": "The platforms for delivering help systems for operating systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.25114253045033846,
+          "score_rerank": 0.8490846157073975,
+          "combined_score": 0.7294961986559857,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT1",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT11",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L01",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "industrial software projects",
+            "software engineering in information system development",
+            "digital transformation in software engineering",
+            "software quality assurance",
+            "software engineering",
+            "software development process",
+            "software products",
+            "software project",
+            "software development activities",
+            "software projects",
+            "software development",
+            "information system development",
+            "software solutions",
+            "system design documents",
+            "software requirement specification documents",
+            "Software Engineering Overview",
+            "Software Development Models",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "industrial software projects"
+            ],
+            "SC6239_MUCTIEU_MT1": [
+              "software engineering in information system development"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "digital transformation in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT11": [
+              "software projects"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "information system development",
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "system design documents",
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L01": [
+              "Software Engineering Overview"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 10,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general software engineering principles, processes, and tools, but there is no evidence of instruction or support regarding 'ICT help platforms' (help systems for operating systems).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7557f0f4-b8bc-4ac0-b91e-222ab1ba744f",
+          "skill_label": "tools for ICT test automation",
+          "skill_description": "The specialised software to execute or control tests and compare predicted testing outputs with actual testing results such as Selenium, QTP and LoadRunner.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24224649259816974,
+          "score_rerank": 0.8272831439971924,
+          "combined_score": 0.7102758137173879,
+          "evidence_ids": [
+            "SC6239_MOTA_MAIN",
+            "SC6239_MUCTIEU_MT2",
+            "SC6239_MUCTIEU_MT3",
+            "SC6239_MUCTIEU_MT4",
+            "SC6239_MUCTIEU_MT5",
+            "SC6239_MUCTIEU_MT6",
+            "SC6239_MUCTIEU_MT7",
+            "SC6239_MUCTIEU_MT9",
+            "SC6239_MUCTIEU_MT12",
+            "SC6239_CLO_L1",
+            "SC6239_CLO_L2",
+            "SC6239_CLO_L3",
+            "SC6239_BAIHOC_L02",
+            "SC6239_BAIHOC_L03",
+            "SC6239_BAIHOC_L04",
+            "SC6239_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "artificial intelligence in software engineering",
+            "automation",
+            "software engineering",
+            "testing",
+            "software quality assurance",
+            "software development process",
+            "software products",
+            "software project",
+            "software development activities",
+            "software development",
+            "software solutions",
+            "software requirement specification documents",
+            "Software Development Models",
+            "Systems Analysis and Design",
+            "Testing",
+            "Software Release",
+            "AI in Software Engineering"
+          ],
+          "evidence_mentions": {
+            "SC6239_MOTA_MAIN": [
+              "artificial intelligence in software engineering"
+            ],
+            "SC6239_MUCTIEU_MT2": [
+              "automation",
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT3": [
+              "testing",
+              "software quality assurance"
+            ],
+            "SC6239_MUCTIEU_MT4": [
+              "software engineering"
+            ],
+            "SC6239_MUCTIEU_MT5": [
+              "software development process"
+            ],
+            "SC6239_MUCTIEU_MT6": [
+              "software products"
+            ],
+            "SC6239_MUCTIEU_MT7": [
+              "software project"
+            ],
+            "SC6239_MUCTIEU_MT9": [
+              "software development activities"
+            ],
+            "SC6239_MUCTIEU_MT12": [
+              "software development"
+            ],
+            "SC6239_CLO_L1": [
+              "software solutions"
+            ],
+            "SC6239_CLO_L2": [
+              "software products"
+            ],
+            "SC6239_CLO_L3": [
+              "software requirement specification documents"
+            ],
+            "SC6239_BAIHOC_L02": [
+              "Software Development Models"
+            ],
+            "SC6239_BAIHOC_L03": [
+              "Systems Analysis and Design"
+            ],
+            "SC6239_BAIHOC_L04": [
+              "Testing",
+              "Software Release"
+            ],
+            "SC6239_BAIHOC_L05": [
+              "AI in Software Engineering"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 3,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes 'automation' as a modern software development trend and covers 'Testing' as a key activity in the software development lifecycle. This provides a concrete partial contribution to the knowledge of tools for ICT test automation within the context of software engineering processes.",
+        "llm_evidence_ids": [
+          "SC6239_MUCTIEU_MT2",
+          "SC6239_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Explain and describe the basic concepts of software engineering, including methods, principles, techniques, and tools, and identify modern software development trends, particularly automation, artificial intelligence, and digital transformation in software engineering"
+      }
+    ]
+  }
+}

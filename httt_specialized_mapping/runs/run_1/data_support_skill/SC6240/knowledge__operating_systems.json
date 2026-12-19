@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272",
+    "preferred_label": "operating systems",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6240",
+    "course_title": "Computer network"
+  },
+  "support_context": {
+    "support_concept_origin": "Operating systems",
+    "evidence_text": "Network devices, network system design processes"
+  },
+  "scoring": {
+    "final_score": 0.838773,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides foundational experience with the Windows Server operating system, which is a prerequisite for understanding broader operating system architectures and management.",
+  "llm_evidence_quote": "practical skills in installing and managing user accounts on the Windows Server network operating system",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

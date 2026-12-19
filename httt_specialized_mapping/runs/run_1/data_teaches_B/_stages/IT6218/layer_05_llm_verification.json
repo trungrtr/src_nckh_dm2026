@@ -1,0 +1,3173 @@
+{
+  "course_code": "IT6218",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+          "skill_label": "operate relational database management system",
+          "skill_description": "Extract, store and verify information using database management systems based on the relational database model, which arranges data into tables of rows and columns, such as Oracle Database, Microsoft SQL Server and MySQL.",
+          "concept_type": "skill",
+          "score_rrf": 0.514062518988074,
+          "score_rerank": 0.9875103235244751,
+          "combined_score": 0.8928207626171949,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "relational data model",
+            "functional programming",
+            "database systems operation",
+            "database troubleshooting",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "views",
+            "data backup",
+            "data recovery",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "views"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the relational data model, database construction, and DBMS administration, which aligns with the ESCO definition of operating a relational database management system.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L1"
+        ],
+        "llm_evidence_quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+          "skill_label": "manage database",
+          "skill_description": "Apply database design schemes and models, define data dependencies, use query languages and database management systems (DBMS) to develop and manage databases.",
+          "concept_type": "skill",
+          "score_rrf": 0.37088299328315893,
+          "score_rerank": 0.9875497221946716,
+          "combined_score": 0.8642163764123691,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "data query procedures",
+            "DBMS administration",
+            "database systems operation",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "user administration",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "user administration"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum covers the full lifecycle of database management, including design, construction, programming (views, functions, procedures), and maintenance (backup, recovery, security), fulfilling the requirements for managing databases.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L1"
+        ],
+        "llm_evidence_quote": "Students can practice building, designing, and maintaining a complete database."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+          "skill_label": "use databases",
+          "skill_description": "Use software tools for managing and organising data in a structured environment which consists of attributes, tables and relationships in order to query and modify the stored data.",
+          "concept_type": "skill",
+          "score_rrf": 0.3692488678219172,
+          "score_rerank": 0.9820161461830139,
+          "combined_score": 0.8594626905107947,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "database management system",
+            "data query procedures",
+            "relational data model",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "databases",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches students how to use SQL Server to build databases and query/modify data through views, functions, and stored procedures, which directly maps to the skill of using databases.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L1",
+          "IT6218_CLO_L2"
+        ],
+        "llm_evidence_quote": "Program views, functions, and query procedures with databases on a Database Management System."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+          "skill_label": "use query languages",
+          "skill_description": "Retrieve information from a database or information system using computer languages designed for the retrieval of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.30470898439587524,
+          "score_rerank": 0.9878572225570679,
+          "combined_score": 0.8512275749248294,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "databases",
+            "data query procedures",
+            "functional programming",
+            "building database",
+            "designing database",
+            "database troubleshooting",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "information security",
+            "data recovery",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "databases"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "information security",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches programming of query procedures, functions, and views within a DBMS, which directly maps to the skill of using query languages to retrieve and manipulate data.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L2"
+        ],
+        "llm_evidence_quote": "Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+          "skill_label": "design database scheme",
+          "skill_description": "Draft a database scheme by following the Relational Database Management System (RDBMS) rules in order to create a logically arranged group of objects such as tables, columns and processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.2924850244410589,
+          "score_rerank": 0.9855959415435791,
+          "combined_score": 0.8469737581230751,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "relational data model",
+            "DBMS administration",
+            "building database",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives and learning outcomes explicitly state that students will practice designing and building a complete database, which covers the core aspects of designing a database scheme.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L1"
+        ],
+        "llm_evidence_quote": "Sinh viên có thể thực hành xây dựng, thiết kế, bảo trì một CSDL hoàn chỉnh."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+          "skill_label": "create database diagrams",
+          "skill_description": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.25498391121433384,
+          "score_rerank": 0.9887145161628723,
+          "combined_score": 0.8419683951731647,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "Database Developer",
+            "relational data model",
+            "building database",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "Database Developer"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 20,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers database design and construction, there is no specific evidence that it teaches the creation of database diagrams (e.g., ER diagrams or modeling software usage) as a distinct skill.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ec85cc63-4e24-4631-bf92-8789db2605c0",
+          "skill_label": "maintain database security",
+          "skill_description": "Master a wide variety of information security controls in order to pursue maximal database protection.",
+          "concept_type": "skill",
+          "score_rrf": 0.2874914397707897,
+          "score_rerank": 0.9843820929527283,
+          "combined_score": 0.8450039623163406,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "DBMS administration",
+            "building database",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "information security",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "information security"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 2,
+          "esco_extract_rank": 39,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes and modules (L08, L09) focused on information security and user administration within a DBMS, which directly maps to maintaining database security.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "llm_evidence_quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c",
+          "skill_label": "write database documentation",
+          "skill_description": "Develop documentation containing information about the database that is relevant to end users.",
+          "concept_type": "skill",
+          "score_rrf": 0.2622358238340443,
+          "score_rerank": 0.9889258742332458,
+          "combined_score": 0.8435878641534056,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "Database Developer",
+            "DBMS administration",
+            "building database",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "information security",
+            "user administration",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system",
+              "Database Developer"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "information security",
+              "user administration"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 2,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum focuses on database construction, programming (views, functions, procedures), and administration (security, backup). There is no evidence of instruction or practice in writing technical documentation for end users.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d6cdef49-b669-4507-91d1-3f959cf98e47",
+          "skill_label": "maintain database performance",
+          "skill_description": "Calculate values for database parameters. Implement new releases and execute regular maintenance tasks such as establishing backup strategies and eliminating index fragmentation.",
+          "concept_type": "skill",
+          "score_rrf": 0.3179882647402135,
+          "score_rerank": 0.9663042426109314,
+          "combined_score": 0.8366410470367878,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "DBMS administration",
+            "building database",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers database maintenance tasks such as backup, recovery, and troubleshooting, which are core components of maintaining database performance and operational stability.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L3"
+        ],
+        "llm_evidence_quote": "Students can practice building, designing, and maintaining a complete database. Students can troubleshoot, resolve certain database issues, and operate database systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212",
+          "skill_label": "design database backup specifications",
+          "skill_description": "Specify procedures to be performed on databases which ensure the copying and archiving of data for possible restoration in case of a data loss event.",
+          "concept_type": "skill",
+          "score_rrf": 0.31978718236604586,
+          "score_rerank": 0.9674221873283386,
+          "combined_score": 0.8378951863358801,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "data query procedures",
+            "building database",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 80,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes and modules (L08, L09) focused on data backup and recovery within a DBMS, which directly supports the skill of specifying and performing backup procedures.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "llm_evidence_quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cf3e976d-2c3e-495c-a874-f9e8a66d3b48",
+          "skill_label": "perform backups",
+          "skill_description": "Implement backup procedures to backup data and systems to ensure permanent and reliable system operation. Execute data backups in order to secure information by copying and archiving to ensure integrity during system integration and after data loss occurrence.",
+          "concept_type": "skill",
+          "score_rrf": 0.18292726499235715,
+          "score_rerank": 0.9884588122367859,
+          "combined_score": 0.8273525027879002,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "data query procedures",
+            "database systems operation",
+            "maintaining database",
+            "designing database",
+            "query procedures with databases",
+            "data backup",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation",
+              "maintaining database",
+              "designing database"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 31,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum includes specific modules (L08, L09) dedicated to data backup and recovery, and the learning outcome L3 confirms that students are taught to use the DBMS for these purposes.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "llm_evidence_quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ba8fd27-275d-4bad-8c48-f668aa99a578",
+          "skill_label": "balance database resources",
+          "skill_description": "Stabilise the workload and resources of a database, by controlling the demand of transactions, allocating disk spaces and ensuring reliability of the servers in order to optimise cost and risk ratio.",
+          "concept_type": "skill",
+          "score_rrf": 0.22806307244968338,
+          "score_rerank": 0.98764568567276,
+          "combined_score": 0.8357291630281447,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "DBMS administration",
+            "building database",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 28,
+          "dense_rank": 11,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database construction, programming (views, functions, procedures), and basic administration (security, backup, recovery). There is no evidence in the syllabus or learning outcomes that the course covers resource balancing, workload stabilization, or disk space allocation optimization.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fda917eb-0d6a-4371-8c93-2a10bf950966",
+          "skill_label": "manage ICT semantic integration",
+          "skill_description": "Oversee integration of public or internal databases and other data, by using semantic technologies to produce structured semantic output.",
+          "concept_type": "skill",
+          "score_rrf": 0.18730196948846708,
+          "score_rerank": 0.9843863844871521,
+          "combined_score": 0.8249695014874151,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "administrative tasks of a database management system",
+            "DBMS administration",
+            "designing database",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "user administration",
+            "DBMS",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "databases",
+              "administrative tasks of a database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "designing database",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "user administration"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 17,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on standard relational database management systems (SQL Server) and traditional database administration. It does not cover semantic technologies, data integration using semantic models, or the production of structured semantic output required for semantic integration.",
+        "llm_evidence_ids": [
+          "IT6218_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides students with knowledge and skills in using a popular database management system to implement databases, introduces several administrative tasks and basic functions of a database management system"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53",
+          "skill_label": "implement ICT recovery system",
+          "skill_description": "Create, manage and implement ICT system recovery plan in case of crisis in order to retrieve information and reacquire use of the system.",
+          "concept_type": "skill",
+          "score_rrf": 0.17382557002549726,
+          "score_rerank": 0.980708658695221,
+          "combined_score": 0.8193320409612762,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "database systems operation",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data recovery",
+            "Database Construction in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 9,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches database backup and recovery procedures within the context of a DBMS (SQL Server), which is a core component of implementing ICT recovery systems for data persistence.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L3",
+          "IT6218_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+          "skill_label": "design database in the cloud",
+          "skill_description": "Apply design principles for an adaptive, elastic, automated, loosely coupled databases making use of cloud infrastructure. Aim to remove any single point of failure through distributed database design.",
+          "concept_type": "skill",
+          "score_rrf": 0.26180446370832283,
+          "score_rerank": 0.9703181385993958,
+          "combined_score": 0.8286154036211812,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "DBMS administration",
+            "building database",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 6,
+          "esco_extract_rank": 27,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general database design and construction using SQL Server in a standard environment. There is no evidence of instruction regarding cloud-specific infrastructure, distributed database design, or cloud-native database principles.",
+        "llm_evidence_ids": [
+          "IT6218_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Overview of DBMS and Database Construction in SQL Server"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.1714919792846403,
+          "score_rerank": 0.8514112830162048,
+          "combined_score": 0.715427422269892,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "relational data model",
+            "database systems operation",
+            "functions",
+            "information security",
+            "Database Construction in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation"
+            ],
+            "IT6218_CLO_L2": [
+              "functions"
+            ],
+            "IT6218_CLO_L3": [
+              "information security"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 31,
+          "dense_rank": 3,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches database security, user administration, and data recovery as part of its learning outcomes (L3) and syllabus modules (L08, L09), which directly supports the 'data protection' and 'security measures' aspects of ICT safety.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "llm_evidence_quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+          "skill_label": "database management systems",
+          "skill_description": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5379029338447049,
+          "score_rerank": 0.9859148263931274,
+          "combined_score": 0.896312447883443,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "DBMS administration",
+            "relational data model",
+            "database systems operation",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "views",
+            "user administration",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "views"
+            ],
+            "IT6218_CLO_L3": [
+              "user administration"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is entirely focused on the theory and practice of Database Management Systems (DBMS), specifically using SQL Server. It covers the full scope of creating, managing, and administering databases, which aligns perfectly with the definition of the knowledge area.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L1"
+        ],
+        "llm_evidence_quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+          "skill_label": "database development tools",
+          "skill_description": "The methodologies and tools used for creating logical and physical structure of databases, such as logical data structures, diagrams, modelling methodologies and entity-relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2944760281595984,
+          "score_rerank": 0.9838705062866211,
+          "combined_score": 0.8459916106612165,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "Database Developer",
+            "relational data model",
+            "functional programming",
+            "building database",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "views",
+            "data backup",
+            "data recovery",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "Database Developer"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "views"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 1,
+          "esco_extract_rank": 14,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the relational data model and the practical tools (SQL Server) for building and designing databases, which constitutes the core knowledge of database development tools and methodologies.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+          "skill_label": "database",
+          "skill_description": "The classification of databases, that includes their purpose, characteristics, terminology, models and use such as XML databases, document-oriented databases and full text databases.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.29847850791355723,
+          "score_rerank": 0.978804349899292,
+          "combined_score": 0.8427391815021451,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "databases",
+            "database management system",
+            "DBMS administration",
+            "relational data model",
+            "building database",
+            "designing database",
+            "database systems operation",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "functions",
+            "user administration",
+            "Database Construction in SQL Server",
+            "DBMS",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "databases",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database",
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "functions"
+            ],
+            "IT6218_CLO_L3": [
+              "user administration"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server",
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 1,
+          "esco_extract_rank": 32,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the fundamental knowledge and practical application of relational database management systems, including data modeling, query languages, and administrative tasks like security and backup, which aligns with the ESCO knowledge definition of databases.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L1",
+          "IT6218_CLO_L2",
+          "IT6218_CLO_L3"
+        ],
+        "llm_evidence_quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+          "skill_label": "resource description framework query language",
+          "skill_description": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2855285036240107,
+          "score_rerank": 0.981227695941925,
+          "combined_score": 0.8420878574783422,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "database management system",
+            "data query procedures",
+            "relational data model",
+            "designing database",
+            "database systems operation",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "functions",
+            "data backup",
+            "information security",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "databases",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "designing database",
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "functions"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "information security"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 20,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses exclusively on relational database management systems (SQL Server) and relational data models. There is no evidence of instruction regarding Resource Description Framework (RDF) or SPARQL query languages.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+          "skill_label": "NoSQL",
+          "skill_description": "The Not Only SQL non-relational database used for creating, updating and managing large amounts of unstructured data stored in the cloud.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.385549907946863,
+          "score_rerank": 0.9578182697296143,
+          "combined_score": 0.8433645973730641,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "database management system",
+            "relational data model",
+            "DBMS administration",
+            "building database",
+            "maintaining database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "maintaining database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum is explicitly centered on relational database management systems (SQL Server). No content related to NoSQL or non-relational database technologies is mentioned.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "After completing this course, students will master the relational data model"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+          "skill_label": "SQL Server",
+          "skill_description": "The computer program SQL Server is a tool for creating, updating and managing databases, developed by the software company Microsoft.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.425523181111206,
+          "score_rerank": 0.9349179267883301,
+          "combined_score": 0.8330389776529052,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "DBMS administration",
+            "database systems operation",
+            "database troubleshooting",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the use of SQL Server for database construction, management, and administration, covering the full scope of the ESCO knowledge definition.",
+        "llm_evidence_ids": [
+          "IT6218_MOTA_MAIN",
+          "IT6218_BAIHOC_L01",
+          "IT6218_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "English: The course provides students with knowledge and skills in using a popular database management system to implement databases... Vietnamese: Tổng quan về Hệ quản trị CSDL và xây dựng CSDL trên hệ quản trị CSDL SQL Server"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+          "skill_label": "query languages",
+          "skill_description": "The field of standardised computer languages for retrieval of information from a database and of documents containing the needed information.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2729569137189911,
+          "score_rerank": 0.9849217534065247,
+          "combined_score": 0.842528785469018,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "databases",
+            "data query procedures",
+            "building database",
+            "designing database",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "information security",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "databases"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "information security"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 5,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the programming of query procedures, functions, and views within a DBMS, which constitutes the practical application and knowledge of query languages.",
+        "llm_evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L2"
+        ],
+        "llm_evidence_quote": "English: After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS. Vietnamese: Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2681098383895275,
+          "score_rerank": 0.9855968356132507,
+          "combined_score": 0.8420994361685061,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system",
+            "relational data model",
+            "data query procedures",
+            "database systems operation",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "functions",
+            "data backup",
+            "user administration",
+            "DBMS",
+            "Database Construction in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "functions"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "user administration"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "DBMS",
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 8,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general Database Management Systems (DBMS) and relational database construction. There is no evidence in the curriculum that it covers data warehousing, data marts, or analytical storage systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/70de94f5-9575-4edd-bca7-c797b023b9d6",
+          "skill_label": "Oracle WebLogic",
+          "skill_description": "The application server Oracle WebLogic is Java EE based application server which serves as a middle tier that links the back-end databases to the related applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3151744105391262,
+          "score_rerank": 0.964177131652832,
+          "combined_score": 0.8343765874300909,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "database management system",
+            "DBMS administration",
+            "database systems operation",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "databases",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 26,
+          "esco_extract_rank": 19,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches Database Management Systems using SQL Server. Oracle WebLogic is a specific Java EE application server, which is not covered in the curriculum.",
+        "llm_evidence_ids": [
+          "IT6218_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Overview of DBMS and Database Construction in SQL Server"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+          "skill_label": "data mining",
+          "skill_description": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23743730074052377,
+          "score_rerank": 0.9637649059295654,
+          "combined_score": 0.8184993848917572,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "databases",
+            "database management system",
+            "relational data model",
+            "data query procedures",
+            "building database",
+            "database systems operation",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "functions",
+            "data backup",
+            "data recovery",
+            "Database Construction in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "databases",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases",
+              "functions"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 7,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database administration, construction, and programming (SQL Server). It does not cover data mining, which involves extracting patterns or knowledge from datasets using statistical or machine learning methods.",
+        "llm_evidence_ids": [
+          "IT6218_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides students with knowledge and skills in using a popular database management system to implement databases, introduces several administrative tasks and basic functions of a database management system"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d9eaf831-9348-4330-a83e-b7c099cdc8f6",
+          "skill_label": "Teradata Database",
+          "skill_description": "The computer program Teradata Database is a tool for creating, updating and managing databases, developed by the software company Teradata Corporation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21431795905759515,
+          "score_rerank": 0.8692816495895386,
+          "combined_score": 0.7382889114831499,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "administrative tasks of a database management system",
+            "Database Developer",
+            "databases",
+            "DBMS administration",
+            "building database",
+            "designing database",
+            "database troubleshooting",
+            "databases on a Database Management System",
+            "query procedures with databases",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "administrative tasks of a database management system",
+              "Database Developer",
+              "databases"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "building database",
+              "designing database",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures with databases"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 17,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches database management using SQL Server. Teradata Database is a distinct, specific database management system not included in the course syllabus.",
+        "llm_evidence_ids": [
+          "IT6218_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Overview of DBMS and Database Construction in SQL Server"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+          "skill_label": "IBM WebSphere",
+          "skill_description": "The application server IBM WebSphere provides flexible and secure Java EE runtime environments to support application infrastructure and deployments.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2450659178420204,
+          "score_rerank": 0.7963286638259888,
+          "combined_score": 0.6860761146291952,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Database Administrator",
+            "database management system",
+            "DBMS administration",
+            "database systems operation",
+            "databases on a Database Management System",
+            "data backup",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "Database Administrator",
+              "database management system"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database systems operation"
+            ],
+            "IT6218_CLO_L1": [
+              "databases on a Database Management System"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 46,
+          "esco_extract_rank": 40,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general Database Management Systems and specifically SQL Server. There is no evidence of instruction or support for IBM WebSphere, which is an application server, not a database management system.",
+        "llm_evidence_ids": [
+          "IT6218_BAIHOC_L01",
+          "IT6218_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Tổng quan về Hệ quản trị CSDL và xây dựng CSDL trên hệ quản trị CSDL SQL Server"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+          "skill_label": "computer programming",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms (e.g. object oriented programming, functional programming) and of programming languages.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19496938717228499,
+          "score_rerank": 0.7493936419487,
+          "combined_score": 0.6385087909934171,
+          "evidence_ids": [
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_CLO_L2",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "functional programming",
+            "database troubleshooting",
+            "functions",
+            "Database Construction in SQL Server",
+            "Programming Views and Functions in SQL Server",
+            "Programming Stored Procedures and Triggers in SQL Server",
+            "Programming Stored Procedures in SQL Server",
+            "Programming Triggers in SQL Server",
+            "Security, Backup, and Recovery in SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MUCTIEU_MT1": [
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L2": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "Database Construction in SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "Programming Views and Functions in SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "Programming Stored Procedures and Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "Programming Stored Procedures in SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "Programming Triggers in SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "Security, Backup, and Recovery in SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "Security, Backup, and Recovery in SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches programming techniques within a database context, including functional programming, stored procedures, and triggers. This provides a concrete, partial contribution to the broader knowledge of computer programming principles and paradigms.",
+        "llm_evidence_ids": [
+          "IT6218_CLO_L2",
+          "IT6218_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL."
+      }
+    ]
+  }
+}

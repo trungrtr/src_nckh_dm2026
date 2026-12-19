@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+    "preferred_label": "computer programming",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6244",
+    "course_title": "Artificial Intelligence"
+  },
+  "support_context": {
+    "support_concept_origin": "Heuristic programming",
+    "evidence_text": "Description: The Artificial Intelligence course provides foundational methodologies and techniques enabling computers to solve problems that humans can solve based on knowledge engineering and heuristic programming"
+  },
+  "scoring": {
+    "final_score": 0.728597,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundation in heuristic programming and algorithmic problem-solving, which are essential components of computer programming.",
+  "llm_evidence_quote": "The Artificial Intelligence course provides foundational methodologies and techniques enabling computers to solve problems that humans can solve based on knowledge engineering and heuristic programming.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

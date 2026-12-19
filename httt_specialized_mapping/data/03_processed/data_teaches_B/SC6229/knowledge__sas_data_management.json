@@ -1,0 +1,256 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47",
+    "preferred_label": "SAS Data Management",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "SUPPORTS_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6229",
+    "course_title": "Enterprise resource planning software",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7120160197359648,
+    "cross_encoder_score": 0.8346214294433594,
+    "tier": "SECONDARY",
+    "confidence_level": "MED",
+    "mapping_result": 0,
+    "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course covers general database concepts within the context of an ERP system. SAS Data Management is a specific proprietary software suite for data integration, which is not taught or supported by the curriculum.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6229_BAIHOC_L12"
+      ],
+      "quote": "Databases in the ERP System"
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course provides students with fundamental knowledge of Enterprise Resource Planning (ERP) systems. Students will understand the role of ERP in supporting real-time decision making, as well as network connectivity between enterprises, customers, and partners through SCM and CRM. Additionally, it equips students with skills to use and develop enterprise resource planning systems in managing business operations.\nVietnamese: Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các hệ quản trị doanh nghiệp điện tử (ERP). Sinh viên có thể nấm được vai trò của ERP trong hỗ trợ ra quyết định thời gian thực, cũng như sự kết nối mạng giữa doanh nghiệp với khách hàng và đối tác thông qua SCM, CRM. Đồng thời, trang bị cho sinh viên các kỹ năng để sử dụng và phát triển hệ quản trị doanh nghiệp điện tử trong việc quản trị hoạt động của doanh nghiệp.",
+      "meta": {
+        "matched_mention": "business operations management; SCM; enterprise resource planning systems usage and development"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: Understand the concept, role, structure, and operating principles of enterprise resource planning systems in businesses.\nVietnamese: Hiểu được khái niệm, vai trò, cấu trúc và nguyên lý hoạt động của hệ quản trị doanh nghiệp điện tử trong doanh nghiệp.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "enterprise resource planning systems concept, role, structure, and operating principles"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Be able to analyze management needs and utilize the basic functions of enterprise resource planning systems.\nVietnamese: Có khả năng phân tích nhu cầu quản trị và sử dụng các chức năng cơ bản của hệ quản trị doanh nghiệp điện tử.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "management needs analysis; enterprise resource planning systems basic functions"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Be capable of ideation, design, deployment, and basic operation of enterprise resource planning systems in businesses.\nVietnamese: Có khả năng hình thành ý tưởng, thiết kế, triển khai và vận hành cơ bản hệ quản trị doanh nghiệp điện tử trong doanh nghiệp.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "enterprise resource planning systems ideation, design, deployment, and basic operation"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: The learner has the ability to deploy e-business enterprise management software solutions that meet the enterprise's management requirements.\nVietnamese: Người học có khả năng triển khai giải pháp phần mềm quản trị doanh nghiệp điện tử đáp ứng các yêu cầu quản trị của doanh nghiệp.",
+      "meta": {
+        "pi_so": [
+          "5"
+        ],
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "e-business enterprise management software solutions deployment"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: The ability to operate, manage, and develop enterprise management functions on e-business enterprise management information systems.\nVietnamese: Khả năng vận hành, quản lý và phát triển các chức năng quản trị doanh nghiệp trên hệ thống thông tin quản trị doanh nghiệp điện tử.",
+      "meta": {
+        "pi_so": [
+          "6.2",
+          "6.3"
+        ],
+        "muc_do": "TU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "e-business enterprise management information systems operations, management, and development"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of Electronic Enterprise Management Systems\nVietnamese: Tổng quan về hệ quản trị doanh nghiệp điện tử",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Electronic Enterprise Management Systems"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Enterprise Management Models\nVietnamese: Các mô hình quản trị doanh nghiệp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Enterprise Management Models"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Introduction to an ERP System Software\nVietnamese: Làm quen với một phần mềm hệ thống ERP.",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "ERP System Software"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Using the ERP System for Purchasing Management\nVietnamese: Sử dụng hệ thống ERP để quản lý mua hàng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System for Purchasing Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Using the ERP System for Sales Management\nVietnamese: Sử dụng hệ thống ERP để quản lý bán hàng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System for Sales Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Practical Practice in Using the ERP System for Purchasing and Sales Management\nVietnamese: Thực hành sử dụng hệ thống ERP để quản lý mua hàng và bán hàng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "ERP System for Purchasing and Sales Management"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Basic Components in an ERP System Module\nVietnamese: Các thành phần cơ bản trong một mô đun của hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Basic Components in an ERP System Module"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Steps to Build a New Module in the ERP System\nVietnamese: Các bước xây dựng một mô đun mới trong hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Steps to Build a New Module in the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Databases in the ERP System\nVietnamese: Cơ sở dữ liệu trong hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Databases in the ERP System"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L14",
+      "text": "English: Types of Views in an ERP System Module\nVietnamese: Các loại view trong một mô đun của hệ thống ERP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Types of Views in an ERP System Module"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 15,
+      "dense_rank": 2,
+      "esco_extract_skill_rank": 2,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

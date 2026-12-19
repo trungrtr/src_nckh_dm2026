@@ -1,0 +1,2354 @@
+{
+  "course_code": "SC6265",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+      "preferred_label": "process data",
+      "skill_type": "skill/competence",
+      "confidence": 0.7808580738684939,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9297041296958923
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L09"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      },
+      "llm_reasoning": "The course teaches file processing and data input/output operations, which are fundamental aspects of entering and retrieving information in a data system as described in the ESCO competency."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "preferred_label": "use functional programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.7487505998274538,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "Python programming; programming techniques"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "functions; basic Python commands"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Basic Commands; Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Functions and Modules\nVietnamese: Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Object-Oriented Programming with Python: Core Characteristics\nVietnamese: Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Functions and Modules Practice\nVietnamese: Thực hành Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Basic Python Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Input/Output Operations; Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Object-Oriented Programming with Python Practice: Basic Concepts\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các khái niệm cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Object-Oriented Programming with Python Practice: Core Characteristics\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 6,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 21,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8398509621620178
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L02"
+        ],
+        "quote": "Functions and Modules"
+      },
+      "llm_reasoning": "While the course teaches 'functions' as a structural element of Python, this is not equivalent to 'functional programming' as a paradigm (which emphasizes immutability and mathematical evaluation). The evidence does not support the teaching of functional programming concepts."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "preferred_label": "use object-oriented programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.7251741784120354,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "Python programming; programming techniques"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures; basic Python commands"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Python; Basic Commands"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Object-Oriented Programming with Python: Core Characteristics\nVietnamese: Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Basic Python Programming; Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Input/Output Operations; Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Object-Oriented Programming with Python Practice: Basic Concepts\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các khái niệm cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Object-Oriented Programming with Python Practice: Core Characteristics\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 17,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8198294639587402
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L04",
+          "SC6265_BAIHOC_L10",
+          "SC6265_BAIHOC_L11"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      },
+      "llm_reasoning": "The course explicitly includes learning outcomes and modules dedicated to Object-Oriented Programming (OOP) in Python, which directly supports the skill of using the object-oriented programming paradigm."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "preferred_label": "use data processing techniques",
+      "skill_type": "skill/competence",
+      "confidence": 0.7028886212390173,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "file processing; data input/output"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8236548900604248
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L09"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      },
+      "llm_reasoning": "The course covers file processing and data input/output operations, which are fundamental aspects of data processing techniques, thereby supporting the skill."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "preferred_label": "object-oriented modelling",
+      "skill_type": "knowledge",
+      "confidence": 0.8172739798657391,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "Python programming; basic data types; fundamental algorithms"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures; basic Python commands"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Basic Commands"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Functions and Modules\nVietnamese: Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Modules"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Object-Oriented Programming with Python: Core Characteristics\nVietnamese: Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Functions and Modules Practice\nVietnamese: Thực hành Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Modules"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Basic Python Programming; Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Object-Oriented Programming with Python Practice: Basic Concepts\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các khái niệm cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Object-Oriented Programming with Python Practice: Core Characteristics\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 39,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9494521021842957
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L04",
+          "SC6265_BAIHOC_L10",
+          "SC6265_BAIHOC_L11"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      },
+      "llm_reasoning": "The course curriculum includes specific modules on Object-Oriented Programming (OOP) in Python, covering core characteristics and basic concepts, which directly supports the knowledge of the object-oriented paradigm."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+      "preferred_label": "information structure",
+      "skill_type": "knowledge",
+      "confidence": 0.7924923206785147,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Functions and Modules\nVietnamese: Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Modules; Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Functions and Modules Practice\nVietnamese: Thực hành Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Modules; Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 8,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9432083368301392
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L03",
+          "SC6265_BAIHOC_L07"
+        ],
+        "quote": "Data Structures"
+      },
+      "llm_reasoning": "The course teaches 'Data Structures' in the context of programming (e.g., lists, dictionaries), which refers to algorithmic data organization. This is distinct from 'Information Structure' as defined by ESCO, which concerns the classification of data formats (structured, semi-structured, unstructured) in an enterprise or database context."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "preferred_label": "database development tools",
+      "skill_type": "knowledge",
+      "confidence": 0.7868185999840465,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types; fundamental algorithms"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures; basic Python commands"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Object-Oriented Programming with Python: Core Characteristics\nVietnamese: Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Object-Oriented Programming with Python Practice: Basic Concepts\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các khái niệm cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Object-Oriented Programming with Python Practice: Core Characteristics\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 12,
+        "esco_extract_skill_rank": 22,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9357349872589111
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L1"
+        ],
+        "quote": "English: Proficient use of: basic Python commands, functions, modules, Data Structures."
+      },
+      "llm_reasoning": "The course teaches general data structures in Python (e.g., lists, dictionaries). It does not teach database development tools, methodologies for logical/physical database design, entity-relationship modeling, or SQL-based database management systems."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+      "preferred_label": "data warehouse",
+      "skill_type": "knowledge",
+      "confidence": 0.7716689312144062,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types; control structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures; functions"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output; file processing"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Basic Commands"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Functions and Modules\nVietnamese: Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Functions and Modules Practice\nVietnamese: Thực hành Functions và Modules",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Functions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing; Input/Output Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 7,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8894872069358826
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2"
+        ],
+        "quote": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      },
+      "llm_reasoning": "The course covers basic file I/O and data structures in Python. It does not cover data warehousing concepts, data marts, or systems designed for large-scale data analysis and reporting."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+      "preferred_label": "data engineering",
+      "skill_type": "knowledge",
+      "confidence": 0.7579138976114392,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 19,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9016124606132507
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L1"
+        ],
+        "quote": "Proficient use of: basic Python commands, functions, modules, Data Structures."
+      },
+      "llm_reasoning": "The course teaches basic Python programming, data structures, and file I/O. Data engineering, as defined by ESCO, involves developing and constructing systems for large-scale data collection and analysis. This course covers introductory programming and data manipulation, which does not reach the scope of large-scale data engineering systems."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "preferred_label": "resource description framework query language",
+      "skill_type": "knowledge",
+      "confidence": 0.7606825909559928,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types; control structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures; basic Python commands"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output; Object-Oriented Programming; file processing"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Basic Commands"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Object-Oriented Programming with Python: Core Characteristics\nVietnamese: Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing; Input/Output Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Object-Oriented Programming with Python Practice: Basic Concepts\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các khái niệm cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Object-Oriented Programming with Python Practice: Core Characteristics\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 82,
+        "dense_rank": 36,
+        "esco_extract_skill_rank": 6,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9014409184455872
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "WEAK",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L01"
+        ],
+        "quote": "Introduction to Python and Basic Commands"
+      },
+      "llm_reasoning": "The course focuses on general Python programming, data structures, and object-oriented programming. There is no evidence of instruction regarding the Resource Description Framework (RDF) or the SPARQL query language."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/a7f0fbe0-c546-4f30-8e41-34a58c64567e",
+      "preferred_label": "data storage",
+      "skill_type": "knowledge",
+      "confidence": 0.7327508135377597,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types; control structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 46,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 65,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8702543377876282
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L09"
+        ],
+        "quote": "Data File Processing and Input/Output Operations"
+      },
+      "llm_reasoning": "The course covers file input/output operations within the context of Python programming. This is distinct from the ESCO definition of 'data storage', which concerns the physical and technical organization of storage systems (hard drives, RAM, cloud infrastructure). The course teaches how to read/write files, not how data storage systems are organized."
+    },
+    {
+      "course_code": "SC6265",
+      "course_title": "Basic Python Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "preferred_label": "computer science",
+      "skill_type": "knowledge",
+      "confidence": 0.7202798935726994,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms. Through this course, learners approach and solve problems naturally according to their inherent nature and implement them using the Python language, while also being introduced to basic programming techniques and applying them to solve specific problems.\nVietnamese: Học phần cung cấp cho người học các kiến thức cơ bản về lập trình python, các cấu trúc điều khiển, các kiểu dữ liệu cơ sở và một số thuật toán cơ bản. Thông qua học phần này, người học giải quyết các vấn đề một cách tự nhiên theo bản chất của chúng và cải đặt chúng bằng ngôn ngữ python, đồng thời giới thiệu một số kỹ thuật lập trình cơ bản và vận dụng để giải một số bài toán cụ thể.",
+          "meta": {
+            "matched_mention": "basic data types; programming techniques; control structures"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Proficient use of: basic Python commands, functions, modules, Data Structures.\nVietnamese: Sử dụng thành thạo: các lệnh cơ bản python, functions, modules, cấu trúc dữ liệu.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming.\nVietnamese: Thao tác thành thạo xử lý file, nhập/xuất dữ liệu, lập trình hướng đối tượng.",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "TU",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data input/output; file processing"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Introduction to Python and Basic Commands\nVietnamese: Giới thiệu về Python và các lệnh cơ bản.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Structures\nVietnamese: Các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Object-Oriented Programming with Python: Core Characteristics\nVietnamese: Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Basic Python Installation and Usage\nVietnamese: Cài đặt và sử dụng Python cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Python Installation and Usage"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Operations on Data Structures\nVietnamese: Thao tác trên các cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structures"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Review of Basic Python Programming and Data Structure Operations\nVietnamese: Ôn tập Lập trình Python cơ bản và thao tác trên cấu trúc dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Structure Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Data File Processing and Input/Output Operations\nVietnamese: Xử lý file dữ liệu và nhập xuất dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Data File Processing; Input/Output Operations"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Object-Oriented Programming with Python Practice: Basic Concepts\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các khái niệm cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Object-Oriented Programming with Python Practice: Core Characteristics\nVietnamese: Thực hành Lập trình hướng đối tượng với Python: Các tính chất đặc trưng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Object-Oriented Programming with Python"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Review of Data File Input/Output and Object-Oriented Programming\nVietnamese: Ôn tập Xử lý nhập/xuất file dữ liệu và lập trình hướng đối tượng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data File Input/Output"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 47,
+        "esco_extract_skill_rank": 44,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8529682159423828
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_MOTA_MAIN",
+          "SC6265_CLO_L1",
+          "SC6265_CLO_L2"
+        ],
+        "quote": "The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms."
+      },
+      "llm_reasoning": "The course covers fundamental aspects of computer science, including programming, data structures, and algorithms, which are core components of the ESCO definition of computer science."
+    }
+  ]
+}

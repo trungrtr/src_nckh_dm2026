@@ -1,0 +1,272 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+    "preferred_label": "ICT debugging tools",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6210",
+    "course_title": ".NET Programming",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.808134458664988,
+    "cross_encoder_score": 0.9238080978393555,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 0,
+    "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course teaches the use of Visual Studio and SQL Server as development tools, but does not explicitly teach the knowledge of ICT debugging tools as a general category or specific debugging toolsets like GDB or Valgrind.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6210_MUCTIEU_MT3"
+      ],
+      "quote": "applying professional development tools (Visual Studio, SQL Server)"
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course equips students with knowledge and skills to develop applications on the Microsoft .NET platform using the C# language. Students will master object-oriented programming principles, modern user interface (GUI) building techniques using Windows Presentation Foundation (WPF), and database connectivity and manipulation via Entity Framework Core to solve practical problems. Additionally, the course fosters professional ethics, personal responsibility, and compliance with legal regulations (such as software copyrights) during the application development process.\nVietnamese: Học phần này trang bị cho sinh viên kiến thức và kỹ năng phát triển ứng dụng trên nền tàng Microsoft .NET sử dụng ngôn ngữ C#. Sinh viên sẽ nằm vững các nguyên lý lập trình hướng đối tượng, kỹ thuật xây dựng giao diện người dùng hiện đại (GUI) bằng Windows Presentation Foundation (WPF), kết nối và thao tác với cơ sở dữ liệu thông qua Entity Framework Core để giải quyết các bài toán thực tế. Bên cạnh đó, học phần còn bồi dương ý thức đạo đức nghề nghiệp, trách nhiệm cá nhân và tuân thủ các quy định pháp luật (như bản quyền phần mềm) trong quá trình phát triển ứng dụng.",
+      "meta": {
+        "matched_mention": "Microsoft .NET platform; Windows Presentation Foundation (WPF)"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: The course helps students master the .NET technology foundation and C# language, become proficient in modern desktop application development techniques (WPF, Entity Framework Core), and adhere to ethical and legal principles in professional practice.\nVietnamese: Học phần giúp sinh viên nằm vững nền tàng công nghệ .NET và ngôn ngữ C#, thành thạo các kỹ thuật xây dựng ứng dụng desktop hiện đại (WPF, Entity Framework Core) và tuân thủ các nguyên tắc đạo đức, pháp luật trong thực hành nghề nghiệp.",
+      "meta": {
+        "matched_mention": "desktop application development techniques; Entity Framework Core"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Provides foundational knowledge of Microsoft .NET technology, C# language, object-oriented programming, WPF graphical user interface development, and database access with Entity Framework Core.\nVietnamese: Cung cấp kiến thức nền tàng về công nghệ Microsoft .NET, ngôn ngữ C#, lập trình hướng đối tượng, xây dựng giao diện đồ họa WPF và truy cập cơ sở dữ liệu với Entity Framework Core.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "Microsoft .NET technology; WPF graphical user interface development"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core, applying professional development tools (Visual Studio, SQL Server).\nVietnamese: Rèn luyện kỹ năng phân tích yêu cầu, thiết kế và triển khai ứng dụng desktop hoàn chỉnh sử dụng công nghệ WPF kết hợp Entity Framework Core, áp dụng các công cụ phát triển chuyên nghiệp (Visual Studio, SQL Server).",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "Visual Studio; Entity Framework Core"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT4",
+      "text": "English: Fosters the sense of self-study, effective teamwork, professional ethics, and compliance with legal regulations (software copyrights) in the software development process.\nVietnamese: Hình thành ý thức tự học, làm việc nhóm hiệu quả, tuân thủ đạo đức nghề nghiệp và các quy định pháp luật (bản quyền phần mềm) trong quá trình phát triển ứng dụng.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "teamwork"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Apply knowledge of the .NET platform, WPF, and EF Core to design a software solution meeting given requirements using software.\nVietnamese: Vận dụng kiến thức về nền tảng .NET, WPF và EF Core để thiết kế được giải pháp phần mềm đáp ứng các yêu cầu cho trước bằng phần mềm.",
+      "meta": {
+        "pi_so": [
+          "PI 5."
+        ],
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "EF Core; .NET platform"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Implement a software solution meeting given requirements using computer science tools and techniques.\nVietnamese: Triển khai được giải pháp phần mềm đáp ứng các yêu cầu cho trước bằng các công cụ và kỹ thuật của khoa học máy tính.",
+      "meta": {
+        "pi_so": [
+          "PI 5.2"
+        ],
+        "muc_do": "U",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "computer science tools and techniques"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: .NET, Data Structures and Algorithms & C# Programming Language\nVietnamese: NET, cấu trúc dữ liệu & ngôn ngữ lập trình C#",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "C# Programming Language"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Object-Oriented Programming with C#\nVietnamese: Lập trình hướng đối tượng với C#",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Object-Oriented Programming with C#"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: C# Language Practice & Object-Oriented Programming with C#\nVietnamese: Thực hành Ngôn ngữ C# & lập trình hướng đối tượng với C#",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "C# Language"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Advanced Features in C#\nVietnamese: Một số tính năng nâng cao trong C#",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Advanced Features in C#"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Advanced C# Features Practice and Midterm Test 1\nVietnamese: Thực hành tính năng nâng cao trong C# và kiểm tra TX1",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Advanced C# Features"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: WPF Overview, GUI Development & Data Binding\nVietnamese: Tổng quan WPF, xây dựng giao diện đồ họa GUI & ràng buộc dữ liệu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "GUI Development; WPF Overview"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: WPF Application Development & Data Binding Practice\nVietnamese: Thực hành xây dựng ứng dụng WPF & ràng buộc dữ liệu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "WPF Application Development"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Advanced Graphical User Interface (GUI) Application Development\nVietnamese: Xây dựng ứng dụng giao diện đồ họa GUI nâng cao",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Advanced Graphical User Interface (GUI) Application Development"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Data Query and Processing with Entity Framework Core\nVietnamese: Truy vấn và xử lý dữ liệu với Entity Framework Core",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Entity Framework Core"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: WPF and EF Core Integration Practice and Midterm Test 2\nVietnamese: Thực hành tích hợp WPF, EF Core và kiểm tra TX2",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Midterm Test 2; WPF and EF Core Integration Practice"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 18,
+      "esco_extract_skill_rank": 1,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

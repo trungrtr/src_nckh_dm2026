@@ -1,0 +1,1853 @@
+{
+  "course_code": "SC6266",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+          "skill_label": "use scripting programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code that is interpreted by the corresponding run-time environments in order to extend applications and automate common computer operations. Use programming languages which support this method such as Unix Shell scripts, JavaScript, Python and Ruby.",
+          "concept_type": "skill",
+          "score_rrf": 0.40262503670409505,
+          "score_rerank": 0.9732099175453186,
+          "combined_score": 0.8590929413770739,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09",
+            "SC6266_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "advanced Python programming skills",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming",
+            "Comprehensive Exercises"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L10": [
+              "Comprehensive Exercises"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on advanced Python programming, which is explicitly listed in the ESCO description as a language supporting scripting and automation. The CLOs confirm the application of these skills to solve programming requirements.",
+        "llm_evidence_ids": [
+          "SC6266_CLO_L1",
+          "SC6266_CLO_L2"
+        ],
+        "llm_evidence_quote": "Utilize advanced Python programming knowledge to solve programming requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+          "skill_label": "use concurrent programming",
+          "skill_description": "Utilise specialised ICT tools to create programs that can execute concurrent operations by splitting programs into parallel processes and, once computed, combining the outcomes together.",
+          "concept_type": "skill",
+          "score_rrf": 0.20187011660966553,
+          "score_rerank": 0.9784256815910339,
+          "combined_score": 0.8231145685947603,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09",
+            "SC6266_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "advanced Python programming skills",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming",
+            "Comprehensive Exercises"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L10": [
+              "Comprehensive Exercises"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 46,
+          "dense_rank": 12,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The provided curriculum and learning outcomes do not mention concurrent programming, parallel processing, or multi-threading. The evidence is insufficient to establish this mapping.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+          "skill_label": "create database diagrams",
+          "skill_description": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.16217792852643878,
+          "score_rerank": 0.9373871088027954,
+          "combined_score": 0.7823452727475241,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database programming",
+            "advanced Python programming knowledge",
+            "advanced Python programming skills",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 11,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers 'Database Programming' (interacting with databases via code), which is distinct from 'creating database diagrams' (database design/modeling). There is no evidence of teaching database modeling or diagramming tools.",
+        "llm_evidence_ids": [
+          "SC6266_BAIHOC_L05",
+          "SC6266_BAIHOC_L06"
+        ],
+        "llm_evidence_quote": "Lập trình cơ sở dữ liệu – Phần 1"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+          "skill_label": "use logic programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code composed of series of sentences in logical form, expressing rules and facts about some problem domain. Use programming languages which support this method such as Prolog, Answer Set Programming and Datalog.",
+          "concept_type": "skill",
+          "score_rrf": 0.3339729992670134,
+          "score_rerank": 0.9032276272773743,
+          "combined_score": 0.789376701675302,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "database programming",
+            "advanced Python programming skills",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 4,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on Object-Oriented Programming, GUI, and Database programming in Python. There is no evidence of teaching logic programming paradigms or languages such as Prolog, Answer Set Programming, or Datalog.",
+        "llm_evidence_ids": [
+          "SC6266_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+          "skill_label": "use object-oriented programming",
+          "skill_description": "Utilise specialised ICT tools for programming paradigm based on the concept of objects, which can contain data in the form of fields and code in the form of procedures. Use programming languages which support this method such as JAVA and C++.",
+          "concept_type": "skill",
+          "score_rrf": 0.41762086881865224,
+          "score_rerank": 0.8576532006263733,
+          "combined_score": 0.7696467342648291,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "database programming",
+            "advanced Python programming skills",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes a module on Object-Oriented Programming with Python, which directly supports the skill of using object-oriented programming paradigms.",
+        "llm_evidence_ids": [
+          "SC6266_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "English: Object-Oriented Programming with Python\nVietnamese: Lập trình hướng đối tượng với Python"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+          "skill_label": "use functional programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code which treats computation as the evaluation of mathematical functions and seeks to avoid state and mutable data. Use programming languages which support this method such as LISP, PROLOG and Haskell.",
+          "concept_type": "skill",
+          "score_rrf": 0.3446820144229319,
+          "score_rerank": 0.8707576990127563,
+          "combined_score": 0.7655425620947914,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09",
+            "SC6266_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "database programming",
+            "advanced Python programming skills",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming",
+            "Comprehensive Exercises"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L10": [
+              "Comprehensive Exercises"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 3,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum focuses on Object-Oriented Programming, GUI, and Database programming. There is no evidence of teaching functional programming concepts or paradigms.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+          "skill_label": "use query languages",
+          "skill_description": "Retrieve information from a database or information system using computer languages designed for the retrieval of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.1747598141057264,
+          "score_rerank": 0.899608314037323,
+          "combined_score": 0.7546386140510037,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database programming",
+            "advanced Python programming skills",
+            "advanced Python programming knowledge",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "database programming",
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 15,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes modules on database programming and practical exercises for interacting with databases, which supports the skill of using query languages to retrieve and manipulate data within Python applications.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN",
+          "SC6266_BAIHOC_L05",
+          "SC6266_BAIHOC_L06",
+          "SC6266_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "After completing this course, learners will be able to build GUI applications to display and interact with database systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+          "skill_label": "use automatic programming",
+          "skill_description": "Utilise specialised software tools to generate computer code from specifications, such as diagrams, structured informations or other means of describing functionality.",
+          "concept_type": "skill",
+          "score_rrf": 0.23054275161250284,
+          "score_rerank": 0.8679943084716797,
+          "combined_score": 0.7405039970998444,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09",
+            "SC6266_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming",
+            "Comprehensive Exercises"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L10": [
+              "Comprehensive Exercises"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 42,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on manual Python programming (OOP, GUI, Database interaction). There is no evidence of teaching automatic programming, code generation tools, or model-driven development.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+          "skill_label": "Python (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Python.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3614618053275839,
+          "score_rerank": 0.9588955640792847,
+          "combined_score": 0.8394088123289445,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "database programming",
+            "advanced Python programming skills",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course title and learning outcomes explicitly state the teaching of advanced Python programming knowledge, covering core paradigms like OOP and practical application areas like GUI and database programming.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN",
+          "SC6266_CLO_L1",
+          "SC6266_CLO_L2"
+        ],
+        "llm_evidence_quote": "The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+          "skill_label": "web programming",
+          "skill_description": "The programming paradigm that is based on combining markup (which adds context and structure to text) and other web programming code, such as AJAX, javascript and PHP, in order to carry out appropriate actions and visualise the content.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3419183367699829,
+          "score_rerank": 0.9501886963844299,
+          "combined_score": 0.8285346244615406,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09",
+            "SC6266_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "advanced Python programming skills",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "GUI Programming",
+            "Database Programming",
+            "Comprehensive Exercises"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L10": [
+              "Comprehensive Exercises"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general-purpose Python programming, GUI development, and database interaction. It does not cover web programming paradigms, markup languages for web context, or web-specific technologies like AJAX, JavaScript, or server-side web frameworks.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+          "skill_label": "object-oriented modelling",
+          "skill_description": "The object-oriented paradigm, which is based on classes, objects, methods and interfaces and their application in software design and analysis, programming organisation and techniques.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24314854856619442,
+          "score_rerank": 0.9556323885917664,
+          "combined_score": 0.813135620586652,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "database programming",
+            "advanced Python programming skills",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 76,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes a module on Object-Oriented Programming, which is the core knowledge area for object-oriented modelling as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6266_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Object-Oriented Programming with Python"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90",
+          "skill_label": "ICT system programming",
+          "skill_description": "The methods and tools required to develop system software, specifications of system architectures and interfacing techniques between network and system modules and components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.26137373531376557,
+          "score_rerank": 0.9142412543296814,
+          "combined_score": 0.7836677505264983,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 21,
+          "dense_rank": 16,
+          "esco_extract_rank": 71,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers application-level programming (GUI and database interaction) rather than system programming, which involves developing system software, kernel-level interfaces, or low-level architecture specifications.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides learners with advanced Python programming knowledge and skills, including topics on GUI programming and database programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+          "skill_label": "database management systems",
+          "skill_description": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23586894555475676,
+          "score_rerank": 0.9009972810745239,
+          "combined_score": 0.7679716139705706,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database systems",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "database systems"
+            ],
+            "SC6266_CLO_L3": [
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": true
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes modules on database programming (L05, L06) and practical application (L09), which directly teaches the knowledge of interacting with and managing database systems via Python.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN",
+          "SC6266_BAIHOC_L05",
+          "SC6266_BAIHOC_L06",
+          "SC6266_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Học phần cung cấp cho người học các kiến thức và rèn luyện kỹ năng lập trình Python nâng cao, bao gồm: các chủ đề về lập trình GUI và lập trình cơ sở dữ liệu."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+          "skill_label": "database development tools",
+          "skill_description": "The methodologies and tools used for creating logical and physical structure of databases, such as logical data structures, diagrams, modelling methodologies and entity-relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1897814435271999,
+          "score_rerank": 0.9129505753517151,
+          "combined_score": 0.7683167489868121,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database programming",
+            "advanced Python programming knowledge",
+            "advanced Python programming skills",
+            "software development process",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process",
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 26,
+          "dense_rank": 6,
+          "esco_extract_rank": 26,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches database programming (interacting with databases via code) but does not provide evidence of teaching database development tools, such as data modeling methodologies, entity-relationship diagrams, or logical/physical structure design.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+          "skill_label": "computer programming",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms (e.g. object oriented programming, functional programming) and of programming languages.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.40080047671604385,
+          "score_rerank": 0.8321691751480103,
+          "combined_score": 0.7458954354616171,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L02",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L07",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "database programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "XML and JSON",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process",
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L02": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L07": [
+              "XML and JSON"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers core programming paradigms (Object-Oriented Programming) and software development processes, which directly supports the knowledge of computer programming techniques and principles.",
+        "llm_evidence_ids": [
+          "SC6266_CLO_L1",
+          "SC6266_CLO_L3",
+          "SC6266_BAIHOC_L01"
+        ],
+        "llm_evidence_quote": "Utilize advanced Python programming knowledge to solve programming requirements."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+          "skill_label": "Pascal (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Pascal.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2841640098670957,
+          "score_rerank": 0.871415376663208,
+          "combined_score": 0.7539651033039856,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "database programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 41,
+          "dense_rank": 17,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is explicitly focused on Python programming. Pascal is a different programming language, and there is no evidence of it being taught or supported.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides learners with advanced Python programming knowledge and skills"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+          "skill_label": "Java (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Java.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.27722907400300123,
+          "score_rerank": 0.8565917611122131,
+          "combined_score": 0.7407192236903708,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "database programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 32,
+          "dense_rank": 26,
+          "esco_extract_rank": 15,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is explicitly focused on Python programming. Java is a different programming language, and there is no evidence of it being taught or supported.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides learners with advanced Python programming knowledge and skills"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+          "skill_label": "Prolog (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Prolog.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.31885502437042046,
+          "score_rerank": 0.8418037295341492,
+          "combined_score": 0.7372139885014034,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "database programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Python",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process",
+              "Python"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 33,
+          "dense_rank": 3,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is explicitly focused on Python programming. Prolog is a different programming language, and there is no evidence of it being taught or supported.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides learners with advanced Python programming knowledge and skills"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+          "skill_label": "Scratch (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Scratch.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2735071813778939,
+          "score_rerank": 0.8437858819961548,
+          "combined_score": 0.7297301418725026,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "GUI programming",
+            "database programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "GUI programming",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 40,
+          "dense_rank": 15,
+          "esco_extract_rank": 20,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is explicitly focused on Python programming. Scratch is a distinct visual programming language and environment. There is no evidence that the course covers Scratch techniques or principles.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: The course provides learners with advanced Python programming knowledge and skills"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+          "skill_label": "Swift (computer programming)",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Swift.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24758533946730785,
+          "score_rerank": 0.850213885307312,
+          "combined_score": 0.7296881761393113,
+          "evidence_ids": [
+            "SC6266_MOTA_MAIN",
+            "SC6266_CLO_L1",
+            "SC6266_CLO_L2",
+            "SC6266_CLO_L3",
+            "SC6266_BAIHOC_L01",
+            "SC6266_BAIHOC_L03",
+            "SC6266_BAIHOC_L04",
+            "SC6266_BAIHOC_L05",
+            "SC6266_BAIHOC_L06",
+            "SC6266_BAIHOC_L08",
+            "SC6266_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "advanced Python programming knowledge",
+            "database programming",
+            "advanced Python programming skills",
+            "software development process",
+            "Object-Oriented Programming with Python",
+            "GUI Programming",
+            "Database Programming"
+          ],
+          "evidence_mentions": {
+            "SC6266_MOTA_MAIN": [
+              "advanced Python programming knowledge",
+              "database programming"
+            ],
+            "SC6266_CLO_L1": [
+              "advanced Python programming knowledge"
+            ],
+            "SC6266_CLO_L2": [
+              "advanced Python programming skills"
+            ],
+            "SC6266_CLO_L3": [
+              "software development process"
+            ],
+            "SC6266_BAIHOC_L01": [
+              "Object-Oriented Programming with Python"
+            ],
+            "SC6266_BAIHOC_L03": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L04": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L05": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L06": [
+              "Database Programming"
+            ],
+            "SC6266_BAIHOC_L08": [
+              "GUI Programming"
+            ],
+            "SC6266_BAIHOC_L09": [
+              "Database Programming"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 38,
+          "dense_rank": 49,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course is explicitly focused on Python programming. Swift is a distinct programming language. There is no evidence that the course covers Swift techniques or principles.",
+        "llm_evidence_ids": [
+          "SC6266_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: The course provides learners with advanced Python programming knowledge and skills"
+      }
+    ]
+  }
+}

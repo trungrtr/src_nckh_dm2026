@@ -1,0 +1,3385 @@
+{
+  "course_code": "SC6262",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "preferred_label": "use object-oriented programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.8515089451658193,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "MVC pattern"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "programming; PHP web application"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 8,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9332924485206604
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L01",
+          "SC6262_BAIHOC_L03"
+        ],
+        "quote": "Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP."
+      },
+      "llm_reasoning": "The course explicitly teaches Object-Oriented Programming (OOP) in PHP through dedicated modules (L01, L02, L03) and course objectives (G1, G2) that require students to analyze and apply OOP principles in application development."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "preferred_label": "use scripting programming",
+      "skill_type": "skill/competence",
+      "confidence": 0.8189961784272328,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "PHP programming skills; web application design and construction; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "MVC pattern"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "programming"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 6,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9293440580368042
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MOTA_MAIN",
+          "SC6262_CLO_L1",
+          "SC6262_CLO_L3"
+        ],
+        "quote": "This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques."
+      },
+      "llm_reasoning": "PHP is a widely used server-side scripting language. The course curriculum focuses on using PHP to build web applications, which directly aligns with the ESCO definition of scripting programming for extending applications and automating operations."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "preferred_label": "design application interfaces",
+      "skill_type": "skill/competence",
+      "confidence": 0.7213246204121362,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "web application design and construction"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Model-View-Controller architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application; programming"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8163483738899231
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": true,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G2",
+          "SC6262_MUCTIEU_MT4",
+          "SC6262_BAIHOC_L13"
+        ],
+        "quote": "Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications."
+      },
+      "llm_reasoning": "The course supports the design of application interfaces through the MVC (Model-View-Controller) architecture, where the 'View' component specifically handles the interface layer. Students are required to design and develop complete web applications, which involves creating these interfaces."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "preferred_label": "PHP",
+      "skill_type": "knowledge",
+      "confidence": 0.8881714813969057,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "PHP programming skills; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "PHP; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP framework"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9351863861083984
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_CLO_L1"
+        ],
+        "quote": "Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications."
+      },
+      "llm_reasoning": "The course explicitly covers PHP software development techniques, including OOP, MVC architecture, database connectivity, and security, which aligns with the ESCO definition of PHP knowledge."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+      "preferred_label": "web programming",
+      "skill_type": "knowledge",
+      "confidence": 0.8818446242984688,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "web application design and construction; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "security principles for web applications; Object-Oriented Programming"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP framework"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.96668541431427
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_MT4",
+          "SC6262_CLO_L3"
+        ],
+        "quote": "Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements."
+      },
+      "llm_reasoning": "The course teaches the development of web applications using PHP, covering the full lifecycle from design to deployment, which constitutes the core of web programming as defined in the ESCO competency."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "preferred_label": "object-oriented modelling",
+      "skill_type": "knowledge",
+      "confidence": 0.8486554623130479,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "Object-Oriented Programming"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Object-Oriented Programming; frameworks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "OOP principles"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application; architectural design; programming"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 58,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9468100070953369
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L01"
+        ],
+        "quote": "Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP."
+      },
+      "llm_reasoning": "The course explicitly teaches Object-Oriented Programming (OOP) concepts, principles, and their application in PHP development, which aligns with the core of object-oriented modelling knowledge."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+      "preferred_label": "web application security threats",
+      "skill_type": "knowledge",
+      "confidence": 0.8382791138550332,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "security methods for web applications; professional frameworks"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "security principles for web applications"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "security measures; MVC pattern"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application; deployment"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9584137201309204
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L10"
+        ],
+        "quote": "Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến."
+      },
+      "llm_reasoning": "The course covers key security principles for web applications and specifically addresses the prevention of common vulnerabilities, which constitutes the knowledge of web application security threats."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+      "preferred_label": "JavaScript Framework",
+      "skill_type": "knowledge",
+      "confidence": 0.824664681956026,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "security methods for web applications; web application design and construction; professional frameworks"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "security principles for web applications; frameworks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP framework; MVC pattern"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 6,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 12,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9319237470626831
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2"
+        ],
+        "quote": "Gain a solid understanding of how various frameworks operate"
+      },
+      "llm_reasoning": "The course teaches PHP frameworks (e.g., Laravel, Symfony), which are distinct from JavaScript frameworks (e.g., React, Vue, Angular). The evidence explicitly links framework usage to PHP development, not JavaScript."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "preferred_label": "database development tools",
+      "skill_type": "knowledge",
+      "confidence": 0.8369600587160058,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "advanced database connection techniques"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced database connection techniques; Model-View-Controller architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "secure database connection techniques; PHP framework"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "testing"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 27,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": 6,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9608861207962036
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L10"
+        ],
+        "quote": "Practice and implement secure database connection techniques"
+      },
+      "llm_reasoning": "The course includes modules on advanced database connectivity and requires students to design and develop applications with secure database connections, which supports the knowledge of database development methodologies and tools."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "preferred_label": "database management systems",
+      "skill_type": "knowledge",
+      "confidence": 0.8311722912964878,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "advanced database connection techniques; security methods for web applications"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced database connection techniques; frameworks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "secure database connection techniques"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply advanced PHP programming knowledge and techniques to solve specific problems.\nVietnamese: Áp dụng được các kiến thức, kỹ thuật lập trình PHP nâng cao để giải quyết các bài toán cụ thể.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "advanced PHP programming knowledge and techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Object-Oriented Programming with PHP\nVietnamese: Lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Object-Oriented Programming with PHP (Continued)\nVietnamese: Lập trình hướng đối tượng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 15,
+        "dense_rank": 6,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9493768215179443
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MUCTIEU_G1",
+          "SC6262_MUCTIEU_G2",
+          "SC6262_BAIHOC_L10"
+        ],
+        "quote": "Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications."
+      },
+      "llm_reasoning": "The course explicitly teaches advanced database connection techniques and requires students to practice and implement secure database connections, which falls under the knowledge of managing databases within web applications."
+    },
+    {
+      "course_code": "SC6262",
+      "course_title": "Advanced PHP Programming",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+      "preferred_label": "Rapid application development",
+      "skill_type": "knowledge",
+      "confidence": 0.72748538801091,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course equips students with advanced PHP programming skills, focusing on modern concepts and techniques. The course content begins with a solid foundation in Object-Oriented Programming (OOP) and applies the Model - View - Controller (MVC) pattern to organize project structures. This is followed by knowledge and practice of professional frameworks to accelerate the development process, while diving deep into advanced database connection techniques and essential security methods for web applications. Throughout the course, practical exercises are integrated for students to apply their knowledge, concluding with the design and construction of a complete web application. Upon completion of the course, students are able to apply advanced PHP knowledge and skills to develop a complete web application.\nVietnamese: Học phần này trang bị cho sinh viên các kỹ năng Lập trình PHP nâng cao, tập trung vào các khái niệm và kỹ thuật hiện đại. Nội dung khóa học bắt đầu từ nền tầng vững chắc về Lập trình hướng đối tượng (OOP) và áp dụng mô hình Model - View - Controller (MVC) để tổ chức cấu trúc dự án. Tiếp theo đó là các kiến thức và thực hành về framework chuyên nghiệp để đầy nhanh quá trình phát triển, đồng thời đi sâu vào các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các phương pháp bảo mật thiết yếu cho ứng dụng web. Xuyên suốt học phần, các bài thực hành được lồng ghép để sinh viên vận dụng kiến thức, và kết thúc bằng việc thiết kế và xây dựng một ứng dụng web hoàn chỉnh. Sau khi học xong học phần, sinh viên có khả năng áp dụng các kiến thức, kỹ năng nâng cao của PHP để phát triển một ứng dụng web hoàn chỉnh.",
+          "meta": {
+            "matched_mention": "web application design and construction; security methods for web applications"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Present and analyze the core concepts of Object-Oriented Programming (OOP) and the Model-View-Controller (MVC) architecture in PHP. Gain a solid understanding of how various frameworks operate, advanced database connection techniques, and key security principles for web applications.\nVietnamese: Trình bày và phân tích được các khái niệm cốt lỗi của lập trình hướng đối tượng (OOP) và kiến trúc Model - View - Controller (MVC) trong PHP. Năm vững kiến thức về cách thức hoạt động của một vài framework, các kỹ thuật kết nối cơ sở dữ liệu nâng cao và các nguyên tắc bảo mật then chốt cho ứng dụng web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Model-View-Controller architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Proficiently apply OOP principles and the MVC pattern to analyze, design, and develop applications. Utilize a specific PHP framework to build projects effectively. Practice and implement secure database connection techniques, as well as apply basic security measures to prevent common vulnerabilities.\nVietnamese: Vận dụng thành thạo các nguyên lý OOP và mô hình MVC để phân tích, thiết kế và phát triển ứng dụng. Sử dụng được một framework PHP cụ thể để xây dựng dự án một cách hiệu quả. Thực hành và triển khai được các kỹ thuật kết nối CSDL an toàn, cũng như áp dụng các biện pháp bảo mật cơ bản để phòng chống các lỗ hồng phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "MVC pattern"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Take initiative in ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application that meets specified requirements. Take personal responsibility for progress, product quality, and proactively resolve complex technical issues during development.\nVietnamese: Chủ động trong việc hình thành ý tưởng, thiết kế kiến trúc, thực hiện (lập trình) và vận hành (kiểm thử, triển khai) một ứng dụng web PHP hoàn chỉnh, đáp ứng các yêu cầu đặt ra. Tự chịu trách nhiệm về tiến độ, chất lượng sản phẩm và chủ động giải quyết các vấn đề kỹ thuật phức tạp trong quá trình phát triển.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "PHP web application"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Utilize various PHP frameworks in solving practical problems.\nVietnamese: Vận dụng được một vải PHP framework trong giải quyết các bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.1",
+              "PI 4.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "PHP frameworks"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Deploy comprehensive PHP programming techniques to solve real-world problems.\nVietnamese: Triển khai được các kỹ thuật lập trình PHP tổng hợp để giải quyết bài toán thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 4.2",
+              "PI 4.3",
+              "PI 5.2",
+              "PI 6"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "comprehensive PHP programming techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Object-Oriented Programming with PHP Lab\nVietnamese: Thực hành lập trình hướng đối tượng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Object-Oriented Programming with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Model-View-Controller Programming with PHP\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Model-View-Controller Programming with PHP (Continued)\nVietnamese: Lập trình theo mô hình Model - View - Controller với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Model-View-Controller Programming with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Model-View-Controller with PHP\nVietnamese: Model - View - Controller với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Model-View-Controller with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Web Application Development with Frameworks\nVietnamese: Phát triển ứng dụng web với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Web Application Development with Frameworks (Continued)\nVietnamese: Phát triển ứng dụng web với framework (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Web Application Development with Frameworks Lab\nVietnamese: Thực hành xây dựng ứng dụng với framework",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Web Application Development with Frameworks Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP (Continued)\nVietnamese: Kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Advanced Database Connectivity and Application Security with PHP Lab (Regular Assessment 2)\nVietnamese: Thực hành lập trình kết nối cơ sở dữ liệu nâng cao và bảo mật ứng dụng với PHP (Kiểm tra thường xuyên 2)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Advanced Database Connectivity and Application Security with PHP Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Complete Web Application Design\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Complete Web Application Design (Continued)\nVietnamese: Thiết kế ứng dụng web hoàn chỉnh (tiếp theo)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L15",
+          "text": "English: Complete Web Application Development Lab\nVietnamese: Thực hành phát triển ứng dụng web hoàn chỉnh",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L3"
+            ],
+            "matched_mention": "Complete Web Application Development Lab"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.7958296537399292
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6262_MOTA_MAIN",
+          "SC6262_MUCTIEU_MT4"
+        ],
+        "quote": "This is followed by knowledge and practice of professional frameworks to accelerate the development process"
+      },
+      "llm_reasoning": "The course explicitly teaches the use of frameworks to 'accelerate the development process' and requires students to take initiative in the 'ideation, architectural design, implementation (programming), and operation (testing, deployment) of a complete PHP web application', which supports the methodology of rapid application development."
+    }
+  ]
+}

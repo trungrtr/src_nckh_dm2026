@@ -1,0 +1,218 @@
+{
+  "course_code": "IT6217_BS",
+  "concept_tags": [
+    {
+      "text": "critical thinking",
+      "normalized": "critical thinking",
+      "loai": "cognitive"
+    },
+    {
+      "text": "professional communication",
+      "normalized": "professional communication",
+      "loai": "interpersonal"
+    },
+    {
+      "text": "academic literacy",
+      "normalized": "academic literacy",
+      "loai": "cognitive"
+    },
+    {
+      "text": "interdisciplinary mindset",
+      "normalized": "interdisciplinary mindset",
+      "loai": "foundational"
+    },
+    {
+      "text": "self-regulated learning",
+      "normalized": "self-regulated learning",
+      "loai": "cognitive"
+    },
+    {
+      "text": "collaborative problem solving",
+      "normalized": "collaborative problem solving",
+      "loai": "foundational"
+    },
+    {
+      "text": "ethical reasoning",
+      "normalized": "ethical reasoning",
+      "loai": "foundational"
+    },
+    {
+      "text": "information synthesis",
+      "normalized": "information synthesis",
+      "loai": "foundational"
+    },
+    {
+      "text": "adaptability",
+      "normalized": "adaptability",
+      "loai": "cognitive"
+    },
+    {
+      "text": "metacognition",
+      "normalized": "metacognition",
+      "loai": "cognitive"
+    },
+    {
+      "text": "professional identity formation",
+      "normalized": "professional identity formation",
+      "loai": "foundational"
+    },
+    {
+      "text": "organizational skills",
+      "normalized": "organizational skills",
+      "loai": "methodological"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "critical thinking",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "professional communication",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "academic literacy",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "interdisciplinary mindset",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "self-regulated learning",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "collaborative problem solving",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "ethical reasoning",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "information synthesis",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "adaptability",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "metacognition",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "professional identity formation",
+      "role": "support"
+    },
+    {
+      "course_code": "IT6217_BS",
+      "concept_tag": "organizational skills",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "interdisciplinary mindset",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+      "esco_label": "scientific computing",
+      "confidence": 0.819284,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "collaborative problem solving",
+      "esco_uri": "http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d",
+      "esco_label": "ethics",
+      "confidence": 0.798621,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "ethical reasoning",
+      "esco_uri": "http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d",
+      "esco_label": "ethics",
+      "confidence": 0.798621,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "collaborative problem solving",
+      "esco_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+      "esco_label": "web based collaborative platforms",
+      "confidence": 0.715791,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "professional identity formation",
+      "esco_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+      "esco_label": "web based collaborative platforms",
+      "confidence": 0.715791,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "interdisciplinary mindset",
+      "esco_uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+      "esco_label": "computer engineering",
+      "confidence": 0.640215,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "ethical reasoning",
+      "esco_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+      "esco_label": "data ethics",
+      "confidence": 0.621641,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "interdisciplinary mindset",
+      "esco_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+      "esco_label": "data ethics",
+      "confidence": 0.621641,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information synthesis",
+      "esco_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+      "esco_label": "ICT architectural frameworks",
+      "confidence": 0.572297,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "interdisciplinary mindset",
+      "esco_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+      "esco_label": "ICT architectural frameworks",
+      "confidence": 0.572297,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "ethical reasoning",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "esco_label": "computer science",
+      "confidence": 0.565272,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information synthesis",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "esco_label": "computer science",
+      "confidence": 0.565272,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 12,
+    "total_has_concept_edges": 12,
+    "total_evidence_for_edges": 12
+  }
+}

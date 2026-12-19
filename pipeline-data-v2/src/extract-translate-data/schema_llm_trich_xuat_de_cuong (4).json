@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLM trích xuất đề cương học phần",
+  "description": "Chỉ lấy dữ liệu xuất hiện trực tiếp trong đề cương. Không suy luận hoặc tự tạo ID. null: không có hoặc không đọc được; []: xác nhận không có phần tử.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "hoc_phan": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ma_hoc_phan": {"type": ["string", "null"]},
+        "ma_in": {"type": ["string", "null"]},
+        "ten_vi": {"type": ["string", "null"]},
+        "ten_en": {"type": ["string", "null"]},
+        "so_tin_chi_tong": {"type": ["number", "null"], "minimum": 0},
+        "mo_ta_tom_tat": {"type": ["string", "null"]}
+      },
+      "required": [
+        "ma_hoc_phan",
+        "ma_in",
+        "ten_vi",
+        "ten_en",
+        "so_tin_chi_tong",
+        "mo_ta_tom_tat"
+      ]
+    },
+    "muc_tieu_hoc_phan": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ma_muc_tieu": {"type": ["string", "null"]},
+          "loai_muc_tieu": {
+            "type": ["string", "null"],
+            "enum": ["KIEN_THUC", "KY_NANG", "TU_CHU_TRACH_NHIEM", null]
+          },
+          "noi_dung": {"type": "string"},
+          "so_ctdt": {
+            "type": "array",
+            "items": {"type": "string"}
+          }
+        },
+        "required": ["ma_muc_tieu", "loai_muc_tieu", "noi_dung", "so_ctdt"]
+      }
+    },
+    "clo": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ma_cdr_goc": {"type": ["string", "null"]},
+          "noi_dung": {"type": "string"},
+          "pi_so": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "muc_do": {"type": ["string", "null"]}
+        },
+        "required": ["ma_cdr_goc", "noi_dung", "pi_so", "muc_do"]
+      }
+    },
+    "bai_hoc": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "so_thu_tu": {"type": ["string", "null"]},
+          "ten_bai": {"type": "string"},
+          "noi_dung_tom_tat": {"type": ["string", "null"]},
+          "gio_truc_tiep": {"type": ["number", "null"], "minimum": 0},
+          "gio_truc_tuyen": {"type": ["number", "null"], "minimum": 0},
+          "gio_tu_hoc": {"type": ["number", "null"], "minimum": 0},
+          "hinh_thuc_day_hoc": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "ma_clo": {
+            "type": "array",
+            "items": {"type": "string"}
+          }
+        },
+        "required": [
+          "so_thu_tu",
+          "ten_bai",
+          "noi_dung_tom_tat",
+          "gio_truc_tiep",
+          "gio_truc_tuyen",
+          "gio_tu_hoc",
+          "hinh_thuc_day_hoc",
+          "ma_clo"
+        ]
+      }
+    }
+  },
+  "required": ["hoc_phan", "muc_tieu_hoc_phan", "clo", "bai_hoc"]
+}

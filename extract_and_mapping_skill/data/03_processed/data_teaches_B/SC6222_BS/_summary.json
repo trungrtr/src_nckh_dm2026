@@ -1,0 +1,241 @@
+{
+  "course_code": "SC6222_BS",
+  "course_title": "Tích hợp hệ thống phần mềm",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 20,
+    "skill_count": 5,
+    "knowledge_count": 15,
+    "tier_distribution": {
+      "PRIMARY": 20,
+      "SECONDARY": 0,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "compose description for web elements",
+      "esco_uri": "http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96",
+      "confidence": 0.7340934769851271,
+      "cross_encoder_score": 0.9628916382789612,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course focuses on system integration, data formats (XML, JSON), and Web API development, not on web content accessibility or copywriting for web elements."
+    },
+    {
+      "preferred_label": "implement front-end website design",
+      "esco_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+      "confidence": 0.7163255192919618,
+      "cross_encoder_score": 0.9658681154251099,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers Web API development and client-side integration, but does not include front-end website design or layout development."
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.7188738073531286,
+      "cross_encoder_score": 0.9692772626876831,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 8,
+      "llm_reasoning": "The course explicitly teaches how to process data using XML, JSON, and DOM, and how to develop Web APIs to exchange data between systems, which aligns with developing data processing applications."
+    },
+    {
+      "preferred_label": "develop with cloud services",
+      "esco_uri": "http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9",
+      "confidence": 0.6931530062305447,
+      "cross_encoder_score": 0.9236493110656738,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course focuses on Web API development and system integration, but there is no explicit mention of cloud services, cloud SDKs, or serverless application development."
+    },
+    {
+      "preferred_label": "utilise computer-aided software engineering tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+      "confidence": 0.6953068951171851,
+      "cross_encoder_score": 0.9324041604995728,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 7,
+      "llm_reasoning": "The course content covers Web API development and data formats (XML, JSON), but does not explicitly mention the use of CASE (Computer-Aided Software Engineering) tools."
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "World Wide Web Consortium standards",
+      "esco_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+      "confidence": 0.749621554713449,
+      "cross_encoder_score": 0.9646793007850647,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course explicitly teaches XML, XSD, XSLT, and RESTful Web Services, which are core W3C standards and technical specifications for web data representation and communication."
+    },
+    {
+      "preferred_label": "Ajax Framework",
+      "esco_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "confidence": 0.7424874462710976,
+      "cross_encoder_score": 0.9465851187705994,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course content focuses on XML, JSON, and Web API development, but does not explicitly mention the Ajax framework."
+    },
+    {
+      "preferred_label": "web programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+      "confidence": 0.7415083828165869,
+      "cross_encoder_score": 0.9499391913414001,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course covers Web API development and building client applications to exchange data, which falls under the scope of web programming."
+    },
+    {
+      "preferred_label": "web services",
+      "esco_uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+      "confidence": 0.7398705184478614,
+      "cross_encoder_score": 0.940924882888794,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly includes lessons on RESTful Web Services and Web APIs, which are core technologies for system integration and data exchange between applications."
+    },
+    {
+      "preferred_label": "web analytics",
+      "esco_uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
+      "confidence": 0.7506144353407805,
+      "cross_encoder_score": 0.9797514081001282,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on software system integration, Web APIs, and data formats (XML, JSON), not on measuring or analyzing user behavior on websites."
+    },
+    {
+      "preferred_label": "Apache Tomcat",
+      "esco_uri": "http://data.europa.eu/esco/skill/0fb753a1-2ef2-4429-84d2-ecb2b24daf7a",
+      "confidence": 0.7329137415084536,
+      "cross_encoder_score": 0.9347152709960938,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course content does not explicitly mention Apache Tomcat or specific web server deployment environments."
+    },
+    {
+      "preferred_label": "web based collaborative platforms",
+      "esco_uri": "http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71",
+      "confidence": 0.7330041994919495,
+      "cross_encoder_score": 0.9739460349082947,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers technical integration of systems via APIs, not the use of collaborative platforms for team communication or workflow management."
+    },
+    {
+      "preferred_label": "mobile device software frameworks",
+      "esco_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+      "confidence": 0.7087387736694467,
+      "cross_encoder_score": 0.9322201013565063,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course focuses on Web API development and integration, but does not explicitly cover mobile device software frameworks like Android or iOS SDKs."
+    },
+    {
+      "preferred_label": "JavaScript Framework",
+      "esco_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+      "confidence": 0.7229732492637244,
+      "cross_encoder_score": 0.9503286480903625,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "While the course covers JSON and Web API consumption, it does not explicitly teach JavaScript frameworks or their specific development environments."
+    },
+    {
+      "preferred_label": "WebCMS",
+      "esco_uri": "http://data.europa.eu/esco/skill/5c66ce3a-658d-43b1-9d8d-0f39be6c0f2e",
+      "confidence": 0.709883750008694,
+      "cross_encoder_score": 0.9232848882675171,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course content focuses on technical integration, Web APIs, and data formats (XML/JSON), with no mention of WebCMS platforms."
+    },
+    {
+      "preferred_label": "tools for software configuration management",
+      "esco_uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+      "confidence": 0.7081560110771078,
+      "cross_encoder_score": 0.9553854465484619,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course content focuses on data integration technologies (XML, JSON, Web APIs) and does not mention software configuration management tools like Git or SVN."
+    },
+    {
+      "preferred_label": "SPARK",
+      "esco_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+      "confidence": 0.6990264321159011,
+      "cross_encoder_score": 0.9247801899909973,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course covers Web API development and integration but does not explicitly mention the SPARK Java micro framework."
+    },
+    {
+      "preferred_label": "proxy servers",
+      "esco_uri": "http://data.europa.eu/esco/skill/553e1d2d-abf1-4b37-8ac4-c5c78a8edbc0",
+      "confidence": 0.6968691930174764,
+      "cross_encoder_score": 0.9316596984863281,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course content does not include the study or use of proxy servers or related intermediary tools."
+    },
+    {
+      "preferred_label": "integrated development environment software",
+      "esco_uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+      "confidence": 0.6967121688938631,
+      "cross_encoder_score": 0.9349275827407837,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "While the course involves developing Web APIs and consumer applications, the provided content does not explicitly mention teaching the use of Integrated Development Environments (IDEs) as a specific skill or topic."
+    },
+    {
+      "preferred_label": "Samurai Web Testing Framework",
+      "esco_uri": "http://data.europa.eu/esco/skill/baf1fadb-975a-42be-9744-d8ba02304d09",
+      "confidence": 0.6853329980880507,
+      "cross_encoder_score": 0.9224339723587036,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 7,
+      "llm_reasoning": "The course focuses on software system integration, Web API development, and data formats (XML, JSON). There is no mention of security testing, penetration testing, or the Samurai Web Testing Framework."
+    }
+  ],
+  "schema_version": "3.0"
+}

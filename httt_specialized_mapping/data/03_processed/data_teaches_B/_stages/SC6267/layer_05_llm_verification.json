@@ -1,0 +1,2081 @@
+{
+  "course_code": "SC6267",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1fcce318-3212-487a-ac07-4941bc85060d",
+          "skill_label": "carry out project activities",
+          "skill_description": "Carry out project activities based on the project work plan and schedule. Assist in the development and execution of project plans.",
+          "concept_type": "skill",
+          "score_rrf": 0.1832827246445935,
+          "score_rerank": 0.997868537902832,
+          "combined_score": 0.8349513752511843,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "collection and processing of practical data",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "collection and processing of practical data"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 40,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to plan, execute, and report on specialized information systems projects, covering the full lifecycle of project activities from initiation to presentation.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_CLO_L3"
+        ],
+        "llm_evidence_quote": "Develop skills in information systems design and deployment, collection and processing of practical data, and evaluation of software solutions; practice teamwork, planning, presentation, and specialized project reporting skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f17f94f1-88cb-4815-873a-2a9639f10729",
+          "skill_label": "draft project documentation",
+          "skill_description": "Prepare project documentation such as project charters, work plans, project handbooks, progress reports, deliverables and stakeholder matrices.",
+          "concept_type": "skill",
+          "score_rrf": 0.1976803061967457,
+          "score_rerank": 0.9924923777580261,
+          "combined_score": 0.8335299634457701,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes a specific module for project documentation (L04) and explicitly lists specialized project reporting as a skill to be practiced in the course objectives (MT2).",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "practice teamwork, planning, presentation, and specialized project reporting skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/21fecc8a-392e-49ce-ac26-fb0696ccfead",
+          "skill_label": "create project specifications",
+          "skill_description": "Define the workplan, duration, deliverables, resources and procedures a project has to follow to achieve its goals. Describe project goals, outcomes, results and implementation scenarios.",
+          "concept_type": "skill",
+          "score_rrf": 0.19703756719904475,
+          "score_rerank": 0.9916319251060486,
+          "combined_score": 0.8327130535246479,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "software solution design and implementation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course requires students to design and implement software solutions based on requirements, which necessitates the creation of project specifications, goals, and implementation plans as evidenced by the initiation and planning modules.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1",
+          "SC6267_BAIHOC_L01",
+          "SC6267_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c3687b34-fe53-4db2-ad1b-5055a6c5b6fd",
+          "skill_label": "organise project meetings",
+          "skill_description": "Organise project meetings such as the project kick-off meeting and the project review meeting. Plan the meeting agenda, set up conference calls, address any logistical needs and prepare documentation or hand-outs needed for the meeting. Ensure the participation of the project team, the project client and other relevant stakeholders. Draft and circulate the meeting minutes.",
+          "concept_type": "skill",
+          "score_rrf": 0.1805463968898764,
+          "score_rerank": 0.994742751121521,
+          "combined_score": 0.8319034802751921,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to practice teamwork, planning, and presentation of specialized projects. These activities inherently involve organizing project meetings, agendas, and reporting, which are core components of the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_CLO_L3"
+        ],
+        "llm_evidence_quote": "rèn luyện kỹ năng làm việc nhóm, lập kế hoạch, thuyết trình và báo cáo đồ án chuyên ngành."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f5dd06b8-5d17-4932-9d03-957d0c4f5051",
+          "skill_label": "perform resource planning",
+          "skill_description": "Estimate the expected input in terms of time, human and financial resources necessary to achieve the project objectives.",
+          "concept_type": "skill",
+          "score_rrf": 0.14104973143446126,
+          "score_rerank": 0.9964840412139893,
+          "combined_score": 0.8253971792580836,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "planning",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "planning"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes a specific module on 'Project Planning' (L02) and explicitly lists 'planning' as a skill to be developed in the course objectives (MT2), which encompasses the estimation of resources required for project execution.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "rèn luyện kỹ năng làm việc nhóm, lập kế hoạch, thuyết trình và báo cáo đồ án chuyên ngành."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/22902bf9-cc3f-495b-811a-c441e28e23f6",
+          "skill_label": "manage project information",
+          "skill_description": "Provide accurate and relevant information to all the parties involved in a project on time.",
+          "concept_type": "skill",
+          "score_rrf": 0.20491407518351518,
+          "score_rerank": 0.9956824779510498,
+          "combined_score": 0.8375287973975429,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "Information Systems tools, techniques, and processes",
+            "information system",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "information system"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes a dedicated module for 'Project Documentation' (L04) and requires students to design and implement software solutions based on requirements (L1), which necessitates the management, organization, and communication of project information to stakeholders.",
+        "llm_evidence_ids": [
+          "SC6267_BAIHOC_L04",
+          "SC6267_CLO_L1"
+        ],
+        "llm_evidence_quote": "Xây dựng tài liệu đề tài"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+          "skill_label": "design information system",
+          "skill_description": "Define the architecture, composition, components, modules, interfaces and data for integrated information systems (hardware, software and network), based on system requirements and specifications.",
+          "concept_type": "skill",
+          "score_rrf": 0.12236921186518891,
+          "score_rerank": 0.9918267726898193,
+          "combined_score": 0.8179352605248933,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information systems design and deployment",
+            "Information Systems tools, techniques, and processes",
+            "information system",
+            "Information Systems specialized projects design and presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "information system"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes the design and implementation of information systems as a primary learning outcome and objective, covering the architecture and development lifecycle required by the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1",
+          "SC6267_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9d2f77af-4307-4ac5-bc50-a9980cec7e83",
+          "skill_label": "develop reporting software",
+          "skill_description": "Create reporting software and applications used for creating reports on data.",
+          "concept_type": "skill",
+          "score_rrf": 0.1151823456895298,
+          "score_rerank": 0.9919833540916443,
+          "combined_score": 0.8166231524112214,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "collection and processing of practical data",
+            "software solution design and implementation",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "collection and processing of practical data"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 29,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course mentions 'specialized project reporting skills', which refers to the act of writing reports about a project, not the technical skill of developing software applications specifically designed for data reporting (e.g., BI tools, dashboarding software).",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "practice teamwork, planning, presentation, and specialized project reporting skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4df7a57a-9405-4995-8e02-4ca404832247",
+          "skill_label": "manage project changes",
+          "skill_description": "Manage requested or identified changes to the original project planning, assess the need to implement the changes and communicate them to the different project stakeholders. Update the relevant project documentation.",
+          "concept_type": "skill",
+          "score_rrf": 0.16735683076480176,
+          "score_rerank": 0.9969539642333984,
+          "combined_score": 0.8310345375396792,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 9,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers project planning and execution, there is no evidence that it teaches the specific skill of managing project changes (change control, impact assessment, or stakeholder communication regarding scope changes).",
+        "llm_evidence_ids": [
+          "SC6267_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Project Planning"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cd5efa8c-e44d-4cbc-91c6-796018dbed68",
+          "skill_label": "perform project management",
+          "skill_description": "Manage and plan various resources, such as human resources, budget, deadline, results, and quality necessary for a specific project, and monitor the project's progress in order to achieve a specific goal within a set time and budget.",
+          "concept_type": "skill",
+          "score_rrf": 0.14285492316779028,
+          "score_rerank": 0.997787356376648,
+          "combined_score": 0.8268008697348764,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes project planning, execution, and reporting as core learning outcomes and objectives, covering the lifecycle management of a specialized project.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_CLO_L3"
+        ],
+        "llm_evidence_quote": "practice teamwork, planning, presentation, and specialized project reporting skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3c76296d-4bbd-44ba-8eaa-95bf275f79b7",
+          "skill_label": "manage ICT project",
+          "skill_description": "Plan, organize, control and document procedures and resources, such as human capital, equipment and mastery, in order to achieve specific goals and objectives related to ICT systems, services or products, within specific constraints, such as scope, time, quality and budget.",
+          "concept_type": "skill",
+          "score_rrf": 0.15972665161390082,
+          "score_rerank": 0.9921249747276306,
+          "combined_score": 0.8256453101048846,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "information systems design and deployment",
+            "Information Systems tools, techniques, and processes",
+            "information system",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "information system"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 21,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on the design, implementation, and evaluation of information systems, which constitutes the management of an ICT project within the context of the student's specialized project.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1",
+          "SC6267_CLO_L2"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/770d4956-b5e0-4d44-bf42-3a766b232c5d",
+          "skill_label": "maintain a central project repository",
+          "skill_description": "Store project files and documents in a central repository accessible to the project manager and to all the project teams. Use available online tools and dedicated software.",
+          "concept_type": "skill",
+          "score_rrf": 0.15270280501751193,
+          "score_rerank": 0.9930233955383301,
+          "combined_score": 0.8249592774341665,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 11,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course requires project documentation (L04), there is no explicit evidence that the course teaches the specific skill of maintaining a central project repository (e.g., version control systems, shared cloud environments, or repository management tools).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/48b68726-0fd6-4e03-a5eb-82236516ee7a",
+          "skill_label": "provide cost benefit analysis reports",
+          "skill_description": "Prepare, compile and communicate reports with broken down cost analysis on the proposal and budget plans of the company. Analyse the financial or social costs and benefits of a project or investment in advance over a given period of time.",
+          "concept_type": "skill",
+          "score_rrf": 0.1285006347171867,
+          "score_rerank": 0.9970421195030212,
+          "combined_score": 0.8233338225458544,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "collection and processing of practical data",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "collection and processing of practical data"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 6,
+          "esco_extract_rank": 93,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general project reporting and software evaluation, but there is no evidence of instruction in financial or social cost-benefit analysis, which is the core requirement of this ESCO skill.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "English: Develop skills in information systems design and deployment, collection and processing of practical data, and evaluation of software solutions; practice teamwork, planning, presentation, and specialized project reporting skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1dd23dba-dd00-45ab-abf4-642902538317",
+          "skill_label": "perform risk analysis",
+          "skill_description": "Identify and assess factors that may jeopardise the success of a project or threaten the organisation's functioning. Implement procedures to avoid or minimise their impact.",
+          "concept_type": "skill",
+          "score_rrf": 0.12981291897744432,
+          "score_rerank": 0.9944050312042236,
+          "combined_score": 0.8214866087588678,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "evaluation of software solutions",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "evaluation of software solutions"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 15,
+          "dense_rank": 14,
+          "esco_extract_rank": 30,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course includes project planning, there is no explicit evidence that risk analysis (identifying threats to project success and implementing mitigation procedures) is taught.",
+        "llm_evidence_ids": [
+          "SC6267_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "English: Project Planning\nVietnamese: Lập kế hoạch thực hiện đề tài"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7adb8473-bcc6-4ff8-9850-76d945d40092",
+          "skill_label": "analyse ICT system",
+          "skill_description": "Analyse the functioning and performance of information systems in order to define their goals, architecture and services and set procedures and operations to meet end users requirements.",
+          "concept_type": "skill",
+          "score_rrf": 0.10049352625192802,
+          "score_rerank": 0.9862943291664124,
+          "combined_score": 0.8091341685835155,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information systems design and deployment",
+            "Information Systems tools, techniques, and processes",
+            "information system",
+            "Information Systems specialized projects design and presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "information system"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to design, implement, and evaluate information systems based on requirements and performance criteria, which directly maps to the core activities of analyzing ICT systems.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1",
+          "SC6267_CLO_L2"
+        ],
+        "llm_evidence_quote": "English: Design and implement a software solution for an information system based on practical or hypothetical requirements... Evaluate the developed software solution based on technical criteria, performance, and requirement compliance, thereby proposing improvements to enhance the quality and feasibility of the information system."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9531fe02-1e1f-4a36-95f7-a76a77cd4b8d",
+          "skill_label": "consult with business clients",
+          "skill_description": "Communicate with clients of a business or business project in order to introduce new ideas, obtain feedback, and find solutions to problems.",
+          "concept_type": "skill",
+          "score_rrf": 0.1110219389972226,
+          "score_rerank": 0.8873934149742126,
+          "combined_score": 0.7321191197788147,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "evaluation of software solutions",
+            "specialized project reporting",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "evaluation of software solutions",
+              "specialized project reporting"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 21,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on internal project management, teamwork, and technical implementation. There is no evidence of instruction or practice regarding consulting with external business clients to introduce ideas or obtain feedback.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702",
+          "skill_label": "execute feasibility study",
+          "skill_description": "Perform the evaluation and assessment of the potential of a project, plan, proposition or new idea. Realise a standardised study which is based on extensive investigation and research to support the process of decision making.",
+          "concept_type": "skill",
+          "score_rrf": 0.09662023199517956,
+          "score_rerank": 0.885376513004303,
+          "combined_score": 0.7276252568024784,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L2",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "evaluation of software solutions",
+            "planning",
+            "collection and processing of practical data",
+            "software solution evaluation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "evaluation of software solutions",
+              "planning",
+              "collection and processing of practical data"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 7,
+          "esco_extract_rank": 65,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to evaluate software solutions and propose improvements to enhance the 'feasibility' of the information system, which directly supports the competency of executing a feasibility study.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L2"
+        ],
+        "llm_evidence_quote": "Evaluate the developed software solution based on technical criteria, performance, and requirement compliance, thereby proposing improvements to enhance the quality and feasibility of the information system."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/94dd823c-148e-4614-a6e8-99249b16357d",
+          "skill_label": "ICT project management",
+          "skill_description": "The methodologies for the planning, implementation, review and follow-up of ICT projects, such as the development, integration, modification and sales of ICT products and services, as well as projects relating technological innovation in the field of ICT.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.26298674292870206,
+          "score_rerank": 0.9919834733009338,
+          "combined_score": 0.8461841272264875,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "information systems design and deployment",
+            "Information Systems tools, techniques, and processes",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 19,
+          "dense_rank": 4,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course structure covers the full lifecycle of an ICT project (Initiation, Planning, Execution, Documentation, Presentation) and requires students to apply processes and techniques to design and implement information systems, which constitutes teaching the knowledge of ICT project management.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1",
+          "SC6267_BAIHOC_L01",
+          "SC6267_BAIHOC_L02",
+          "SC6267_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23416464824861086,
+          "score_rerank": 0.9865323901176453,
+          "combined_score": 0.8360588417438385,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information systems design and deployment",
+            "evaluation of software solutions",
+            "specialized project reporting",
+            "software solution design and implementation",
+            "Information Systems tools, techniques, and processes",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "information systems design and deployment",
+              "evaluation of software solutions",
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation",
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 27,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly requires students to design and implement software solutions using appropriate techniques and processes, which inherently involves applying software design methodologies within the context of an information systems project.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+          "skill_label": "ICT project management methodologies",
+          "skill_description": "The methodologies or models for planning, managing and overseeing of ICT resources in order to meet specific goals, such methodologies are Waterfall, Incremental, V-Model, Scrum or Agile and using project management ICT tools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2318800622014,
+          "score_rerank": 0.9927335977554321,
+          "combined_score": 0.8405628906446257,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "information systems design and deployment",
+            "Information Systems tools, techniques, and processes",
+            "information system",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes",
+              "information system"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation",
+              "information system"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 8,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The syllabus modules (L01-L03) cover the lifecycle of an ICT project (initiation, planning, execution), which constitutes the core knowledge of ICT project management methodologies required to deliver a specialized project.",
+        "llm_evidence_ids": [
+          "SC6267_BAIHOC_L01",
+          "SC6267_BAIHOC_L02",
+          "SC6267_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Project Initiation"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+          "skill_label": "project management",
+          "skill_description": "The discipline of project management, the activities which comprise this area and the variables implied in it, such as time, resources, requirements, deadlines, and responding to unexpected events.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21823279997877626,
+          "score_rerank": 0.9934763312339783,
+          "combined_score": 0.838427624982938,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "software solution design and implementation",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 5,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives and syllabus modules explicitly require students to engage in project planning, reporting, and teamwork, which are the fundamental activities and variables of the project management discipline.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "practice teamwork, planning, presentation, and specialized project reporting skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b",
+          "skill_label": "solution deployment",
+          "skill_description": "The technologies and standards to be used during the installation, deployment and maintenance of software characteristics.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20120952023508692,
+          "score_rerank": 0.9761541485786438,
+          "combined_score": 0.8211652229099324,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information systems design and deployment",
+            "evaluation of software solutions",
+            "software solution design and implementation",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "information systems design and deployment",
+              "evaluation of software solutions"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes 'deployment' of information systems in its objectives and learning outcomes, covering the practical implementation of software solutions.",
+        "llm_evidence_ids": [
+          "SC6267_MUCTIEU_MT2",
+          "SC6267_CLO_L1"
+        ],
+        "llm_evidence_quote": "Develop skills in information systems design and deployment"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccb2e5f2-4279-48fd-9d85-a1db42ff1e13",
+          "skill_label": "project configuration management",
+          "skill_description": "The process for the effective management of the key project artefacts and deliverables, ensuring that the correct versions are delivered to the project requestor and allowing project managers to identify the latest state of project artefacts and be able to gather all sources, documents, and other information for the project, prevent unauthorised changes, guarantee artefacts traceability and return to previous versions. It comprises the identification of project configuration items (CIs), their attributes and status codes, the establishment of baselines, the definition of roles and responsibilities for authorised changes to CIs, and the maintenance and control of a project repository.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1752222129640983,
+          "score_rerank": 0.992565393447876,
+          "combined_score": 0.8290967573511205,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "information systems design and deployment",
+            "Information Systems tools, techniques, and processes",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course involves project documentation and execution, there is no evidence that it teaches the specific methodologies of configuration management, such as version control, baselining, or configuration item identification.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/da6393d5-a53c-4863-abc7-51f36281d74e",
+          "skill_label": "lean project management",
+          "skill_description": "The lean project management approach is a methodology for planning, managing and overseeing of ICT resources in order to meet specific goals and using project management ICT tools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17063310724801248,
+          "score_rerank": 0.990127444267273,
+          "combined_score": 0.826228576863421,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "presentation",
+            "software solution design and implementation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "presentation"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 15,
+          "esco_extract_rank": 17,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general project management phases (initiation, planning, execution), but there is no evidence that it teaches the specific 'Lean' project management methodology.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4",
+          "skill_label": "Agile project management",
+          "skill_description": "The agile project management approach is a methodology for planning, managing and overseeing of ICT resources in order to meet specific goals and using project management ICT tools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.15770012755977159,
+          "score_rerank": 0.9892820119857788,
+          "combined_score": 0.8229656351005774,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "specialized project reporting",
+            "information systems design and deployment",
+            "software solution design and implementation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "specialized project reporting",
+              "information systems design and deployment"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 28,
+          "esco_extract_rank": 27,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general project management (initiation, planning, execution) and software development, but there is no explicit evidence that it teaches the specific 'Agile' methodology or its associated principles and tools.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1",
+          "SC6267_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements, using appropriate tools, techniques, and processes in the field of Information Systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+          "skill_label": "software metrics",
+          "skill_description": "The metrics that measure a characteristic of the software system in order to determine the development of the software and evaluate it.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.14781020196068084,
+          "score_rerank": 0.990576982498169,
+          "combined_score": 0.8220236263906714,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "evaluation of software solutions",
+            "specialized project reporting",
+            "information system",
+            "software solution design and implementation",
+            "Information Systems tools, techniques, and processes",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "evaluation of software solutions",
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L1": [
+              "information system",
+              "software solution design and implementation",
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "information system",
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 7,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course requires evaluating software based on 'technical criteria' and 'performance', this is a general evaluation task. There is no evidence that the course teaches 'software metrics' as a formal body of knowledge (e.g., cyclomatic complexity, maintainability indices, or specific quantitative measurement frameworks).",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L2"
+        ],
+        "llm_evidence_quote": "Evaluate the developed software solution based on technical criteria, performance, and requirement compliance"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1983329387324606,
+          "score_rerank": 0.9767462015151978,
+          "combined_score": 0.8210635489586504,
+          "evidence_ids": [
+            "SC6267_MUCTIEU_MT2",
+            "SC6267_CLO_L1",
+            "SC6267_CLO_L2",
+            "SC6267_CLO_L3",
+            "SC6267_BAIHOC_L01",
+            "SC6267_BAIHOC_L02",
+            "SC6267_BAIHOC_L03",
+            "SC6267_BAIHOC_L04",
+            "SC6267_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "information systems design and deployment",
+            "specialized project reporting",
+            "software solution design and implementation",
+            "Information Systems tools, techniques, and processes",
+            "software solution evaluation",
+            "Information Systems specialized projects design and presentation",
+            "Project Initiation",
+            "Project Planning",
+            "Project Execution",
+            "Project Documentation",
+            "Project Presentation"
+          ],
+          "evidence_mentions": {
+            "SC6267_MUCTIEU_MT2": [
+              "information systems design and deployment",
+              "specialized project reporting"
+            ],
+            "SC6267_CLO_L1": [
+              "software solution design and implementation",
+              "Information Systems tools, techniques, and processes"
+            ],
+            "SC6267_CLO_L2": [
+              "software solution evaluation"
+            ],
+            "SC6267_CLO_L3": [
+              "Information Systems specialized projects design and presentation"
+            ],
+            "SC6267_BAIHOC_L01": [
+              "Project Initiation"
+            ],
+            "SC6267_BAIHOC_L02": [
+              "Project Planning"
+            ],
+            "SC6267_BAIHOC_L03": [
+              "Project Execution"
+            ],
+            "SC6267_BAIHOC_L04": [
+              "Project Documentation"
+            ],
+            "SC6267_BAIHOC_L05": [
+              "Project Presentation"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 6,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on the design and implementation of software solutions, but 'prototyping development' is a specific methodology. The provided evidence does not indicate that the course teaches the prototyping model as a formal design methodology.",
+        "llm_evidence_ids": [
+          "SC6267_CLO_L1"
+        ],
+        "llm_evidence_quote": "Design and implement a software solution for an information system based on practical or hypothetical requirements"
+      }
+    ]
+  }
+}

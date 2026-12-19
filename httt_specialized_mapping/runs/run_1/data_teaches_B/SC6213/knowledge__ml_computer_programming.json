@@ -1,0 +1,240 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+    "preferred_label": "ML (computer programming)",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "SUPPORTS_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6213",
+    "course_title": "Advanced Java Programming",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7456950994104061,
+    "cross_encoder_score": 0.867756187915802,
+    "tier": "SECONDARY",
+    "confidence_level": "MED",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course focuses on advanced Java programming, including coding, implementation of software using frameworks (Spring Boot, WebFlux), and database connectivity, which directly supports the knowledge of software development techniques.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6213_CLO_L2",
+        "SC6213_BAIHOC_L08"
+      ],
+      "quote": "Implement software according to design and meet practical requirements."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course is part of the specialized knowledge block designed to provide students with in-depth, advanced, and modern knowledge of Java programming. It is offered after students have acquired foundational knowledge in databases, computer networking, and basic Java programming. The advanced curriculum includes: advanced graphical user interface programming (advanced Swing, JavaFX), database connectivity programming (JPA, Hibernate, HQL), multithreading, network programming (sockets), and modern Java programming techniques using frameworks such as Spring, Quarkus, etc. Upon completion of the course, students are expected to apply advanced Java programming techniques to solve practical problems and meet enterprise requirements.\nVietnamese: Học phần nằm trong khối kiến thức chuyên ngành nhằm trang bị cho sinh viên kiến thức chuyên sâu, nâng cao, hiện đại về lập trình Java. Môn học này được trang bị cho sinh viên sau khi sinh viên đã học kiến thức cơ bản về cơ sở dữ liệu, về mạng máy tính và kiến thức lập trình cơ sở về Java. Nội dung kiến thức của học phần nâng cao bao gồm: Lập trình giao diện nâng cao (Swing nâng cao, JavaFX), lập trình kết nối CSDL (JPA, Hibernate, HQL), lập trình đa lường, lập trình mạng (socket), các kỹ thuật lập trình Java hiện đại với các Framework như Spring, Quarkus, .... Kết thúc học phần sinh viên phải vận dụng được kỹ thuật lập trình Java nâng cao vào giải quyết được các bài toán thực tế và đáp ứng được các yêu cầu của doanh nghiệp.",
+      "meta": {
+        "matched_mention": "Java programming; advanced graphical user interface programming"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: Solid understanding of modern advanced Java knowledge and its application in real-world projects.\nVietnamese: Năm chắc kiến thức Java nâng cao hiện đại và vận dụng vào thực hiện các dự án thực tế.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "modern advanced Java knowledge"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "English: Ability to research documentation, proficiency in programming with modern advanced Java technologies, and the capacity to apply them to solve practical problems; present and defend the results of assigned tasks.\nVietnamese: Có khả năng nghiên cứu tài liệu, thành thạo trong lập trình với các công nghệ Java nâng cao, hiện đại và khả năng vận dụng vào giải quyết bài toán thực tế; trình bày và bảo vệ kết quả thực hiện nhiệm vụ được phân công.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "programming with modern advanced Java technologies"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Apply modern techniques and technologies to design software solutions for specific problems.\nVietnamese: Vận dụng các kỹ thuật, công nghệ hiện đại để thiết kế giải pháp phần mềm cho bài toán cụ thể.",
+      "meta": {
+        "pi_so": [
+          "PI5.2"
+        ],
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "modern techniques and technologies to design software solutions"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Implement software according to design and meet practical requirements.\nVietnamese: Triển khai phần mềm theo thiết kế và đáp ứng được yêu cầu thực tế.",
+      "meta": {
+        "pi_so": [
+          "PI5.2 1",
+          "2 ; PI4.1 3",
+          "4",
+          "PI4.2 3",
+          "4",
+          "PI4.3 3",
+          "4 ; PI6.2 4"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "software implementation"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Advanced Graphical User Interface Programming\nVietnamese: Lập trình giao diện người sử dụng nâng cao",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Advanced Graphical User Interface Programming"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Database Connectivity Programming (JPA/Hibernate/HQL)\nVietnamese: Lập trình kết nối với CSDL (JPA/Hibernate/HQL)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Database Connectivity Programming"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: User Interface Programming and Database Connectivity\nVietnamese: Thực hành lập trình giao diện người sử dụng và kết nối CSDL",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "User Interface Programming"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Multithreading Techniques and Network Programming with Java\nVietnamese: Kỹ thuật lập trình đa luồng và Lập trình mạng với Java",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Network Programming with Java"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Multithreading and Network Programming Practice (Midterm Test 1)\nVietnamese: Thực hành lập trình đa luồng và lập trình mạng (Kiểm tra TX1)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Network Programming"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Spring Framework, Spring Core, Spring Design Patterns\nVietnamese: Spring Framework, Spring Core, Các mẫu thiết kế Spring.",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Spring Framework"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Spring Core and Spring Design Pattern Programming Practice\nVietnamese: Thực hành lập trình Spring core và lập trình theo mẫu thiết kế spring.",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Spring Design Pattern Programming"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Spring Boot Programming Practice (Midterm Test 2)\nVietnamese: Thực hành lập trình với Spring boot. (Kiểm tra TX2)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Spring Boot Programming"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Other Advanced Frameworks (Quarkus Framework)\nVietnamese: Một số framework tiên tiến khác (Quarkus Framework)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Advanced Frameworks; Quarkus Framework"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 36,
+      "dense_rank": 13,
+      "esco_extract_skill_rank": 8,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

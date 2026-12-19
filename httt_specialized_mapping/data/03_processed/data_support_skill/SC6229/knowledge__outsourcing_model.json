@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/63f0aa84-5e4c-4eb6-8e8c-876d9feedf1f",
+    "preferred_label": "Outsourcing model",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6229",
+    "course_title": "Enterprise resource planning software"
+  },
+  "support_context": {
+    "support_concept_origin": "Supply Chain Management",
+    "evidence_text": "Be able to analyze management needs and utilize the basic functions of enterprise resource planning systems"
+  },
+  "scoring": {
+    "final_score": 0.561369,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "Understanding the integration of business processes across enterprises, customers, and partners provides a foundational conceptual basis for the service-oriented modelling and architectural styles required in outsourcing models.",
+  "llm_evidence_quote": "Students will understand the role of ERP in supporting real-time decision making, as well as network connectivity between enterprises, customers, and partners through SCM and CRM.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

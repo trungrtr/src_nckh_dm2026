@@ -1,0 +1,107 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+    "preferred_label": "scientific computing",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "IT6217_BS",
+    "course_title": "Nhập môn về kỹ thuật",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7193306634959709,
+    "cross_encoder_score": 0.9535771608352661,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "REJECT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course is an introductory overview of the IT discipline and basic computer science, not an advanced interdisciplinary course on scientific computing."
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "An introductory course for students in Computing and Information Technology, covering fundamental knowledge related to the major and basic computer science. Furthermore, the course focuses on teaching soft skills such as: time management and planning skills; writing, presentation, and technical report delivery skills; teamwork skills, as well as the ability to determine professional responsibilities based on ethics and law. Upon completion of the course, students can explain issues related to the field of study, apply basic computer science knowledge in subsequent courses, and acquire the soft skills necessary for their studies.",
+      "meta": {
+        "matched_mention": "computer science; ethics and law"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "Explain and present basic knowledge of the Computer and Information Technology discipline and fundamental computer science principles.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "computer science principles"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Apply basic computer science knowledge and soft skills (time management, planning, teamwork, writing, and presenting technical reports) in the learning process.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "computer science knowledge"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "Programming and the Programming Profession",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "programming profession"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "Hardware and Software",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "software"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "Professional Responsibility",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "professional responsibility"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 2,
+      "dense_rank": 2,
+      "esco_extract_skill_rank": 3,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

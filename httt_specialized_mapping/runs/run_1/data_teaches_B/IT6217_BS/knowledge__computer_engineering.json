@@ -1,0 +1,159 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+    "preferred_label": "computer engineering",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "IT6217_BS",
+    "course_title": "Nhập môn về kỹ thuật",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8360216712382343,
+    "cross_encoder_score": 0.9839506149291992,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 0,
+    "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "While the course covers foundational topics like hardware and software, it is an introductory survey course for IT/Computer Science students. It does not provide the specialized engineering discipline knowledge (combining electrical engineering and computer science) required to teach 'Computer Engineering' as a field.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "IT6217_BS_CLO_CLO1"
+      ],
+      "quote": "Giải thích được các vấn đề tổng quan về ngành học, cấu trúc phần cứng, phần mềm, cách biểu diễn thông tin trong máy tính và nền tảng lập trình cơ bản."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: An introductory course for students in Computing and Information Technology, covering fundamental knowledge related to the major and basic computer science. Furthermore, the course focuses on teaching soft skills such as: time management and planning skills; writing, presentation, and technical report delivery skills; teamwork skills, as well as the ability to determine professional responsibilities based on ethics and law. Upon completion of the course, students can explain issues related to the field of study, apply basic computer science knowledge in subsequent courses, and acquire the soft skills necessary for their studies.\nVietnamese: Học phần giới thiệu cho các sinh viên thuộc nhóm ngành Máy tính và công nghệ thông tin về các kiến thức cơ bản liên quan tới ngành học, tin học cơ bản. Hơn nữa, học phần chú trọng giảng dạy các kỹ năng mềm như: Kỹ năng quản lý thời gian, lập kế hoạch; Kỹ năng viết, thuyết trình, trình bầy báo cáo kỹ thuật; kỹ năng làm việc nhóm cũng như khả năng xác định trách nhiệm nghề nghiệp dựa trên đạo đức và pháp luật. Sau khi học xong học phần, sinh viên có thể giải thích các vấn đề liên quan tới ngành học, vận dụng một số kiến thức cơ bản của tin học trong các học phần tiếp theo cũng như có các kỹ năng mềm cần thiết cho quá trình học tập.",
+      "meta": {
+        "matched_mention": "basic computer science; professional responsibilities based on ethics and law"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: Equip foundational knowledge of Computer Science and Information Technology, curriculum frameworks, hardware, software, information representation, and programming.\nVietnamese: Trang bị kiến thức cơ bản về ngành Máy tính và công nghệ thông tin, khung chương trình, phần cứng, phần mềm, biểu diễn thông tin và lập trình.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "Computer Science and Information Technology"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G3",
+      "text": "English: Clearly define professional responsibilities based on ethical and legal standards in the field of information technology.\nVietnamese: Xác định rõ trách nhiệm nghề nghiệp dựa trên các chuẩn mực về đạo đức và pháp luật trong lĩnh vực công nghệ thông tin.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "professional responsibilities based on ethical and legal standards in the field of information technology"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "CLO1",
+      "text": "English: Explain general issues regarding the field of study, hardware and software structure, information representation in computers, and basic programming foundations.\nVietnamese: Giải thích được các vấn đề tổng quan về ngành học, cấu trúc phần cứng, phần mềm, cách biểu diễn thông tin trong máy tính và nền tảng lập trình cơ bản.",
+      "meta": {
+        "muc_do": "T",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "hardware and software structure"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Computers and the Industrial Revolution\nVietnamese: MÁY TÍNH VÀ CÁCH MẠNG CÔNG NGHIỆP",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Computers and the Industrial Revolution"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Majors and Curriculum Framework\nVietnamese: Ngành học và khung chương trình",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Majors and Curriculum Framework"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Programming and the Programming Profession\nVietnamese: Lập trình và nghề lập trình",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Programming and the Programming Profession"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Hardware and Software\nVietnamese: Phần cứng - phần mềm",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Hardware and Software"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Information Representation in Computers\nVietnamese: Biểu diễn thông tin trong máy tính",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Information Representation in Computers"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Final Project\nVietnamese: Bài tập lớn",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Final Project"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 3,
+      "esco_extract_skill_rank": 1,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

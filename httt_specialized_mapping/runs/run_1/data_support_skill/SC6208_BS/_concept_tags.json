@@ -1,0 +1,62 @@
+{
+  "course_code": "SC6208_BS",
+  "concept_tags": [
+    {
+      "text": "Logical thinking",
+      "normalized": "logical thinking",
+      "loai": "foundational"
+    },
+    {
+      "text": "Self-learning ability",
+      "normalized": "self-learning ability",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "logical thinking",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "self-learning ability",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "logical thinking",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "esco_label": "computer science",
+      "confidence": 0.835449,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "logical thinking",
+      "esco_uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+      "esco_label": "computer engineering",
+      "confidence": 0.766386,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "self-learning ability",
+      "esco_uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+      "esco_label": "computer engineering",
+      "confidence": 0.766386,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "logical thinking",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "esco_label": "Prototyping development",
+      "confidence": 0.716657,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 4
+  }
+}

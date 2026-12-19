@@ -1,0 +1,114 @@
+{
+  "course_code": "SC6241",
+  "concept_tags": [
+    {
+      "text": "Agile",
+      "normalized": "agile",
+      "loai": "foundational"
+    },
+    {
+      "text": "DevOps",
+      "normalized": "devops",
+      "loai": "foundational"
+    },
+    {
+      "text": "CI/CD",
+      "normalized": "ci/cd",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6241",
+      "concept_tag": "agile",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6241",
+      "concept_tag": "devops",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6241",
+      "concept_tag": "ci/cd",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "devops",
+      "esco_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "esco_label": "DevOps",
+      "confidence": 0.793062,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "agile",
+      "esco_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+      "esco_label": "Agile development",
+      "confidence": 0.75,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "devops",
+      "esco_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+      "esco_label": "Agile development",
+      "confidence": 0.75,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "agile",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "esco_label": "software design methodologies",
+      "confidence": 0.578534,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "devops",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "esco_label": "software design methodologies",
+      "confidence": 0.578534,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "agile",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.576027,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "devops",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.576027,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "devops",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "esco_label": "software metrics",
+      "confidence": 0.571272,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "ci/cd",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "esco_label": "ICT software specifications",
+      "confidence": 0.549087,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "devops",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "esco_label": "ICT software specifications",
+      "confidence": 0.549087,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 10
+  }
+}

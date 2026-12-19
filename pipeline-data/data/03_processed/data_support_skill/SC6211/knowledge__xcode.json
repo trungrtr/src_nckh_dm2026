@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6",
+    "preferred_label": "Xcode",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6211",
+    "course_title": "Object Oriented Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "abstraction capability; complexity management",
+    "evidence_text": "perform specific techniques in object-oriented programming such as: virtual methods, abstract base classes, templates"
+  },
+  "scoring": {
+    "final_score": 0.521736,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course teaches fundamental programming concepts, debugging, and software implementation, which are the core activities performed within an IDE like Xcode. Mastering these concepts provides the necessary foundation to effectively utilize Xcode's development tools.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

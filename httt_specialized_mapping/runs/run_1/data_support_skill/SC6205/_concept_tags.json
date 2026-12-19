@@ -1,0 +1,62 @@
+{
+  "course_code": "SC6205",
+  "concept_tags": [
+    {
+      "text": "Programming proficiency",
+      "normalized": "programming proficiency",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Mathematical analysis",
+      "normalized": "mathematical analysis",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6205",
+      "concept_tag": "programming proficiency",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6205",
+      "concept_tag": "mathematical analysis",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "mathematical analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "esco_label": "computer science",
+      "confidence": 0.67094,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "mathematical analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+      "esco_label": "data science",
+      "confidence": 0.556012,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "mathematical analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+      "esco_label": "software architecture models",
+      "confidence": 0.543128,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "mathematical analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed39edd3-44d0-4a16-9796-bfb99f92baf3",
+      "esco_label": "ICT performance analysis methods",
+      "confidence": 0.493001,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 4
+  }
+}

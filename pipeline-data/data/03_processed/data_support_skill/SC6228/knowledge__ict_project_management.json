@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/94dd823c-148e-4614-a6e8-99249b16357d",
+    "preferred_label": "ICT project management",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6228",
+    "course_title": "E-commerce Application Development"
+  },
+  "support_context": {
+    "support_concept_origin": "business process mapping; project management",
+    "evidence_text": "Commercial Operations: Knowing how to manage product categories, process orders, and handle customer feedback professionally"
+  },
+  "scoring": {
+    "final_score": 0.662666,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers the end-to-end deployment of e-commerce websites, including planning, hosting, domain management, and system configuration, which provides foundational experience in managing small-scale ICT development projects.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,265 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/a8797f21-1af0-4c5e-98ca-bf1442929363",
+    "preferred_label": "interact with users to gather requirements",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "IT6204",
+    "course_title": "System Analysis and Design",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8537999914985578,
+    "cross_encoder_score": 0.9977860450744629,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course curriculum includes requirements elicitation and gathering as a core component of the system analysis process, supported by specific learning objectives (MT2) and a dedicated module (L02).",
+    "decision_evidence": {
+      "evidence_ids": [
+        "IT6204_MOTA_MAIN",
+        "IT6204_MUCTIEU_MT2",
+        "IT6204_BAIHOC_L02"
+      ],
+      "quote": "Trình bày được quy trình khảo sát, thu thập yêu cầu, phân tích chức năng, cấu trúc và hành vi của hệ thống"
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course provides students with knowledge and skills in systems analysis and design, including: techniques for system investigation and requirements elicitation, functional analysis, structural and behavioral systems analysis, class design, data design, and user interface design.\nVietnamese: Học phần này cung cấp cho sinh viên các kiến thức và kỹ năng về phân tích và thiết kế hệ thống bao gồm: các kỹ thuật khảo sát và xác định yêu cầu của hệ thống, phân tích chức năng, phân tích cấu trúc và hành vi hệ thống, thiết kế lớp, thiết kế dữ liệu và thiết kế giao diện người dùng.",
+      "meta": {
+        "matched_mention": "system investigation and requirements elicitation techniques"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: Explain the role of analysis and design in the software development life cycle;\nVietnamese: Trình bày được vai trò của phân tích, thiết kế trong chu trình phát triển phần mềm;",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "analysis and design in software development"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Explain the process of elicitation, requirements gathering, functional, structural, and behavioral analysis of a system using UML diagrams: use case diagram, class diagram, sequence diagram, state machine diagram, and activity diagram.\nVietnamese: Trình bày được quy trình khảo sát, thu thập yêu cầu, phân tích chức năng, cấu trúc và hành vi của hệ thống thông qua các biểu đồ UML: biểu đồ use case, biểu đồ lớp, biểu đồ trình tự, biểu trạng thái và biểu đồ hoạt động.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "requirements elicitation process; requirements gathering process"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Explain the process of class design, data design, and user interface design;\nVietnamese: Trình bày được quy trình thiết kế lớp, thiết kế dữ liệu và thiết kế giao diện",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "user interface design process"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT4",
+      "text": "English: Apply the analysis and design process, use software design tools and the UML language to model a specific software system, and build technical design documentation and software solution designs meeting requirements.\nVietnamese: Vận dụng quy trình phân tích thiết kế, sử dụng các công cụ thiết kế phần mềm và ngôn ngữ UML để mô hình hóa một hệ thống phần mềm cụ thể, xây dựng tài liệu thiết kế kỹ thuật và thiết kế giải pháp phần mềm phù hợp yêu cầu.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "analysis and design process; technical design documentation"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT6",
+      "text": "English: Develop a sense of responsibility and professional ethics in performing system analysis and design activities.\nVietnamese: Hình thành tỉnh thần trách nhiệm và ý thức nghề nghiệp trong thực hiện các hoạt động phân tích và thiết kế hệ thống.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "system analysis and design activities"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT9",
+      "text": "English: Cultivate the capability to conceive ideas, design solutions, build models and documentation\nVietnamese: Rèn luyện năng lực hình thành ý tưởng, thiết kế giải pháp, xây dựng mô hình và tài liệu",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "models and documentation; design solutions"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Apply information technology knowledge to determine system requirements, structure, and processing flow\nVietnamese: Áp dụng kiến thức công nghệ thông tin để xác định yêu cầu, cấu trúc và lường xử lý của hệ thống",
+      "meta": {
+        "pi_so": [
+          "PI 1.2"
+        ],
+        "muc_do": "IT",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "system requirements"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of Software Systems Analysis and Design.\nVietnamese: Tổng quan về phân tích và thiết kế hệ thống phần mềm.",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "software systems analysis and design"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: System Requirements Specification.\nVietnamese: Xác định yêu cầu hệ thống.",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "system requirements specification"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: System Functional Analysis Using Use Case Diagrams\nVietnamese: Phân tích chức năng hệ thống bằng biểu đồ use case",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "System Functional Analysis Using Use Case Diagrams"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: System Business Analysis Using Activity Diagrams\nVietnamese: Phân tích nghiệp vụ hệ thống bằng biểu đồ hoạt động",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "System Business Analysis Using Activity Diagrams"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: System Structural Analysis Using Class Diagrams\nVietnamese: Phân tích cấu trúc hệ thống bằng biểu đồ lớp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2",
+          "L3"
+        ],
+        "matched_mention": "System Structural Analysis Using Class Diagrams"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Object Interaction Analysis Using Sequence Diagrams\nVietnamese: Phân tích tương tác giữa các đối tượng bằng biểu đồ trình tự",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Object Interaction Analysis Using Sequence Diagrams"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Object State Analysis Using State Diagrams\nVietnamese: Phân tích trạng thái của các đối tượng bằng biểu đồ trạng thái",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Object State Analysis Using State Diagrams"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: User Interface Design\nVietnamese: Thiết kế giao diện người dùng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2",
+          "L3"
+        ],
+        "matched_mention": "User Interface Design"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Comprehensive Exercise\nVietnamese: Bài tập tổng hợp",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Comprehensive Exercise"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 4,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

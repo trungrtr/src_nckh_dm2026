@@ -1,0 +1,832 @@
+{
+  "course_code": "SC6208_BS",
+  "concept_tags": [
+    {
+      "text": "programming skills",
+      "normalized": "programming skills"
+    },
+    {
+      "text": "problem analysis",
+      "normalized": "problem analysis"
+    },
+    {
+      "text": "problem-solving abilities",
+      "normalized": "problem-solving abilities"
+    },
+    {
+      "text": "programming techniques",
+      "normalized": "programming techniques"
+    },
+    {
+      "text": "debugging programming errors",
+      "normalized": "debugging programming errors"
+    },
+    {
+      "text": "programming fundamentals",
+      "normalized": "programming fundamentals"
+    },
+    {
+      "text": "control structures",
+      "normalized": "control structures"
+    },
+    {
+      "text": "functions",
+      "normalized": "functions"
+    },
+    {
+      "text": "arrays",
+      "normalized": "arrays"
+    },
+    {
+      "text": "string processing",
+      "normalized": "string processing"
+    },
+    {
+      "text": "pointers",
+      "normalized": "pointers"
+    },
+    {
+      "text": "file handling techniques",
+      "normalized": "file handling techniques"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "programming skills",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_MUCTIEU_G2"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "problem analysis",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_MUCTIEU_G2"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "problem-solving abilities",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_MUCTIEU_G2"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "programming techniques",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_MUCTIEU_G2",
+        "SC6208_BS_BAIHOC_L03",
+        "SC6208_BS_BAIHOC_L04"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "debugging programming errors",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_CLO_None"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "programming fundamentals",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L01"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "control structures",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L02"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "functions",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L03"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "arrays",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L04"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "string processing",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L05"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "pointers",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L05"
+      ]
+    },
+    {
+      "course_code": "SC6208_BS",
+      "concept_tag": "file handling techniques",
+      "role": "teach",
+      "source_evidence_ids": [
+        "SC6208_BS_BAIHOC_L05"
+      ]
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "problem analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "esco_label": "use logic programming",
+      "confidence": 0.6884444219939244,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "esco_label": "use logic programming",
+      "confidence": 0.6884444219939244,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "esco_label": "use logic programming",
+      "confidence": 0.6884444219939244,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "esco_label": "use logic programming",
+      "confidence": 0.6884444219939244,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "esco_label": "use logic programming",
+      "confidence": 0.6884444219939244,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming skills",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "esco_label": "use scripting programming",
+      "confidence": 0.6314341082117495,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "esco_label": "use scripting programming",
+      "confidence": 0.6314341082117495,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "esco_label": "use scripting programming",
+      "confidence": 0.6314341082117495,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "esco_label": "use scripting programming",
+      "confidence": 0.6314341082117495,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+      "esco_label": "use scripting programming",
+      "confidence": 0.6314341082117495,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming skills",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "esco_label": "use functional programming",
+      "confidence": 0.6130099064489483,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "esco_label": "use functional programming",
+      "confidence": 0.6130099064489483,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "esco_label": "use functional programming",
+      "confidence": 0.6130099064489483,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "esco_label": "use functional programming",
+      "confidence": 0.6130099064489483,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "functions",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "esco_label": "use functional programming",
+      "confidence": 0.6130099064489483,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "esco_label": "use functional programming",
+      "confidence": 0.6130099064489483,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming skills",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.5985485067801957,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.5985485067801957,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.5985485067801957,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.5985485067801957,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.5985485067801957,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming skills",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "esco_label": "use automatic programming",
+      "confidence": 0.5898786849559038,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "esco_label": "use automatic programming",
+      "confidence": 0.5898786849559038,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "esco_label": "use automatic programming",
+      "confidence": 0.5898786849559038,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "esco_label": "use automatic programming",
+      "confidence": 0.5898786849559038,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed",
+      "esco_label": "use automatic programming",
+      "confidence": 0.5898786849559038,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "esco_label": "computer programming",
+      "confidence": 0.6456328333409243,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "esco_label": "computer programming",
+      "confidence": 0.6456328333409243,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "esco_label": "computer programming",
+      "confidence": 0.6456328333409243,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "esco_label": "computer programming",
+      "confidence": 0.6456328333409243,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "esco_label": "Python (computer programming)",
+      "confidence": 0.6574197761412724,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "esco_label": "Python (computer programming)",
+      "confidence": 0.6574197761412724,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "esco_label": "Python (computer programming)",
+      "confidence": 0.6574197761412724,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "esco_label": "Python (computer programming)",
+      "confidence": 0.6574197761412724,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "esco_label": "Python (computer programming)",
+      "confidence": 0.6574197761412724,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+      "esco_label": "Prolog (computer programming)",
+      "confidence": 0.6512562349333391,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+      "esco_label": "Prolog (computer programming)",
+      "confidence": 0.6512562349333391,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+      "esco_label": "Prolog (computer programming)",
+      "confidence": 0.6512562349333391,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+      "esco_label": "Prolog (computer programming)",
+      "confidence": 0.6512562349333391,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+      "esco_label": "Prolog (computer programming)",
+      "confidence": 0.6512562349333391,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+      "esco_label": "COBOL",
+      "confidence": 0.636863971021213,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+      "esco_label": "COBOL",
+      "confidence": 0.636863971021213,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+      "esco_label": "COBOL",
+      "confidence": 0.636863971021213,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+      "esco_label": "COBOL",
+      "confidence": 0.636863971021213,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+      "esco_label": "Assembly (computer programming)",
+      "confidence": 0.6352195413507267,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+      "esco_label": "Assembly (computer programming)",
+      "confidence": 0.6352195413507267,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+      "esco_label": "Assembly (computer programming)",
+      "confidence": 0.6352195413507267,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+      "esco_label": "Assembly (computer programming)",
+      "confidence": 0.6352195413507267,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+      "esco_label": "Assembly (computer programming)",
+      "confidence": 0.6352195413507267,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+      "esco_label": "Pascal (computer programming)",
+      "confidence": 0.6339907926504424,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+      "esco_label": "Pascal (computer programming)",
+      "confidence": 0.6339907926504424,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+      "esco_label": "Pascal (computer programming)",
+      "confidence": 0.6339907926504424,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+      "esco_label": "Pascal (computer programming)",
+      "confidence": 0.6339907926504424,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "esco_label": "PHP",
+      "confidence": 0.6329341235481286,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "esco_label": "PHP",
+      "confidence": 0.6329341235481286,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "esco_label": "PHP",
+      "confidence": 0.6329341235481286,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "esco_label": "PHP",
+      "confidence": 0.6329341235481286,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "esco_label": "PHP",
+      "confidence": 0.6329341235481286,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+      "esco_label": "APL",
+      "confidence": 0.6292432386918496,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+      "esco_label": "APL",
+      "confidence": 0.6292432386918496,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+      "esco_label": "APL",
+      "confidence": 0.6292432386918496,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+      "esco_label": "APL",
+      "confidence": 0.6292432386918496,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+      "esco_label": "APL",
+      "confidence": 0.6292432386918496,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+      "esco_label": "Scratch (computer programming)",
+      "confidence": 0.6251473508721547,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+      "esco_label": "Scratch (computer programming)",
+      "confidence": 0.6251473508721547,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+      "esco_label": "Scratch (computer programming)",
+      "confidence": 0.6251473508721547,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+      "esco_label": "Scratch (computer programming)",
+      "confidence": 0.6251473508721547,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+      "esco_label": "Scratch (computer programming)",
+      "confidence": 0.6251473508721547,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+      "esco_label": "ABAP",
+      "confidence": 0.6248278996765202,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+      "esco_label": "ABAP",
+      "confidence": 0.6248278996765202,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+      "esco_label": "ABAP",
+      "confidence": 0.6248278996765202,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+      "esco_label": "ABAP",
+      "confidence": 0.6248278996765202,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+      "esco_label": "R",
+      "confidence": 0.6215618586141055,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+      "esco_label": "R",
+      "confidence": 0.6215618586141055,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+      "esco_label": "R",
+      "confidence": 0.6215618586141055,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+      "esco_label": "R",
+      "confidence": 0.6215618586141055,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+      "esco_label": "R",
+      "confidence": 0.6215618586141055,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+      "esco_label": "Lisp",
+      "confidence": 0.6044165458154583,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+      "esco_label": "Lisp",
+      "confidence": 0.6044165458154583,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+      "esco_label": "Lisp",
+      "confidence": 0.6044165458154583,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+      "esco_label": "Lisp",
+      "confidence": 0.6044165458154583,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "string processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+      "esco_label": "Lisp",
+      "confidence": 0.6044165458154583,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "esco_label": "Visual Basic",
+      "confidence": 0.6189196051358457,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "esco_label": "Visual Basic",
+      "confidence": 0.6189196051358457,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "esco_label": "Visual Basic",
+      "confidence": 0.6189196051358457,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "esco_label": "Visual Basic",
+      "confidence": 0.6189196051358457,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "esco_label": "Visual Basic",
+      "confidence": 0.6189196051358457,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+      "esco_label": "Java (computer programming)",
+      "confidence": 0.6139437839542478,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+      "esco_label": "Java (computer programming)",
+      "confidence": 0.6139437839542478,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+      "esco_label": "Java (computer programming)",
+      "confidence": 0.6139437839542478,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+      "esco_label": "Java (computer programming)",
+      "confidence": 0.6139437839542478,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+      "esco_label": "Smalltalk (computer programming)",
+      "confidence": 0.6038394887975278,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "debugging programming errors",
+      "esco_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+      "esco_label": "Smalltalk (computer programming)",
+      "confidence": 0.6038394887975278,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "programming fundamentals",
+      "esco_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+      "esco_label": "Smalltalk (computer programming)",
+      "confidence": 0.6038394887975278,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "file handling techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+      "esco_label": "Smalltalk (computer programming)",
+      "confidence": 0.6038394887975278,
+      "pipeline_source": "teaches_B"
+    },
+    {
+      "concept_tag": "pointers",
+      "esco_uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+      "esco_label": "Smalltalk (computer programming)",
+      "confidence": 0.6038394887975278,
+      "pipeline_source": "teaches_B"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 12,
+    "total_has_concept_edges": 12,
+    "total_evidence_for_edges": 96
+  }
+}

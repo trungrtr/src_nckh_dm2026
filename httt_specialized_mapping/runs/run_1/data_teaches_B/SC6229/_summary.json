@@ -1,0 +1,399 @@
+{
+  "course_code": "SC6229",
+  "course_title": "Enterprise resource planning software",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 20,
+    "skill_count": 14,
+    "knowledge_count": 6,
+    "tier_distribution": {
+      "PRIMARY": 16,
+      "SECONDARY": 4,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "manage standard enterprise resource planning system",
+      "esco_uri": "http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081",
+      "confidence": 0.9109265862584277,
+      "cross_encoder_score": 0.9967765212059021,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 21,
+      "llm_reasoning": "The course explicitly teaches the deployment, operation, and management of ERP systems, covering the core activities defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_CLO_L1",
+          "SC6229_CLO_L2",
+          "SC6229_MUCTIEU_MT2",
+          "SC6229_MUCTIEU_MT3"
+        ],
+        "quote": "The learner has the ability to deploy e-business enterprise management software solutions that meet the enterprise's management requirements."
+      }
+    },
+    {
+      "preferred_label": "operate relational database management system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+      "confidence": 0.8531086679382855,
+      "cross_encoder_score": 0.9866045117378235,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course covers databases only in the context of an ERP system module. It does not teach the operation of a relational database management system (RDBMS) as a general skill (e.g., SQL, query optimization, or database administration).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L12"
+        ],
+        "quote": "Databases in the ERP System"
+      }
+    },
+    {
+      "preferred_label": "design enterprise architecture",
+      "esco_uri": "http://data.europa.eu/esco/skill/ee3c1d54-f46a-43c7-a0f9-0ba3648164d0",
+      "confidence": 0.8659453523292436,
+      "cross_encoder_score": 0.993530809879303,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches the design and development of ERP modules, which is a software development task, not the design of enterprise architecture (which involves high-level business structure, strategy, and information infrastructure alignment).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT3"
+        ],
+        "quote": "Có khả năng hình thành ý tưởng, thiết kế, triển khai và vận hành cơ bản hệ quản trị doanh nghiệp điện tử trong doanh nghiệp."
+      }
+    },
+    {
+      "preferred_label": "apply system organisational policies",
+      "esco_uri": "http://data.europa.eu/esco/skill/07e47d58-dd0e-4302-9e68-70a188e89065",
+      "confidence": 0.8636065658653338,
+      "cross_encoder_score": 0.9966853260993958,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 21,
+      "llm_reasoning": "The course focuses on the technical deployment, operation, and development of ERP software modules. It does not cover the implementation of organizational policies regarding the usage of technological systems as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_CLO_L1",
+          "SC6229_CLO_L2"
+        ],
+        "quote": "The learner has the ability to deploy e-business enterprise management software solutions that meet the enterprise's management requirements."
+      }
+    },
+    {
+      "preferred_label": "implement ICT recovery system",
+      "esco_uri": "http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53",
+      "confidence": 0.8634596438185163,
+      "cross_encoder_score": 0.9954237341880798,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course covers the operation and development of ERP systems, but there is no evidence of instruction or practice regarding ICT system recovery plans, crisis management, or data retrieval procedures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT3"
+        ],
+        "quote": "Be capable of ideation, design, deployment, and basic operation of enterprise resource planning systems in businesses."
+      }
+    },
+    {
+      "preferred_label": "administer ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3",
+      "confidence": 0.8619359548083401,
+      "cross_encoder_score": 0.992626965045929,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 21,
+      "llm_reasoning": "While the course teaches the operation and development of ERP modules, it does not cover general ICT system administration tasks such as maintaining configuration, managing users, monitoring resource use, or performing system-level backups.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_CLO_L2"
+        ],
+        "quote": "The ability to operate, manage, and develop enterprise management functions on e-business enterprise management information systems."
+      }
+    },
+    {
+      "preferred_label": "design information system",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "confidence": 0.8509202169891189,
+      "cross_encoder_score": 0.9950543642044067,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course explicitly includes learning objectives and syllabus modules focused on the design and development of ERP modules, which constitutes the architecture and component design of an information system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT3",
+          "SC6229_BAIHOC_L09",
+          "SC6229_BAIHOC_L11"
+        ],
+        "quote": "Có khả năng hình thành ý tưởng, thiết kế, triển khai và vận hành cơ bản hệ quản trị doanh nghiệp điện tử trong doanh nghiệp."
+      }
+    },
+    {
+      "preferred_label": "plan product management",
+      "esco_uri": "http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a",
+      "confidence": 0.8411492208725199,
+      "cross_encoder_score": 0.9935505390167236,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches the use of ERP systems for purchasing and sales management, which directly aligns with the operational aspects of product management and sales planning within an enterprise system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT2",
+          "SC6229_BAIHOC_L04",
+          "SC6229_BAIHOC_L05"
+        ],
+        "quote": "Có khả năng phân tích nhu cầu quản trị và sử dụng các chức năng cơ bản của hệ quản trị doanh nghiệp điện tử."
+      }
+    },
+    {
+      "preferred_label": "align software with system architectures",
+      "esco_uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
+      "confidence": 0.8403884113999932,
+      "cross_encoder_score": 0.9875912666320801,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The syllabus modules on developing new modules and understanding their components within an ERP system provide concrete support for aligning software development with the existing system architecture.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L09",
+          "SC6229_BAIHOC_L10",
+          "SC6229_BAIHOC_L11"
+        ],
+        "quote": "Quy trình phát triển mô đun mới trên hệ thống ERP"
+      }
+    },
+    {
+      "preferred_label": "analyse ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7adb8473-bcc6-4ff8-9850-76d945d40092",
+      "confidence": 0.8486121255522634,
+      "cross_encoder_score": 0.9819382429122925,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course objectives explicitly require students to analyze management needs and understand the structure and operating principles of ERP systems, which constitutes the analysis of an ICT system to meet user requirements.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT2"
+        ],
+        "quote": "Be able to analyze management needs and utilize the basic functions of enterprise resource planning systems."
+      }
+    },
+    {
+      "preferred_label": "conduct impact evaluation of ICT processes on business",
+      "esco_uri": "http://data.europa.eu/esco/skill/17c9a790-5664-4673-8237-c4cf3c5a8da5",
+      "confidence": 0.8439147854654557,
+      "cross_encoder_score": 0.9936437606811523,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course focuses on the deployment and operation of ERP systems for general business management. It does not contain evidence of teaching the specific skill of conducting impact evaluations of ICT processes on business structures or organizational procedures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_CLO_L1",
+          "SC6229_CLO_L2"
+        ],
+        "quote": "The learner has the ability to deploy e-business enterprise management software solutions that meet the enterprise's management requirements."
+      }
+    },
+    {
+      "preferred_label": "identify software for warehouse management",
+      "esco_uri": "http://data.europa.eu/esco/skill/772a9c72-abef-4333-9788-f4cb48ad8e08",
+      "confidence": 0.8407519675038367,
+      "cross_encoder_score": 0.9914006590843201,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers purchasing and sales management within an ERP system, but there is no evidence of instruction regarding warehouse management software, its characteristics, or its specific value-add to warehouse operations.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L04",
+          "SC6229_BAIHOC_L06"
+        ],
+        "quote": "Using the ERP System for Purchasing Management"
+      }
+    },
+    {
+      "preferred_label": "manage ICT change request process",
+      "esco_uri": "http://data.europa.eu/esco/skill/0a099c81-6a0c-4f00-bb3b-990d23ec03a5",
+      "confidence": 0.8333517164571846,
+      "cross_encoder_score": 0.9875656962394714,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course covers the development of new modules within an ERP system, but this is distinct from the formal ICT change request process, which involves managing the lifecycle of system adjustments, impact analysis, and formal approval workflows.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L09"
+        ],
+        "quote": "Quy trình phát triển mô đun mới trên hệ thống ERP"
+      }
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.8258781301390988,
+      "cross_encoder_score": 0.9710932970046997,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course supports this skill by teaching students how to build and create new modules within an ERP system, which involves processing business data and creating functional components to produce specific management outputs.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L09",
+          "SC6229_BAIHOC_L11",
+          "SC6229_BAIHOC_L13"
+        ],
+        "quote": "Quy trình phát triển mô đun mới trên hệ thống ERP"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "business ICT systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "confidence": 0.9231042233054841,
+      "cross_encoder_score": 0.9952073693275452,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 21,
+      "llm_reasoning": "The course explicitly teaches the concepts, roles, and operating principles of ERP systems, which are a primary example of business ICT systems as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MOTA_MAIN",
+          "SC6229_MUCTIEU_MT1"
+        ],
+        "quote": "Understand the concept, role, structure, and operating principles of enterprise resource planning systems in businesses."
+      }
+    },
+    {
+      "preferred_label": "decision support systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ce1fe19-7f9e-4070-941d-651673a5693b",
+      "confidence": 0.8769019937212625,
+      "cross_encoder_score": 0.9909626841545105,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches the role of ERP systems in supporting real-time decision-making, which is a core application of decision support systems in a business context.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MOTA_MAIN",
+          "SC6229_MUCTIEU_MT1"
+        ],
+        "quote": "Students will understand the role of ERP in supporting real-time decision making"
+      }
+    },
+    {
+      "preferred_label": "systems development life-cycle",
+      "esco_uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+      "confidence": 0.8533039365764179,
+      "cross_encoder_score": 0.9966239929199219,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly covers the lifecycle of ERP modules, including ideation, design, development (building), and deployment, which aligns with the systems development life-cycle knowledge area.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT3",
+          "SC6229_BAIHOC_L09",
+          "SC6229_BAIHOC_L11"
+        ],
+        "quote": "Có khả năng hình thành ý tưởng, thiết kế, triển khai và vận hành cơ bản hệ quản trị doanh nghiệp điện tử trong doanh nghiệp."
+      }
+    },
+    {
+      "preferred_label": "data warehouse",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+      "confidence": 0.8604690662721973,
+      "cross_encoder_score": 0.9941173791885376,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 21,
+      "llm_reasoning": "The course covers databases within the context of an ERP system (L12), but it does not teach the knowledge of data warehousing (a specific data storage system for analysis and reporting, such as data marts). The evidence is insufficient to establish this competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L12"
+        ],
+        "quote": "English: Databases in the ERP System\nVietnamese: Cơ sở dữ liệu trong hệ thống ERP"
+      }
+    },
+    {
+      "preferred_label": "Erlang",
+      "esco_uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+      "confidence": 0.7092291493849097,
+      "cross_encoder_score": 0.8334585428237915,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course focuses on Enterprise Resource Planning (ERP) systems. Erlang is a functional programming language used for concurrent systems, which is entirely unrelated to the scope of this ERP course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_MUCTIEU_MT1"
+        ],
+        "quote": "Understand the concept, role, structure, and operating principles of enterprise resource planning systems in businesses."
+      }
+    },
+    {
+      "preferred_label": "SAS Data Management",
+      "esco_uri": "http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47",
+      "confidence": 0.7120160197359648,
+      "cross_encoder_score": 0.8346214294433594,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course covers general database concepts within the context of an ERP system. SAS Data Management is a specific proprietary software suite for data integration, which is not taught or supported by the curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6229_BAIHOC_L12"
+        ],
+        "quote": "Databases in the ERP System"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

@@ -1,0 +1,31 @@
+data:
+  raw_dir: ../data/raw
+  processed_dir: ../data/processed
+  embeddings_dir: ../data/embeddings
+  supports_scale: 0.6          # Hệ số giảm trọng số SUPPORTS so với TEACHES
+
+model:
+  # in_dim được xác định tự động từ feature_dims.json (Multimodal Feature Extraction)
+  hidden_dim: 128
+  out_dim: 128                 # 128 chiều tối ưu cho quy mô dữ liệu ~4000 nodes
+  num_layers: 2                # 2 hops là đủ
+  dropout: 0.2
+  attention_lambda: 0.3        # Trọng số pha trộn (Learned attention vs Prior)
+  num_relations: 14            # 7 loại cạnh * 2 (vì thêm inverse edges)
+
+training:
+  epochs: 200
+  lr: 0.001
+  weight_decay: 0.0001
+  main_loss_weight: 1.0
+  triplet_loss_weight: 0.3
+  triplet_margin: 0.5
+  neg_samples_per_pos: 5
+  curriculum_warmup_epochs: 30
+  patience: 20
+  seed: 42
+
+neo4j:
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "password"

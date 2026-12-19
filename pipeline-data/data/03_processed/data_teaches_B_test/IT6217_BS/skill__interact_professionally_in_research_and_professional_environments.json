@@ -1,0 +1,118 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/20a8fe89-d4eb-4698-8521-8881c13377e0",
+    "preferred_label": "interact professionally in research and professional environments",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "IT6217_BS",
+    "course_title": "Nhập môn về kỹ thuật",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.6803183463213192,
+    "cross_encoder_score": 0.9071442484855652,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "ACCEPT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly includes 'Teamwork Skills' and 'Professional Responsibility' as part of its curriculum, which involves interacting professionally and understanding ethical standards."
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "An introductory course for students in Computing and Information Technology, covering fundamental knowledge related to the major and basic computer science. Furthermore, the course focuses on teaching soft skills such as: time management and planning skills; writing, presentation, and technical report delivery skills; teamwork skills, as well as the ability to determine professional responsibilities based on ethics and law. Upon completion of the course, students can explain issues related to the field of study, apply basic computer science knowledge in subsequent courses, and acquire the soft skills necessary for their studies.",
+      "meta": {
+        "matched_mention": "professional responsibilities; teamwork skills"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Apply basic computer science knowledge and soft skills (time management, planning, teamwork, writing, and presenting technical reports) in the learning process.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "teamwork"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G3",
+      "text": "Identify professional responsibilities based on ethical standards and legal regulations in the technology field.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "professional responsibilities"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "Information Representation in Computers",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "information representation"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "Documentation and Presentation Skills",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "documentation skills"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "Professional Responsibility",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "professional responsibility"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "Teamwork Skills",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "teamwork skills"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 2,
+      "dense_rank": 5,
+      "esco_extract_skill_rank": 2,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

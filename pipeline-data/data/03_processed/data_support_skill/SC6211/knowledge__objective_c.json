@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+    "preferred_label": "Objective-C",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6211",
+    "course_title": "Object Oriented Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "logical structuring; systems thinking",
+    "evidence_text": "), object-oriented problem-solving approaches"
+  },
+  "scoring": {
+    "final_score": 0.540234,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Objective-C is an object-oriented language; learning the core concepts of OOP (classes, inheritance, polymorphism) provides the necessary theoretical and practical foundation to learn and apply Objective-C.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+    "preferred_label": "levels of software testing",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6222_BS",
+    "course_title": "Tích hợp hệ thống phần mềm"
+  },
+  "support_context": {
+    "support_concept_origin": "Requirements analysis; Software development",
+    "evidence_text": "Course: Tích hợp hệ thống phần mềm"
+  },
+  "scoring": {
+    "final_score": 0.725193,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course focuses on the design and development of Web APIs for integration, which provides the necessary technical foundation for understanding integration testing, a core level of software testing.",
+  "llm_evidence_quote": "Design and develop complete Web APIs and Web API client applications for cross-platform integration to meet practical requirements.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

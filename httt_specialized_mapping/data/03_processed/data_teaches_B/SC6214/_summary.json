@@ -1,0 +1,233 @@
+{
+  "course_code": "SC6214",
+  "course_title": "Web Programming in ASP.NET",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 11,
+    "skill_count": 2,
+    "knowledge_count": 9,
+    "tier_distribution": {
+      "PRIMARY": 8,
+      "SECONDARY": 3,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "ICT safety",
+      "esco_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+      "confidence": 0.8344304918689871,
+      "cross_encoder_score": 0.9305238127708435,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course explicitly teaches security measures (Authentication, Authorization, data protection) and legal regulations regarding user data, which are core components of ICT safety.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_G4",
+          "SC6214_MUCTIEU_MT5",
+          "SC6214_MUCTIEU_MT12"
+        ],
+        "quote": "Master the principles of Authentication and Authorization to secure applications."
+      }
+    },
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.8232589791367363,
+      "cross_encoder_score": 0.9717848300933838,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course objectives explicitly include building web interfaces using modern technologies (Razor, HTML5, CSS3) and handling user inputs, which directly maps to designing and programming application interfaces.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT6",
+          "SC6214_CLO_L1"
+        ],
+        "quote": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "web application security threats",
+      "esco_uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+      "confidence": 0.8480321866365623,
+      "cross_encoder_score": 0.9747453927993774,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course explicitly covers Authentication, Authorization, and security standards (MT12) and includes dedicated modules for 'Basic Security' (L06) and 'Advanced Security' (L07), which directly support the knowledge of web application security threats and their mitigation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_G4",
+          "SC6214_MUCTIEU_MT12",
+          "SC6214_BAIHOC_L06",
+          "SC6214_BAIHOC_L07"
+        ],
+        "quote": "Master the principles of Authentication and Authorization to secure applications."
+      }
+    },
+    {
+      "preferred_label": "ASP.NET",
+      "esco_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+      "confidence": 0.8307312477207999,
+      "cross_encoder_score": 0.9729340076446533,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches ASP.NET Core, including its architecture (MVC), middleware, dependency injection, and database integration via Entity Framework Core, which directly aligns with the knowledge requirements for ASP.NET development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MOTA_MAIN",
+          "SC6214_MUCTIEU_G1",
+          "SC6214_MUCTIEU_G2",
+          "SC6214_MUCTIEU_G3"
+        ],
+        "quote": "English: This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC."
+      }
+    },
+    {
+      "preferred_label": "resource description framework query language",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "confidence": 0.8268002739703173,
+      "cross_encoder_score": 0.9430620074272156,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches LINQ and Entity Framework Core for relational database querying. It does not cover the Resource Description Framework (RDF) or the SPARQL query language, which are specific to semantic web technologies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT8"
+        ],
+        "quote": "English: Design and execute data query statements through LINQ and EF Core."
+      }
+    },
+    {
+      "preferred_label": "software design methodologies",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "confidence": 0.8289690617223145,
+      "cross_encoder_score": 0.9371414184570312,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course explicitly teaches modern software development processes and the full lifecycle of building a web application from requirements analysis to deployment, which constitutes the core of software design methodologies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_CLO_L2",
+          "SC6214_MUCTIEU_MT9"
+        ],
+        "quote": "Vận dụng quy trình phát triển phần mềm hiện đại, tuân thủ các nguyên tắc nghề nghiệp, pháp luật và đạo đức trong triển khai các ứng dụng web theo yêu cầu thực tế."
+      }
+    },
+    {
+      "preferred_label": "World Wide Web Consortium standards",
+      "esco_uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+      "confidence": 0.837361306799476,
+      "cross_encoder_score": 0.9613102674484253,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches the use of HTML5 and CSS3, which are fundamental W3C standards for web application design and development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT6"
+        ],
+        "quote": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling."
+      }
+    },
+    {
+      "preferred_label": "application usability",
+      "esco_uri": "http://data.europa.eu/esco/skill/c4b626c1-e71c-44ec-9f88-042766f37fcc",
+      "confidence": 0.8344699431097501,
+      "cross_encoder_score": 0.9636240005493164,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 20,
+      "llm_reasoning": "The course teaches web interface development (Razor, HTML5, CSS3) and form handling, but does not explicitly teach the methodology of defining and measuring application usability (learnability, efficiency, usefulness) as defined by the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT6"
+        ],
+        "quote": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling."
+      }
+    },
+    {
+      "preferred_label": "ICT security legislation",
+      "esco_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+      "confidence": 0.744788747930914,
+      "cross_encoder_score": 0.8667160868644714,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 18,
+      "llm_reasoning": "The course explicitly includes objectives regarding legal regulations, software licensing, and data security standards, which supports the knowledge of ICT security legislation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_MT5",
+          "SC6214_MUCTIEU_MT12"
+        ],
+        "quote": "Understand regulations on software licensing, user data security, and the responsibilities of developers toward the community."
+      }
+    },
+    {
+      "preferred_label": "Waterfall development",
+      "esco_uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+      "confidence": 0.7414054731979112,
+      "cross_encoder_score": 0.8448499441146851,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course mentions 'modern software development processes' but does not provide evidence of teaching the specific 'Waterfall' methodology. Modern web development in ASP.NET Core is typically associated with Agile or iterative approaches, not Waterfall.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_CLO_L2"
+        ],
+        "quote": "Apply modern software development processes, adhering to professional principles, laws, and ethics in deploying web applications according to practical requirements."
+      }
+    },
+    {
+      "preferred_label": "security threats",
+      "esco_uri": "http://data.europa.eu/esco/skill/5acf6408-e084-4202-9442-ffcf0119811c",
+      "confidence": 0.7316937461445839,
+      "cross_encoder_score": 0.8397395014762878,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 20,
+      "llm_reasoning": "The course explicitly teaches security principles (Authentication, Authorization) and data protection regulations, which are fundamental to understanding and mitigating software-level security threats.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6214_MUCTIEU_G4",
+          "SC6214_MUCTIEU_MT12",
+          "SC6214_BAIHOC_L06",
+          "SC6214_BAIHOC_L07"
+        ],
+        "quote": "Master the principles of Authentication and Authorization to secure applications."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

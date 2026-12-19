@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+    "preferred_label": "software frameworks",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6236",
+    "course_title": "Data Mining and Applications"
+  },
+  "support_context": {
+    "support_concept_origin": "Data analysis; Software tools",
+    "evidence_text": "Course: Data Mining and Applications"
+  },
+  "scoring": {
+    "final_score": 0.863038,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course requires the application of software tools to implement data mining models, which complements the knowledge of software frameworks used to support development efficiency.",
+  "llm_evidence_quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

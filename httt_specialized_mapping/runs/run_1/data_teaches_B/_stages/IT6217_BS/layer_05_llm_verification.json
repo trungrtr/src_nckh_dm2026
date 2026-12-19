@@ -1,0 +1,3050 @@
+{
+  "course_code": "IT6217_BS",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cd5efa8c-e44d-4cbc-91c6-796018dbed68",
+          "skill_label": "perform project management",
+          "skill_description": "Manage and plan various resources, such as human resources, budget, deadline, results, and quality necessary for a specific project, and monitor the project's progress in order to achieve a specific goal within a set time and budget.",
+          "concept_type": "skill",
+          "score_rrf": 0.16903599365697058,
+          "score_rerank": 0.9976813793182373,
+          "combined_score": 0.831952302185984,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "writing, presentation, and technical report delivery skills",
+            "time management",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 6,
+          "esco_extract_rank": 34,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches planning and time management as part of its soft skills curriculum, which are core components of project management. While it is an introductory course, the inclusion of a 'Final Project' (L10) provides a practical context for applying these management skills.",
+        "llm_evidence_ids": [
+          "IT6217_BS_MUCTIEU_G2",
+          "IT6217_BS_CLO_CLO2"
+        ],
+        "llm_evidence_quote": "Develop essential soft skills including time management, planning, effective study methods, documentation writing, presentation, and teamwork."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cb668e89-6ef5-4ff3-ab4a-506010e7e70b",
+          "skill_label": "manage a team",
+          "skill_description": "Ensure clear and effective channels of communication across all departments within the organisation and support functions, both internally and externally ensuring that the team is aware of the standards and objectives of the department/business unit. Implement the disciplinary and grievance procedures as required ensuring that a fair and consistent approach to managing performance is consistently achieved. Assist in the recruitment process and manage, train and motivate employees to achieve/exceed their potential using effective performance management techniques. Encourage and develop a team ethic amongst all employees.",
+          "concept_type": "skill",
+          "score_rrf": 0.18385227829851883,
+          "score_rerank": 0.9791949987411499,
+          "combined_score": 0.8201264546526237,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "teamwork skills",
+            "effective study methods",
+            "teamwork",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "soft skills in studying and teamwork",
+            "time management",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "teamwork skills"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods",
+              "teamwork"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "soft skills in studying and teamwork",
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 1,
+          "esco_extract_rank": 19,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches 'teamwork skills' (L09), which is a prerequisite for team management, but it does not teach the management of a team (e.g., performance management, recruitment, or disciplinary procedures). Teamwork in this context refers to student collaboration, not organizational leadership.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2"
+        ],
+        "llm_evidence_quote": "Proficiently apply soft skills in studying and teamwork, including time management, technical report writing, and public speaking."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/695c3249-18e7-4435-bdb8-54a16011159d",
+          "skill_label": "develop documentation in accordance with legal requirements",
+          "skill_description": "Create professionally written content describing products, applications, components, functions or services in compliance with legal requirements and internal or external standards.",
+          "concept_type": "skill",
+          "score_rrf": 0.19774432907703784,
+          "score_rerank": 0.9748502969741821,
+          "combined_score": 0.8194291033947534,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "curriculum frameworks",
+            "information representation",
+            "documentation writing",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "technical report writing",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks",
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 1,
+          "esco_extract_rank": 14,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course combines instruction in technical documentation (L07) with the requirement to comply with ethical and legal standards (CLO3, L08) when performing professional tasks and projects. This satisfies the requirement of developing documentation in accordance with legal requirements.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_CLO_CLO3"
+        ],
+        "llm_evidence_quote": "Comply with ethical and legal rules when performing professional tasks and major course projects."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d3eccb86-f02d-4950-bfbd-20b9510774a1",
+          "skill_label": "apply organisational techniques",
+          "skill_description": "Employ a set of organisational techniques and procedures which facilitate the achievement of the set goals set such as detailed planning of personnel's schedules. Use these resources efficiently and sustainably, and show flexibility when required.",
+          "concept_type": "skill",
+          "score_rrf": 0.16061819710577652,
+          "score_rerank": 0.9851736426353455,
+          "combined_score": 0.8202625535294317,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "information representation",
+            "planning",
+            "time management",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "planning"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches organizational techniques such as time management and planning as part of its core soft skills curriculum, which directly supports the ESCO competency of applying organizational techniques.",
+        "llm_evidence_ids": [
+          "IT6217_BS_MUCTIEU_G2",
+          "IT6217_BS_CLO_CLO2"
+        ],
+        "llm_evidence_quote": "Develop essential soft skills including time management, planning, effective study methods, documentation writing, presentation, and teamwork."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c",
+          "skill_label": "write database documentation",
+          "skill_description": "Develop documentation containing information about the database that is relevant to end users.",
+          "concept_type": "skill",
+          "score_rrf": 0.16242818838448556,
+          "score_rerank": 0.9753459095954895,
+          "combined_score": 0.8127623653532888,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "information representation",
+            "documentation writing",
+            "information representation in computers",
+            "basic programming foundations",
+            "technical report writing",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Information Representation in Computers",
+            "Documentation and Presentation Skills",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "information representation in computers",
+              "basic programming foundations"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 4,
+          "esco_extract_rank": 19,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general computer science foundations and documentation skills, but there is no evidence of instruction in database-specific documentation or database management systems.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Explain general issues regarding the field of study, hardware and software structure, information representation in computers, and basic programming foundations."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612",
+          "skill_label": "manage personal professional development",
+          "skill_description": "Take responsibility for lifelong learning and continuous professional development. Engage in learning to support and update professional competence. Identify priority areas for professional development based on reflection about own practice and through contact with peers and stakeholders. Pursue a cycle of self-improvement and develop credible career plans.",
+          "concept_type": "skill",
+          "score_rrf": 0.19611316805823045,
+          "score_rerank": 0.9659130573272705,
+          "combined_score": 0.8119530794734626,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "professional responsibilities based on ethics and law",
+            "time management and planning skills",
+            "writing, presentation, and technical report delivery skills",
+            "curriculum frameworks",
+            "time management",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "professional responsibilities based on ethics and law",
+              "time management and planning skills",
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "soft skills in studying and teamwork",
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 23,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes modules on effective learning methods and professional responsibility, which are foundational to managing personal professional development and lifelong learning in the IT field.",
+        "llm_evidence_ids": [
+          "IT6217_BS_MUCTIEU_G2",
+          "IT6217_BS_BAIHOC_L06"
+        ],
+        "llm_evidence_quote": "Develop essential soft skills including time management, planning, effective study methods, documentation writing, presentation, and teamwork."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c3687b34-fe53-4db2-ad1b-5055a6c5b6fd",
+          "skill_label": "organise project meetings",
+          "skill_description": "Organise project meetings such as the project kick-off meeting and the project review meeting. Plan the meeting agenda, set up conference calls, address any logistical needs and prepare documentation or hand-outs needed for the meeting. Ensure the participation of the project team, the project client and other relevant stakeholders. Draft and circulate the meeting minutes.",
+          "concept_type": "skill",
+          "score_rrf": 0.16710844717109868,
+          "score_rerank": 0.9913621544837952,
+          "combined_score": 0.826511413021256,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "documentation writing",
+            "planning",
+            "public speaking",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Programming and the Programming Profession",
+            "Documentation and Presentation Skills",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing",
+              "planning"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "public speaking",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 10,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches teamwork and soft skills (CLO2) and includes a 'Final Project' (L10) and 'Teamwork Skills' (L09) module, which inherently requires organizing project activities and meetings as part of the collaborative project work.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_BAIHOC_L09",
+          "IT6217_BS_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Proficiently apply soft skills in studying and teamwork, including time management, technical report writing, and public speaking."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e54ff029-1ce9-447d-a5b2-eb7283a23e6e",
+          "skill_label": "train employees",
+          "skill_description": "Lead and guide employees through a process in which they are taught the necessary skills for the perspective job. Organise activities aimed at introducing the work and systems or improving the performance of individuals and groups in organisational settings.",
+          "concept_type": "skill",
+          "score_rrf": 0.18301082168503152,
+          "score_rerank": 0.9692661762237549,
+          "combined_score": 0.8120151053160103,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "information representation",
+            "teamwork",
+            "documentation writing",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Programming and the Programming Profession",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "teamwork",
+              "documentation writing"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 11,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on foundational IT knowledge and personal soft skills for students. There is no evidence that the course teaches students how to train or mentor other employees in an organizational setting.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1fcce318-3212-487a-ac07-4941bc85060d",
+          "skill_label": "carry out project activities",
+          "skill_description": "Carry out project activities based on the project work plan and schedule. Assist in the development and execution of project plans.",
+          "concept_type": "skill",
+          "score_rrf": 0.15061079800621707,
+          "score_rerank": 0.9759104251861572,
+          "combined_score": 0.8108504997501692,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "professional responsibilities based on ethics and law",
+            "time management and planning skills",
+            "writing, presentation, and technical report delivery skills",
+            "planning",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "public speaking",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "professional responsibilities based on ethics and law",
+              "time management and planning skills",
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "planning"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "public speaking",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 4,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes a 'Final Project' (L10) and explicitly requires students to perform professional tasks and projects while applying soft skills like planning and teamwork (CLO2, G2), which constitutes carrying out project activities.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO3",
+          "IT6217_BS_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Comply with ethical and legal rules when performing professional tasks and major course projects."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f17f94f1-88cb-4815-873a-2a9639f10729",
+          "skill_label": "draft project documentation",
+          "skill_description": "Prepare project documentation such as project charters, work plans, project handbooks, progress reports, deliverables and stakeholder matrices.",
+          "concept_type": "skill",
+          "score_rrf": 0.16044702696835605,
+          "score_rerank": 0.9625099301338196,
+          "combined_score": 0.802097349500727,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "curriculum frameworks",
+            "documentation writing",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Documentation and Presentation Skills",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes technical report writing as a learning outcome (CLO2) and dedicates a module (L07) to documentation skills, which directly supports the drafting of project documentation.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Proficiently apply soft skills in studying and teamwork, including time management, technical report writing, and public speaking."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1b3fc0e0-c6f9-45fc-9c6e-14bbba662979",
+          "skill_label": "develop information standards",
+          "skill_description": "Develop norms or requirements that establish uniform technical criteria, methods, processes and practices in the information management based on professional experience.",
+          "concept_type": "skill",
+          "score_rrf": 0.226767423554973,
+          "score_rerank": 0.9332753419876099,
+          "combined_score": 0.7919737583010826,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "professional responsibilities based on ethics and law",
+            "writing, presentation, and technical report delivery skills",
+            "Computer Science and Information Technology",
+            "time management",
+            "documentation writing",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "information representation in computers",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Information Representation in Computers",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "professional responsibilities based on ethics and law",
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "Computer Science and Information Technology"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management",
+              "documentation writing"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "information representation in computers"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 9,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on introductory concepts, soft skills, and professional ethics. There is no evidence that it teaches the development of technical information standards or norms for information management.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/71717c33-dd63-4acf-b052-a5fd5d9fc490",
+          "skill_label": "ensure information privacy",
+          "skill_description": "Design and implement business processes and technical solutions to guarantee data and information confidentiality in compliance with legal requirements, also considering public expectations and political issues of privacy.",
+          "concept_type": "skill",
+          "score_rrf": 0.1505095419121471,
+          "score_rerank": 0.9687850475311279,
+          "combined_score": 0.8051299464073318,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "professional responsibilities based on ethics and law",
+            "Computer Science and Information Technology",
+            "information representation",
+            "planning",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "information representation in computers",
+            "public speaking",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Information Representation in Computers",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills",
+              "professional responsibilities based on ethics and law"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "Computer Science and Information Technology",
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "planning"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "information representation in computers"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "public speaking"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 5,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course teaches compliance with ethical and legal rules (CLO3), this is a general professional responsibility requirement and does not constitute teaching the design and implementation of technical solutions for data privacy as defined in the ESCO skill.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO3"
+        ],
+        "llm_evidence_quote": "Comply with ethical and legal rules when performing professional tasks and major course projects."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+          "skill_label": "provide software testing documentation",
+          "skill_description": "Describe software testing procedures to technical team and analysis of test outcomes to users and clients in order to inform them about state and efficiency of software.",
+          "concept_type": "skill",
+          "score_rrf": 0.16854469801431682,
+          "score_rerank": 0.9615548253059387,
+          "combined_score": 0.8029527998476144,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "software",
+            "documentation writing",
+            "hardware and software structure",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Hardware and Software",
+            "Documentation and Presentation Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "software"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 6,
+          "esco_extract_rank": 76,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general technical report writing and presentation skills, but there is no evidence of teaching software testing procedures or the analysis of test outcomes to inform stakeholders about software efficiency.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Kỹ năng viết tài liệu và thuyết trình"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6aef2baa-5fa7-4c16-bd28-3e070ec4e4df",
+          "skill_label": "educate on data confidentiality",
+          "skill_description": "Share information with and instruct users in the risks involved with data, especially risks to the confidentiality, integrity, or availability of data. Educate them on how to ensure data protection.",
+          "concept_type": "skill",
+          "score_rrf": 0.15136525692223407,
+          "score_rerank": 0.9639971852302551,
+          "combined_score": 0.801470799568651,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "professional responsibilities based on ethics and law",
+            "information representation",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "information representation in computers",
+            "public speaking",
+            "soft skills in studying and teamwork",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Information Representation in Computers",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "professional responsibilities based on ethics and law"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "information representation in computers"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "public speaking",
+              "soft skills in studying and teamwork"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 50,
+          "dense_rank": 9,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers professional responsibility and ethical/legal standards in IT, but does not specifically teach the risks to data confidentiality, integrity, or availability, nor does it instruct on how to educate users on data protection.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO3",
+          "IT6217_BS_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "Trách nhiệm nghề nghiệp"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d54a1355-05c8-45eb-9c42-267d2cfcdf44",
+          "skill_label": "provide technical training",
+          "skill_description": "Explain and demonstrate the use of training equipment and system functions.",
+          "concept_type": "skill",
+          "score_rrf": 0.14697989733331213,
+          "score_rerank": 0.9551877975463867,
+          "combined_score": 0.7935462175037719,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "hardware",
+            "effective study methods",
+            "basic programming foundations",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "hardware"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "basic programming foundations"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general presentation and documentation skills, but does not provide instruction on how to provide technical training, specifically regarding the use of training equipment or system functions.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Kỹ năng viết tài liệu và thuyết trình"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/20a8fe89-d4eb-4698-8521-8881c13377e0",
+          "skill_label": "interact professionally in research and professional environments",
+          "skill_description": "Show consideration to others as well as collegiality. Listen, give and receive feedback and respond perceptively to others, also involving staff supervision and leadership in a professional setting.",
+          "concept_type": "skill",
+          "score_rrf": 0.21247031805132038,
+          "score_rerank": 0.8792493939399719,
+          "combined_score": 0.7458935787622417,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "professional responsibilities based on ethics and law",
+            "teamwork skills",
+            "writing, presentation, and technical report delivery skills",
+            "information representation",
+            "teamwork",
+            "documentation writing",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "soft skills in studying and teamwork",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Professional Responsibility",
+            "Teamwork Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "professional responsibilities based on ethics and law",
+              "teamwork skills",
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "information representation"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "teamwork",
+              "documentation writing"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "soft skills in studying and teamwork",
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches teamwork, professional communication (presentation/report writing), and ethical/legal compliance, which directly support the ability to interact professionally in a team-based academic and professional environment.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_CLO_CLO3",
+          "IT6217_BS_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Vận dụng thành thạo các kỹ năng mềm trong học tập và làm việc nhóm, bao gồm quản lý thời gian, viết báo cáo kỹ thuật và thuyết trình trước đám đông."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+          "skill_label": "oversee development of software",
+          "skill_description": "Organise, plan and supervise the development of the applications and frameworks in order to create a software product, from the earliest planning stages to the final product test.",
+          "concept_type": "skill",
+          "score_rrf": 0.1645630574421568,
+          "score_rerank": 0.8947119116783142,
+          "combined_score": 0.7486821408310828,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "writing, presentation, and technical report delivery skills",
+            "curriculum frameworks",
+            "software",
+            "planning",
+            "documentation writing",
+            "hardware and software structure",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Professional Responsibility",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "writing, presentation, and technical report delivery skills"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks",
+              "software"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "planning",
+              "documentation writing"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 24,
+          "esco_extract_rank": 67,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides an introduction to hardware, software, and programming concepts, but it does not teach the management, planning, or supervision of the software development lifecycle (SDLC) required by the ESCO competency.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Giải thích được các vấn đề tổng quan về ngành học, cấu trúc phần cứng, phần mềm, cách biểu diễn thông tin trong máy tính và nền tảng lập trình cơ bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+          "skill_label": "computer engineering",
+          "skill_description": "Engineering discipline that combines computer science with electrical engineering to develop computer hardware and software. Computer engineering occupies itself with electronics, software design, and the integration of hardware and software.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2443058964743745,
+          "score_rerank": 0.9839506149291992,
+          "combined_score": 0.8360216712382343,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic computer science",
+            "professional responsibilities based on ethics and law",
+            "Computer Science and Information Technology",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Information Representation in Computers",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "basic computer science",
+              "professional responsibilities based on ethics and law"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "Computer Science and Information Technology"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers foundational topics like hardware and software, it is an introductory survey course for IT/Computer Science students. It does not provide the specialized engineering discipline knowledge (combining electrical engineering and computer science) required to teach 'Computer Engineering' as a field.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Giải thích được các vấn đề tổng quan về ngành học, cấu trúc phần cứng, phần mềm, cách biểu diễn thông tin trong máy tính và nền tảng lập trình cơ bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+          "skill_label": "computer science",
+          "skill_description": "The scientific and practical study that deals with the foundations of information and computation, namely algorithms, data structures, programming, and data architecture. It deals with the practicability, structure and mechanisation of the methodical procedures that manage the acquisition, processing, and access to information.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.22027808806075605,
+          "score_rerank": 0.972991943359375,
+          "combined_score": 0.8224491722996512,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic computer science",
+            "Computer Science and Information Technology",
+            "software",
+            "effective study methods",
+            "time management",
+            "hardware and software structure",
+            "information representation in computers",
+            "technical report writing",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Information Representation in Computers",
+            "Documentation and Presentation Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "Computer Science and Information Technology",
+              "software"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods",
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure",
+              "information representation in computers"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing",
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 54,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the foundational knowledge of Computer Science, including hardware, software, information representation, and programming, which aligns with the ESCO definition of the scientific and practical study of computation and information.",
+        "llm_evidence_ids": [
+          "IT6217_BS_MUCTIEU_G1",
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Equip foundational knowledge of Computer Science and Information Technology, curriculum frameworks, hardware, software, information representation, and programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/94dd823c-148e-4614-a6e8-99249b16357d",
+          "skill_label": "ICT project management",
+          "skill_description": "The methodologies for the planning, implementation, review and follow-up of ICT projects, such as the development, integration, modification and sales of ICT products and services, as well as projects relating technological innovation in the field of ICT.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.18042836259164843,
+          "score_rerank": 0.989044189453125,
+          "combined_score": 0.8273210240808297,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "professional responsibilities based on ethics and law",
+            "Computer Science and Information Technology",
+            "curriculum frameworks",
+            "time management",
+            "planning",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Effective Learning Methods",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "professional responsibilities based on ethics and law"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "Computer Science and Information Technology",
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management",
+              "planning"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 15,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general soft skills like time management and teamwork, but does not provide instruction on ICT project management methodologies, implementation, or review of ICT products and services.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+          "skill_label": "ICT project management methodologies",
+          "skill_description": "The methodologies or models for planning, managing and overseeing of ICT resources in order to meet specific goals, such methodologies are Waterfall, Incremental, V-Model, Scrum or Agile and using project management ICT tools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16689754565843629,
+          "score_rerank": 0.9886850714683533,
+          "combined_score": 0.8243275663063699,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "professional responsibilities based on ethics and law",
+            "curriculum frameworks",
+            "time management",
+            "planning",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Information Representation in Computers",
+            "Effective Learning Methods",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "professional responsibilities based on ethics and law"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management",
+              "planning"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 32,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general planning and teamwork skills, but there is no evidence of instruction in specific ICT project management methodologies such as Waterfall, Agile, or Scrum.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+          "skill_label": "project management",
+          "skill_description": "The discipline of project management, the activities which comprise this area and the variables implied in it, such as time, resources, requirements, deadlines, and responding to unexpected events.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16655224772839017,
+          "score_rerank": 0.9875503182411194,
+          "combined_score": 0.8233507041385736,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L08",
+            "IT6217_BS_BAIHOC_L09",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "basic computer science",
+            "curriculum frameworks",
+            "time management",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Effective Learning Methods",
+            "Professional Responsibility",
+            "Teamwork Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L08": [
+              "Professional Responsibility"
+            ],
+            "IT6217_BS_BAIHOC_L09": [
+              "Teamwork Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 6,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches project management components such as time management, planning, and teamwork as part of its soft skills curriculum, which are foundational to the discipline of project management.",
+        "llm_evidence_ids": [
+          "IT6217_BS_MUCTIEU_G2",
+          "IT6217_BS_CLO_CLO2"
+        ],
+        "llm_evidence_quote": "Develop essential soft skills including time management, planning, effective study methods, documentation writing, presentation, and teamwork."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+          "skill_label": "systems development life-cycle",
+          "skill_description": "The sequence of steps, such as planning, creating, testing and deploying and the models for the development and life-cycle management of a system.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.14749745611846288,
+          "score_rerank": 0.9895268678665161,
+          "combined_score": 0.8211209855169055,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "basic computer science",
+            "curriculum frameworks",
+            "time management",
+            "planning",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Effective Learning Methods",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "time management",
+              "planning"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 35,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides an introduction to computer science and IT fundamentals, but there is no evidence that it teaches the systems development life-cycle (SDLC) methodology, models, or the sequence of steps for system development.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b",
+          "skill_label": "scientific computing",
+          "skill_description": "The interdisciplinary field between computer science, mathematics and engineering. It concerns the employment of technical approaches and theoretical frameworks, and the use of computers, to address issues in science and engineering.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23916164365026468,
+          "score_rerank": 0.9510530233383179,
+          "combined_score": 0.8086747474007073,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic computer science",
+            "Computer Science and Information Technology",
+            "effective study methods",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "technical report writing",
+            "time management",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "Computer Science and Information Technology"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing",
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 2,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers basic computer science and IT concepts, but it does not teach scientific computing, which involves the application of advanced mathematical and engineering frameworks to address scientific problems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20059796869289667,
+          "score_rerank": 0.9701283574104309,
+          "combined_score": 0.8162222796669241,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "writing, presentation, and technical report delivery skills",
+            "basic computer science",
+            "software",
+            "curriculum frameworks",
+            "documentation writing",
+            "effective study methods",
+            "hardware and software structure",
+            "technical report writing",
+            "time management",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Effective Learning Methods",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "writing, presentation, and technical report delivery skills",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "software",
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing",
+              "effective study methods"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing",
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 4,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers basic computer science and programming foundations, but there is no evidence that it teaches software design methodologies such as Scrum, V-model, or Waterfall.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Explain general issues regarding the field of study, hardware and software structure, information representation in computers, and basic programming foundations."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3497ebe1-d417-4105-a68f-f7bbcac7ee5f",
+          "skill_label": "ICT hardware specifications",
+          "skill_description": "The characteristics, uses and operations of various hardware products such as printers, screens, and laptops.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2356472042043265,
+          "score_rerank": 0.9414012432098389,
+          "combined_score": 0.8002504354087365,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic computer science",
+            "fundamental knowledge related to the major",
+            "hardware",
+            "curriculum frameworks",
+            "documentation writing",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "technical report writing",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Information Representation in Computers"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "basic computer science",
+              "fundamental knowledge related to the major"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "hardware",
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers hardware structure at a high level, but does not teach the specific characteristics, uses, or operations of hardware products (printers, screens, laptops) as required by the ESCO definition.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Explain general issues regarding the field of study, hardware and software structure, information representation in computers, and basic programming foundations."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+          "skill_label": "data ethics",
+          "skill_description": "The subfield of ethics that assess whether data practices are considerable ethical. It assesses processes such as collecting, analysing and disseminating structured and unstructured data that might negatively impact the society.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1448297072735572,
+          "score_rerank": 0.9794114232063293,
+          "combined_score": 0.812495080019775,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "professional responsibilities based on ethics and law",
+            "basic computer science",
+            "curriculum frameworks",
+            "effective study methods",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "time management",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Effective Learning Methods",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "professional responsibilities based on ethics and law",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 6,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general professional ethics and legal compliance in IT, but does not specifically address 'data ethics' (the assessment of data collection, analysis, and dissemination processes).",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO3"
+        ],
+        "llm_evidence_quote": "Comply with ethical and legal rules when performing professional tasks and major course projects."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d6d3fee7-47e2-47f4-a0ec-6c75f28c6abd",
+          "skill_label": "product comprehension",
+          "skill_description": "The offered products, their functionalities, properties and legal and regulatory requirements.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.14372469107105826,
+          "score_rerank": 0.8566253185272217,
+          "combined_score": 0.714045193035989,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "fundamental knowledge related to the major",
+            "basic computer science",
+            "information representation",
+            "curriculum frameworks",
+            "presentation",
+            "effective study methods",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "information representation in computers",
+            "time management",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "fundamental knowledge related to the major",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "information representation",
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "presentation",
+              "effective study methods"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "information representation in computers"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 20,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on foundational computer science, soft skills, and professional ethics. It does not cover product comprehension, which relates to specific product functionalities, properties, or market-related regulatory requirements.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90",
+          "skill_label": "ICT system programming",
+          "skill_description": "The methods and tools required to develop system software, specifications of system architectures and interfacing techniques between network and system modules and components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.178606713464518,
+          "score_rerank": 0.8204586505889893,
+          "combined_score": 0.6920882631640951,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_CLO_CLO3",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L05",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "time management and planning skills",
+            "basic computer science",
+            "programming",
+            "Computer Science and Information Technology",
+            "effective study methods",
+            "basic programming foundations",
+            "hardware and software structure",
+            "technical report writing",
+            "ethical and legal rules when performing professional tasks and major course projects",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Information Representation in Computers",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "time management and planning skills",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "programming",
+              "Computer Science and Information Technology"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "basic programming foundations",
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing"
+            ],
+            "IT6217_BS_CLO_CLO3": [
+              "ethical and legal rules when performing professional tasks and major course projects"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L05": [
+              "Information Representation in Computers"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 27,
+          "dense_rank": 8,
+          "esco_extract_rank": 29,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides an introduction to hardware, software, and basic programming concepts at a general level. It does not teach the specific methods, tools, or architectural specifications required for 'ICT system programming', which is a specialized discipline.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Explain general issues regarding the field of study, hardware and software structure, information representation in computers, and basic programming foundations."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+          "skill_label": "software metrics",
+          "skill_description": "The metrics that measure a characteristic of the software system in order to determine the development of the software and evaluate it.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.18829283291270543,
+          "score_rerank": 0.8173614740371704,
+          "combined_score": 0.6915477458122774,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "fundamental knowledge related to the major",
+            "basic computer science",
+            "software",
+            "curriculum frameworks",
+            "effective study methods",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "technical report writing",
+            "time management",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Effective Learning Methods",
+            "Final Project"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "fundamental knowledge related to the major",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "software",
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "effective study methods"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "technical report writing",
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L10": [
+              "Final Project"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 9,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general computer science foundations and soft skills. There is no evidence that it teaches software metrics, which involves specific quantitative methods for measuring software system characteristics and development progress.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+          "skill_label": "software architecture models",
+          "skill_description": "The set of structures and models needed to understand or describe the software system, including the software elements, the relations between them and the properties of both elements and relations.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1469728077619117,
+          "score_rerank": 0.8194928765296936,
+          "combined_score": 0.6849888627761372,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L04",
+            "IT6217_BS_BAIHOC_L06"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "fundamental knowledge related to the major",
+            "basic computer science",
+            "software",
+            "curriculum frameworks",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Hardware and Software",
+            "Effective Learning Methods"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "fundamental knowledge related to the major",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "software",
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L04": [
+              "Hardware and Software"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 4,
+          "esco_extract_rank": 29,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general hardware and software structure at an introductory level, but does not address software architecture models, which involve the design, structural patterns, and relations between software elements.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Giải thích được các vấn đề tổng quan về ngành học, cấu trúc phần cứng, phần mềm, cách biểu diễn thông tin trong máy tính và nền tảng lập trình cơ bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+          "skill_label": "documentation types",
+          "skill_description": "The characteristics of internal and external documentation types aligned with the product life cycle and their specific content types.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16203188391668175,
+          "score_rerank": 0.7764297127723694,
+          "combined_score": 0.6535501470012319,
+          "evidence_ids": [
+            "IT6217_BS_MOTA_MAIN",
+            "IT6217_BS_MUCTIEU_G1",
+            "IT6217_BS_MUCTIEU_G2",
+            "IT6217_BS_MUCTIEU_G3",
+            "IT6217_BS_CLO_CLO1",
+            "IT6217_BS_CLO_CLO2",
+            "IT6217_BS_BAIHOC_L01",
+            "IT6217_BS_BAIHOC_L02",
+            "IT6217_BS_BAIHOC_L03",
+            "IT6217_BS_BAIHOC_L06",
+            "IT6217_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "fundamental knowledge related to the major",
+            "basic computer science",
+            "curriculum frameworks",
+            "documentation writing",
+            "effective study methods",
+            "professional responsibilities based on ethical and legal standards in the field of information technology",
+            "hardware and software structure",
+            "time management",
+            "Computers and the Industrial Revolution",
+            "Majors and Curriculum Framework",
+            "Programming and the Programming Profession",
+            "Effective Learning Methods",
+            "Documentation and Presentation Skills"
+          ],
+          "evidence_mentions": {
+            "IT6217_BS_MOTA_MAIN": [
+              "fundamental knowledge related to the major",
+              "basic computer science"
+            ],
+            "IT6217_BS_MUCTIEU_G1": [
+              "curriculum frameworks"
+            ],
+            "IT6217_BS_MUCTIEU_G2": [
+              "documentation writing",
+              "effective study methods"
+            ],
+            "IT6217_BS_MUCTIEU_G3": [
+              "professional responsibilities based on ethical and legal standards in the field of information technology"
+            ],
+            "IT6217_BS_CLO_CLO1": [
+              "hardware and software structure"
+            ],
+            "IT6217_BS_CLO_CLO2": [
+              "time management"
+            ],
+            "IT6217_BS_BAIHOC_L01": [
+              "Computers and the Industrial Revolution"
+            ],
+            "IT6217_BS_BAIHOC_L02": [
+              "Majors and Curriculum Framework"
+            ],
+            "IT6217_BS_BAIHOC_L03": [
+              "Programming and the Programming Profession"
+            ],
+            "IT6217_BS_BAIHOC_L06": [
+              "Effective Learning Methods"
+            ],
+            "IT6217_BS_BAIHOC_L07": [
+              "Documentation and Presentation Skills"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 9,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches technical report writing and documentation skills (L07, CLO2), which supports the knowledge of documentation types by providing practical experience in creating technical documents.",
+        "llm_evidence_ids": [
+          "IT6217_BS_CLO_CLO2",
+          "IT6217_BS_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Vận dụng thành thạo các kỹ năng mềm trong học tập và làm việc nhóm, bao gồm quản lý thời gian, viết báo cáo kỹ thuật và thuyết trình trước đám đông."
+      }
+    ]
+  }
+}

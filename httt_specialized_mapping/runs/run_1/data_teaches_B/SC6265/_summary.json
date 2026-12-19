@@ -1,0 +1,248 @@
+{
+  "course_code": "SC6265",
+  "course_title": "Basic Python Programming",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 12,
+    "skill_count": 4,
+    "knowledge_count": 8,
+    "tier_distribution": {
+      "PRIMARY": 8,
+      "SECONDARY": 4,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "process data",
+      "esco_uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+      "confidence": 0.7808580738684939,
+      "cross_encoder_score": 0.9297041296958923,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 8,
+      "llm_reasoning": "The course teaches file processing and data input/output operations, which are fundamental aspects of entering and retrieving information in a data system as described in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L09"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      }
+    },
+    {
+      "preferred_label": "use functional programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+      "confidence": 0.7487505998274538,
+      "cross_encoder_score": 0.8398509621620178,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "While the course teaches 'functions' as a structural element of Python, this is not equivalent to 'functional programming' as a paradigm (which emphasizes immutability and mathematical evaluation). The evidence does not support the teaching of functional programming concepts.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L02"
+        ],
+        "quote": "Functions and Modules"
+      }
+    },
+    {
+      "preferred_label": "use object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "confidence": 0.7251741784120354,
+      "cross_encoder_score": 0.8198294639587402,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly includes learning outcomes and modules dedicated to Object-Oriented Programming (OOP) in Python, which directly supports the skill of using the object-oriented programming paradigm.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L04",
+          "SC6265_BAIHOC_L10",
+          "SC6265_BAIHOC_L11"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      }
+    },
+    {
+      "preferred_label": "use data processing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "confidence": 0.7028886212390173,
+      "cross_encoder_score": 0.8236548900604248,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers file processing and data input/output operations, which are fundamental aspects of data processing techniques, thereby supporting the skill.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L09"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "object-oriented modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "confidence": 0.8172739798657391,
+      "cross_encoder_score": 0.9494521021842957,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course curriculum includes specific modules on Object-Oriented Programming (OOP) in Python, covering core characteristics and basic concepts, which directly supports the knowledge of the object-oriented paradigm.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2",
+          "SC6265_BAIHOC_L04",
+          "SC6265_BAIHOC_L10",
+          "SC6265_BAIHOC_L11"
+        ],
+        "quote": "Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      }
+    },
+    {
+      "preferred_label": "information structure",
+      "esco_uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+      "confidence": 0.7924923206785147,
+      "cross_encoder_score": 0.9432083368301392,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course teaches 'Data Structures' in the context of programming (e.g., lists, dictionaries), which refers to algorithmic data organization. This is distinct from 'Information Structure' as defined by ESCO, which concerns the classification of data formats (structured, semi-structured, unstructured) in an enterprise or database context.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L03",
+          "SC6265_BAIHOC_L07"
+        ],
+        "quote": "Data Structures"
+      }
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.7868185999840465,
+      "cross_encoder_score": 0.9357349872589111,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches general data structures in Python (e.g., lists, dictionaries). It does not teach database development tools, methodologies for logical/physical database design, entity-relationship modeling, or SQL-based database management systems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L1"
+        ],
+        "quote": "English: Proficient use of: basic Python commands, functions, modules, Data Structures."
+      }
+    },
+    {
+      "preferred_label": "data warehouse",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+      "confidence": 0.7716689312144062,
+      "cross_encoder_score": 0.8894872069358826,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers basic file I/O and data structures in Python. It does not cover data warehousing concepts, data marts, or systems designed for large-scale data analysis and reporting.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L2"
+        ],
+        "quote": "English: Proficient manipulation of file processing, data input/output, Object-Oriented Programming."
+      }
+    },
+    {
+      "preferred_label": "data engineering",
+      "esco_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+      "confidence": 0.7579138976114392,
+      "cross_encoder_score": 0.9016124606132507,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 8,
+      "llm_reasoning": "The course teaches basic Python programming, data structures, and file I/O. Data engineering, as defined by ESCO, involves developing and constructing systems for large-scale data collection and analysis. This course covers introductory programming and data manipulation, which does not reach the scope of large-scale data engineering systems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_CLO_L1"
+        ],
+        "quote": "Proficient use of: basic Python commands, functions, modules, Data Structures."
+      }
+    },
+    {
+      "preferred_label": "resource description framework query language",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "confidence": 0.7606825909559928,
+      "cross_encoder_score": 0.9014409184455872,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on general Python programming, data structures, and object-oriented programming. There is no evidence of instruction regarding the Resource Description Framework (RDF) or the SPARQL query language.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L01"
+        ],
+        "quote": "Introduction to Python and Basic Commands"
+      }
+    },
+    {
+      "preferred_label": "data storage",
+      "esco_uri": "http://data.europa.eu/esco/skill/a7f0fbe0-c546-4f30-8e41-34a58c64567e",
+      "confidence": 0.7327508135377597,
+      "cross_encoder_score": 0.8702543377876282,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 8,
+      "llm_reasoning": "The course covers file input/output operations within the context of Python programming. This is distinct from the ESCO definition of 'data storage', which concerns the physical and technical organization of storage systems (hard drives, RAM, cloud infrastructure). The course teaches how to read/write files, not how data storage systems are organized.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_BAIHOC_L09"
+        ],
+        "quote": "Data File Processing and Input/Output Operations"
+      }
+    },
+    {
+      "preferred_label": "computer science",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "confidence": 0.7202798935726994,
+      "cross_encoder_score": 0.8529682159423828,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers fundamental aspects of computer science, including programming, data structures, and algorithms, which are core components of the ESCO definition of computer science.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6265_MOTA_MAIN",
+          "SC6265_CLO_L1",
+          "SC6265_CLO_L2"
+        ],
+        "quote": "The course provides learners with foundational knowledge of Python programming, control structures, basic data types, and several fundamental algorithms."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

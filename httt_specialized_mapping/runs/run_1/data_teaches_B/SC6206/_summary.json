@@ -1,0 +1,325 @@
+{
+  "course_code": "SC6206",
+  "course_title": "Database",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 16,
+    "skill_count": 10,
+    "knowledge_count": 6,
+    "tier_distribution": {
+      "PRIMARY": 14,
+      "SECONDARY": 2,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "operate relational database management system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+      "confidence": 0.8693508749797839,
+      "cross_encoder_score": 0.9919866323471069,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly teaches the relational model, relational algebra, and SQL query construction, which are the core components of operating a relational database management system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "quote": "Help students apply knowledge to build queries using relational algebra and SQL"
+      }
+    },
+    {
+      "preferred_label": "manage database",
+      "esco_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+      "confidence": 0.8631479102288064,
+      "cross_encoder_score": 0.9893208742141724,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers the full lifecycle of database management as defined in the skill: applying design schemes, defining dependencies, using query languages (SQL), and performing normalization.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "quote": "perform relational schema normalization up to the 3rd Normal Form to finalize database design"
+      }
+    },
+    {
+      "preferred_label": "design database scheme",
+      "esco_uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+      "confidence": 0.8563509760819512,
+      "cross_encoder_score": 0.9867551922798157,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course provides comprehensive instruction on database design, including ER modeling, mapping to relational models, and normalization, which directly maps to the skill of drafting a database scheme.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_CLO_L1"
+        ],
+        "quote": "process of converting ERDs to relational models for database design"
+      }
+    },
+    {
+      "preferred_label": "use query languages",
+      "esco_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+      "confidence": 0.8531400988055851,
+      "cross_encoder_score": 0.993834376335144,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches the construction of queries using relational algebra and SQL, which directly maps to the ESCO skill of using query languages to retrieve information from a database.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_CLO_L2"
+        ],
+        "quote": "Applies knowledge to construct queries using relational algebra and SQL"
+      }
+    },
+    {
+      "preferred_label": "create database diagrams",
+      "esco_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+      "confidence": 0.8527567974863035,
+      "cross_encoder_score": 0.9934819340705872,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers entity-relationship modeling and the conversion of ERDs to relational models, which are the fundamental components of creating database diagrams for database design.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_CLO_L1"
+        ],
+        "quote": "entity-relationship modeling, and ERD-to-relational model conversion for database design."
+      }
+    },
+    {
+      "preferred_label": "create data models",
+      "esco_uri": "http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779",
+      "confidence": 0.847365738505851,
+      "cross_encoder_score": 0.9898800849914551,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches the analysis of data requirements and the execution of database designs, including conceptual modeling (ERD) and logical modeling (relational schemas/normalization), which fulfills the ESCO skill of creating data models.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT3"
+        ],
+        "quote": "Develop students' capability to proactively analyze data requirements, propose and execute basic database designs"
+      }
+    },
+    {
+      "preferred_label": "use databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+      "confidence": 0.8432865607213608,
+      "cross_encoder_score": 0.9819555878639221,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches the use of relational algebra and SQL for querying and manipulating data, which directly maps to the ESCO skill of using databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "quote": "Help students apply knowledge to build queries using relational algebra and SQL"
+      }
+    },
+    {
+      "preferred_label": "normalise data",
+      "esco_uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+      "confidence": 0.8297507577927483,
+      "cross_encoder_score": 0.9839094281196594,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly includes learning outcomes and modules (L10, L11) dedicated to teaching relational schema normalization, which is the core of the ESCO skill.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "quote": "perform relational schema normalization up to the 3rd Normal Form to finalize database design."
+      }
+    },
+    {
+      "preferred_label": "use data processing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "confidence": 0.8412335722939901,
+      "cross_encoder_score": 0.9856079816818237,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches data processing techniques specifically within the context of relational databases, including querying (SQL, relational algebra) and data structuring (normalization, functional dependencies), which are core components of data processing.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "quote": "Vận dụng kiến thức để xây dựng truy vấn bằng đại số quan hệ và SQL, xác định phụ thuộc hàm, khóa, và chuẩn hóa lược đồ quan hệ đến dạng chuẩn 3 nhằm hoàn thiện thiết kế cơ sở dữ liệu."
+      }
+    },
+    {
+      "preferred_label": "establish data processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+      "confidence": 0.7110204499893094,
+      "cross_encoder_score": 0.8356039524078369,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course supports the skill of establishing data processes by teaching students how to apply relational algebra and SQL to manipulate and query data, as well as how to design and normalize relational schemas, which are fundamental processes for creating and managing information in databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT2",
+          "SC6206_CLO_L2"
+        ],
+        "quote": "Help students apply knowledge to build queries using relational algebra and SQL, identify keys and functional dependencies, and perform relational schema normalization up to the 3rd Normal Form to finalize database design."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "data models",
+      "esco_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+      "confidence": 0.8694193173864645,
+      "cross_encoder_score": 0.9913135170936584,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches data models, specifically focusing on the relational model, Entity-Relationship (ER) modeling, and the conversion between these models, which directly aligns with the ESCO knowledge definition.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_CLO_L1"
+        ],
+        "quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+      }
+    },
+    {
+      "preferred_label": "query languages",
+      "esco_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+      "confidence": 0.8710148715145427,
+      "cross_encoder_score": 0.9909437298774719,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches relational algebra and SQL as core components of database query languages, covering both the theoretical foundation and practical application for data retrieval.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_CLO_L1",
+          "SC6206_CLO_L2",
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_MUCTIEU_MT2"
+        ],
+        "quote": "Trình bày các kiến thức nền tảng về cơ sở dữ liệu, mô hình dữ liệu, mô hình quan hệ, các phép toán đại số quan hệ, ngôn ngữ SQL, tối ưu truy vấn, mô hình thực thể-liên kết và chuyển đổi ERD sang mô hình quan hệ nhằm phục vụ việc thiết kế cơ sở dữ liệu."
+      }
+    },
+    {
+      "preferred_label": "database",
+      "esco_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+      "confidence": 0.8552540907114307,
+      "cross_encoder_score": 0.9864575266838074,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course provides comprehensive instruction on database concepts, terminology, relational models, and design methodologies, which directly aligns with the knowledge requirements for understanding databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_CLO_L1",
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_BAIHOC_L01"
+        ],
+        "quote": "Trình bày các kiến thức nền tảng về cơ sở dữ liệu, mô hình dữ liệu, mô hình quan hệ, các phép toán đại số quan hệ, ngôn ngữ SQL, tối ưu truy vấn, mô hình thực thể-liên kết và chuyển đổi ERD sang mô hình quan hệ nhằm phục vụ việc thiết kế cơ sở dữ liệu."
+      }
+    },
+    {
+      "preferred_label": "database management systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "confidence": 0.8558064883682176,
+      "cross_encoder_score": 0.9833477139472961,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches the foundational knowledge of database management systems, including relational models, SQL, and database design principles, which are core components of the ESCO knowledge definition.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_CLO_L1"
+        ],
+        "quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+      }
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.8552165178110163,
+      "cross_encoder_score": 0.9892776012420654,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers the methodologies for creating logical structures, specifically entity-relationship modeling and the conversion of ERDs to relational models, which directly aligns with the ESCO definition of database development tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT1",
+          "SC6206_BAIHOC_L07",
+          "SC6206_BAIHOC_L08"
+        ],
+        "quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+      }
+    },
+    {
+      "preferred_label": "Agile development",
+      "esco_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+      "confidence": 0.7396059739230956,
+      "cross_encoder_score": 0.8686953783035278,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course mentions teamwork as a soft skill in MT3, but it does not teach Agile development methodology (e.g., Scrum, Kanban, iterative development cycles). Teamwork alone does not constitute Agile development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6206_MUCTIEU_MT3"
+        ],
+        "quote": "foster responsibility in studying, individual and teamwork"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

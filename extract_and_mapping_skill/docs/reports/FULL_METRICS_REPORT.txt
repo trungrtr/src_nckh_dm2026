@@ -1,0 +1,153 @@
+====================================================================================================
+  EXPORT FULL METRICS - CTDT HE THONG THONG TIN (7480104) - NCKH 2026
+====================================================================================================
+
+                         [A] PHEU DU LIEU (DATA FUNNEL) - CTDT HTTT 7480104                         
+----------------------------------------------------------------------------------------------------
+  Khung CTDT: Tong hoc phan                             117  mon
+  Khung CTDT: Nhom hoc phan                              39  nhom
+  Co de cuong chi tiet                                   60  mon (51.3%)
+  Qua Cong loc Mien (tau=0.55)                           52  mon (44.4%)
+  Bi Cong chan (ngoai nganh IT)                           8  mon
+    -> Bai hoc (:Bai)                                   699  nodes
+    -> Chuan dau ra (:CLO)                              159  nodes
+    -> Muc tieu hoc phan                                102  nodes
+    -> Khai niem ky thuat (:ConceptTag)               1,602  nodes
+    -> Canh EVIDENCE_FOR                             13,111  triples
+  Canh tho sinh ra (4 loai quan he)                     844  canh
+  Xung dot da quan he phat hien                          54  cap
+  Canh du triet tieu (Pillar 1)                          54  canh du
+  Canh CHUAN TAC (canonical)                            790  canh
+    -> PRIMARY (TEACHES_*)                              508  canh (64.3%)
+    -> SECONDARY (SUPPORTS_*)                           282  canh (35.7%)
+  Ky nang ESCO duy nhat anh xa                          310  ky nang
+    -> TEACHES_SKILL                                    283  canh
+    -> TEACHES_KNOWLEDGE                                225  canh
+    -> SUPPORTS_SKILL                                    11  canh
+    -> SUPPORTS_KNOWLEDGE                               271  canh
+  Nghe nghiep ESCO muc tieu                              30  vi tri
+  Quan he REQUIRES_ESSENTIAL                            846  canh
+  Quan he REQUIRES_OPTIONAL                           1,590  canh
+  Khoang trong ky nang (Gap)                            382  ky nang
+  NEO4J: TONG NUT (Full Graph)                        3,441  nodes
+  NEO4J: Nut Noi dung hoat dong                       3,059  nodes
+  NEO4J: TONG QUAN HE (Relationships)                19,779  relationships
+
+
+====================================================================================================
+  [B] R2/R3 - DO PHU KY NANG & KHOANG TRONG - 30 NGHE NGHIEP ESCO
+  Nguong: essential skills (REQUIRES_ESSENTIAL) | Tap ky nang TEACHES: 264
+----------------------------------------------------------------------------------------------------
+    #  Occupation (preferred_label)                       Ess.Req Covered  R2 Cov%  Gap R3 Opt.Cov
+  ---  -------------------------------------------------- ------- ------- -------- ------- -------
+    1  ICT help desk agent                                     20       6    30.0%      14       3
+    2  database administrator                                  28      18    64.3%      10       6
+    3  ICT project manager                                     26      11    42.3%      15      16
+    4  enterprise architect                                    23      14    60.9%       9      24
+    5  ICT system administrator                                32      14    43.8%      18       8
+    6  embedded systems software developer                     16       9    56.2%       7      12
+    7  chief technology officer                                22       9    40.9%      13      20
+    8  Network Engineer/Administrator                          48      21    43.8%      27      18
+    9  data scientist                                          63      36    57.1%      27       9
+   10  artificial intelligence engineer                        31      20    64.5%      11      17
+   11  ICT product manager                                     23      13    56.5%      10      14
+   12  Software/System Tester                                  15      11    73.3%       4      26
+   13  ICT Security Specialist                                 55      28    50.9%      27      10
+   14  Data Engineer                                           47      29    61.7%      18      22
+   15  ICT auditor manager                                     19       6    31.6%      13       9
+   16  chief ICT security officer                              47      19    40.4%      28      14
+   17  software architect                                      19      12    63.2%       7      22
+   18  software analyst                                        19      13    68.4%       6      28
+   19  ICT operations manager                                  18       9    50.0%       9       5
+   20  mobile application developer                            18      10    55.6%       8      16
+   21  data analyst                                            36      25    69.4%      11       7
+   22  user interface developer                                17      12    70.6%       5      19
+   23  digital games developer                                 19      10    52.6%       9      11
+   24  chief information officer                               23      10    43.5%      13      21
+   25  Cloud Engineer                                          25       4    16.0%      21       4
+   26  ICT business analyst                                    18      10    55.6%       8      11
+   27  web developer                                           26      15    57.7%      11      19
+   28  Webmaster                                               23       9    39.1%      14      17
+   29  database designer                                       27      19    70.4%       8      21
+   30  Cyber Incident Responder                                43      20    46.5%      23      26
+----------------------------------------------------------------------------------------------------
+  TRUNG BINH: Ess.Req=28.2 | Covered=14.7 | R2_Coverage=52.6% | Gap=13.5
+  Nghe co do phu >= 70%: 3/30
+  Nghe co do phu >= 50%: 19/30
+  Nghe co do phu <  50%: 11/30
+
+  TOP 5 nghe duoc phu tot nhat:
+    * Software/System Tester                             R2=73.3% (11/15) Gap=4
+    * user interface developer                           R2=70.6% (12/17) Gap=5
+    * database designer                                  R2=70.4% (19/27) Gap=8
+    * data analyst                                       R2=69.4% (25/36) Gap=11
+    * software analyst                                   R2=68.4% (13/19) Gap=6
+
+  BOTTOM 5 nghe con thieu hut nhieu nhat:
+    x Cloud Engineer                                     R2=16.0% (4/25) Gap=21
+    x ICT help desk agent                                R2=30.0% (6/20) Gap=14
+    x ICT auditor manager                                R2=31.6% (6/19) Gap=13
+    x Webmaster                                          R2=39.1% (9/23) Gap=14
+    x chief ICT security officer                         R2=40.4% (19/47) Gap=28
+
+
+====================================================================================================
+  [C] TP/FP/FN - DANH GIA TAT CA CAU HINH HE THONG
+----------------------------------------------------------------------------------------------------
+  Pooled Gold 125: 125 strict edges | 125 skill pairs
+  Updated Gold 106: 164 strict edges | 106 skill pairs
+
+  -- Danh gia tren Pooled Gold 125 (125 strict, 125 skill pairs) --
+  System                               Pred   TP   FP   FN |  P_str  R_str  F1_str |  P_rel  R_rel  F1_rel |  CI_lo  CI_hi
+  -------------------------------------------------------------------------------------------------------------------
+  LLM-only (Mention Top-10)              50   19   31  106 |  38.0%  15.2%   21.7% |  44.0%  17.6%   25.1% |  15.5%  27.6%
+  No LLM Judge (CE only)                125   55   70   70 |  44.0%  44.0%   44.0% |  52.0%  52.0%   52.0% |  37.6%  49.4%
+  Pipeline v2 (Full)                     85   55   30   70 |  64.7%  44.0%   52.4% |  74.1%  50.4%   60.0% |  45.7%  58.6%
+
+  Bootstrap 95% CI (F1 Strict) on Pooled Gold 125:
+    LLM-only (Mention Top-10)            F1=21.71%  [15.53%, 27.59%]
+    No LLM Judge (CE only)               F1=44.00%  [37.58%, 49.42%]
+    Pipeline v2 (Full)                   F1=52.38%  [45.67%, 58.57%]
+
+  -- Danh gia tren Updated Gold 106 (164 strict, 106 skill pairs) --
+  System                               Pred   TP   FP   FN |  P_str  R_str  F1_str |  P_rel  R_rel  F1_rel |  CI_lo  CI_hi
+  -------------------------------------------------------------------------------------------------------------------
+  LLM-only (Mention Top-10)              50   18   32  146 |  36.0%  11.0%   16.8% |  42.0%  19.8%   26.9% |  11.7%  21.6%
+  No LLM Judge (CE only)                125   58   67  106 |  46.4%  35.4%   40.1% |  48.8%  57.5%   52.8% |  34.4%  45.7%
+  Pipeline v2 (Full)                     85   57   28  107 |  67.1%  34.8%   45.8% |  70.6%  56.6%   62.8% |  40.0%  51.3%
+
+  Bootstrap 95% CI (F1 Strict) on Updated Gold 106:
+    LLM-only (Mention Top-10)            F1=16.82%  [11.68%, 21.58%]
+    No LLM Judge (CE only)               F1=40.14%  [34.44%, 45.65%]
+    Pipeline v2 (Full)                   F1=45.78%  [40.00%, 51.28%]
+
+
+  -- PER-COURSE BREAKDOWN (Pipeline v2 vs Pooled Gold 125) --
+  Course      Pred   TP   FP   FN |  P_str  R_str  F1_str  Course Name
+  --------------------------------------------------------------------------------
+  SC6014        13    4    9   19 |  30.8%  17.4%   22.2%  Co so du lieu
+  IT6204        18   11    7   22 |  61.1%  33.3%   43.1%  Cong nghe phan mem
+  SC6206        17   14    3    7 |  82.4%  66.7%   73.7%  He quan tri CSDL
+  SC6268        19   14    5   16 |  73.7%  46.7%   57.1%  Phat trien ung dung Web
+  SC6236        18   12    6    6 |  66.7%  66.7%   66.7%  Kien truc doanh nghiep HTTT
+
+
+  -- LLM JUDGE DECISION PER COURSE --
+  Course       Total   ACCEPT   REJECT   Reject%
+  --------------------------------------------------
+  SC6014           0        0        0      0.0%
+  IT6204           0        0        0      0.0%
+  SC6206          24       11       13     54.2%
+  SC6268          25       14       11     44.0%
+  SC6236          29       13       16     55.2%
+  TOTAL           78       38       40     51.3%
+
+  Delta LLM Judge (Full Pipeline vs No-Judge) on Pooled Gold 125:
+    DeltaPrecision  [Strict]: +20.71%
+    DeltaRecall     [Strict]: +0.00%
+    DeltaF1         [Strict]: +8.38%
+    DeltaF1         [Relaxed]: +8.00%
+
+====================================================================================================
+  HOAN THANH TRONG 2.05s
+====================================================================================================

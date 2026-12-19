@@ -1,0 +1,3302 @@
+{
+  "course_code": "SC6205",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+          "skill_label": "establish data processes",
+          "skill_description": "Use ICT tools to apply mathematical, algorithmic or other data manipulation processes in order to create information.",
+          "concept_type": "skill",
+          "score_rrf": 0.277934512371388,
+          "score_rerank": 0.9812449216842651,
+          "combined_score": 0.8405828398216897,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "algorithms",
+            "algorithmic evaluation",
+            "algorithmic design strategies",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures",
+              "algorithms"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithmic evaluation",
+              "algorithms"
+            ],
+            "SC6205_CLO_L1": [
+              "algorithmic design strategies",
+              "algorithms",
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures",
+              "algorithms"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures",
+              "algorithms"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the implementation and application of fundamental data structures and algorithms, which are the core mathematical and algorithmic processes used to manipulate data and create information as described in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L2",
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+          "skill_label": "collect ICT data",
+          "skill_description": "Gather data by designing and applying search and sampling methods.",
+          "concept_type": "skill",
+          "score_rrf": 0.22085145209884488,
+          "score_rerank": 0.9871686697006226,
+          "combined_score": 0.8339052261802671,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "searching",
+            "algorithmic evaluation",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "algorithms",
+            "Data Structures",
+            "Searching Methods",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures",
+              "searching"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures",
+              "algorithmic evaluation"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures",
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures",
+              "algorithms"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 29,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches searching algorithms (e.g., binary search) as part of data structure operations, but it does not teach the broader skill of 'collecting ICT data' which involves designing and applying sampling methods or data gathering strategies.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Lựa chọn, áp dụng được cấu trúc dữ liệu và giải thuật cho bài toán cụ thể."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+          "skill_label": "utilise machine learning",
+          "skill_description": "Use techniques and algorithms that are able to extract mastery out of data, learn from it and make predictions, to be used for program optimisation, application adaptation, pattern recognition, filtering, search engines and computer vision.",
+          "concept_type": "skill",
+          "score_rrf": 0.2703674764086133,
+          "score_rerank": 0.9638990163803101,
+          "combined_score": 0.8251927083859708,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithms",
+            "data structures",
+            "algorithmic evaluation",
+            "analysis and evaluation of algorithms",
+            "Algorithms",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Search Algorithms",
+            "Basic Sorting Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithms",
+              "algorithmic evaluation",
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "analysis and evaluation of algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "algorithms"
+            ],
+            "SC6205_CLO_L3": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Algorithms"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers fundamental algorithms and design strategies (greedy, divide and conquer), but these are general-purpose algorithmic techniques. It does not cover machine learning techniques, predictive modeling, or pattern recognition as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1"
+        ],
+        "llm_evidence_quote": "Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+          "skill_label": "use data processing techniques",
+          "skill_description": "Gather, process and analyse relevant data and information, properly store and update data and represent figures and data using charts and statistical diagrams.",
+          "concept_type": "skill",
+          "score_rrf": 0.3037920289934243,
+          "score_rerank": 0.9721314907073975,
+          "combined_score": 0.8384635983646028,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Sorting Methods",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures",
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 4,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on algorithmic problem solving and data structure implementation. While it involves processing data through algorithms, it does not teach the broader ESCO competency of 'data processing techniques' which includes data storage, updating, and visual representation (charts/diagrams).",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Lựa chọn, áp dụng được cấu trúc dữ liệu và giải thuật cho bài toán cụ thể."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+          "skill_label": "perform dimensionality reduction",
+          "skill_description": "Reduce the number of variables or features for a dataset in machine learning algorithms through methods such as principal component analysis, matrix factorization, autoencoder methods, and others.",
+          "concept_type": "skill",
+          "score_rrf": 0.2596674173253268,
+          "score_rerank": 0.9695966839790344,
+          "combined_score": 0.8276108306482929,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithms",
+            "algorithm design strategies",
+            "searching",
+            "algorithmic evaluation",
+            "analysis and evaluation of algorithms",
+            "Algorithms",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Sorting Methods",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithms",
+              "algorithm design strategies",
+              "searching"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithms",
+              "algorithmic evaluation"
+            ],
+            "SC6205_CLO_L1": [
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "algorithms"
+            ],
+            "SC6205_CLO_L3": [
+              "algorithms"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Algorithms"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods",
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 7,
+          "esco_extract_rank": 85,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers fundamental data structures and algorithms but does not include machine learning-specific techniques such as dimensionality reduction (e.g., PCA, matrix factorization).",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1"
+        ],
+        "llm_evidence_quote": "Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+          "skill_label": "deliver visual presentation of data",
+          "skill_description": "Create visual representations of data such as charts or diagrams for easier understanding.",
+          "concept_type": "skill",
+          "score_rrf": 0.1985735654275013,
+          "score_rerank": 0.9845594763755798,
+          "combined_score": 0.8273622941859642,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the implementation of data structures and algorithms, not the skill of creating visual representations (charts/diagrams) for data presentation.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L2"
+        ],
+        "llm_evidence_quote": "Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/906323f4-00c4-4c3b-ab5a-8af77be3456e",
+          "skill_label": "create data sets",
+          "skill_description": "Generate a collection of new or existing related data sets that are made up out of separate elements but can be manipulated as one unit.",
+          "concept_type": "skill",
+          "score_rrf": 0.24051114473027646,
+          "score_rerank": 0.9852044582366943,
+          "combined_score": 0.8362657955354108,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Divide and Conquer Strategies",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 38,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the implementation of data structures and algorithms (e.g., lists, trees) for computational problem-solving. It does not teach the creation of 'data sets' in the sense of gathering, organizing, or managing collections of data for analysis or research purposes.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L2",
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+          "skill_label": "create database diagrams",
+          "skill_description": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.19721693736571239,
+          "score_rerank": 0.9864170551300049,
+          "combined_score": 0.8285770315771465,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithm design strategies",
+            "data structures",
+            "algorithmic design strategies",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithm design strategies",
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithmic design strategies",
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "algorithmic design strategies",
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 9,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on data structures (e.g., trees, lists) as programming constructs for algorithms, not on database design, modeling, or the creation of database diagrams (e.g., ER diagrams) used in database management systems.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1",
+          "SC6205_CLO_L2"
+        ],
+        "llm_evidence_quote": "Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/57231a22-4da7-49c8-97b8-75672feadf1e",
+          "skill_label": "manage quantitative data",
+          "skill_description": "Gather, process and present quantitative data. Use the appropriate programs and methods for validating, organising and interpreting data.",
+          "concept_type": "skill",
+          "score_rrf": 0.18766091834091317,
+          "score_rerank": 0.9872345328330994,
+          "combined_score": 0.8273198099346623,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "divide and conquer",
+            "data structures",
+            "analysis",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Data Structures",
+            "Searching Methods",
+            "Sorting Methods",
+            "Divide and Conquer Strategies",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "divide and conquer",
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures",
+              "analysis"
+            ],
+            "SC6205_CLO_L1": [
+              "divide and conquer",
+              "data structures",
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods",
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 18,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches algorithmic efficiency and data structure selection for computational tasks. It does not cover the management of quantitative data, which involves gathering, validating, and interpreting statistical or empirical data sets.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1",
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Lựa chọn, áp dụng được cấu trúc dữ liệu và giải thuật cho bài toán cụ thể."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc",
+          "skill_label": "integrate ICT data",
+          "skill_description": "Combine data from sources to provide unified view of the set of these data.",
+          "concept_type": "skill",
+          "score_rrf": 0.22779017770014087,
+          "score_rerank": 0.9767851233482361,
+          "combined_score": 0.826986134218617,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Divide and Conquer Strategies",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures",
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 19,
+          "dense_rank": 12,
+          "esco_extract_rank": 46,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the implementation and application of data structures and algorithms to solve problems, but it does not cover the specific competency of 'integrating ICT data', which refers to combining data from disparate sources to create a unified view.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Lựa chọn, áp dụng được cấu trúc dữ liệu và giải thuật cho bài toán cụ thể."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+          "skill_label": "perform data mining",
+          "skill_description": "Explore large datasets to reveal patterns using statistics, database systems or artificial intelligence and present the information in a comprehensible way.",
+          "concept_type": "skill",
+          "score_rrf": 0.231364363159986,
+          "score_rerank": 0.973578929901123,
+          "combined_score": 0.8251360165528957,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "sorting",
+            "fundamental data structures",
+            "Data Structures",
+            "Searching Methods",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures",
+              "sorting"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 76,
+          "dense_rank": 3,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental data structures and algorithmic design strategies. It does not cover data mining, which involves exploring large datasets to reveal patterns using statistics or AI.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1"
+        ],
+        "llm_evidence_quote": "Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a",
+          "skill_label": "digital data processing",
+          "skill_description": "Identify, locate, retrieve, store, organise and analyse digital information, judging its relevance and purpose.",
+          "concept_type": "skill",
+          "score_rrf": 0.1980510630867122,
+          "score_rerank": 0.9791699647903442,
+          "combined_score": 0.8229461844496179,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "algorithmic evaluation",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Recursion",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures",
+              "algorithmic evaluation"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Recursion",
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 59,
+          "dense_rank": 6,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the organization and manipulation of digital information through the implementation of data structures (lists, trees, vectors) and algorithms (searching, sorting), which constitutes a core aspect of digital data processing.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L2",
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+          "skill_label": "process data",
+          "skill_description": "Enter information into a data storage and data retrieval system via processes such as scanning, manual keying or electronic data transfer in order to process large amounts of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.19526613192881534,
+          "score_rerank": 0.9785239696502686,
+          "combined_score": 0.8218724021059779,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 27,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the implementation of data structures and algorithms, which is a fundamental computing skill. However, 'processing data' as defined by ESCO refers to the administrative or technical task of entering information into storage/retrieval systems (scanning, manual keying, electronic transfer). The course focuses on the internal logic and structure of data, not the data entry or system-level processing workflows described in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L2"
+        ],
+        "llm_evidence_quote": "Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd",
+          "skill_label": "implement data warehousing techniques",
+          "skill_description": "Apply models and tools such as online analytical processing (OLAP) and Online transaction processing (OLTP), to integrate structured or unstructured data from sources, in order to create a central depository of historical and current data.",
+          "concept_type": "skill",
+          "score_rrf": 0.21588754080161898,
+          "score_rerank": 0.9720787405967712,
+          "combined_score": 0.8208405006377408,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Searching Methods",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 55,
+          "dense_rank": 9,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers fundamental data structures and algorithms. Data warehousing techniques (OLAP, OLTP, data integration) are specialized database management topics that are not covered in this curriculum. There is no evidence of instruction in data warehousing models or tools.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1"
+        ],
+        "llm_evidence_quote": "Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+          "skill_label": "analyse big data",
+          "skill_description": "Collect and evaluate numerical data in large quantities, especially for the purpose of identifying patterns between the data.",
+          "concept_type": "skill",
+          "score_rrf": 0.22302957283320754,
+          "score_rerank": 0.9698965549468994,
+          "combined_score": 0.8205231585241611,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures",
+              "analysis and evaluation of algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 31,
+          "dense_rank": 18,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course teaches algorithmic analysis and evaluation, this is focused on computational complexity (Big O notation) and efficiency of algorithms, not the 'analysis of big data' as defined by ESCO, which involves collecting and identifying patterns in large-scale numerical datasets.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1"
+        ],
+        "llm_evidence_quote": "Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/022dc430-872a-473a-9cf4-fed4895e58ad",
+          "skill_label": "define database physical structure",
+          "skill_description": "Specify the physical configuration of database files on a given media. This consists of in-detail specifications of indexing options, data types and data elements placed in the data dictionary.",
+          "concept_type": "skill",
+          "score_rrf": 0.24435062065932853,
+          "score_rerank": 0.8460820317268372,
+          "combined_score": 0.7257357495133355,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches data structures and algorithms for general problem solving, but does not cover database-specific physical structures, indexing options, or data dictionary management as required by the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.1917310610964626,
+          "score_rerank": 0.833767294883728,
+          "combined_score": 0.705360048126275,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithms",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures",
+              "Algorithms"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 56,
+          "dense_rank": null,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on computer science theory (data structures and algorithms) and does not cover ICT safety, data protection, or digital identity protection.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+          "skill_label": "algorithms",
+          "skill_description": "The self-contained step-by-step sets of operations that carry out calculations, data processing and automated reasoning, usually to solve problems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.45072548700104076,
+          "score_rerank": 0.9864314198493958,
+          "combined_score": 0.8792902332797248,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithms",
+            "binary trees",
+            "analysis and evaluation of algorithms",
+            "greedy algorithms",
+            "Algorithms",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Sorting Methods",
+            "Recursion",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithms",
+              "binary trees"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithms"
+            ],
+            "SC6205_CLO_L1": [
+              "analysis and evaluation of algorithms",
+              "greedy algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "algorithms"
+            ],
+            "SC6205_CLO_L3": [
+              "algorithms"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Algorithms",
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Recursion"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the definition, analysis, design strategies, and implementation of algorithms, which directly aligns with the ESCO knowledge definition.",
+        "llm_evidence_ids": [
+          "SC6205_CLO_L1",
+          "SC6205_CLO_L2",
+          "SC6205_CLO_L3"
+        ],
+        "llm_evidence_quote": "Explain the concepts of data structures and algorithms, analysis and evaluation of algorithms, and algorithmic design strategies such as recursion, divide and conquer, and greedy algorithms."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4065129042911203,
+          "score_rerank": 0.9819341897964478,
+          "combined_score": 0.8668499326953824,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Sorting Methods",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods",
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental data structures and algorithms for general programming. It does not cover data warehousing, which involves specific architectures for large-scale data storage, analysis, and reporting (e.g., ETL, OLAP, data marts).",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+          "skill_label": "data models",
+          "skill_description": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3575667578852027,
+          "score_rerank": 0.9877099990844727,
+          "combined_score": 0.8616813508446187,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 32,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the construction and selection of data structures (linear lists, trees, vectors), which are fundamental techniques for structuring data elements and defining relationships between them, aligning with the knowledge of data models.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN",
+          "SC6205_CLO_L1",
+          "SC6205_BAIHOC_L10",
+          "SC6205_BAIHOC_L11",
+          "SC6205_BAIHOC_L12"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...)... cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339",
+          "skill_label": "information structure",
+          "skill_description": "The type of infrastructure which defines the format of data: semi-structured, unstructured and structured.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3406227100081993,
+          "score_rerank": 0.973419725894928,
+          "combined_score": 0.8468603227175823,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "binary trees",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Recursion",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures",
+              "binary trees"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Recursion"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches algorithmic data structures (in-memory structures), not the broader concept of 'information structure' which refers to the classification of data as structured, semi-structured, or unstructured in the context of information systems and data management.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+          "skill_label": "information categorisation",
+          "skill_description": "The process of classifying the information into categories and showing relationships between the data for some clearly defined purposes.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2636998691706489,
+          "score_rerank": 0.9758289456367493,
+          "combined_score": 0.8334031303435292,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "divide and conquer",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Divide and Conquer Strategies",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures",
+              "divide and conquer"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures",
+              "divide and conquer"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Divide and Conquer Strategies"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 68,
+          "dense_rank": 1,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches data structures and algorithms, which are methods for organizing and processing data. However, 'information categorisation' as defined by ESCO refers to the process of classifying information into categories and showing relationships between data for specific purposes (e.g., taxonomy, metadata management). The course does not cover information classification or categorization systems.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+          "skill_label": "data science",
+          "skill_description": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.30416207964755076,
+          "score_rerank": 0.9825865626335144,
+          "combined_score": 0.8469016660363218,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithms",
+            "data structures",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Algorithms",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "analysis and evaluation of algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "algorithms",
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Algorithms",
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 26,
+          "esco_extract_rank": 22,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "Data science involves big data, machine learning, and predictive modeling for business decisions. While this course teaches fundamental data structures and algorithms that are used in data science, it does not teach the field of data science itself, nor does it cover machine learning or predictive analytics.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+          "skill_label": "unstructured data",
+          "skill_description": "The information that is not arranged in a pre-defined manner or does not have a pre-defined data model and is difficult to understand and find patterns in without using techniques such as data mining.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.28010677334648704,
+          "score_rerank": 0.980411171913147,
+          "combined_score": 0.8403502921998149,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Sorting Methods",
+            "Recursion",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Recursion"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 30,
+          "dense_rank": 4,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on structured data types (linear lists, trees, vectors) and algorithms to manipulate them. It does not address unstructured data (e.g., text, images, audio) or the specific techniques required to handle or mine such data.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+          "skill_label": "data mining",
+          "skill_description": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.32786474572397445,
+          "score_rerank": 0.966985821723938,
+          "combined_score": 0.8391616065239453,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "algorithms",
+            "Data Structures",
+            "Algorithms",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures",
+              "algorithms"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures",
+              "Algorithms"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 6,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental data structures and algorithmic design strategies. While these are foundational to computer science, the course does not cover data mining methods such as machine learning, statistical analysis, or database-driven knowledge extraction as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides students with foundational knowledge of data structures (linear lists, trees, binary trees, etc.), algorithms (sorting, searching, etc.), algorithm design strategies (recursion, greedy algorithms, divide and conquer, etc.), and methods for selecting and constructing data structures for specific problems"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+          "skill_label": "resource description framework query language",
+          "skill_description": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.29108412122178184,
+          "score_rerank": 0.9744220972061157,
+          "combined_score": 0.837754502009249,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithms",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Search Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures",
+              "Algorithms"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 84,
+          "dense_rank": 7,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general data structures and algorithms. It does not provide instruction on the Resource Description Framework (RDF) or specific query languages like SPARQL.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides students with foundational knowledge of data structures (linear lists, trees, binary trees, etc.), algorithms (sorting, searching, etc.), algorithm design strategies (recursion, greedy algorithms, divide and conquer, etc.)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+          "skill_label": "software architecture models",
+          "skill_description": "The set of structures and models needed to understand or describe the software system, including the software elements, the relations between them and the properties of both elements and relations.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24398055268910823,
+          "score_rerank": 0.9851691722869873,
+          "combined_score": 0.8369314483674115,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 57,
+          "esco_extract_rank": 26,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers data structures and algorithms at a low-level implementation and design strategy perspective. It does not address software architecture models, which involve high-level system structures, components, and their relationships.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides students with foundational knowledge of data structures (linear lists, trees, binary trees, etc.), algorithms (sorting, searching, etc.), algorithm design strategies (recursion, greedy algorithms, divide and conquer, etc.)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/778ca7ad-6c5d-4868-9b96-a7777dca799c",
+          "skill_label": "ICT help platforms",
+          "skill_description": "The platforms for delivering help systems for operating systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20970132617901663,
+          "score_rerank": 0.8510878086090088,
+          "combined_score": 0.7228105121230104,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithms",
+            "data structures",
+            "fundamental data structures",
+            "Algorithms",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "algorithms",
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Algorithms",
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 39,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental computer science theory (data structures and algorithms). It does not cover operating system help platforms or user assistance systems.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+          "skill_label": "N1QL",
+          "skill_description": "The computer language N1QL is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the software company Couchbase.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.18430255094954123,
+          "score_rerank": 0.8569708466529846,
+          "combined_score": 0.7224371875122959,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L08",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L13",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "linear lists",
+            "greedy algorithms",
+            "fundamental data structures",
+            "Data Structures",
+            "Searching Methods",
+            "Recursion",
+            "Greedy Strategy",
+            "Search Algorithms",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Comprehensive Exercises",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures",
+              "linear lists"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures",
+              "greedy algorithms"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Recursion"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L08": [
+              "Search Algorithms"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L13": [
+              "Comprehensive Exercises"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 60,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general data structures and algorithms. It does not teach N1QL or any specific database query language.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ba1b0441-a6b8-4e57-8ccc-871012f63e42",
+          "skill_label": "trading software",
+          "skill_description": "The finance and trading integrated software solutions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19820202260848324,
+          "score_rerank": 0.843347430229187,
+          "combined_score": 0.7143183487050464,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L09",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12",
+            "SC6205_BAIHOC_L04",
+            "SC6205_BAIHOC_L05"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithm design strategies",
+            "linear lists",
+            "algorithms",
+            "data structures",
+            "analysis and evaluation of algorithms",
+            "fundamental data structures",
+            "Algorithms",
+            "Data Structures",
+            "Algorithm Design Strategies",
+            "Sorting Methods",
+            "Searching Methods",
+            "Greedy Strategy",
+            "Basic Sorting Algorithms",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure",
+            "Linear Lists",
+            "Binary Trees"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "algorithm design strategies",
+              "linear lists"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "analysis and evaluation of algorithms",
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "algorithms",
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "algorithms",
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Algorithms",
+              "Data Structures"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Sorting Methods",
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L09": [
+              "Basic Sorting Algorithms"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ],
+            "SC6205_BAIHOC_L04": [
+              "Linear Lists"
+            ],
+            "SC6205_BAIHOC_L05": [
+              "Binary Trees"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 21,
+          "esco_extract_rank": 15,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches fundamental algorithmic concepts. It does not cover finance or trading-specific software solutions.",
+        "llm_evidence_ids": [
+          "SC6205_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+          "skill_label": "data ethics",
+          "skill_description": "The subfield of ethics that assess whether data practices are considerable ethical. It assesses processes such as collecting, analysing and disseminating structured and unstructured data that might negatively impact the society.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2008441420739863,
+          "score_rerank": 0.7806983590126038,
+          "combined_score": 0.6647275156248803,
+          "evidence_ids": [
+            "SC6205_MOTA_MAIN",
+            "SC6205_MUCTIEU_G1",
+            "SC6205_CLO_L1",
+            "SC6205_CLO_L2",
+            "SC6205_CLO_L3",
+            "SC6205_BAIHOC_L01",
+            "SC6205_BAIHOC_L02",
+            "SC6205_BAIHOC_L03",
+            "SC6205_BAIHOC_L06",
+            "SC6205_BAIHOC_L07",
+            "SC6205_BAIHOC_L10",
+            "SC6205_BAIHOC_L11",
+            "SC6205_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data structures",
+            "fundamental data structures",
+            "Data Structures",
+            "Algorithms",
+            "Algorithm Design Strategies",
+            "Searching Methods",
+            "Recursion",
+            "Greedy Strategy",
+            "Vector Data Structure",
+            "List Data Structure",
+            "Binary Tree Data Structure"
+          ],
+          "evidence_mentions": {
+            "SC6205_MOTA_MAIN": [
+              "data structures"
+            ],
+            "SC6205_MUCTIEU_G1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L1": [
+              "data structures"
+            ],
+            "SC6205_CLO_L2": [
+              "fundamental data structures"
+            ],
+            "SC6205_CLO_L3": [
+              "data structures"
+            ],
+            "SC6205_BAIHOC_L01": [
+              "Data Structures",
+              "Algorithms"
+            ],
+            "SC6205_BAIHOC_L02": [
+              "Algorithm Design Strategies"
+            ],
+            "SC6205_BAIHOC_L03": [
+              "Searching Methods"
+            ],
+            "SC6205_BAIHOC_L06": [
+              "Recursion"
+            ],
+            "SC6205_BAIHOC_L07": [
+              "Greedy Strategy"
+            ],
+            "SC6205_BAIHOC_L10": [
+              "Vector Data Structure"
+            ],
+            "SC6205_BAIHOC_L11": [
+              "List Data Structure"
+            ],
+            "SC6205_BAIHOC_L12": [
+              "Binary Tree Data Structure"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 24,
+          "dense_rank": 44,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses exclusively on the technical implementation and design of data structures and algorithms. There is no evidence in the course objectives, learning outcomes, or syllabus modules that addresses the ethical implications, societal impact, or data practices related to data ethics.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      }
+    ]
+  }
+}

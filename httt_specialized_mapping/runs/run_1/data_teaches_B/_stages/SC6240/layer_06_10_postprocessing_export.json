@@ -1,0 +1,3426 @@
+{
+  "course_code": "SC6240",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2164e860-7f20-48bc-b98c-5d9f8a561550",
+      "preferred_label": "design computer network",
+      "skill_type": "skill/competence",
+      "confidence": 0.9008126656327469,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "local area networks; network system design processes; network standards"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models; network architectures; network standards"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes; network devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises; computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; designing basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes; network devices"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Subnetting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Cable Crimping Techniques; Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Practical Installation of Windows Server and Active Directory Services\nVietnamese: Thực hành cải đặt Windows Server và dịch vụ Active Directory",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Windows Server Installation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DNS Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Network Resource Sharing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 62,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9925534129142761
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      "llm_reasoning": "The course explicitly includes learning outcomes and practical modules focused on designing network topologies and network systems, which directly aligns with the ESCO skill of developing and planning ICT networks."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/acf0a78c-f4e3-4bd9-a5cc-9cf4791b3b95",
+      "preferred_label": "implement a virtual private network",
+      "skill_type": "skill/competence",
+      "confidence": 0.8603235793618321,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "local area networks; network protocols"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models; network architectures"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises; computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; administering basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network devices"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Media Access Methods; Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DHCP Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Access Control Management; Network Resource Sharing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 5,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9757559299468994
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_BAIHOC_L01",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes"
+      },
+      "llm_reasoning": "The course covers fundamental computer network architecture, design, and administration, but there is no evidence of instruction or practice regarding the implementation of Virtual Private Networks (VPNs)."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/8fa840f7-e66a-4370-8e6d-7d554260c31c",
+      "preferred_label": "forecast future ICT network needs",
+      "skill_type": "skill/competence",
+      "confidence": 0.8567701656326391,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "network topologies; building a network system; sharing network resources"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network devices; network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises; computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; designing basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network devices; network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network Devices; Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DNS Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Network Resource Sharing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 12,
+        "dense_rank": 7,
+        "esco_extract_skill_rank": 75,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9854668378829956
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L1"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      "llm_reasoning": "The course teaches network design for small and medium-sized enterprises, but it does not cover the specific skill of forecasting future ICT network needs, such as traffic analysis or growth estimation."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "preferred_label": "design information system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8401165560846318,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "network system design processes; building a network system"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network architectures"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises; computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; designing basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "OSI Model"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 10,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 71,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9883003234863281
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "English: Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      "llm_reasoning": "The course explicitly teaches the design of network topologies and network systems, which is a fundamental component of designing the network infrastructure layer of an information system."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5",
+      "preferred_label": "maintain ICT system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8483012229276037,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "network system design processes; building a network system"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models; network standards"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises; computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; administering basic network systems; designing basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Practical Installation of Windows Server and Active Directory Services\nVietnamese: Thực hành cải đặt Windows Server và dịch vụ Active Directory",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Windows Server Installation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Practical Management of User Accounts and Group Accounts\nVietnamese: Thực hành Quản lý tài khoản người dùng, tài khoản nhóm",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "User Accounts Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Network Resource Sharing; Access Control Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 13,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9627810120582581
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L2",
+          "SC6240_BAIHOC_L13",
+          "SC6240_BAIHOC_L14"
+        ],
+        "quote": "trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng."
+      },
+      "llm_reasoning": "The course teaches the administration of network systems, specifically covering user account management, resource sharing, and Windows Server administration, which are core components of maintaining an ICT system."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/02058de6-4b98-449f-8a45-8588b0eb2446",
+      "preferred_label": "network engineering",
+      "skill_type": "knowledge",
+      "confidence": 0.8850968791304135,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models; network architectures"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network devices; network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; administering basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network devices; network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Subnetting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network Devices; Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DNS Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Network Resource Sharing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9767783880233765
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      "llm_reasoning": "The course explicitly teaches network system design processes, network topologies, and the deployment of network services, which are central to the field of network engineering."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/d78dedfc-21d2-45fd-ba05-e56b7a8865e6",
+      "preferred_label": "network standards",
+      "skill_type": "knowledge",
+      "confidence": 0.8832755706316748,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "network standards; network topologies"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network standards; network devices"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises; computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; administering basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network devices"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DHCP Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Network Resource Sharing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9919101595878601
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_MUCTIEU_MT2",
+          "SC6240_BAIHOC_L02"
+        ],
+        "quote": "Train students in skills to recognize network models, network architectures, network standards, and network devices."
+      },
+      "llm_reasoning": "The course explicitly includes 'Network Standards' in its objectives (MT2) and dedicates a specific module (L02) to 'Network Standards and the OSI Model', confirming it teaches this knowledge."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "preferred_label": "business ICT systems",
+      "skill_type": "knowledge",
+      "confidence": 0.8713035529137126,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "network system design processes; local area networks"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network devices"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network devices; network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems; administering basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network devices; network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards; OSI Model"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network Devices; Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Practical Installation of Windows Server and Active Directory Services\nVietnamese: Thực hành cải đặt Windows Server và dịch vụ Active Directory",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Windows Server Installation; Active Directory Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DNS Services; DHCP Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Practical Management of User Accounts and Group Accounts\nVietnamese: Thực hành Quản lý tài khoản người dùng, tài khoản nhóm",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "User Accounts Management; Group Accounts Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Network Resource Sharing; Access Control Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 17,
+        "esco_extract_skill_rank": 18,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9799169898033142
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      "llm_reasoning": "The course teaches the design and administration of network systems (a core component of business ICT systems) specifically for small and medium-sized enterprises, which directly supports the knowledge of business ICT network solutions."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "preferred_label": "Prototyping development",
+      "skill_type": "knowledge",
+      "confidence": 0.7486530793469824,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "OSI model; architecture; network system design processes"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network architectures"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network topologies for small and medium-sized enterprises"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "OSI Model; Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Media Access Methods"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Practical Installation of Windows Server and Active Directory Services\nVietnamese: Thực hành cải đặt Windows Server và dịch vụ Active Directory",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Active Directory Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DHCP Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Practical Management of User Accounts and Group Accounts\nVietnamese: Thực hành Quản lý tài khoản người dùng, tài khoản nhóm",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Group Accounts Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Access Control Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 10,
+        "dense_rank": 52,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8644324541091919
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Practical Network System Design"
+      },
+      "llm_reasoning": "The course covers network system design, but there is no evidence that it teaches or supports 'prototyping development' as a software development methodology. Prototyping in software engineering is a specific iterative design process for applications, which is outside the scope of this network infrastructure course."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+      "preferred_label": "incremental development",
+      "skill_type": "knowledge",
+      "confidence": 0.728694084837782,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "OSI model; network standards"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models; network architectures"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "OSI Model; Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L11",
+          "text": "English: Practical Installation of Windows Server and Active Directory Services\nVietnamese: Thực hành cải đặt Windows Server và dịch vụ Active Directory",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Windows Server Installation"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DNS Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Practical Management of User Accounts and Group Accounts\nVietnamese: Thực hành Quản lý tài khoản người dùng, tài khoản nhóm",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "User Accounts Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Access Control Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 58,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8429824113845825
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_BAIHOC_L10"
+        ],
+        "quote": "Practical Network System Design"
+      },
+      "llm_reasoning": "The course covers network system design, but there is no evidence that it teaches or supports 'incremental development' as a software development methodology. Incremental development is a specific software lifecycle model, which is not addressed in the provided curriculum."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/a4346013-a967-4a58-a533-6b32ad1364c5",
+      "preferred_label": "data protection",
+      "skill_type": "knowledge",
+      "confidence": 0.7092748882071062,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "protocols; local area networks"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network standards; network architectures"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "IPv4 Addressing"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Characteristics and Basic Architecture of Local Area Networks\nVietnamese: Đặc trung và cấu trúc cơ bản của mạng cục bộ",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Characteristics and Basic Architecture of Local Area Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Media Access Methods"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L12",
+          "text": "English: Practical Installation of DHCP and DNS Services\nVietnamese: Thực hành cải đặt dịch vụ DHCP, DNS",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "DHCP Services"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L13",
+          "text": "English: Practical Management of User Accounts and Group Accounts\nVietnamese: Thực hành Quản lý tài khoản người dùng, tài khoản nhóm",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "User Accounts Management; Group Accounts Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Access Control Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 12,
+        "esco_extract_skill_rank": 24,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8244408965110779
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_CLO_L2"
+        ],
+        "quote": "Demonstrate professional responsibility and ethics in deploying, designing, and administering basic network systems in compliance with legal principles."
+      },
+      "llm_reasoning": "The course covers professional ethics and legal compliance in network administration, but it does not provide instruction on the specific principles, regulations, or protocols of data protection (e.g., GDPR, privacy laws, data encryption standards)."
+    },
+    {
+      "course_code": "SC6240",
+      "course_title": "Computer network",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/2891f0dc-4426-4a9a-8fbb-db4fb0a66f91",
+      "preferred_label": "Nessus",
+      "skill_type": "knowledge",
+      "confidence": 0.6925815929254139,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system. Upon completion of the course, students will understand the process of building a network system, managing user accounts, and sharing network resources.\nVietnamese: Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính (kiến trúc, hình trạng mạng, giao thức, đường truyền...); các chuẩn mạng và mô hình OSI; cung cấp thông tin về một số giao thức mạng; kiến thức chung về mạng cục bộ và quy trình thiết kế một hệ thống mạng; trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng.",
+          "meta": {
+            "matched_mention": "building a network system; OSI model; network operating system"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: The course equips students with knowledge of computer networks.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mạng máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer networks"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Train students in skills to recognize network models, network architectures, network standards, and network devices.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng nhận biết các mô hình, cấu trúc mạng, các chuẩn mạng và thiết bị mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network models; network devices"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "matched_mention": "network system design processes; network devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Final exam\nVietnamese: Cuối kỳ",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "computer network knowledge"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Regular 2\nVietnamese: Thường xuyên 2",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "deploying basic network systems"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": null,
+          "text": "English: Network devices, network system design processes.\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "network system design processes; network devices"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Networks\nVietnamese: Tổng quan về mạng máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Computer Networks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Network Standards and the OSI Model\nVietnamese: Các chuẩn mạng và mô hình OSI",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Standards; OSI Model"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Introduction to Network Protocols\nVietnamese: Giới thiệu một số giao thức mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Protocols"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Subnetting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Practical Identification of Network Topologies\nVietnamese: Thực hành nhận biết các mô hình mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Topologies"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Network Devices and Network System Design Processes\nVietnamese: Các thiết bị mạng, quy trình thiết kế hệ thống mạng.",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Network System Design Processes; Network Devices"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Media Access Methods and Windows Server Network Operating System\nVietnamese: Các phương pháp truy cập đường truyền và hệ điều hành mạng Windows Server",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L2"
+            ],
+            "matched_mention": "Windows Server Network Operating System"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical Exploration of Network Devices and Network Cable Crimping Techniques\nVietnamese: Thực hành tìm hiểu các thiết bị mạng, kỹ thuật bấm dây mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network Devices; Network Cable Crimping Techniques"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Network System Design\nVietnamese: Thực hành thiết kế hệ thống mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Network System Design"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L14",
+          "text": "English: Practical Management of Access Control and Network Resource Sharing\nVietnamese: Thực hành Quản lý truy cập, chia sẻ tài nguyên trên mạng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Access Control Management"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 10,
+        "esco_extract_skill_rank": 8,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8052305579185486
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6240_BAIHOC_L09",
+          "SC6240_BAIHOC_L14"
+        ],
+        "quote": "Practical Exploration of Network Devices and Network Cable Crimping Techniques"
+      },
+      "llm_reasoning": "The course covers network hardware and basic administration, but there is no mention of Nessus or any specific vulnerability scanning tools used for security testing."
+    }
+  ]
+}

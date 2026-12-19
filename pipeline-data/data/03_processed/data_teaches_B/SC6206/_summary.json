@@ -1,0 +1,285 @@
+{
+  "course_code": "SC6206",
+  "course_title": "Database",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 24,
+    "skill_count": 9,
+    "knowledge_count": 15,
+    "tier_distribution": {
+      "PRIMARY": 24,
+      "SECONDARY": 0,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "operate relational database management system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+      "confidence": 0.7943613328387071,
+      "cross_encoder_score": 0.9919866323471069,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers relational data models, SQL data query language, data definition and manipulation languages, and exploiting databases, which directly relate to operating relational database management systems."
+    },
+    {
+      "preferred_label": "manage database",
+      "esco_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+      "confidence": 0.7927717241826799,
+      "cross_encoder_score": 0.9893208742141724,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course content explicitly includes applying database design schemes, models, functional dependencies, query languages (SQL and relational algebra), and normalization to develop databases."
+    },
+    {
+      "preferred_label": "design database scheme",
+      "esco_uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+      "confidence": 0.7819351608194597,
+      "cross_encoder_score": 0.9867551922798157,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly covers database design, Entity-Relationship modeling, mapping ERDs to relational models, relational schemas, and normalization forms to improve database design quality."
+    },
+    {
+      "preferred_label": "use query languages",
+      "esco_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+      "confidence": 0.7815332249398635,
+      "cross_encoder_score": 0.993834376335144,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course content explicitly covers SQL data query language, relational algebra operations, and constructing queries using relational algebra and SQL."
+    },
+    {
+      "preferred_label": "create database diagrams",
+      "esco_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+      "confidence": 0.7725711941680788,
+      "cross_encoder_score": 0.9934819340705872,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 9,
+      "llm_reasoning": "The course content includes Entity-Relationship (ER) modeling, mapping ER models to relational models, and database design processes."
+    },
+    {
+      "preferred_label": "use databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+      "confidence": 0.7648007443963258,
+      "cross_encoder_score": 0.9819555878639221,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers foundational knowledge of databases, relational data models, data definition and manipulation languages, and exploiting/managing databases in information systems."
+    },
+    {
+      "preferred_label": "write database documentation",
+      "esco_uri": "http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c",
+      "confidence": 0.7611449014634704,
+      "cross_encoder_score": 0.9892889261245728,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course content covers fundamental concepts, relational models, SQL, ER modeling, and normalization, but does not mention developing end-user database documentation."
+    },
+    {
+      "preferred_label": "design database in the cloud",
+      "esco_uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+      "confidence": 0.7623221804326955,
+      "cross_encoder_score": 0.982084333896637,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The provided course content focuses on fundamental database concepts, relational models, SQL, and normalization, without any mention of cloud infrastructure or cloud-based database design."
+    },
+    {
+      "preferred_label": "define database physical structure",
+      "esco_uri": "http://data.europa.eu/esco/skill/022dc430-872a-473a-9cf4-fed4895e58ad",
+      "confidence": 0.7469794758214643,
+      "cross_encoder_score": 0.9631648063659668,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 12,
+      "llm_reasoning": "While the course covers database design, normalization, and data definition languages, the specific physical configuration, indexing options, and storage media details of the physical structure are not explicitly mentioned in the content."
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "data models",
+      "esco_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+      "confidence": 0.8034201789151509,
+      "cross_encoder_score": 0.9913135170936584,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course content explicitly mentions teaching popular data models, the relational data model, Entity-Relationship (ER) models, and database design techniques."
+    },
+    {
+      "preferred_label": "resource description framework query language",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "confidence": 0.7962005613314533,
+      "cross_encoder_score": 0.9878250360488892,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course content focuses on relational algebra, SQL, and database normalization, but does not mention the Resource Description Framework (RDF) or SPARQL."
+    },
+    {
+      "preferred_label": "data warehouse",
+      "esco_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+      "confidence": 0.7918699946414299,
+      "cross_encoder_score": 0.9881626963615417,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers foundational databases, relational models, and normalization, but there is no mention of data warehouses or data marts in the course content."
+    },
+    {
+      "preferred_label": "query languages",
+      "esco_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+      "confidence": 0.7944801775658017,
+      "cross_encoder_score": 0.9909437298774719,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly covers the SQL data query language, relational algebra operations, and using relational algebra in data querying."
+    },
+    {
+      "preferred_label": "database",
+      "esco_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+      "confidence": 0.788630040701928,
+      "cross_encoder_score": 0.9864575266838074,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers fundamental knowledge of databases, data models, relational models, and database design."
+    },
+    {
+      "preferred_label": "data mining",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "confidence": 0.7872980936829274,
+      "cross_encoder_score": 0.9724813103675842,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "There is no mention of data mining, machine learning, or artificial intelligence methods to extract content from datasets in the course content."
+    },
+    {
+      "preferred_label": "database management systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "confidence": 0.7820793436503959,
+      "cross_encoder_score": 0.9833477139472961,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers foundational knowledge of databases, SQL data query language, data definition and manipulation languages, implying the use of database management systems to exploit and manage databases."
+    },
+    {
+      "preferred_label": "SPARQL",
+      "esco_uri": "http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3",
+      "confidence": 0.775148318556477,
+      "cross_encoder_score": 0.9716172218322754,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course mentions SQL and relational algebra for querying, but there is no mention of SPARQL."
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.7728212727198893,
+      "cross_encoder_score": 0.9892776012420654,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course explicitly covers Entity-Relationship (ER) models, mapping ERDs to relational models, database design, relational schema normalization, and designing logical/physical structures."
+    },
+    {
+      "preferred_label": "N1QL",
+      "esco_uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+      "confidence": 0.7655318640776803,
+      "cross_encoder_score": 0.9568584561347961,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers standard SQL and relational databases, but does not mention N1QL or Couchbase."
+    },
+    {
+      "preferred_label": "LDAP",
+      "esco_uri": "http://data.europa.eu/esco/skill/a57a54b6-2f2e-43e4-9621-b52f4a63cb08",
+      "confidence": 0.7555038229008539,
+      "cross_encoder_score": 0.9752952456474304,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on relational models, SQL, and relational algebra, but does not cover LDAP."
+    },
+    {
+      "preferred_label": "interfacing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+      "confidence": 0.7504841053184086,
+      "cross_encoder_score": 0.9719975590705872,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course content covers database design, data models, and normalization, but does not explicitly address interfacing techniques between models and components."
+    },
+    {
+      "preferred_label": "MarkLogic",
+      "esco_uri": "http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef",
+      "confidence": 0.7548975365770338,
+      "cross_encoder_score": 0.9643862843513489,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 13,
+      "llm_reasoning": "The course content focuses exclusively on the relational data model, relational algebra, SQL, and normalization, with no mention of MarkLogic or NoSQL systems."
+    },
+    {
+      "preferred_label": "NoSQL",
+      "esco_uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+      "confidence": 0.7544533173870341,
+      "cross_encoder_score": 0.9807784557342529,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 11,
+      "llm_reasoning": "The course content explicitly focuses on relational databases, relational models, and SQL, and does not cover NoSQL databases."
+    },
+    {
+      "preferred_label": "Oracle Relational Database",
+      "esco_uri": "http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655",
+      "confidence": 0.7149764945176195,
+      "cross_encoder_score": 0.8971243500709534,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 12,
+      "llm_reasoning": "While the course covers relational databases and SQL, there is no specific mention of the Oracle Rdb database management system in the provided content."
+    }
+  ],
+  "schema_version": "3.0"
+}

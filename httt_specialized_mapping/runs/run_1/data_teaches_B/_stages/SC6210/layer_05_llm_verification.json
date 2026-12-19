@@ -1,0 +1,2484 @@
+{
+  "course_code": "SC6210",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+          "skill_label": "use object-oriented programming",
+          "skill_description": "Utilise specialised ICT tools for programming paradigm based on the concept of objects, which can contain data in the form of fields and code in the form of procedures. Use programming languages which support this method such as JAVA and C++.",
+          "concept_type": "skill",
+          "score_rrf": 0.3396257866762597,
+          "score_rerank": 0.9735283851623535,
+          "combined_score": 0.8467478654651348,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "object-oriented programming principles",
+            "database connectivity and manipulation",
+            "C# language",
+            ".NET technology foundation",
+            "object-oriented programming",
+            "Visual Studio",
+            ".NET platform",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Data Query and Processing"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "object-oriented programming principles",
+              "database connectivity and manipulation"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "C# language",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "object-oriented programming",
+              "C# language"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio"
+            ],
+            "SC6210_CLO_L1": [
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Data Query and Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly lists object-oriented programming as a core learning objective and includes dedicated modules (L03, L04) for teaching and practicing object-oriented programming with C#.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT2",
+          "SC6210_BAIHOC_L03",
+          "SC6210_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge of Microsoft .NET technology, C# language, object-oriented programming, WPF graphical user interface development, and database access with Entity Framework Core."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+          "skill_label": "create software design",
+          "skill_description": "Transpose a series of requirements into a clear and organised software design.",
+          "concept_type": "skill",
+          "score_rrf": 0.2275210597901223,
+          "score_rerank": 0.881248414516449,
+          "combined_score": 0.7505029435711836,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software copyrights",
+            "user interface building techniques",
+            "desktop application development techniques",
+            "WPF graphical user interface development",
+            "design and deployment of complete desktop applications",
+            "software solution design",
+            "software solution",
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming with C#",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "software copyrights",
+              "user interface building techniques"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 2,
+          "esco_extract_rank": 50,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives and learning outcomes explicitly state that students are trained in the design and deployment of software applications, which supports the competency of creating software designs.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_CLO_L1"
+        ],
+        "llm_evidence_quote": "Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+          "skill_label": "design application interfaces",
+          "skill_description": "Create and program application interfaces, their operations, inputs and outputs and underlying types.",
+          "concept_type": "skill",
+          "score_rrf": 0.30148231441100515,
+          "score_rerank": 0.8441386222839355,
+          "combined_score": 0.7356073607093495,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12",
+            "SC6210_BAIHOC_L13"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database connectivity and manipulation",
+            "user interface building techniques",
+            "desktop application development techniques",
+            "WPF graphical user interface development",
+            "design and deployment of complete desktop applications",
+            "software solution design",
+            "software solution",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core",
+            "WPF and EF Core Integration Practice",
+            "Comprehensive Practice and Review"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "database connectivity and manipulation",
+              "user interface building techniques"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ],
+            "SC6210_BAIHOC_L13": [
+              "Comprehensive Practice and Review"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes multiple modules (L07, L08, L09) specifically focused on GUI development using WPF, which directly supports the skill of designing application interfaces.",
+        "llm_evidence_ids": [
+          "SC6210_BAIHOC_L07",
+          "SC6210_BAIHOC_L08",
+          "SC6210_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "WPF Overview, GUI Development & Data Binding"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+          "skill_label": "use functional programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code which treats computation as the evaluation of mathematical functions and seeks to avoid state and mutable data. Use programming languages which support this method such as LISP, PROLOG and Haskell.",
+          "concept_type": "skill",
+          "score_rrf": 0.23514634912170038,
+          "score_rerank": 0.8534693121910095,
+          "combined_score": 0.7298047195771478,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "object-oriented programming principles",
+            "user interface building techniques",
+            "desktop application development techniques",
+            "object-oriented programming",
+            "C# language",
+            "Visual Studio",
+            "self-study",
+            "software solution design",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "object-oriented programming principles",
+              "user interface building techniques"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "object-oriented programming",
+              "C# language"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "self-study"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 4,
+          "esco_extract_rank": 26,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on object-oriented programming with C# and the .NET framework. There is no evidence of instruction or practice in functional programming paradigms, concepts, or languages.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+          "skill_label": "object-oriented modelling",
+          "skill_description": "The object-oriented paradigm, which is based on classes, objects, methods and interfaces and their application in software design and analysis, programming organisation and techniques.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.34073908484289284,
+          "score_rerank": 0.9831153750419617,
+          "combined_score": 0.8546401170021479,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_CLO_L1",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12",
+            "SC6210_BAIHOC_L13"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "object-oriented programming principles",
+            "database connectivity and manipulation",
+            "desktop application development techniques",
+            "Entity Framework Core",
+            ".NET technology foundation",
+            "object-oriented programming",
+            "Microsoft .NET technology",
+            "design and deployment of complete desktop applications",
+            "software solution design",
+            ".NET platform",
+            "C# Programming Language",
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "WPF and EF Core Integration Practice",
+            "Comprehensive Practice and Review"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "object-oriented programming principles",
+              "database connectivity and manipulation"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              "Entity Framework Core",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "object-oriented programming",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications",
+              "Entity Framework Core"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design",
+              ".NET platform"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language",
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ],
+            "SC6210_BAIHOC_L13": [
+              "Comprehensive Practice and Review"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 17,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly lists object-oriented programming as a core component of its curriculum, supported by specific modules (L03, L04) and course objectives (MT2, MOTA_MAIN) that define the teaching of these principles.",
+        "llm_evidence_ids": [
+          "SC6210_MOTA_MAIN",
+          "SC6210_MUCTIEU_MT2",
+          "SC6210_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge of Microsoft .NET technology, C# language, object-oriented programming, WPF graphical user interface development, and database access with Entity Framework Core."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+          "skill_label": "integrated development environment software",
+          "skill_description": "The suite of software development tools for writing programs, such as compiler, debugger, code editor, code highlights, packaged in a unified user interface, such as Visual Studio or Eclipse.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.46046994434386734,
+          "score_rerank": 0.9343187212944031,
+          "combined_score": 0.8395489659042961,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "user interface building techniques",
+            "Windows Presentation Foundation (WPF)",
+            "desktop application development techniques",
+            ".NET technology foundation",
+            "WPF graphical user interface development",
+            "Microsoft .NET technology",
+            "Visual Studio",
+            "Entity Framework Core",
+            "software copyrights",
+            "software solution design",
+            ".NET platform",
+            "software solution",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "user interface building techniques",
+              "Windows Presentation Foundation (WPF)"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio",
+              "Entity Framework Core"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the use of professional development tools like Visual Studio, which is a primary example of an Integrated Development Environment (IDE) as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core, applying professional development tools (Visual Studio, SQL Server)."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+          "skill_label": "computer programming",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms (e.g. object oriented programming, functional programming) and of programming languages.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3475204974893942,
+          "score_rerank": 0.9709629416465759,
+          "combined_score": 0.8462744528151396,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "object-oriented programming principles",
+            "database connectivity and manipulation",
+            "ethical and legal principles",
+            "desktop application development techniques",
+            ".NET technology foundation",
+            "object-oriented programming",
+            "WPF graphical user interface development",
+            "design and deployment of complete desktop applications",
+            "Visual Studio",
+            "software solution design",
+            ".NET platform",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Data Query and Processing"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "object-oriented programming principles",
+              "database connectivity and manipulation"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "ethical and legal principles",
+              "desktop application development techniques",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "object-oriented programming",
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications",
+              "Visual Studio"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Data Query and Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches software development principles, C# programming, object-oriented programming, and application development on the .NET platform, which directly aligns with the knowledge scope of computer programming.",
+        "llm_evidence_ids": [
+          "SC6210_MOTA_MAIN",
+          "SC6210_MUCTIEU_MT1",
+          "SC6210_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "This course equips students with knowledge and skills to develop applications on the Microsoft .NET platform using the C# language. Students will master object-oriented programming principles"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+          "skill_label": "Ajax Framework",
+          "skill_description": "The Ajax software development environments which provide specific features and components that support and guide web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4301007979845454,
+          "score_rerank": 0.9260469079017639,
+          "combined_score": 0.8268576859183203,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Entity Framework Core",
+            "software copyrights",
+            ".NET technology foundation",
+            "Microsoft .NET technology",
+            "design and deployment of complete desktop applications",
+            "WPF technology",
+            ".NET platform",
+            "software solution",
+            "computer science tools and techniques",
+            ".NET",
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "Entity Framework Core",
+              "software copyrights"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "Entity Framework Core",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "Entity Framework Core",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications",
+              "Entity Framework Core",
+              "WPF technology"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              ".NET",
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on desktop application development using WPF and Entity Framework Core. There is no evidence of instruction regarding Ajax frameworks or web-based asynchronous development technologies.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+          "skill_label": "database development tools",
+          "skill_description": "The methodologies and tools used for creating logical and physical structure of databases, such as logical data structures, diagrams, modelling methodologies and entity-relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2471918159500172,
+          "score_rerank": 0.9752801656723022,
+          "combined_score": 0.8296624957278453,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database connectivity and manipulation",
+            "desktop application development techniques",
+            "Entity Framework Core",
+            "database access",
+            "WPF graphical user interface development",
+            "SQL Server",
+            ".NET platform",
+            "computer science tools and techniques",
+            "Data Structures and Algorithms",
+            ".NET",
+            "Object-Oriented Programming with C#",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Application Development",
+            "Data Binding",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Data Query and Processing"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "database connectivity and manipulation"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              "Entity Framework Core"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "database access",
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "SQL Server",
+              "Entity Framework Core"
+            ],
+            "SC6210_CLO_L1": [
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "Data Structures and Algorithms",
+              ".NET"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development",
+              "Data Binding"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Data Query and Processing",
+              "Entity Framework Core"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 11,
+          "esco_extract_rank": 24,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of Entity Framework Core for database access and manipulation, and explicitly mentions the use of SQL Server as a professional development tool, which supports the knowledge of database development tools.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_BAIHOC_L11"
+        ],
+        "llm_evidence_quote": "Trains skills in requirement analysis, design, and deployment of complete desktop applications using WPF technology combined with Entity Framework Core, applying professional development tools (Visual Studio, SQL Server)."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+          "skill_label": "resource description framework query language",
+          "skill_description": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3414283146066833,
+          "score_rerank": 0.9385010600090027,
+          "combined_score": 0.8190865109285388,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Entity Framework Core",
+            "Windows Presentation Foundation (WPF)",
+            ".NET technology foundation",
+            "Microsoft .NET technology",
+            "teamwork",
+            "EF Core",
+            ".NET platform",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Data Binding",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Data Query and Processing",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "Entity Framework Core",
+              "Windows Presentation Foundation (WPF)"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "Entity Framework Core",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "Entity Framework Core",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Entity Framework Core"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "teamwork"
+            ],
+            "SC6210_CLO_L1": [
+              "EF Core",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language",
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "Data Binding",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "Data Binding",
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Data Query and Processing",
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 9,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on .NET, C#, WPF, and Entity Framework Core for desktop application development. There is no evidence of teaching RDF or the SPARQL query language.",
+        "llm_evidence_ids": [
+          "SC6210_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần này trang bị cho sinh viên kiến thức và kỹ năng phát triển ứng dụng trên nền tàng Microsoft .NET sử dụng ngôn ngữ C#. Sinh viên sẽ nằm vững các nguyên lý lập trình hướng đối tượng, kỹ thuật xây dựng giao diện người dùng hiện đại (GUI) bằng Windows Presentation Foundation (WPF), kết nối và thao tác với cơ sở dữ liệu thông qua Entity Framework Core"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+          "skill_label": "C#",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in C#.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3990426736934742,
+          "score_rerank": 0.916620671749115,
+          "combined_score": 0.8131050721379869,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "C# language",
+            "object-oriented programming principles",
+            "WPF graphical user interface development",
+            "Visual Studio",
+            "software copyrights",
+            "software solution design",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "WPF Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core",
+            "Data Query and Processing",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "C# language",
+              "object-oriented programming principles"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "C# language"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "C# language",
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#",
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core",
+              "Data Query and Processing"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly lists C# as a core technology, with multiple modules dedicated to C# programming, object-oriented programming with C#, and advanced C# features.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT1",
+          "SC6210_BAIHOC_L02",
+          "SC6210_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "Học phần giúp sinh viên nằm vững nền tàng công nghệ .NET và ngôn ngữ C#"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816",
+          "skill_label": "software UI design patterns",
+          "skill_description": "The reusable solutions and formalised best practices to solve common user interface tasks in software development and design.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3816959888827652,
+          "score_rerank": 0.9162335395812988,
+          "combined_score": 0.8093260294415922,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "user interface building techniques",
+            "software copyrights",
+            "desktop application development techniques",
+            "WPF graphical user interface development",
+            "design and deployment of complete desktop applications",
+            "software solution design",
+            "software solution",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming with C#",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "user interface building techniques",
+              "software copyrights"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language",
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 24,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches WPF (Windows Presentation Foundation), which is a framework that inherently utilizes UI design patterns (such as MVVM - Model-View-ViewModel) for building graphical user interfaces. The curriculum includes modules on GUI development and advanced GUI application development, supporting the knowledge of UI design patterns within the context of WPF.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_BAIHOC_L07",
+          "SC6210_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Rèn luyện kỹ năng phân tích yêu cầu, thiết kế và triển khai ứng dụng desktop hoàn chỉnh sử dụng công nghệ WPF"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+          "skill_label": "ICT debugging tools",
+          "skill_description": "The ICT tools used to test and debug programs and software code, such as GNU Debugger (GDB), Intel Debugger (IDB), Microsoft Visual Studio Debugger, Valgrind and WinDbg.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.34543990196751817,
+          "score_rerank": 0.9238080978393555,
+          "combined_score": 0.808134458664988,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Microsoft .NET platform",
+            "Windows Presentation Foundation (WPF)",
+            "desktop application development techniques",
+            "Entity Framework Core",
+            "Microsoft .NET technology",
+            "WPF graphical user interface development",
+            "Visual Studio",
+            "teamwork",
+            "EF Core",
+            ".NET platform",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Midterm Test 2",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "Microsoft .NET platform",
+              "Windows Presentation Foundation (WPF)"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              "Entity Framework Core"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "Microsoft .NET technology",
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio",
+              "Entity Framework Core"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "teamwork"
+            ],
+            "SC6210_CLO_L1": [
+              "EF Core",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "Midterm Test 2",
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 18,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of Visual Studio and SQL Server as development tools, but does not explicitly teach the knowledge of ICT debugging tools as a general category or specific debugging toolsets like GDB or Valgrind.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "applying professional development tools (Visual Studio, SQL Server)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+          "skill_label": "database management systems",
+          "skill_description": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23970294389569666,
+          "score_rerank": 0.9617781639099121,
+          "combined_score": 0.817363119907069,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database connectivity and manipulation",
+            "Windows Presentation Foundation (WPF)",
+            ".NET technology foundation",
+            "Microsoft .NET technology",
+            "database access",
+            "WPF graphical user interface development",
+            "SQL Server",
+            "software copyrights",
+            ".NET platform",
+            "computer science tools and techniques",
+            "software solution",
+            "Data Structures and Algorithms",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Data Binding",
+            "GUI Development",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Data Query and Processing"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "database connectivity and manipulation",
+              "Windows Presentation Foundation (WPF)"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "Microsoft .NET technology",
+              "database access",
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "SQL Server"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques",
+              "software solution"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "Data Structures and Algorithms",
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "Data Binding",
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "Data Binding",
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Data Query and Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the use of SQL Server, which is a prominent database management system, and covers data query and processing using Entity Framework Core, fulfilling the requirement for teaching knowledge of DBMS tools.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_BAIHOC_L11"
+        ],
+        "llm_evidence_quote": "applying professional development tools (Visual Studio, SQL Server)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea",
+          "skill_label": "Eclipse (integrated development environment software)",
+          "skill_description": "The computer program Eclipse is a suite of software development tools for writing programs, such as compiler, debugger, code editor, code highlights, packaged in a unified user interface. It is developed by the Eclipse Foundation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3378129721778373,
+          "score_rerank": 0.8510924577713013,
+          "combined_score": 0.7484365606526086,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "user interface building techniques",
+            "Entity Framework Core",
+            "Windows Presentation Foundation (WPF)",
+            "desktop application development techniques",
+            ".NET technology foundation",
+            "WPF graphical user interface development",
+            "Microsoft .NET technology",
+            "Visual Studio",
+            "WPF technology",
+            "software copyrights",
+            "software solution design",
+            ".NET platform",
+            "software solution",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "Object-Oriented Programming with C#",
+            "C# Language",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "user interface building techniques",
+              "Entity Framework Core",
+              "Windows Presentation Foundation (WPF)"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio",
+              "WPF technology"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 6,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of Visual Studio, which is a different IDE from Eclipse. There is no evidence that Eclipse is taught or supported in this curriculum.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "applying professional development tools (Visual Studio, SQL Server)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+          "skill_label": "software metrics",
+          "skill_description": "The metrics that measure a characteristic of the software system in order to determine the development of the software and evaluate it.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2770515724198258,
+          "score_rerank": 0.8635656237602234,
+          "combined_score": 0.746262813492144,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software copyrights",
+            "Microsoft .NET platform",
+            "desktop application development techniques",
+            ".NET technology foundation",
+            "WPF graphical user interface development",
+            "Microsoft .NET technology",
+            "Visual Studio",
+            "WPF technology",
+            "software solution design",
+            "software solution",
+            "computer science tools and techniques",
+            "Data Structures and Algorithms",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core",
+            "Midterm Test 2",
+            "WPF and EF Core Integration Practice"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "software copyrights",
+              "Microsoft .NET platform"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio",
+              "WPF technology"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "Midterm Test 2",
+              "WPF and EF Core Integration Practice"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 26,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on software development, requirement analysis, and application design using .NET, WPF, and EF Core. While it involves software development, there is no evidence of teaching software metrics (quantitative measurement of software characteristics for evaluation/development progress) as defined by the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT3",
+          "SC6210_CLO_L1"
+        ],
+        "llm_evidence_quote": "Rèn luyện kỹ năng phân tích yêu cầu, thiết kế và triển khai ứng dụng desktop hoàn chỉnh sử dụng công nghệ WPF kết hợp Entity Framework Core, áp dụng các công cụ phát triển chuyên nghiệp (Visual Studio, SQL Server)."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+          "skill_label": "ASP.NET",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in ASP.NET.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2850869331791112,
+          "score_rerank": 0.83436119556427,
+          "combined_score": 0.7245063430872383,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L06",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "object-oriented programming principles",
+            "Microsoft .NET platform",
+            "ethical and legal principles",
+            ".NET technology foundation",
+            "object-oriented programming",
+            "Microsoft .NET technology",
+            "WPF graphical user interface development",
+            "Visual Studio",
+            "software copyrights",
+            "software solution design",
+            ".NET platform",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            ".NET",
+            "Object-Oriented Programming with C#",
+            "Advanced Features in C#",
+            "Advanced C# Features",
+            "GUI Development",
+            "WPF Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core",
+            "Data Query and Processing"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "object-oriented programming principles",
+              "Microsoft .NET platform"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "ethical and legal principles",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "object-oriented programming",
+              "Microsoft .NET technology",
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "Visual Studio"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language",
+              ".NET"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L06": [
+              "Advanced C# Features"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core",
+              "Data Query and Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 1,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches .NET desktop application development using WPF and Entity Framework Core. ASP.NET is a distinct technology stack for web development within the .NET ecosystem, which is not covered in this curriculum.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT2",
+          "SC6210_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Cung cấp kiến thức nền tàng về công nghệ Microsoft .NET, ngôn ngữ C#, lập trình hướng đối tượng, xây dựng giao diện đồ họa WPF và truy cập cơ sở dữ liệu với Entity Framework Core."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+          "skill_label": "DevOps",
+          "skill_description": "The DevOps development approach is a methodology to design software systems and applications focused on the collaboration and between software programmers and other ICT professionals and automation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.32590697424848936,
+          "score_rerank": 0.8319018483161926,
+          "combined_score": 0.7307028735026521,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L03",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L05",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11",
+            "SC6210_BAIHOC_L12",
+            "SC6210_BAIHOC_L13"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database connectivity and manipulation",
+            "Windows Presentation Foundation (WPF)",
+            "ethical and legal principles",
+            "desktop application development techniques",
+            ".NET technology foundation",
+            "WPF graphical user interface development",
+            "Microsoft .NET technology",
+            "design and deployment of complete desktop applications",
+            "WPF technology",
+            "software copyrights",
+            "software solution design",
+            "software solution",
+            "computer science tools and techniques",
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming with C#",
+            "Advanced Features in C#",
+            "GUI Development",
+            "WPF Overview",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Data Query and Processing",
+            "WPF and EF Core Integration Practice",
+            "Comprehensive Practice and Review"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "database connectivity and manipulation",
+              "Windows Presentation Foundation (WPF)"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "ethical and legal principles",
+              "desktop application development techniques",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development",
+              "Microsoft .NET technology"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications",
+              "WPF technology"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "Data Structures and Algorithms"
+            ],
+            "SC6210_BAIHOC_L03": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "Object-Oriented Programming with C#"
+            ],
+            "SC6210_BAIHOC_L05": [
+              "Advanced Features in C#"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development",
+              "WPF Overview"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Data Query and Processing"
+            ],
+            "SC6210_BAIHOC_L12": [
+              "WPF and EF Core Integration Practice"
+            ],
+            "SC6210_BAIHOC_L13": [
+              "Comprehensive Practice and Review"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 10,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers software development, teamwork, and professional ethics. However, it does not teach DevOps methodologies, which involve specific practices like CI/CD, infrastructure as code, or automated deployment pipelines.",
+        "llm_evidence_ids": [
+          "SC6210_MUCTIEU_MT4"
+        ],
+        "llm_evidence_quote": "Hình thành ý thức tự học, làm việc nhóm hiệu quả, tuân thủ đạo đức nghề nghiệp và các quy định pháp luật (bản quyền phần mềm) trong quá trình phát triển ứng dụng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+          "skill_label": "Waterfall development",
+          "skill_description": "The waterfall development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3260921699778533,
+          "score_rerank": 0.825840175151825,
+          "combined_score": 0.7258905741170307,
+          "evidence_ids": [
+            "SC6210_MOTA_MAIN",
+            "SC6210_MUCTIEU_MT1",
+            "SC6210_MUCTIEU_MT2",
+            "SC6210_MUCTIEU_MT3",
+            "SC6210_MUCTIEU_MT4",
+            "SC6210_CLO_L1",
+            "SC6210_CLO_L2",
+            "SC6210_BAIHOC_L02",
+            "SC6210_BAIHOC_L04",
+            "SC6210_BAIHOC_L07",
+            "SC6210_BAIHOC_L08",
+            "SC6210_BAIHOC_L09",
+            "SC6210_BAIHOC_L10",
+            "SC6210_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "software copyrights",
+            "Windows Presentation Foundation (WPF)",
+            "Microsoft .NET platform",
+            "desktop application development techniques",
+            ".NET technology foundation",
+            "WPF graphical user interface development",
+            "design and deployment of complete desktop applications",
+            "requirement analysis",
+            "teamwork",
+            "software solution design",
+            ".NET platform",
+            "software solution",
+            "computer science tools and techniques",
+            "C# Programming Language",
+            "C# Language",
+            "GUI Development",
+            "WPF Application Development",
+            "Advanced Graphical User Interface (GUI) Application Development",
+            "Comprehensive WPF Application Development Practice",
+            "Entity Framework Core"
+          ],
+          "evidence_mentions": {
+            "SC6210_MOTA_MAIN": [
+              "software copyrights",
+              "Windows Presentation Foundation (WPF)",
+              "Microsoft .NET platform"
+            ],
+            "SC6210_MUCTIEU_MT1": [
+              "desktop application development techniques",
+              ".NET technology foundation"
+            ],
+            "SC6210_MUCTIEU_MT2": [
+              "WPF graphical user interface development"
+            ],
+            "SC6210_MUCTIEU_MT3": [
+              "design and deployment of complete desktop applications",
+              "requirement analysis"
+            ],
+            "SC6210_MUCTIEU_MT4": [
+              "software copyrights",
+              "teamwork"
+            ],
+            "SC6210_CLO_L1": [
+              "software solution design",
+              ".NET platform"
+            ],
+            "SC6210_CLO_L2": [
+              "software solution",
+              "computer science tools and techniques"
+            ],
+            "SC6210_BAIHOC_L02": [
+              "C# Programming Language"
+            ],
+            "SC6210_BAIHOC_L04": [
+              "C# Language"
+            ],
+            "SC6210_BAIHOC_L07": [
+              "GUI Development"
+            ],
+            "SC6210_BAIHOC_L08": [
+              "WPF Application Development"
+            ],
+            "SC6210_BAIHOC_L09": [
+              "Advanced Graphical User Interface (GUI) Application Development"
+            ],
+            "SC6210_BAIHOC_L10": [
+              "Comprehensive WPF Application Development Practice"
+            ],
+            "SC6210_BAIHOC_L11": [
+              "Entity Framework Core"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 8,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on .NET, C#, WPF, and Entity Framework Core for desktop application development. There is no evidence in the course objectives, learning outcomes, or syllabus modules that the Waterfall development methodology is taught or supported as a software development lifecycle model.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "course_code": "SC6200",
+  "concept_tags": [
+    {
+      "text": "Computer networking",
+      "normalized": "computer networking",
+      "loai": "foundational"
+    },
+    {
+      "text": "Information systems management",
+      "normalized": "information systems management",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6200",
+      "concept_tag": "computer networking",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6200",
+      "concept_tag": "information systems management",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "information systems management",
+      "esco_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+      "esco_label": "digital systems",
+      "confidence": 0.903866,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems management",
+      "esco_uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+      "esco_label": "ICT security legislation",
+      "confidence": 0.838456,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "computer networking",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "esco_label": "computer science",
+      "confidence": 0.685375,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems management",
+      "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+      "esco_label": "computer science",
+      "confidence": 0.685375,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 4
+  }
+}

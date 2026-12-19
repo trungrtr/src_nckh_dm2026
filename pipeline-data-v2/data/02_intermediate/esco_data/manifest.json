@@ -1,0 +1,41 @@
+{
+  "version": "v1",
+  "filtered_at": "2026-09-13",
+  "generated_at_utc": "2026-09-12T17:45:34.687850+00:00",
+  "source": "ESCO bulk download plus summary.csv",
+  "source_files": {
+    "summary.csv": "f1024e43db4b4e42a9fc245e081b5924470c5e1ca494978ffd3babc0463010a7",
+    "ESCO dataset - v1.2.1 - classification - en - csv.zip": "f9761b0b52be1828b38a3e5e0ae59a93a7b0ce358bc800f52f57a8b002adeb3e"
+  },
+  "filter_rule": "Keep the occupations in summary.csv and all related ESCO skills.",
+  "keys": {
+    "occupation": "conceptUri",
+    "skill": "conceptUri",
+    "relation": [
+      "occupationUri",
+      "skillUri",
+      "relationType",
+      "skillType"
+    ]
+  },
+  "domain_rule": "in_domain when every linked selected occupation has an ISCO code starting with 13, 25, or 35; otherwise out_of_domain.",
+  "counts": {
+    "occupation_count": 30,
+    "skill_count": 692,
+    "relation_count": 2436
+  },
+  "outputs": {
+    "occupations.csv": {
+      "sha256": "5803e9bbfe97818130f0cbb0b014edb8591b1615ee02dbb05cdb3e67ad778209",
+      "bytes": 32334
+    },
+    "skills.csv": {
+      "sha256": "e562e579af6b6256975ff5d582ef9c947ef85b65736639f20f532874cf7ca40b",
+      "bytes": 484812
+    },
+    "relations.csv": {
+      "sha256": "f1be46218ffff1baa34a2f8bbacb9203ba3bd584d2ee885119afc26552880af3",
+      "bytes": 413883
+    }
+  }
+}

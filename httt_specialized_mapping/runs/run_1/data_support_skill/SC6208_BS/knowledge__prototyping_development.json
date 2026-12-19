@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+    "preferred_label": "Prototyping development",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6208_BS",
+    "course_title": "Kỹ thuật lập trình"
+  },
+  "support_context": {
+    "support_concept_origin": "Logical thinking",
+    "evidence_text": "Enhances logical thinking, attention to detail, self-learning ability, and sense of responsibility when solving practical problems through programming"
+  },
+  "scoring": {
+    "final_score": 0.716657,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The ability to design algorithms and apply programming techniques to solve practical problems provides a complementary capability for the prototyping development process.",
+  "llm_evidence_quote": "Develops skills in algorithm analysis, design, and application programming to solve practical problems",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

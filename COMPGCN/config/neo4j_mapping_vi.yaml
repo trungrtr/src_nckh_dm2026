@@ -1,0 +1,100 @@
+# Cấu hình ánh xạ Neo4j sang bộ dữ liệu Đồ thị Tri thức 100% Tiếng Việt
+thuc_the:
+  HocPhan:
+    tep_xuat: "HocPhan.csv"
+    nhan_neo4j: "HocPhan"
+    khoa_chinh: "ma_hoc_phan"
+    thuoc_tinh: ["ma_hoc_phan", "ten_hoc_phan", "so_tin_chi_tong", "mo_ta_tom_tat", "hoc_ky_goi_y", "loai_hoc_phan"]
+  ChuanDauRa:
+    tep_xuat: "ChuanDauRa.csv"
+    nhan_neo4j: "ChuanDauRa"
+    khoa_chinh: "ma_chuan_dau_ra"
+    thuoc_tinh: ["ma_chuan_dau_ra", "ma_cdr_goc", "noi_dung", "chi_so_pi", "muc_do_nang_luc"]
+  MucTieuHocPhan:
+    tep_xuat: "MucTieuHocPhan.csv"
+    nhan_neo4j: "MucTieuHocPhan"
+    khoa_chinh: "ma_dinh_danh_muc_tieu"
+    thuoc_tinh: ["ma_dinh_danh_muc_tieu", "loai_muc_tieu", "ma_muc_tieu", "noi_dung"]
+  BaiHoc:
+    tep_xuat: "BaiHoc.csv"
+    nhan_neo4j: "BaiHoc"
+    khoa_chinh: "ma_bai_hoc"
+    thuoc_tinh: ["ma_bai_hoc", "so_thu_tu", "ten_bai_hoc", "noi_dung_tom_tat"]
+  TheKhaiNiem:
+    tep_xuat: "TheKhaiNiem.csv"
+    nhan_neo4j: "TheKhaiNiem"
+    khoa_chinh: "ma_khai_niem"
+    thuoc_tinh: ["ma_khai_niem", "khai_niem_chuan_hoa", "ten_khai_niem", "loai_khai_niem"]
+  KyNangESCO:
+    tep_xuat: "KyNangESCO.csv"
+    nhan_neo4j: "KyNangESCO"
+    khoa_chinh: "ma_uri_ky_nang"
+    thuoc_tinh: ["ma_uri_ky_nang", "loai_khai_niem_esco", "phan_loai_ky_nang", "muc_do_tai_su_dung", "ten_ky_nang", "ten_thay_the", "ten_an", "trang_thai", "ngay_cap_nhat", "thuoc_he_thong", "mo_ta", "mien_ung_dung", "ly_do_thuoc_mien"]
+  NgheNghiepESCO:
+    tep_xuat: "NgheNghiepESCO.csv"
+    nhan_neo4j: "NgheNghiepESCO"
+    khoa_chinh: "ma_uri_nghe_nghiep"
+    thuoc_tinh: ["ma_uri_nghe_nghiep", "loai_khai_niem_esco", "nhom_isco", "ten_nghe_nghiep", "chuc_danh_cong_viec", "ten_thay_the", "ten_an", "trang_thai", "mo_ta", "ma_nghe", "ma_nganh_nace"]
+  ChuongTrinhDaoTao:
+    tep_xuat: "ChuongTrinhDaoTao.csv"
+    nhan_neo4j: "ChuongTrinhDaoTao"
+    khoa_chinh: "ma_ctdt"
+    thuoc_tinh: ["ma_ctdt", "ten_ctdt", "bac_dao_tao", "phien_ban"]
+  NhomHocPhan:
+    tep_xuat: "NhomHocPhan.csv"
+    nhan_neo4j: "NhomHocPhan"
+    khoa_chinh: "ma_nhom"
+    thuoc_tinh: ["ma_nhom", "ten_nhom", "loai_nhom", "tin_chi_yeu_cau", "ma_nhom_cha", "ma_ctdt"]
+
+quan_he:
+  CO_CHUAN_DAU_RA:
+    tep_xuat: "qh_CO_CHUAN_DAU_RA.csv"
+    nguon: "HocPhan"
+    dich: "ChuanDauRa"
+  CO_MUC_TIEU:
+    tep_xuat: "qh_CO_MUC_TIEU.csv"
+    nguon: "HocPhan"
+    dich: "MucTieuHocPhan"
+  CO_BAI_HOC:
+    tep_xuat: "qh_CO_BAI_HOC.csv"
+    nguon: "HocPhan"
+    dich: "BaiHoc"
+  CO_KHAI_NIEM:
+    tep_xuat: "qh_CO_KHAI_NIEM.csv"
+    nguon: "HocPhan"
+    dich: "TheKhaiNiem"
+    thuoc_tinh: ["vai_tro"]
+  MINH_CHUNG_CHO:
+    tep_xuat: "qh_MINH_CHUNG_CHO.csv"
+    nguon: "TheKhaiNiem"
+    dich: "KyNangESCO"
+    thuoc_tinh: ["do_tin_cay", "nguon_quy_trinh"]
+  DAY_KY_NANG:
+    tep_xuat: "qh_DAY_KY_NANG.csv"
+    nguon: "HocPhan"
+    dich: "KyNangESCO"
+  DAY_KIEN_THUC:
+    tep_xuat: "qh_DAY_KIEN_THUC.csv"
+    nguon: "HocPhan"
+    dich: "KyNangESCO"
+  BO_TRO_KY_NANG:
+    tep_xuat: "qh_BO_TRO_KY_NANG.csv"
+    nguon: "HocPhan"
+    dich: "KyNangESCO"
+  BO_TRO_KIEN_THUC:
+    tep_xuat: "qh_BO_TRO_KIEN_THUC.csv"
+    nguon: "HocPhan"
+    dich: "KyNangESCO"
+  THUOC_NHOM:
+    tep_xuat: "qh_THUOC_NHOM.csv"
+    nguon: "HocPhan"
+    dich: "NhomHocPhan"
+  CO_HOC_PHAN:
+    tep_xuat: "qh_CO_HOC_PHAN.csv"
+    nguon: "ChuongTrinhDaoTao"
+    dich: "HocPhan"
+  YEU_CAU_KY_NANG:
+    tep_xuat: "qh_YEU_CAU_KY_NANG.csv"
+    nguon: "NgheNghiepESCO"
+    dich: "KyNangESCO"
+    thuoc_tinh: ["muc_do_thiet_yeu", "phan_loai_ky_nang"]

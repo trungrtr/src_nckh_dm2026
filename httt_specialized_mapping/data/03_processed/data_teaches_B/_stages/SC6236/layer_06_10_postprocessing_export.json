@@ -1,0 +1,3681 @@
+{
+  "course_code": "SC6236",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+      "preferred_label": "perform data mining",
+      "skill_type": "skill/competence",
+      "confidence": 0.8862528828931421,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data mining methods"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9912918210029602
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT2",
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L1",
+          "SC6236_CLO_L2"
+        ],
+        "quote": "Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others."
+      },
+      "llm_reasoning": "The course explicitly teaches data mining algorithms (classification, clustering, association rules) and requires students to apply these techniques to practical problems, which directly aligns with the ESCO definition of performing data mining."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+      "preferred_label": "apply statistical analysis techniques",
+      "skill_type": "skill/competence",
+      "confidence": 0.8644029716171147,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data mining methods; data prediction"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining; data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining models; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 6,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9899898767471313
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_MOTA_MAIN"
+        ],
+        "quote": "At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving."
+      },
+      "llm_reasoning": "The course covers data mining techniques (classification, clustering) which are specific forms of statistical analysis and machine learning. The learning objectives explicitly mention developing skills in data analysis and method selection for real-world problems."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "preferred_label": "use data processing techniques",
+      "skill_type": "skill/competence",
+      "confidence": 0.8637729539632608,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data mining methods"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9851014614105225
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MOTA_MAIN",
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "quote": "Through this course, learners are exposed to modern techniques used to transform raw data into useful information."
+      },
+      "llm_reasoning": "The course teaches the transformation of raw data into useful information through data mining techniques, which is a core component of data processing. The curriculum includes practical modules on applying these techniques to solve problems."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+      "preferred_label": "analyse big data",
+      "skill_type": "skill/competence",
+      "confidence": 0.8484139204880253,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data mining methods"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 29,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9829671382904053
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L2"
+        ],
+        "quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis"
+      },
+      "llm_reasoning": "The course explicitly teaches data mining techniques (classification, clustering, association rules) and requires students to apply these to practical problems, which constitutes the core of analyzing data to identify patterns."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/03a74eee-2dc6-4147-8667-5cdeb65f122d",
+      "preferred_label": "manage ICT data classification",
+      "skill_type": "skill/competence",
+      "confidence": 0.8427552276734674,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "classification"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "classification"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining models; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Probability Classification; Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9823448657989502
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_BAIHOC_L03"
+        ],
+        "quote": "Data Classification"
+      },
+      "llm_reasoning": "The ESCO competency refers to 'ICT data classification' as an organizational governance and security task (assigning owners, determining value). The course module 'Data Classification' refers to the algorithmic task of assigning data points to categories (supervised learning), which is a different domain."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
+      "preferred_label": "perform data analysis",
+      "skill_type": "skill/competence",
+      "confidence": 0.8570724204031488,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Probability Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9963361024856567
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L2"
+        ],
+        "quote": "At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving."
+      },
+      "llm_reasoning": "The course explicitly states in MT3 that learners develop skills in data analysis and provides practical modules (L06-L10) where these techniques are applied to solve problems, fulfilling the requirement for performing data analysis."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+      "preferred_label": "utilise machine learning",
+      "skill_type": "skill/competence",
+      "confidence": 0.846643607420581,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 6,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 25,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9841319918632507
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT2",
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L1",
+          "SC6236_CLO_L2"
+        ],
+        "quote": "Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others."
+      },
+      "llm_reasoning": "The course explicitly teaches machine learning techniques (classification, clustering, association rules) and requires students to apply these algorithms to solve practical problems, which aligns with the ESCO definition of utilising machine learning."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd",
+      "preferred_label": "implement data warehousing techniques",
+      "skill_type": "skill/competence",
+      "confidence": 0.8449360848724522,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data mining methods"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining models; data mining techniques"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 12,
+        "dense_rank": 7,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9847328066825867
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT1"
+        ],
+        "quote": "Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms."
+      },
+      "llm_reasoning": "The course covers data mining algorithms and models, but there is no evidence of teaching data warehousing techniques such as OLAP, OLTP, or the creation of central data depositories. Data mining and data warehousing are distinct fields."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+      "preferred_label": "establish data processes",
+      "skill_type": "skill/competence",
+      "confidence": 0.7763038510121186,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data mining methods"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "software tools; data mining techniques"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "software tools; data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 23,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8908237218856812
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L2"
+        ],
+        "quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      "llm_reasoning": "The course explicitly teaches the application of data mining techniques and software tools to transform data into information, which directly supports the process of establishing data processes as defined in the ESCO competency."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "preferred_label": "data mining",
+      "skill_type": "knowledge",
+      "confidence": 0.9203723417787029,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data mining methods; data mining algorithms"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining; data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms; K-Means Clustering Algorithm"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9862493276596069
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT1",
+          "SC6236_MOTA_MAIN"
+        ],
+        "quote": "Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms."
+      },
+      "llm_reasoning": "The course curriculum is entirely focused on data mining, covering its concepts, algorithms (classification, clustering, association rules), and practical applications, which aligns perfectly with the ESCO knowledge definition."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+      "preferred_label": "data models",
+      "skill_type": "knowledge",
+      "confidence": 0.8749769786114034,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data mining methods; data description; data mining algorithms"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining; data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining models"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 40,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9942033886909485
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      "llm_reasoning": "The course explicitly teaches the construction, deployment, and evaluation of data mining models, which are specific types of data models used to structure and interpret data relationships in the context of data mining."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+      "preferred_label": "data engineering",
+      "skill_type": "knowledge",
+      "confidence": 0.8590112529153492,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data mining methods"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9849987626075745
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_MUCTIEU_MT4"
+        ],
+        "quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      "llm_reasoning": "The course teaches the systematic process of data mining, including model building, deployment, and evaluation for real-world problems, which constitutes the core knowledge of data engineering as defined in the ESCO competency."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+      "preferred_label": "algorithms",
+      "skill_type": "knowledge",
+      "confidence": 0.8499235640688272,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data mining algorithms; association rules"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms; classification"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining models"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Association Rule Mining\nVietnamese: Khai phá luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Practical Association Rule Mining\nVietnamese: Thực hành tìm luật kết hợp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Association Rule Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L09",
+          "text": "English: Practical K-Means and Agglomerative Clustering Algorithms\nVietnamese: Thực hành thuật toán k-means và thuật toán gộp",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Agglomerative Clustering Algorithms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": 16,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9914292693138123
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT1",
+          "SC6236_MUCTIEU_MT2"
+        ],
+        "quote": "Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms."
+      },
+      "llm_reasoning": "The course explicitly teaches various data mining algorithms (e.g., K-Means, Decision Trees, Neural Networks) and their application to solve problems, which directly aligns with the knowledge of algorithms."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+      "preferred_label": "data quality assessment",
+      "skill_type": "knowledge",
+      "confidence": 0.853593423782705,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data description"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Practical Decision Tree-Based Classification\nVietnamese: Thực hành phân lớp dựa trên cây quyết",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Decision Tree-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Practical Probability and Neural Network-Based Classification\nVietnamese: Thực hành phân lớp dựa trên xác suất và mạng nơ-ron",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Neural Network-Based Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 10,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.991534411907196
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      "llm_reasoning": "The course teaches data mining model evaluation (performance metrics for classification/clustering), but it does not teach 'data quality assessment' as defined by ESCO (revealing data issues using quality indicators to plan cleansing/enrichment). The evidence focuses on model performance, not data quality management."
+    },
+    {
+      "course_code": "SC6236",
+      "course_title": "Data Mining and Applications",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47",
+      "preferred_label": "SAS Data Management",
+      "skill_type": "knowledge",
+      "confidence": 0.7053670024221464,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc. Upon completing this course, students will master common data mining methods and algorithms to solve practical problems.\nVietnamese: Học phần cung cấp cho người học các ý tưởng và vấn đề cơ bản liên quan đến việc dự đoán và mô tả dữ liệu. Thông qua học phần này, người học tiếp cận được các kỹ thuật hiện đại được sử dụng để chuyển đổi dữ liệu thô thành thông tin hữu ích. Các kỹ thuật và lý thuyết được đề cập liên quan đến: phân loại, phân cụm, luật kết hợp, v.v... Khi hoàn thành môn học này, sinh viên làm chủ được các phương pháp và thuật toán khai phá dữ liệu phổ dụng để giải quyết các vấn đề thực tế.",
+          "meta": {
+            "matched_mention": "data prediction; data description"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT1",
+          "text": "English: Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms.\nVietnamese: Trang bị cho người học các kiến thức cơ bản và có hệ thống về khai thác dữ liệu, bao gồm khái niệm, quy trình và các thuật toán khai thác dữ liệu phổ biến.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT2",
+          "text": "English: Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others.\nVietnamese: Sau khi hoàn thành học phần, người học sử dụng được các thuật toán trong khai thác dữ liệu để giải quyết một số bài toán cơ bản như phân lớp, phân cụm, khai thác luật kết hợp,...",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT3",
+          "text": "English: Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving.\nVietnamese: Người học áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm để xây dựng, triển khai và đánh giá các mô hình khai thác dữ liệu cho các bài toán trong thực tế. Đồng thời, người học hình thành kỹ năng phân tích dữ liệu, lựa chọn phương pháp phù hợp và sử dụng phần mềm hỗ trợ trong quá trình giải quyết bài toán.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques; data analysis"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "MT4",
+          "text": "English: Learners demonstrate autonomy in study and practice, proactively researching, updating, and applying data mining techniques suited to problem requirements. They take responsibility for individual work results, adhere to workflow procedures, and assume accountability for assigned data mining deliverables.\nVietnamese: Người học thể hiện tính tự chủ trong học tập và thực hành, chủ động nghiên cứu, cập nhật và vận dụng các kỹ thuật khai thác dữ liệu phù hợp với yêu cầu bài toán. Có ý thức trách nhiệm đối với kết quả công việc cá nhân, tuân thủ quy trình làm việc và chịu trách nhiệm về sản phẩm khai thác dữ liệu được giao.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Ability to use data mining algorithms for several basic problems\nVietnamese: Sử dụng được các thuật toán trong khai thác dữ liệu cho một số bài toán cơ bản",
+          "meta": {
+            "pi_so": [
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining algorithms"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Ability to apply data mining techniques and software tools to practical problems\nVietnamese: Áp dụng được các kỹ thuật khai thác dữ liệu và công cụ phần mềm vào bài toán trong thực tế",
+          "meta": {
+            "pi_so": [
+              "PI 6.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "data mining techniques"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Data Mining\nVietnamese: Tổng quan về khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Data Classification\nVietnamese: Phân lớp dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Classification"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Data Clustering\nVietnamese: Phân cụm dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Clustering"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Some Applications of Data Mining\nVietnamese: Một số ứng dụng của khai thác dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1"
+            ],
+            "matched_mention": "Data Mining Applications"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L10",
+          "text": "English: Practical Applications of Data Mining\nVietnamese: Thực hành một số ứng dụng của khai phá dữ liệu",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L2"
+            ],
+            "matched_mention": "Data Mining"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 30,
+        "dense_rank": 26,
+        "esco_extract_skill_rank": 79,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.831337034702301
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "WEAK",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "quote": "At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving."
+      },
+      "llm_reasoning": "The course mentions the use of 'supporting software' for data mining, but there is no evidence that it teaches the specific 'SAS Data Management' software or its proprietary integration and data structure methodologies."
+    }
+  ]
+}

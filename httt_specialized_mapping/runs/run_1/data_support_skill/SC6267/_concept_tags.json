@@ -1,0 +1,58 @@
+{
+  "course_code": "SC6267",
+  "concept_tags": [
+    {
+      "text": "Corporate internship",
+      "normalized": "corporate internship",
+      "loai": "foundational"
+    },
+    {
+      "text": "Graduation internship",
+      "normalized": "graduation internship",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Graduation thesis",
+      "normalized": "graduation thesis",
+      "loai": "cognitive"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6267",
+      "concept_tag": "corporate internship",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6267",
+      "concept_tag": "graduation internship",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6267",
+      "concept_tag": "graduation thesis",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "corporate internship",
+      "esco_uri": "http://data.europa.eu/esco/skill/ec6df9cb-be92-4027-80fa-83b70aabce58",
+      "esco_label": "industrial research and development",
+      "confidence": 0.78408,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "corporate internship",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "esco_label": "business ICT systems",
+      "confidence": 0.696185,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 2
+  }
+}

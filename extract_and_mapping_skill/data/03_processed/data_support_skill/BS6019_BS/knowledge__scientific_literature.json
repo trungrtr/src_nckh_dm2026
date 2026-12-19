@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/74e49482-75e8-4637-bdb1-fff868d02f7a",
+    "preferred_label": "scientific literature",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "BS6019_BS",
+    "course_title": "Nhập môn nghiên cứu khoa học"
+  },
+  "support_context": {
+    "support_concept_origin": "academic integrity; technical writing proficiency; time management",
+    "evidence_text": "Demonstrate a spirit of self-study and self-research, proactively update modern research contexts, and adhere to principles of honesty and responsibility in scientific research activities"
+  },
+  "scoring": {
+    "final_score": 0.633358,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course teaches students how to identify research topics and structure scientific reports, which requires engaging with and contributing to existing scientific literature.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

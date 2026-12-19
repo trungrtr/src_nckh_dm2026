@@ -1,0 +1,4888 @@
+{
+  "course_code": "IT6218",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+          "skill_label": "operate relational database management system",
+          "skill_description": "Extract, store and verify information using database management systems based on the relational database model, which arranges data into tables of rows and columns, such as Oracle Database, Microsoft SQL Server and MySQL.",
+          "concept_type": "skill",
+          "score_rrf": 0.9908184027828884,
+          "score_rerank": 0.9893659353256226,
+          "combined_score": 0.9896564288170757,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database management system functions",
+            "database implementation",
+            "relational data model",
+            "functional programming",
+            "database system operation",
+            "database construction",
+            "database management system",
+            "views",
+            "data recovery",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration",
+              "database management system functions",
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation",
+              "database construction"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation",
+              "database construction"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system",
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system",
+              "views"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server",
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server",
+              "database security"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server",
+              "database security"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server",
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server",
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server",
+              "database security"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server",
+              "database security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 17,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_UNSUPPORTED_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course description explicitly covers providing knowledge and skills in using a database management system, performing administrative tasks, and operating within a DBMS environment."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+          "skill_label": "manage database",
+          "skill_description": "Apply database design schemes and models, define data dependencies, use query languages and database management systems (DBMS) to develop and manage databases.",
+          "concept_type": "skill",
+          "score_rrf": 0.6320708119900329,
+          "score_rerank": 0.9884269833564758,
+          "combined_score": 0.9171557490831873,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database management system functions",
+            "data query procedures",
+            "DBMS administration",
+            "database design",
+            "database management system",
+            "database construction",
+            "SQL Server",
+            "database security",
+            "DBMS"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives explicitly state that students practice maintaining complete databases and operating database systems, aligning with database management skills."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+          "skill_label": "design database scheme",
+          "skill_description": "Draft a database scheme by following the Relational Database Management System (RDBMS) rules in order to create a logically arranged group of objects such as tables, columns and processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.569970581587741,
+          "score_rerank": 0.9865147471427917,
+          "combined_score": 0.9032059140317816,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database implementation",
+            "relational data model",
+            "DBMS administration",
+            "database design",
+            "database management system",
+            "database construction",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration",
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system",
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives explicitly include practicing database design as part of building and maintaining a complete database."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+          "skill_label": "use query languages",
+          "skill_description": "Retrieve information from a database or information system using computer languages designed for the retrieval of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.5360604167843849,
+          "score_rerank": 0.9887771010398865,
+          "combined_score": 0.8982337641887863,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database implementation",
+            "data query procedures",
+            "functional programming",
+            "database system operation",
+            "database construction",
+            "database troubleshooting",
+            "database management system",
+            "query procedures",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration",
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation",
+              "database construction",
+              "database troubleshooting"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation",
+              "database construction",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system",
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system",
+              "query procedures"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches executing data query procedures and functional programming with databases, matching the ESCO skill of using query languages to retrieve information."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ec85cc63-4e24-4631-bf92-8789db2605c0",
+          "skill_label": "maintain database security",
+          "skill_description": "Master a wide variety of information security controls in order to pursue maximal database protection.",
+          "concept_type": "skill",
+          "score_rrf": 0.5459455037023098,
+          "score_rerank": 0.9839396476745605,
+          "combined_score": 0.8963408188801104,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database management system administration",
+            "DBMS administration",
+            "database construction",
+            "database maintenance",
+            "database management system",
+            "information security",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation",
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database maintenance"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database maintenance"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "information security",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course learning outcome explicitly covers using a DBMS for information security, directly aligning with maintaining database security."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d6cdef49-b669-4507-91d1-3f959cf98e47",
+          "skill_label": "maintain database performance",
+          "skill_description": "Calculate values for database parameters. Implement new releases and execute regular maintenance tasks such as establishing backup strategies and eliminating index fragmentation.",
+          "concept_type": "skill",
+          "score_rrf": 0.5620172705686745,
+          "score_rerank": 0.9765032529830933,
+          "combined_score": 0.8936060565002095,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database management system functions",
+            "DBMS administration",
+            "database maintenance",
+            "database construction",
+            "database management system",
+            "data backup",
+            "SQL Server",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database maintenance"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database maintenance"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_FAILED",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course mentions general maintenance and administration, it does not explicitly teach calculating database parameters, eliminating index fragmentation, or managing database performance."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c",
+          "skill_label": "write database documentation",
+          "skill_description": "Develop documentation containing information about the database that is relevant to end users.",
+          "concept_type": "skill",
+          "score_rrf": 0.5175505523394236,
+          "score_rerank": 0.9870273470878601,
+          "combined_score": 0.8931319881381728,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "DBMS administration",
+            "database construction",
+            "database design",
+            "database management system",
+            "SQL Server",
+            "database security",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers database implementation, programming views and functions, administration, and backup/recovery, but does not explicitly teach or mention writing database documentation for end users."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212",
+          "skill_label": "design database backup specifications",
+          "skill_description": "Specify procedures to be performed on databases which ensure the copying and archiving of data for possible restoration in case of a data loss event.",
+          "concept_type": "skill",
+          "score_rrf": 0.5768678620442804,
+          "score_rerank": 0.9700480699539185,
+          "combined_score": 0.8914120283719908,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "data query procedures",
+            "database design",
+            "database maintenance",
+            "database construction",
+            "database management system",
+            "query procedures",
+            "data backup",
+            "SQL Server",
+            "stored procedures",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design",
+              "database maintenance"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design",
+              "database maintenance"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures",
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches data backup and recovery procedures through learning outcomes and dedicated lessons (e.g., Security, Backup, and Recovery in SQL Server)."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f",
+          "skill_label": "create database diagrams",
+          "skill_description": "Develop the database design models and diagrams which establish the structure of a database by using modelling software tools to be implemented in further processes.",
+          "concept_type": "skill",
+          "score_rrf": 0.49988321229496335,
+          "score_rerank": 0.9901530146598816,
+          "combined_score": 0.892099054186898,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "relational data model",
+            "database design",
+            "database construction",
+            "database management system",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "Although the course includes building and designing databases, there is no explicit mention or instruction regarding creating database diagrams using modeling software tools."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+          "skill_label": "use databases",
+          "skill_description": "Use software tools for managing and organising data in a structured environment which consists of attributes, tables and relationships in order to query and modify the stored data.",
+          "concept_type": "skill",
+          "score_rrf": 0.48820567061196884,
+          "score_rerank": 0.9856591820716858,
+          "combined_score": 0.8861684797797424,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system functions",
+            "data query procedures",
+            "relational data model",
+            "database design",
+            "database management system",
+            "query procedures",
+            "data backup",
+            "database construction",
+            "SQL Server",
+            "stored procedures"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures",
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": 75,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches students how to build databases using a database management system, fulfilling the skill of using databases."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+          "skill_label": "design database in the cloud",
+          "skill_description": "Apply design principles for an adaptive, elastic, automated, loosely coupled databases making use of cloud infrastructure. Aim to remove any single point of failure through distributed database design.",
+          "concept_type": "skill",
+          "score_rrf": 0.5102756236832473,
+          "score_rerank": 0.9793941378593445,
+          "combined_score": 0.8855704350241251,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "DBMS administration",
+            "database design",
+            "database construction",
+            "database management system",
+            "SQL Server",
+            "database security",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general database management and SQL Server construction, but provides no instruction or evidence specific to cloud-based database design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cf3e976d-2c3e-495c-a874-f9e8a66d3b48",
+          "skill_label": "perform backups",
+          "skill_description": "Implement backup procedures to backup data and systems to ensure permanent and reliable system operation. Execute data backups in order to secure information by copying and archiving to ensure integrity during system integration and after data loss occurrence.",
+          "concept_type": "skill",
+          "score_rrf": 0.38756167837497685,
+          "score_rerank": 0.9881076216697693,
+          "combined_score": 0.8679984330108108,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "data query procedures",
+            "database system operation",
+            "database maintenance",
+            "database management system",
+            "query procedures",
+            "data backup",
+            "SQL Server",
+            "stored procedures",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation",
+              "database maintenance"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation",
+              "database maintenance"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches data backup and recovery using a DBMS as part of its learning outcomes."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ba8fd27-275d-4bad-8c48-f668aa99a578",
+          "skill_label": "balance database resources",
+          "skill_description": "Stabilise the workload and resources of a database, by controlling the demand of transactions, allocating disk spaces and ensuring reliability of the servers in order to optimise cost and risk ratio.",
+          "concept_type": "skill",
+          "score_rrf": 0.4176630998798868,
+          "score_rerank": 0.9866902828216553,
+          "combined_score": 0.8728848462333016,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database management system functions",
+            "DBMS administration",
+            "database construction",
+            "database maintenance",
+            "database management system",
+            "SQL Server",
+            "database security",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database maintenance"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database maintenance"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 27,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general database management, construction, and basic administration, but does not explicitly target balancing database workloads, resource allocation, and optimizing the cost-risk ratio as required by the concept."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/11430d93-c835-48ed-8e70-285fa69c9ae6",
+          "skill_label": "design cloud architecture",
+          "skill_description": "Design a multi-tier cloud architecture solution, which tolerates faults and is fit for the workload and other business needs. Identify elastic and scalable computing solutions, select high-performing and scalable storage solutions, and choose high-performing database solutions. Identify cost-effective storage, computing, and database services in the cloud.",
+          "concept_type": "skill",
+          "score_rrf": 0.3512466380260962,
+          "score_rerank": 0.9883515238761902,
+          "combined_score": 0.8609305467061714,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database design",
+            "database construction",
+            "database management system",
+            "SQL Server",
+            "database security",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "database backup"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "database backup"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 21,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The evidence relates to traditional relational database management systems and SQL Server rather than multi-tier cloud architecture design."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53",
+          "skill_label": "implement ICT recovery system",
+          "skill_description": "Create, manage and implement ICT system recovery plan in case of crisis in order to retrieve information and reacquire use of the system.",
+          "concept_type": "skill",
+          "score_rrf": 0.27881511371485207,
+          "score_rerank": 0.9842670559883118,
+          "combined_score": 0.8431766675336199,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database system operation",
+            "database management system",
+            "data recovery",
+            "SQL Server",
+            "database recovery"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database recovery"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 9,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers data backup and recovery using a database management system, fulfilling the capability to implement an ICT recovery system."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+          "skill_label": "ICT safety",
+          "skill_description": "Personal protection, data protection, digital identity protection, security measures, safe and sustainable use.",
+          "concept_type": "skill",
+          "score_rrf": 0.4558284160670735,
+          "score_rerank": 0.8436815738677979,
+          "combined_score": 0.766110942307653,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system functions",
+            "relational data model",
+            "database system operation",
+            "database management system",
+            "information security",
+            "database construction",
+            "functions",
+            "SQL Server",
+            "database security",
+            "DBMS"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "information security",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 31,
+          "dense_rank": 3,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general database management systems, development, and administration, but does not explicitly teach ICT safety concepts such as personal data protection, digital identity, or safe use as an intended knowledge or skill outcome."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fcbb3a90-cdde-49ff-9ecc-8e2c0a6dfca2",
+          "skill_label": "collect cyber defence data",
+          "skill_description": "Collect data for cyber defence using various data collection tools. Data may be gathered from a number of internal or external sources such as online trade records, DNS request logs, email servers' logs, digital communications packet capturing, deep web resources, etc.",
+          "concept_type": "skill",
+          "score_rrf": 0.2982346608487097,
+          "score_rerank": 0.8762988448143005,
+          "combined_score": 0.7606860080211824,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "relational data model",
+            "data query procedures",
+            "database system operation",
+            "database construction",
+            "functions",
+            "data backup",
+            "information security",
+            "data recovery",
+            "stored procedures",
+            "triggers",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "functions"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "information security",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 33,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on database creation, programming, and administration using SQL Server, but does not provide instruction or practice in collecting cyber defence data from external or specialized sources."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+          "skill_label": "database management systems",
+          "skill_description": "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server.",
+          "concept_type": "knowledge",
+          "score_rrf": 1.1265482587189568,
+          "score_rerank": 0.9848031997680664,
+          "combined_score": 1.0131522115582445,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database management system functions",
+            "DBMS administration",
+            "relational data model",
+            "database construction",
+            "database system operation",
+            "database management system",
+            "SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_UNSUPPORTED_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly provides instructional content and intended learning outcomes regarding database management systems, their basic functions, and administrative tasks."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+          "skill_label": "SQL Server",
+          "skill_description": "The computer program SQL Server is a tool for creating, updating and managing databases, developed by the software company Microsoft.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.9950639096774698,
+          "score_rerank": 0.9437758326530457,
+          "combined_score": 0.9540334480579306,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "DBMS administration",
+            "database system operation",
+            "database troubleshooting",
+            "database management system",
+            "SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation",
+              "database troubleshooting"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers database construction, programming, and administration specifically using SQL Server across multiple lesson topics and learning outcomes."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+          "skill_label": "NoSQL",
+          "skill_description": "The Not Only SQL non-relational database used for creating, updating and managing large amounts of unstructured data stored in the cloud.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.7060746765869064,
+          "score_rerank": 0.96794193983078,
+          "combined_score": 0.9155684871820053,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "relational data model",
+            "DBMS administration",
+            "database construction",
+            "database system operation",
+            "database management system",
+            "SQL Server",
+            "stored procedures"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The supplied evidence covers relational databases and SQL Server, but does not mention NoSQL databases."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/70de94f5-9575-4edd-bca7-c797b023b9d6",
+          "skill_label": "Oracle WebLogic",
+          "skill_description": "The application server Oracle WebLogic is Java EE based application server which serves as a middle tier that links the back-end databases to the related applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.7444176472740855,
+          "score_rerank": 0.9704924821853638,
+          "combined_score": 0.9252775152031082,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "DBMS administration",
+            "database system operation",
+            "database management system",
+            "SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "SQL Server",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 17,
+          "esco_extract_rank": 20,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The supplied evidence does not mention Oracle WebLogic application server."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+          "skill_label": "resource description framework query language",
+          "skill_description": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6260798625058303,
+          "score_rerank": 0.9776761531829834,
+          "combined_score": 0.9073568950475528,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database management system functions",
+            "data query procedures",
+            "relational data model",
+            "database design",
+            "database system operation",
+            "database construction",
+            "database management system",
+            "query procedures",
+            "data backup",
+            "SQL Server",
+            "functions",
+            "stored procedures",
+            "database recovery"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design",
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design",
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures",
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server",
+              "database recovery"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 30,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers relational database management systems and SQL Server, but does not explicitly teach the resource description framework (RDF) query language (SPARQL)."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6445200259688575,
+          "score_rerank": 0.9837636947631836,
+          "combined_score": 0.9159149610043185,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system administration",
+            "database management system functions",
+            "relational data model",
+            "data query procedures",
+            "database system operation",
+            "database management system",
+            "data backup",
+            "database construction",
+            "SQL Server",
+            "functions",
+            "stored procedures",
+            "database backup",
+            "database recovery",
+            "DBMS"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system administration",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database backup",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database backup",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database backup",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database backup",
+              "database recovery"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 12,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general database management systems, relational databases, and SQL Server, but does not explicitly teach data warehouses."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+          "skill_label": "query languages",
+          "skill_description": "The field of standardised computer languages for retrieval of information from a database and of documents containing the needed information.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5750197782772277,
+          "score_rerank": 0.9806886911392212,
+          "combined_score": 0.8995549085668225,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "data query procedures",
+            "database construction",
+            "database design",
+            "query procedures",
+            "database management system",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "data query procedures"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "query procedures"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The evidence explicitly states that students will execute data query procedures and program query procedures, fulfilling the teaching of query languages."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+          "skill_label": "database",
+          "skill_description": "The classification of databases, that includes their purpose, characteristics, terminology, models and use such as XML databases, document-oriented databases and full text databases.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6106070793160076,
+          "score_rerank": 0.9807766079902649,
+          "combined_score": 0.9067427022554135,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database management system functions",
+            "DBMS administration",
+            "relational data model",
+            "database construction",
+            "database design",
+            "database system operation",
+            "database management system",
+            "SQL Server",
+            "functions",
+            "triggers",
+            "database security",
+            "DBMS"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database design",
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration",
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database design",
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server",
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server",
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server",
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server",
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server",
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 8,
+          "esco_extract_rank": 32,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_UNSUPPORTED_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers database concepts, database management systems, and implementation through multiple objectives and syllabus modules."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+          "skill_label": "database development tools",
+          "skill_description": "The methodologies and tools used for creating logical and physical structure of databases, such as logical data structures, diagrams, modelling methodologies and entity-relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5426738377859268,
+          "score_rerank": 0.985883891582489,
+          "combined_score": 0.8972418808231767,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "relational data model",
+            "functional programming",
+            "database construction",
+            "database design",
+            "database management system",
+            "views",
+            "data recovery",
+            "SQL Server",
+            "stored procedures",
+            "triggers",
+            "database security",
+            "database recovery"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database design"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "functional programming"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database design"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system",
+              "views"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system",
+              "data recovery"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server",
+              "views"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server",
+              "views"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server",
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server",
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server",
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server",
+              "views"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server",
+              "views"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server",
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server",
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server",
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server",
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server",
+              "database recovery"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 21,
+          "dense_rank": 3,
+          "esco_extract_rank": 55,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches database design, creation, and building using database systems and management tools."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655",
+          "skill_label": "Oracle Relational Database",
+          "skill_description": "The computer program Oracle Rdb is a tool for creating, updating and managing databases, developed by the software company Oracle.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.8325952502202529,
+          "score_rerank": 0.8827503323554993,
+          "combined_score": 0.8727193159284501,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "relational data model",
+            "DBMS administration",
+            "database construction",
+            "database system operation",
+            "database troubleshooting",
+            "database management system",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database system operation",
+              "database troubleshooting"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model",
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database system operation",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 2,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_FAILED",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course specifically teaches and utilizes Microsoft SQL Server, not Oracle Relational Database (Oracle Rdb)."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d9eaf831-9348-4330-a83e-b7c099cdc8f6",
+          "skill_label": "Teradata Database",
+          "skill_description": "The computer program Teradata Database is a tool for creating, updating and managing databases, developed by the software company Teradata Corporation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6696479089532738,
+          "score_rerank": 0.8680316805839539,
+          "combined_score": 0.8283549262578178,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "database management system administration",
+            "DBMS administration",
+            "database construction",
+            "database design",
+            "database troubleshooting",
+            "database management system",
+            "SQL Server",
+            "database security",
+            "database backup"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation",
+              "database management system administration"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database construction",
+              "database design",
+              "database troubleshooting"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database construction",
+              "database design",
+              "database troubleshooting"
+            ],
+            "IT6218_CLO_L1": [
+              "database construction",
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security",
+              "database backup",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security",
+              "database backup",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security",
+              "database backup",
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security",
+              "database backup",
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 26,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_FAILED",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers database management systems and SQL Server specifically, but does not provide instruction on the specific Teradata Database technology."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+          "skill_label": "IBM WebSphere",
+          "skill_description": "The application server IBM WebSphere provides flexible and secure Java EE runtime environments to support application infrastructure and deployments.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.656230691632673,
+          "score_rerank": 0.8228954672813416,
+          "combined_score": 0.7895625121516079,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database implementation",
+            "DBMS administration",
+            "database system operation",
+            "database management system",
+            "data backup",
+            "SQL Server",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database implementation"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "DBMS administration"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "data backup",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "SQL Server",
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server",
+              "database security"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server",
+              "database security"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server",
+              "database security"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server",
+              "database security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 36,
+          "esco_extract_rank": 13,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_FAILED",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on relational databases and SQL Server, with no mention of IBM WebSphere."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0fb753a1-2ef2-4429-84d2-ecb2b24daf7a",
+          "skill_label": "Apache Tomcat",
+          "skill_description": "The open-source web server Apache Tomcat provides a Java web server environment which uses a built in container where HTTP requests are loaded, allowing the Java web applications to run on local and server based systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3936747276059077,
+          "score_rerank": 0.886265754699707,
+          "combined_score": 0.7877475492809473,
+          "evidence_ids": [
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "SQL Server"
+          ],
+          "evidence_mentions": {
+            "IT6218_BAIHOC_L01": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "SQL Server"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 65,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": true
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_FAILED",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches database management systems and SQL Server administration and programming, but does not cover Apache Tomcat."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+          "skill_label": "engineering processes",
+          "skill_description": "The systematic approach to the development and maintenance of engineering systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.336872363763391,
+          "score_rerank": 0.8579426407814026,
+          "combined_score": 0.7537285853778003,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database management system functions",
+            "database maintenance",
+            "database system operation",
+            "database management system",
+            "functions",
+            "database construction",
+            "triggers",
+            "stored procedures",
+            "database security"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database maintenance",
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database maintenance",
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "functions",
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "triggers",
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "triggers",
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "stored procedures"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "triggers"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database security"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database security"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 67,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course content focuses exclusively on database management systems, SQL Server, database programming, security, and administration. It does not contain instructional content regarding engineering processes."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e",
+          "skill_label": "Waterfall development",
+          "skill_description": "The waterfall development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.34609208353116244,
+          "score_rerank": 0.8434149026870728,
+          "combined_score": 0.7439503388558908,
+          "evidence_ids": [
+            "IT6218_MOTA_MAIN",
+            "IT6218_MUCTIEU_MT1",
+            "IT6218_MUCTIEU_MT2",
+            "IT6218_MUCTIEU_MT3",
+            "IT6218_MUCTIEU_MT4",
+            "IT6218_CLO_L1",
+            "IT6218_CLO_L2",
+            "IT6218_CLO_L3",
+            "IT6218_BAIHOC_L01",
+            "IT6218_BAIHOC_L02",
+            "IT6218_BAIHOC_L03",
+            "IT6218_BAIHOC_L04",
+            "IT6218_BAIHOC_L05",
+            "IT6218_BAIHOC_L06",
+            "IT6218_BAIHOC_L07",
+            "IT6218_BAIHOC_L08",
+            "IT6218_BAIHOC_L09",
+            "IT6218_BAIHOC_L10",
+            "IT6218_BAIHOC_L11",
+            "IT6218_BAIHOC_L12",
+            "IT6218_BAIHOC_L13",
+            "IT6218_BAIHOC_L14",
+            "IT6218_BAIHOC_L15",
+            "IT6218_BAIHOC_L16",
+            "IT6218_BAIHOC_L17",
+            "IT6218_BAIHOC_L18"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "database developer role",
+            "database management system functions",
+            "relational data model",
+            "database design",
+            "database system operation",
+            "database management system",
+            "database construction",
+            "functions",
+            "SQL Server",
+            "database recovery",
+            "DBMS"
+          ],
+          "evidence_mentions": {
+            "IT6218_MOTA_MAIN": [
+              "database developer role",
+              "database management system functions"
+            ],
+            "IT6218_MUCTIEU_MT1": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT2": [
+              "database design",
+              "database system operation"
+            ],
+            "IT6218_MUCTIEU_MT3": [
+              "relational data model"
+            ],
+            "IT6218_MUCTIEU_MT4": [
+              "database design",
+              "database system operation"
+            ],
+            "IT6218_CLO_L1": [
+              "database management system"
+            ],
+            "IT6218_CLO_L2": [
+              "database management system"
+            ],
+            "IT6218_CLO_L3": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L01": [
+              "database management system"
+            ],
+            "IT6218_BAIHOC_L02": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L03": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L04": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L05": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L06": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L07": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L08": [
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L09": [
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L10": [
+              "DBMS"
+            ],
+            "IT6218_BAIHOC_L11": [
+              "database construction"
+            ],
+            "IT6218_BAIHOC_L12": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L13": [
+              "functions"
+            ],
+            "IT6218_BAIHOC_L14": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L15": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L16": [
+              "SQL Server"
+            ],
+            "IT6218_BAIHOC_L17": [
+              "database recovery"
+            ],
+            "IT6218_BAIHOC_L18": [
+              "database recovery"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 68,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course evidence relates strictly to database systems and SQL Server management. There is no mention of software development life cycles or waterfall development methodologies."
+      }
+    ]
+  }
+}

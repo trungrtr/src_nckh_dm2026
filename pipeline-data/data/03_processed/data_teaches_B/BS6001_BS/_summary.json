@@ -1,0 +1,164 @@
+{
+  "course_code": "BS6001_BS",
+  "course_title": "Đại số tuyến tính",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 13,
+    "skill_count": 4,
+    "knowledge_count": 9,
+    "tier_distribution": {
+      "PRIMARY": 10,
+      "SECONDARY": 3,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "execute analytical mathematical calculations",
+      "esco_uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+      "confidence": 0.731693444362841,
+      "cross_encoder_score": 0.9653335809707642,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course content explicitly covers matrices, systems of linear equations, and quadratic forms, and aims to teach students how to apply these mathematical methods to solve engineering and practical problems."
+    },
+    {
+      "preferred_label": "deliver visual presentation of data",
+      "esco_uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+      "confidence": 0.6609334297107019,
+      "cross_encoder_score": 0.8756256103515625,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course content focuses on algebraic theory and mathematical problem-solving; there is no mention of creating visual representations of data such as charts or diagrams."
+    },
+    {
+      "preferred_label": "create flowchart diagram",
+      "esco_uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+      "confidence": 0.6327900078261042,
+      "cross_encoder_score": 0.797531008720398,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 18,
+      "llm_reasoning": "The course content is centered on linear algebra concepts and does not include instruction on creating flowcharts or procedural diagrams."
+    },
+    {
+      "preferred_label": "perform dimensionality reduction",
+      "esco_uri": "http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775",
+      "confidence": 0.6213712940075569,
+      "cross_encoder_score": 0.7469266057014465,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 17,
+      "llm_reasoning": "While the course covers eigenvalues, eigenvectors, and matrix diagonalization, which are mathematical foundations for dimensionality reduction techniques like PCA, the course content does not explicitly mention dimensionality reduction or machine learning algorithms."
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "systems theory",
+      "esco_uri": "http://data.europa.eu/esco/skill/cdd8b6b2-2fd9-453c-8d62-8a1dc6efcd49",
+      "confidence": 0.7457847156348356,
+      "cross_encoder_score": 0.9529539942741394,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course focuses on the mathematical tools of linear algebra (matrices, vector spaces, etc.) rather than the broader interdisciplinary principles of systems theory."
+    },
+    {
+      "preferred_label": "interfacing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+      "confidence": 0.7426439200018109,
+      "cross_encoder_score": 0.9505475759506226,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 20,
+      "llm_reasoning": "The course content is limited to fundamental linear algebra concepts and does not cover technical interfacing techniques between models or software components."
+    },
+    {
+      "preferred_label": "information categorisation",
+      "esco_uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+      "confidence": 0.7415024105765351,
+      "cross_encoder_score": 0.9691912531852722,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course content explicitly mentions identifying and classifying problems, which involves categorizing mathematical information and understanding relationships between data structures like matrices and vector spaces."
+    },
+    {
+      "preferred_label": "mathematical modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+      "confidence": 0.746235992924496,
+      "cross_encoder_score": 0.9820560812950134,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course description emphasizes applying linear algebra to solve engineering and practical problems, which inherently requires mathematical modelling using systems of linear equations and matrices."
+    },
+    {
+      "preferred_label": "quantitative analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/6360a934-cc87-4954-9656-b32db20592e3",
+      "confidence": 0.7265602272742985,
+      "cross_encoder_score": 0.9594277739524841,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "ACCEPT",
+      "evidence_count": 16,
+      "llm_reasoning": "The course covers fundamental mathematical tools such as matrices, determinants, and quadratic forms, which are essential techniques for quantitative analysis in engineering and practical applications."
+    },
+    {
+      "preferred_label": "systems development life-cycle",
+      "esco_uri": "http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575",
+      "confidence": 0.7190934479442973,
+      "cross_encoder_score": 0.9559034109115601,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on mathematical concepts like matrices, vector spaces, and linear transformations, not on software or system development life-cycle methodologies."
+    },
+    {
+      "preferred_label": "trigonometry",
+      "esco_uri": "http://data.europa.eu/esco/skill/8a16add0-6faa-4387-896c-ee641568d89f",
+      "confidence": 0.6806705202861741,
+      "cross_encoder_score": 0.8458955883979797,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 21,
+      "llm_reasoning": "The course content covers linear algebra topics such as matrices, determinants, and vector spaces, but does not include trigonometry."
+    },
+    {
+      "preferred_label": "ICT system integration",
+      "esco_uri": "http://data.europa.eu/esco/skill/6fa1c2c0-a012-4ca0-9642-e01569ba322c",
+      "confidence": 0.6263961605418177,
+      "cross_encoder_score": 0.8188543915748596,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "decision_status": "REJECT",
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers fundamental linear algebra theory and applications, not the integration of ICT components or systems."
+    },
+    {
+      "preferred_label": "Synfig",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0ac313d-de44-4344-ada6-76d2177b6d92",
+      "confidence": 0.5266002916673767,
+      "cross_encoder_score": 0.6729234457015991,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "decision_status": "REJECT",
+      "evidence_count": 12,
+      "llm_reasoning": "The course content focuses on mathematical concepts such as matrices, vector spaces, and linear transformations, and does not include any instruction on the Synfig software or digital graphics editing."
+    }
+  ],
+  "schema_version": "3.0"
+}

@@ -1,0 +1,238 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c",
+    "preferred_label": "web services",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6222_BS",
+    "course_title": "Tích hợp hệ thống phần mềm",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.829282896985198,
+    "cross_encoder_score": 0.940924882888794,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly teaches RESTful Web Services and the integration of software systems using various protocols and data formats, which aligns with the ESCO definition of web services.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6222_BS_CLO_L1",
+        "SC6222_BS_BAIHOC_L09"
+      ],
+      "quote": "Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course equips students with advanced concepts, methods, techniques, and technologies such as XML, JSON, and Web APIs necessary to solve software system integration problems. Upon completion of the course, learners will be able to analyze requirements, design, and develop complete Web APIs capable of integrating with various platforms to meet practical requirements in modern software development.\nVietnamese: Học phần này trang bị cho sinh viên các khái niệm, phương pháp, kỹ thuật và công nghệ tiên tiến cần thiết như XML, JSON, Web API để giải quyết vấn đề tích hợp hệ thống phần mềm. Sau khi hoàn thành học phần, người học có khả năng phân tích yêu cầu, thiết kế và phát triển các Web API hoàn chỉnh, có thể tích hợp với nhiều nền tảng khác nhau, đáp ứng các yêu cầu thực tiễn trong phát triển phần mềm hiện đại.",
+      "meta": {
+        "matched_mention": "Web APIs; XML"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: Equips students with advanced concepts, methods, techniques, and technologies such as XML, XSD, XSLT, JSON, DOM, and Web API for software system integration.\nVietnamese: Trang bị cho sinh viên các khái niệm, phương pháp, kỹ thuật và công nghệ tiên tiến như XML, XSD, XSLT, JSON, DOM và Web API trong tích hợp hệ thống phần mềm.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "Web API; XML"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "English: Develops skills in requirements analysis, design, and construction of complete Web APIs, and the development of applications that consume Web APIs for integration across various platforms.\nVietnamese: Phát triển kỹ năng phân tích yêu cầu, thiết kế, xây dựng Web API hoàn chỉnh và phát triển ứng dụng gọi Web API để tích hợp với nhiều nền tảng khác nhau.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "Web API applications"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Explain concepts, architectures, and software system integration technologies including XML, XSD, XSLT, JSON, DOM, and RESTful Web Services.\nVietnamese: Giải thích được các khái niệm, kiến trúc và công nghệ tích hợp hệ thống phần mềm gồm XML, XSD, XSLT, JSON, DOM và RESTful Web Service.",
+      "meta": {
+        "muc_do": "U",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "RESTful Web Services; XML"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Design and develop complete Web APIs and Web API client applications for cross-platform integration to meet practical requirements.\nVietnamese: Thiết kế và phát triển thành công các Web API hoàn chỉnh cũng như ứng dụng gọi Web API để tích hợp đa nền tảng đáp ứng yêu cầu thực tiễn.",
+      "meta": {
+        "muc_do": "A",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "Web API client applications; Web APIs"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: XML and XSD\nVietnamese: XML và XSD",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "XML"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: - RESTful Web Service",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "RESTful Web Service"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Web API Development Practical\nVietnamese: Thực hành xây dựng Web API",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Web API Development"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Building Web API Consumer Applications\nVietnamese: Xây dựng ứng dụng gọi Web API",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Web API Consumer Applications"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Building Web API Consumer Applications Practical\nVietnamese: Thực hành xây dựng ứng dụng gọi Web API",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Web API Consumer Applications"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L13",
+      "text": "English: Building Web API Consumer Applications Practical (cont.)\nVietnamese: Thực hành xây dựng ứng dụng gọi Web API (tiếp)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Web API Consumer Applications"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: XSD Practical\nVietnamese: Thực hành XSD",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "XSD"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: XSLT",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "XSLT"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: - XSLT Practical - Mid-term Test 1\nVietnamese: - Thực hành XSLT - Kiểm tra TX1",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "XSLT"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: JSON and DOM\nVietnamese: JSON và DOM",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "JSON"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: JSON and DOM Practical\nVietnamese: Thực hành JSON và DOM",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "JSON"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: - JSON and DOM Practical (cont.); Mid-term Test 2\nVietnamese: - Thực hành JSON và DOM (tiếp); Kiểm tra TX2",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "JSON"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": 82,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

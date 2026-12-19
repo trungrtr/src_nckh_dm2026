@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+    "preferred_label": "use object-oriented programming",
+    "skill_type": "skill/competence",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6208_BS",
+    "course_title": "Kỹ thuật lập trình"
+  },
+  "support_context": {
+    "support_concept_origin": "professional coding standards; resilience in troubleshooting",
+    "evidence_text": "Course: Kỹ thuật lập trình"
+  },
+  "scoring": {
+    "final_score": 0.544214,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers fundamental programming concepts like modular organization, pointers, and data structures, which serve as the essential prerequisite knowledge for understanding object-oriented programming paradigms.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

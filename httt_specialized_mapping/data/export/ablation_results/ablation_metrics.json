@@ -1,0 +1,1061 @@
+{
+  "retrieval_channel_ablation_gold78": {
+    "BM25_only": {
+      "retrieval_rrf": {
+        "total_gold_positives": 46,
+        "MRR_course": 0.8333,
+        "Mean_RR_item": 0.1415,
+        "Recall@5": 0.2391,
+        "Hits@5": 11,
+        "Recall@10": 0.3478,
+        "Hits@10": 16,
+        "Recall@15": 0.413,
+        "Hits@15": 19,
+        "Recall@25": 0.587,
+        "Hits@25": 27,
+        "Recall@50": 0.7391,
+        "Hits@50": 34,
+        "Recall@100": 0.8696,
+        "Hits@100": 40
+      },
+      "after_rerank": {
+        "total_gold_positives": 46,
+        "MRR_course": 0.8333,
+        "Mean_RR_item": 0.1511,
+        "Recall@5": 0.2391,
+        "Hits@5": 11,
+        "Recall@10": 0.3478,
+        "Hits@10": 16,
+        "Recall@15": 0.4565,
+        "Hits@15": 21,
+        "Recall@25": 0.6304,
+        "Hits@25": 29,
+        "Recall@50": 0.7826,
+        "Hits@50": 36
+      },
+      "downstream_L4_3courses_count": 92,
+      "downstream_L4_gold78": {
+        "N": 78,
+        "TP": 32,
+        "FP": 14,
+        "FN": 14,
+        "TN": 18,
+        "Precision": 69.57,
+        "Recall": 69.57,
+        "F1": 69.57,
+        "Accuracy": 64.1
+      }
+    },
+    "Dense_MPNet_only": {
+      "retrieval_rrf": {
+        "total_gold_positives": 46,
+        "MRR_course": 1.0,
+        "Mean_RR_item": 0.1741,
+        "Recall@5": 0.2609,
+        "Hits@5": 12,
+        "Recall@10": 0.4565,
+        "Hits@10": 21,
+        "Recall@15": 0.587,
+        "Hits@15": 27,
+        "Recall@25": 0.8043,
+        "Hits@25": 37,
+        "Recall@50": 0.8261,
+        "Hits@50": 38,
+        "Recall@100": 0.9348,
+        "Hits@100": 43
+      },
+      "after_rerank": {
+        "total_gold_positives": 46,
+        "MRR_course": 1.0,
+        "Mean_RR_item": 0.1736,
+        "Recall@5": 0.2609,
+        "Hits@5": 12,
+        "Recall@10": 0.4565,
+        "Hits@10": 21,
+        "Recall@15": 0.6087,
+        "Hits@15": 28,
+        "Recall@25": 0.7174,
+        "Hits@25": 33,
+        "Recall@50": 0.8043,
+        "Hits@50": 37
+      },
+      "downstream_L4_3courses_count": 84,
+      "downstream_L4_gold78": {
+        "N": 78,
+        "TP": 36,
+        "FP": 11,
+        "FN": 10,
+        "TN": 21,
+        "Precision": 76.6,
+        "Recall": 78.26,
+        "F1": 77.42,
+        "Accuracy": 73.08
+      }
+    },
+    "ESCOXLMR_only": {
+      "retrieval_rrf": {
+        "total_gold_positives": 46,
+        "MRR_course": 0.197,
+        "Mean_RR_item": 0.0212,
+        "Recall@5": 0.0217,
+        "Hits@5": 1,
+        "Recall@10": 0.0652,
+        "Hits@10": 3,
+        "Recall@15": 0.1087,
+        "Hits@15": 5,
+        "Recall@25": 0.1304,
+        "Hits@25": 6,
+        "Recall@50": 0.1739,
+        "Hits@50": 8,
+        "Recall@100": 0.2391,
+        "Hits@100": 11
+      },
+      "after_rerank": {
+        "total_gold_positives": 46,
+        "MRR_course": 0.8333,
+        "Mean_RR_item": 0.0819,
+        "Recall@5": 0.1087,
+        "Hits@5": 5,
+        "Recall@10": 0.1739,
+        "Hits@10": 8,
+        "Recall@15": 0.1739,
+        "Hits@15": 8,
+        "Recall@25": 0.1739,
+        "Hits@25": 8,
+        "Recall@50": 0.1739,
+        "Hits@50": 8
+      },
+      "downstream_L4_3courses_count": 48,
+      "downstream_L4_gold78": {
+        "N": 78,
+        "TP": 8,
+        "FP": 3,
+        "FN": 38,
+        "TN": 29,
+        "Precision": 72.73,
+        "Recall": 17.39,
+        "F1": 28.07,
+        "Accuracy": 47.44
+      }
+    },
+    "BM25_plus_Dense": {
+      "retrieval_rrf": {
+        "total_gold_positives": 46,
+        "MRR_course": 1.0,
+        "Mean_RR_item": 0.1788,
+        "Recall@5": 0.2609,
+        "Hits@5": 12,
+        "Recall@10": 0.4565,
+        "Hits@10": 21,
+        "Recall@15": 0.6304,
+        "Hits@15": 29,
+        "Recall@25": 0.8478,
+        "Hits@25": 39,
+        "Recall@50": 0.913,
+        "Hits@50": 42,
+        "Recall@100": 0.9348,
+        "Hits@100": 43
+      },
+      "after_rerank": {
+        "total_gold_positives": 46,
+        "MRR_course": 1.0,
+        "Mean_RR_item": 0.1768,
+        "Recall@5": 0.2609,
+        "Hits@5": 12,
+        "Recall@10": 0.4348,
+        "Hits@10": 20,
+        "Recall@15": 0.6304,
+        "Hits@15": 29,
+        "Recall@25": 0.8043,
+        "Hits@25": 37,
+        "Recall@50": 0.8696,
+        "Hits@50": 40
+      },
+      "downstream_L4_3courses_count": 88,
+      "downstream_L4_gold78": {
+        "N": 78,
+        "TP": 38,
+        "FP": 16,
+        "FN": 8,
+        "TN": 16,
+        "Precision": 70.37,
+        "Recall": 82.61,
+        "F1": 76.0,
+        "Accuracy": 69.23
+      }
+    },
+    "Hybrid_3Ch_RRF": {
+      "retrieval_rrf": {
+        "total_gold_positives": 46,
+        "MRR_course": 0.8333,
+        "Mean_RR_item": 0.1591,
+        "Recall@5": 0.2391,
+        "Hits@5": 11,
+        "Recall@10": 0.3913,
+        "Hits@10": 18,
+        "Recall@15": 0.587,
+        "Hits@15": 27,
+        "Recall@25": 0.7609,
+        "Hits@25": 35,
+        "Recall@50": 0.8913,
+        "Hits@50": 41,
+        "Recall@100": 0.9348,
+        "Hits@100": 43
+      },
+      "after_rerank": {
+        "total_gold_positives": 46,
+        "MRR_course": 0.8333,
+        "Mean_RR_item": 0.1584,
+        "Recall@5": 0.2174,
+        "Hits@5": 10,
+        "Recall@10": 0.3913,
+        "Hits@10": 18,
+        "Recall@15": 0.6087,
+        "Hits@15": 28,
+        "Recall@25": 0.7391,
+        "Hits@25": 34,
+        "Recall@50": 0.8696,
+        "Hits@50": 40
+      },
+      "downstream_L4_3courses_count": 86,
+      "downstream_L4_gold78": {
+        "N": 78,
+        "TP": 40,
+        "FP": 18,
+        "FN": 6,
+        "TN": 14,
+        "Precision": 68.97,
+        "Recall": 86.96,
+        "F1": 76.92,
+        "Accuracy": 69.23
+      }
+    }
+  },
+  "pipeline_stage_ablation_gold78_14courses": {
+    "RRF_Top15": {
+      "metrics": {
+        "N": 78,
+        "TP": 27,
+        "FP": 9,
+        "FN": 19,
+        "TN": 23,
+        "Precision": 75.0,
+        "Recall": 58.7,
+        "F1": 65.85,
+        "Accuracy": 64.1
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          60.61,
+          88.89
+        ],
+        "Recall_CI95": [
+          44.68,
+          72.55
+        ],
+        "F1_CI95": [
+          53.52,
+          76.6
+        ],
+        "Accuracy_CI95": [
+          53.85,
+          74.36
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 128,
+        "edges": 210,
+        "primary": 0,
+        "secondary": 0
+      }
+    },
+    "RRF_Top25": {
+      "metrics": {
+        "N": 78,
+        "TP": 35,
+        "FP": 15,
+        "FN": 11,
+        "TN": 17,
+        "Precision": 70.0,
+        "Recall": 76.09,
+        "F1": 72.92,
+        "Accuracy": 66.67
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          57.14,
+          82.46
+        ],
+        "Recall_CI95": [
+          63.46,
+          88.1
+        ],
+        "F1_CI95": [
+          62.07,
+          82.0
+        ],
+        "Accuracy_CI95": [
+          56.41,
+          76.92
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 185,
+        "edges": 350,
+        "primary": 0,
+        "secondary": 0
+      }
+    },
+    "CE_Threshold_Only": {
+      "metrics": {
+        "N": 78,
+        "TP": 42,
+        "FP": 25,
+        "FN": 4,
+        "TN": 7,
+        "Precision": 62.69,
+        "Recall": 91.3,
+        "F1": 74.34,
+        "Accuracy": 62.82
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          50.77,
+          74.19
+        ],
+        "Recall_CI95": [
+          82.22,
+          97.96
+        ],
+        "F1_CI95": [
+          64.22,
+          82.54
+        ],
+        "Accuracy_CI95": [
+          51.28,
+          73.08
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 353,
+        "edges": 857,
+        "primary": 0,
+        "secondary": 0
+      }
+    },
+    "wo_RRF_Weight": {
+      "metrics": {
+        "N": 78,
+        "TP": 32,
+        "FP": 14,
+        "FN": 14,
+        "TN": 18,
+        "Precision": 69.57,
+        "Recall": 69.57,
+        "F1": 69.57,
+        "Accuracy": 64.1
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          55.81,
+          82.61
+        ],
+        "Recall_CI95": [
+          55.81,
+          82.61
+        ],
+        "F1_CI95": [
+          57.89,
+          79.57
+        ],
+        "Accuracy_CI95": [
+          53.85,
+          74.36
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 209,
+        "edges": 335,
+        "primary": 266,
+        "secondary": 69
+      }
+    },
+    "wo_Guardrails": {
+      "metrics": {
+        "N": 78,
+        "TP": 40,
+        "FP": 18,
+        "FN": 6,
+        "TN": 14,
+        "Precision": 68.97,
+        "Recall": 86.96,
+        "F1": 76.92,
+        "Accuracy": 69.23
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          56.9,
+          80.39
+        ],
+        "Recall_CI95": [
+          76.6,
+          95.83
+        ],
+        "F1_CI95": [
+          67.33,
+          84.96
+        ],
+        "Accuracy_CI95": [
+          58.97,
+          79.49
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 212,
+        "edges": 337,
+        "primary": 267,
+        "secondary": 70
+      }
+    },
+    "wo_Hard_Caps": {
+      "metrics": {
+        "N": 78,
+        "TP": 42,
+        "FP": 25,
+        "FN": 4,
+        "TN": 7,
+        "Precision": 62.69,
+        "Recall": 91.3,
+        "F1": 74.34,
+        "Accuracy": 62.82
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          50.77,
+          74.19
+        ],
+        "Recall_CI95": [
+          82.22,
+          97.96
+        ],
+        "F1_CI95": [
+          64.22,
+          82.54
+        ],
+        "Accuracy_CI95": [
+          51.28,
+          73.08
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 347,
+        "edges": 845,
+        "primary": 712,
+        "secondary": 133
+      }
+    },
+    "wo_CLO_Anchor": {
+      "metrics": {
+        "N": 78,
+        "TP": 40,
+        "FP": 18,
+        "FN": 6,
+        "TN": 14,
+        "Precision": 68.97,
+        "Recall": 86.96,
+        "F1": 76.92,
+        "Accuracy": 69.23
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          56.9,
+          80.39
+        ],
+        "Recall_CI95": [
+          76.6,
+          95.83
+        ],
+        "F1_CI95": [
+          67.33,
+          84.96
+        ],
+        "Accuracy_CI95": [
+          58.97,
+          79.49
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 208,
+        "edges": 332,
+        "primary": 266,
+        "secondary": 66
+      }
+    },
+    "wo_LLM_Judge_L4_Full": {
+      "metrics": {
+        "N": 78,
+        "TP": 40,
+        "FP": 18,
+        "FN": 6,
+        "TN": 14,
+        "Precision": 68.97,
+        "Recall": 86.96,
+        "F1": 76.92,
+        "Accuracy": 69.23
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          56.9,
+          80.39
+        ],
+        "Recall_CI95": [
+          76.6,
+          95.83
+        ],
+        "F1_CI95": [
+          67.33,
+          84.96
+        ],
+        "Accuracy_CI95": [
+          58.97,
+          79.49
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 209,
+        "edges": 335,
+        "primary": 266,
+        "secondary": 69
+      }
+    },
+    "Full_Pipeline_M4_L5": {
+      "metrics": {
+        "N": 78,
+        "TP": 30,
+        "FP": 2,
+        "FN": 16,
+        "TN": 30,
+        "Precision": 93.75,
+        "Recall": 65.22,
+        "F1": 76.92,
+        "Accuracy": 76.92
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          83.87,
+          100.0
+        ],
+        "Recall_CI95": [
+          51.06,
+          78.57
+        ],
+        "F1_CI95": [
+          64.94,
+          86.12
+        ],
+        "Accuracy_CI95": [
+          66.67,
+          85.9
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 106,
+        "edges": 143,
+        "primary": 117,
+        "secondary": 26
+      }
+    },
+    "Final_KG_TEACHES_Only": {
+      "metrics": {
+        "N": 78,
+        "TP": 29,
+        "FP": 2,
+        "FN": 17,
+        "TN": 30,
+        "Precision": 93.55,
+        "Recall": 63.04,
+        "F1": 75.32,
+        "Accuracy": 75.64
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          83.33,
+          100.0
+        ],
+        "Recall_CI95": [
+          48.78,
+          76.6
+        ],
+        "F1_CI95": [
+          63.41,
+          85.0
+        ],
+        "Accuracy_CI95": [
+          65.38,
+          84.62
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 88,
+        "edges": 117
+      }
+    },
+    "Final_KG_Canonical_M4_M5": {
+      "metrics": {
+        "N": 78,
+        "TP": 30,
+        "FP": 2,
+        "FN": 16,
+        "TN": 30,
+        "Precision": 93.75,
+        "Recall": 65.22,
+        "F1": 76.92,
+        "Accuracy": 76.92
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          83.87,
+          100.0
+        ],
+        "Recall_CI95": [
+          51.06,
+          78.57
+        ],
+        "F1_CI95": [
+          64.94,
+          86.12
+        ],
+        "Accuracy_CI95": [
+          66.67,
+          85.9
+        ]
+      },
+      "graph_stats": {
+        "courses": 14,
+        "unique_esco_nodes": 125,
+        "edges": 177
+      }
+    }
+  },
+  "pipeline_stage_ablation_gold197_36courses": {
+    "RRF_Top15": {
+      "metrics": {
+        "N": 197,
+        "TP": 70,
+        "FP": 24,
+        "FN": 47,
+        "TN": 56,
+        "Precision": 74.47,
+        "Recall": 59.83,
+        "F1": 66.35,
+        "Accuracy": 63.96
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          65.48,
+          83.02
+        ],
+        "Recall_CI95": [
+          50.89,
+          68.66
+        ],
+        "F1_CI95": [
+          58.64,
+          73.43
+        ],
+        "Accuracy_CI95": [
+          57.36,
+          70.56
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 244,
+        "edges": 540,
+        "primary": 0,
+        "secondary": 0
+      }
+    },
+    "RRF_Top25": {
+      "metrics": {
+        "N": 197,
+        "TP": 93,
+        "FP": 39,
+        "FN": 24,
+        "TN": 41,
+        "Precision": 70.45,
+        "Recall": 79.49,
+        "F1": 74.7,
+        "Accuracy": 68.02
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          62.7,
+          78.29
+        ],
+        "Recall_CI95": [
+          72.17,
+          86.61
+        ],
+        "F1_CI95": [
+          68.35,
+          80.6
+        ],
+        "Accuracy_CI95": [
+          61.42,
+          74.62
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 325,
+        "edges": 900,
+        "primary": 0,
+        "secondary": 0
+      }
+    },
+    "CE_Threshold_Only": {
+      "metrics": {
+        "N": 197,
+        "TP": 112,
+        "FP": 64,
+        "FN": 5,
+        "TN": 16,
+        "Precision": 63.64,
+        "Recall": 95.73,
+        "F1": 76.45,
+        "Accuracy": 64.97
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          56.57,
+          70.56
+        ],
+        "Recall_CI95": [
+          91.74,
+          99.13
+        ],
+        "F1_CI95": [
+          70.88,
+          81.53
+        ],
+        "Accuracy_CI95": [
+          58.38,
+          71.57
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 502,
+        "edges": 2189,
+        "primary": 0,
+        "secondary": 0
+      }
+    },
+    "wo_RRF_Weight": {
+      "metrics": {
+        "N": 197,
+        "TP": 89,
+        "FP": 44,
+        "FN": 28,
+        "TN": 36,
+        "Precision": 66.92,
+        "Recall": 76.07,
+        "F1": 71.2,
+        "Accuracy": 63.45
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          59.06,
+          74.82
+        ],
+        "Recall_CI95": [
+          68.29,
+          83.76
+        ],
+        "F1_CI95": [
+          64.73,
+          77.29
+        ],
+        "Accuracy_CI95": [
+          56.85,
+          70.05
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 399,
+        "edges": 935,
+        "primary": 738,
+        "secondary": 197
+      }
+    },
+    "wo_Guardrails": {
+      "metrics": {
+        "N": 197,
+        "TP": 104,
+        "FP": 53,
+        "FN": 13,
+        "TN": 27,
+        "Precision": 66.24,
+        "Recall": 88.89,
+        "F1": 75.91,
+        "Accuracy": 66.5
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          58.97,
+          73.55
+        ],
+        "Recall_CI95": [
+          83.06,
+          94.23
+        ],
+        "F1_CI95": [
+          70.04,
+          81.27
+        ],
+        "Accuracy_CI95": [
+          59.9,
+          73.1
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 390,
+        "edges": 939,
+        "primary": 739,
+        "secondary": 200
+      }
+    },
+    "wo_Hard_Caps": {
+      "metrics": {
+        "N": 197,
+        "TP": 112,
+        "FP": 64,
+        "FN": 5,
+        "TN": 16,
+        "Precision": 63.64,
+        "Recall": 95.73,
+        "F1": 76.45,
+        "Accuracy": 64.97
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          56.57,
+          70.56
+        ],
+        "Recall_CI95": [
+          91.74,
+          99.13
+        ],
+        "F1_CI95": [
+          70.88,
+          81.53
+        ],
+        "Accuracy_CI95": [
+          58.38,
+          71.57
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 493,
+        "edges": 2155,
+        "primary": 1832,
+        "secondary": 323
+      }
+    },
+    "wo_CLO_Anchor": {
+      "metrics": {
+        "N": 197,
+        "TP": 104,
+        "FP": 54,
+        "FN": 13,
+        "TN": 26,
+        "Precision": 65.82,
+        "Recall": 88.89,
+        "F1": 75.64,
+        "Accuracy": 65.99
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          58.58,
+          73.05
+        ],
+        "Recall_CI95": [
+          83.06,
+          94.23
+        ],
+        "F1_CI95": [
+          69.73,
+          81.0
+        ],
+        "Accuracy_CI95": [
+          59.39,
+          72.59
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 385,
+        "edges": 932,
+        "primary": 738,
+        "secondary": 194
+      }
+    },
+    "wo_LLM_Judge_L4_Full": {
+      "metrics": {
+        "N": 197,
+        "TP": 104,
+        "FP": 54,
+        "FN": 13,
+        "TN": 26,
+        "Precision": 65.82,
+        "Recall": 88.89,
+        "F1": 75.64,
+        "Accuracy": 65.99
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          58.58,
+          73.05
+        ],
+        "Recall_CI95": [
+          83.06,
+          94.23
+        ],
+        "F1_CI95": [
+          69.73,
+          81.0
+        ],
+        "Accuracy_CI95": [
+          59.39,
+          72.59
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 386,
+        "edges": 935,
+        "primary": 738,
+        "secondary": 197
+      }
+    },
+    "Full_Pipeline_M4_L5": {
+      "metrics": {
+        "N": 197,
+        "TP": 78,
+        "FP": 12,
+        "FN": 39,
+        "TN": 68,
+        "Precision": 86.67,
+        "Recall": 66.67,
+        "F1": 75.36,
+        "Accuracy": 74.11
+      },
+      "bootstrap_ci95": {
+        "Precision_CI95": [
+          79.17,
+          93.33
+        ],
+        "Recall_CI95": [
+          57.94,
+          74.6
+        ],
+        "F1_CI95": [
+          68.34,
+          81.25
+        ],
+        "Accuracy_CI95": [
+          68.02,
+          79.7
+        ]
+      },
+      "graph_stats": {
+        "courses": 36,
+        "unique_esco_nodes": 194,
+        "edges": 360,
+        "primary": 302,
+        "secondary": 58
+      }
+    }
+  },
+  "baseline_ai_suggestion_gold78": {
+    "N": 78,
+    "TP": 19,
+    "FP": 2,
+    "FN": 27,
+    "TN": 30,
+    "Precision": 90.48,
+    "Recall": 41.3,
+    "F1": 56.72,
+    "Accuracy": 62.82,
+    "bootstrap_ci95": {
+      "Precision_CI95": [
+        76.19,
+        100.0
+      ],
+      "Recall_CI95": [
+        27.27,
+        56.0
+      ],
+      "F1_CI95": [
+        41.38,
+        70.13
+      ],
+      "Accuracy_CI95": [
+        51.28,
+        73.08
+      ]
+    }
+  },
+  "mcnemar_tests": {
+    "Gold78_woJudge_vs_Full": {
+      "A_wrong_B_right": 16,
+      "A_right_B_wrong": 10,
+      "discordant": 26,
+      "p_value": 0.32694
+    },
+    "Gold78_RRFTop15_vs_Full": {
+      "A_wrong_B_right": 19,
+      "A_right_B_wrong": 9,
+      "discordant": 28,
+      "p_value": 0.087159
+    },
+    "Gold78_woRRFWeight_vs_Full": {
+      "A_wrong_B_right": 20,
+      "A_right_B_wrong": 10,
+      "discordant": 30,
+      "p_value": 0.098737
+    },
+    "Gold78_aiSuggestion_vs_Full": {
+      "A_wrong_B_right": 13,
+      "A_right_B_wrong": 2,
+      "discordant": 15,
+      "p_value": 0.007385
+    },
+    "Gold197_woJudge_vs_Full": {
+      "A_wrong_B_right": 42,
+      "A_right_B_wrong": 26,
+      "discordant": 68,
+      "p_value": 0.068119
+    },
+    "Gold197_RRFTop15_vs_Full": {
+      "A_wrong_B_right": 46,
+      "A_right_B_wrong": 26,
+      "discordant": 72,
+      "p_value": 0.024461
+    }
+  }
+}

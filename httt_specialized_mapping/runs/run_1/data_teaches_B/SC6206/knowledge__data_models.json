@@ -1,0 +1,269 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+    "preferred_label": "data models",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6206",
+    "course_title": "Database",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8694193173864645,
+    "cross_encoder_score": 0.9913135170936584,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly teaches data models, specifically focusing on the relational model, Entity-Relationship (ER) modeling, and the conversion between these models, which directly aligns with the ESCO knowledge definition.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6206_MUCTIEU_MT1",
+        "SC6206_CLO_L1"
+      ],
+      "quote": "Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: The course equips students with fundamental knowledge of databases, including basic concepts and popular data models. The content focuses on the relational data model with key topics such as relational schemas, relations and tuples, keys, relational algebra operations, the SQL data query language, integrity constraints, and functional dependencies. In addition, the course introduces normal forms and the process of normalizing relational schemas to improve database design quality. Through the course, students build a solid foundation for analyzing, designing, and exploiting databases in information systems.\nVietnamese: Học phần trang bị cho sinh viên những kiến thức nền tảng về cơ sở dữ liệu bao gồm các khái niệm cơ bản và các mô hình dữ liệu phổ biến. Nội dung học phần tập trung vào mô hình dữ liệu quan hệ với các chủ đề chính như: lược đồ quan hệ, quan hệ và bộ, khóa, các phép toán đại số quan hệ, ngôn ngữ truy vấn dữ liệu SQL, các ràng buộc toàn vẹn và phụ thuộc hàm. Bên cạnh đó, học phần còn giới thiệu hệ thống các dạng chuẩn và quy trình chuẩn hóa lược đồ quan hệ nhằm nâng cao chất lượng thiết kế cơ sở dữ liệu. Thông qua học phần, sinh viên hình thành nền tầng vững chắc cho việc phân tích, thiết kế và khai thác cơ sở dữ liệu trong các hệ thống thông tin.",
+      "meta": {
+        "matched_mention": "data models; relational schemas"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: Equip students with foundational knowledge of databases, data models, relational models, relational algebra, SQL, Entity-Relationship (ER) models, and the process of converting ERDs to relational models for database design.\nVietnamese: Trang bị cho sinh viên kiến thức nền tảng về cơ sở dữ liệu, các mô hình dữ liệu, mô hình quan hệ, đại số quan hệ, ngôn ngữ SQL, mô hình thực thể-liên kết (ER) và quy trình chuyển đổi ERD sang mô hình quan hệ phục vụ thiết kế cơ sở dữ liệu.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "data models; relational models"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Help students apply knowledge to build queries using relational algebra and SQL, identify keys and functional dependencies, and perform relational schema normalization up to the 3rd Normal Form to finalize database design.\nVietnamese: Giúp sinh viên vận dụng kiến thức để xây dựng truy vấn bằng đại số quan hệ và SQL, xác định khóa và phụ thuộc hàm, thực hiện chuẩn hóa lược đồ quan hệ đến dạng chuẩn 3 nhằm hoàn thiện thiết kế cơ sở dữ liệu.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "database design; relational schema normalization"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Develop students' capability to proactively analyze data requirements, propose and execute basic database designs; foster responsibility in studying, individual and teamwork, as well as in data usage and management.\nVietnamese: Hình thành cho sinh viên khả năng chủ động trong phân tích yêu cầu dữ liệu, đề xuất và thực hiện thiết kế cơ sở dữ liệu ở mức cơ bản; có trách nhiệm trong quá trình học tập, làm việc cá nhân và nhóm, cũng như trong việc sử dụng và quản lý dữ liệu.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "data requirements; database designs"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Covers foundational knowledge of databases, data models, relational models, relational algebra operations, SQL, query optimization, entity-relationship modeling, and ERD-to-relational model conversion for database design.\nVietnamese: Trình bày các kiến thức nền tảng về cơ sở dữ liệu, mô hình dữ liệu, mô hình quan hệ, các phép toán đại số quan hệ, ngôn ngữ SQL, tối ưu truy vấn, mô hình thực thể-liên kết và chuyển đổi ERD sang mô hình quan hệ nhằm phục vụ việc thiết kế cơ sở dữ liệu.",
+      "meta": {
+        "pi_so": [
+          "PI5.1(1)",
+          "PI5.2(1)"
+        ],
+        "muc_do": "ITU",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "data models; entity-relationship modeling"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Applies knowledge to construct queries using relational algebra and SQL, determine functional dependencies, keys, and normalize relational schemas up to the third normal form to finalize database design.\nVietnamese: Vận dụng kiến thức để xây dựng truy vấn bằng đại số quan hệ và SQL, xác định phụ thuộc hàm, khóa, và chuẩn hóa lược đồ quan hệ đến dạng chuẩn 3 nhằm hoàn thiện thiết kế cơ sở dữ liệu.",
+      "meta": {
+        "pi_so": [
+          "PI5.1(1)",
+          "PI5.2(1)PI6.1(2)"
+        ],
+        "muc_do": "ITU",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "relational schemas"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of Databases and Data Models\nVietnamese: Tổng quan về cơ sở dữ liệu và mô hình dữ liệu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Data Models"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Relational Algebra Operations\nVietnamese: Các phép toán đại số quan hệ",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Relational Algebra Operations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Using Relational Algebra in Data Querying\nVietnamese: Sử dụng đại số quan hệ trong truy vấn dữ liệu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Data Querying; Relational Algebra"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Data Definition and Data Manipulation Languages\nVietnamese: Ngôn ngữ định nghĩa và thao tác dữ liệu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Data Definition and Data Manipulation Languages"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Data Query Language\nVietnamese: Ngôn ngữ truy vấn dữ liệu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Data Query Language"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Database Design and Entity-Relationship Modeling\nVietnamese: Thiết kế CSDL và mô hình thực thể-liên kết",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Entity-Relationship Modeling"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Mapping Entity-Relationship Models to Relational Models\nVietnamese: Chuyển mô hình thực thể-liên kết sang mô hình quan hệ",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Entity-Relationship Models; Relational Models"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Functional Dependencies\nVietnamese: Phụ thuộc hàm",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Functional Dependencies"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Normal Forms\nVietnamese: Các dạng chuẩn",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Normal Forms"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Relation Normalization Based on Forms\nVietnamese: Chuẩn hóa quan hệ dưa trên biểu mẫu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Relation Normalization Based on Forms"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 2,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": 27,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

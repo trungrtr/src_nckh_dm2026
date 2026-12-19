@@ -1,0 +1,213 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+    "preferred_label": "computer programming",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "SUPPORTS_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "IT6218",
+    "course_title": "Database Management System (DBMS)",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.6385087909934171,
+    "cross_encoder_score": 0.7493936419487,
+    "tier": "SECONDARY",
+    "confidence_level": "MED",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly teaches programming techniques within a database context, including functional programming, stored procedures, and triggers. This provides a concrete, partial contribution to the broader knowledge of computer programming principles and paradigms.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "IT6218_CLO_L2",
+        "IT6218_MUCTIEU_MT1"
+      ],
+      "quote": "Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS.\nVietnamese: Sau khi học xong học phần này, sinh viên nằm vững mô hình dữ liệu quan hệ, thực hiện thành thạo các lập trình hàm, thủ tục truy vấn dữ liệu cũng như quản trị được hệ quản trị CSDL.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "functional programming"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Students can practice building, designing, and maintaining a complete database. Students can troubleshoot, resolve certain database issues, and operate database systems.\nVietnamese: Sinh viên có thể thực hành xây dựng, thiết kế, bảo trì một CSDL hoàn chỉnh. Sinh viên có thể sửa chữa, khác phục một số sự cố về CSDL cũng như vận hành hệ thống CSDL.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "database troubleshooting"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Program views, functions, and query procedures with databases on a Database Management System.\nVietnamese: Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL.",
+      "meta": {
+        "pi_so": [
+          "PI 6.2"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "functions"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of DBMS and Database Construction in SQL Server\nVietnamese: Tổng quan về Hệ quản trị CSDL và xây dựng CSDL trên hệ quản trị CSDL SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Database Construction in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Database Construction in SQL Server\nVietnamese: Xây dựng CSDL trên hệ quản trị SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Database Construction in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Programming Views and Functions in SQL Server\nVietnamese: Lập trình Khung nhìn và Hàm trong SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Programming Views and Functions in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Programming Views and Functions in SQL Server - Regular Test 1\nVietnamese: Lập trình Khung nhìn và Hàm trong SQL Server- Kiểm tra TX1",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Programming Views and Functions in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Programming Stored Procedures and Triggers in SQL Server\nVietnamese: Lập trình Thủ tục và Trigger trong SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Programming Stored Procedures and Triggers in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Programming Stored Procedures in SQL Server\nVietnamese: Lập trình thủ tục trong SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Programming Stored Procedures in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Programming Triggers in SQL Server\nVietnamese: Lập trình Trigger trong SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Programming Triggers in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Security, Backup, and Recovery in SQL Server\nVietnamese: Bảo mật và Sao lưu, phục hồi dữ liệu trong SQL Server",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Security, Backup, and Recovery in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Security, Backup, and Recovery in SQL Server - Regular Test 2\nVietnamese: Bảo mật và Sao lưu, phục hồi dữ liệu trong SQL Server - Kiểm tra TX2",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L3"
+        ],
+        "matched_mention": "Security, Backup, and Recovery in SQL Server"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 2,
+      "esco_extract_skill_rank": 9,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

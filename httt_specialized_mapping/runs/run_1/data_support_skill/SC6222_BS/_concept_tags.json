@@ -1,0 +1,48 @@
+{
+  "course_code": "SC6222_BS",
+  "concept_tags": [
+    {
+      "text": "Software development",
+      "normalized": "software development",
+      "loai": "foundational"
+    },
+    {
+      "text": "Requirements analysis",
+      "normalized": "requirements analysis",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6222_BS",
+      "concept_tag": "software development",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6222_BS",
+      "concept_tag": "requirements analysis",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "requirements analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+      "esco_label": "levels of software testing",
+      "confidence": 0.725193,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "software development",
+      "esco_uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+      "esco_label": "levels of software testing",
+      "confidence": 0.725193,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 2
+  }
+}

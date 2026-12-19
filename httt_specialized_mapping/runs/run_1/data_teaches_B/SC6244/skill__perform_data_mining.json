@@ -1,0 +1,242 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+    "preferred_label": "perform data mining",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "SC6244",
+    "course_title": "Artificial Intelligence",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7927435623477227,
+    "cross_encoder_score": 0.9343392252922058,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course covers fundamental machine learning techniques (regression, neural networks) and includes practical experiments (L13), which are core components of data mining. This supports the skill of exploring datasets to reveal patterns using AI.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6244_MUCTIEU_MT1",
+        "SC6244_BAIHOC_L04",
+        "SC6244_BAIHOC_L05",
+        "SC6244_BAIHOC_L13"
+      ],
+      "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: The Artificial Intelligence course provides foundational methodologies and techniques enabling computers to solve problems that humans can solve based on knowledge engineering and heuristic programming. The course covers basic concepts and techniques for problem representation and search, fundamental knowledge representation and processing methods, an introduction to modern technologies, and the analysis of specific applications. Upon completion, students are capable of applying certain AI models in practice.\nVietnamese: Học phần Trí tuệ nhân tạo cung cấp các phương pháp luận và kỹ thuật nền tầng để máy tính có thể giải quyết các bài toán mà con người giải được dựa trên kỹ nghệ xử lý trì thức và lập trình heuristic. Học phần bao gồm các khái niệm và một số kỹ thuật cơ bản biểu diễn vấn đề và tìm kiếm lời, các phương pháp biểu diễn và xử lý trì thức cơ bản, giới thiệu một số công nghệ hiện đại và phân tích các ứng dụng cụ thể. Sau khi học xong học phần sinh viên có khả năng áp dụng một số mô hình AI vào thực tế.",
+      "meta": {
+        "matched_mention": "AI models; problem representation and search"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks; applying, selecting, and experimenting with algorithms for specific problems.\nVietnamese: Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "basic machine learning"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Apply artificial intelligence algorithms to specific problems.\nVietnamese: Sử dụng được các thuật toán trong TTNT cho bài toán cụ thể.",
+      "meta": {
+        "pi_so": [
+          "PI 1.2(2)"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "artificial intelligence algorithms"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of AI and State Space\nVietnamese: Tổng quan về TTNT và không gian trạng thái",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "AI"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Search Methods\nVietnamese: Các phương pháp tìm kiếm",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Search Methods"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Knowledge Representation and Processing Using Logic\nVietnamese: Biểu diễn và xử lý tri thức bằng logic",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Knowledge Representation and Processing Using Logic"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Introduction to Machine Learning\nVietnamese: Học máy cơ bản",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Machine Learning"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Learning with Single-Layer Neural Networks\nVietnamese: Học bằng mạng noron một lớp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Single-Layer Neural Networks"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Neural Networks\nVietnamese: noron nhiều lớp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Neural Networks"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Search Problem Experiments\nVietnamese: Thực nghiệm bài toán tìm kiếm",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Search Problem Experiments"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Knowledge Representation and Logic Processing Experiments\nVietnamese: Thực nghiệm biểu diễn và xử lý tri thức bằng logic",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Knowledge Representation and Logic Processing Experiments"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L13",
+      "text": "English: Basic Machine Learning Experiments\nVietnamese: Thực nghiệm học máy cơ bản",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Basic Machine Learning Experiments"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L14",
+      "text": "English: Neural Network Experiments\nVietnamese: Thực nghiệm mạng noron",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Neural Network Experiments"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Linear and Logistic Regression\nVietnamese: Hồi quy tuyến tính, logistic",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Logistic Regression"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 5,
+      "dense_rank": 2,
+      "esco_extract_skill_rank": 16,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/83218cac-3599-417e-93d2-26013cdccd98",
+    "preferred_label": "service-oriented modelling",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6211",
+    "course_title": "Object Oriented Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "architectural planning; cognitive flexibility",
+    "evidence_text": "Design or read class diagram designs and implement programs using an object-oriented approach"
+  },
+  "scoring": {
+    "final_score": 0.598728,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Object-oriented programming provides the foundational principles of abstraction, encapsulation, and modular design, which are essential prerequisites for understanding service-oriented modelling and architectural design.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

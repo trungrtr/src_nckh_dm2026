@@ -1,0 +1,90 @@
+{
+  "course_code": "SC6239",
+  "concept_tags": [
+    {
+      "text": "Information systems",
+      "normalized": "information systems",
+      "loai": "foundational"
+    },
+    {
+      "text": "Digital transformation",
+      "normalized": "digital transformation",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6239",
+      "concept_tag": "information systems",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6239",
+      "concept_tag": "digital transformation",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "digital transformation",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "esco_label": "ICT software specifications",
+      "confidence": 0.799457,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "esco_label": "ICT software specifications",
+      "confidence": 0.799457,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "digital transformation",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "esco_label": "software metrics",
+      "confidence": 0.711557,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "esco_label": "software metrics",
+      "confidence": 0.711557,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "digital transformation",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.612563,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.612563,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "digital transformation",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "esco_label": "business ICT systems",
+      "confidence": 0.601598,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "esco_label": "business ICT systems",
+      "confidence": 0.601598,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 8
+  }
+}

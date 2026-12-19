@@ -1,0 +1,76 @@
+{
+  "course_code": "SC6220",
+  "concept_tags": [
+    {
+      "text": "Intellectual property law",
+      "normalized": "intellectual property law",
+      "loai": "foundational"
+    },
+    {
+      "text": "Technical documentation research",
+      "normalized": "technical documentation research",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6220",
+      "concept_tag": "intellectual property law",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6220",
+      "concept_tag": "technical documentation research",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "technical documentation research",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "esco_label": "ICT software specifications",
+      "confidence": 0.709239,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "technical documentation research",
+      "esco_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+      "esco_label": "software metrics",
+      "confidence": 0.643542,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "intellectual property law",
+      "esco_uri": "http://data.europa.eu/esco/skill/b16200f4-4f39-4b8b-aa9d-3568054d6bdb",
+      "esco_label": "Open source model",
+      "confidence": 0.629995,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "technical documentation research",
+      "esco_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+      "esco_label": "software frameworks",
+      "confidence": 0.627278,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "intellectual property law",
+      "esco_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+      "esco_label": "software architecture models",
+      "confidence": 0.604404,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "technical documentation research",
+      "esco_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+      "esco_label": "software architecture models",
+      "confidence": 0.604404,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 6
+  }
+}

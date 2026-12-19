@@ -1,0 +1,108 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/f88002a8-6355-4d33-9496-285c166ff375",
+    "preferred_label": "ICT power consumption",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "IT6202_BS",
+    "course_title": "Computer Architecture",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7016415120064519,
+    "cross_encoder_score": 0.9661533236503601,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "REJECT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course content focuses on CPU architecture, memory, and I/O systems, but does not mention energy consumption or power management models for hardware or software."
+  },
+  "evidence": [
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Develop skills in analyzing and evaluating computer system performance, low-level programming (Assembly), and designing and optimizing source code based on an understanding of the underlying hardware architecture.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "hardware component performance"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "Operating Systems Overview",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "computer architecture"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "CPU Scheduling",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "input/output systems"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "Deadlocks",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "memory system architecture"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "Main Memory Management",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "RISC technology"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "Secondary Storage Management",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Operating Systems Overview"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 14,
+      "dense_rank": 7,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

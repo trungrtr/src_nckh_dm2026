@@ -1,0 +1,59 @@
+{
+  "course_code": "IT6204",
+  "concept_tags": [
+    {
+      "text": "Information technology knowledge",
+      "normalized": "information technology knowledge",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "IT6204",
+      "concept_tag": "information technology knowledge",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "information technology knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef",
+      "esco_label": "computer engineering",
+      "confidence": 0.83526,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information technology knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "esco_label": "business ICT systems",
+      "confidence": 0.767478,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information technology knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/cdd8b6b2-2fd9-453c-8d62-8a1dc6efcd49",
+      "esco_label": "systems theory",
+      "confidence": 0.691973,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information technology knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+      "esco_label": "digital systems",
+      "confidence": 0.690326,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "information technology knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+      "esco_label": "software architecture models",
+      "confidence": 0.619451,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 1,
+    "total_has_concept_edges": 1,
+    "total_evidence_for_edges": 5
+  }
+}

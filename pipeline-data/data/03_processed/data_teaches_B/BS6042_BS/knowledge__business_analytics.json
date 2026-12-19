@@ -1,0 +1,96 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+    "preferred_label": "business analytics",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "BS6042_BS",
+    "course_title": "Xác suất thống kê",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.7257233914849814,
+    "cross_encoder_score": 0.9895059466362,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "ACCEPT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly covers statistical data collection, processing, analysis, and decision-making, which are core components of business analytics."
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "The Probability and Statistics course consists of two parts: Probability and Mathematical Statistics. - The Probability part mainly covers random variables and common probability distributions; two-dimensional random vectors and functions of random variables. - The Mathematical Statistics part introduces estimation problems and statistical hypothesis testing problems. The content of this course plays an important role in studying and researching related specialized subjects. In addition, the course contributes to forming and developing logical thinking for students, helping them practice professional skills such as statistical data collection and processing skills, observation skills, especially analysis and decision-making skills.",
+      "meta": {
+        "matched_mention": "statistical data collection; analysis and decision-making"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Train and develop professional skills including: statistical data collection and processing skills, observation skills, data analysis, decision-making, and logical thinking in task handling.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "statistical data collection; analysis skills"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "Parameter estimation problems",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "parameter estimation problems"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "Parameter estimation problems (cont.)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "parameter estimation problems"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "Statistical hypothesis testing problems",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "statistical hypothesis testing"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 7,
+      "dense_rank": 4,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

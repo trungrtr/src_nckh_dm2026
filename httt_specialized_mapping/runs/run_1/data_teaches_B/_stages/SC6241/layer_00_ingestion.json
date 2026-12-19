@@ -1,0 +1,226 @@
+{
+  "course_code": "SC6241",
+  "stage": "layer_00_ingestion",
+  "data": {
+    "status": "VALID",
+    "course_data": {
+      "ma_hoc_phan": "SC6241",
+      "hoc_phan": {
+        "ma_hoc_phan": "SC6241",
+        "ten_vi": "Kiểm thử phần mềm",
+        "ten_en": "Software Testing",
+        "mo_ta_tom_tat": "Học phần chú trọng hướng thực hành với các công cụ và môi trường kiểm thử phổ biến như JUnit, Selenium, Postman, Jenkins, và JMeter, giúp sinh viên hiểu và vận dụng được kiểm thử thủ công cũng như kiểm thử tự động. Sinh viên sẽ học cách thiết lập môi trường kiểm thử, sử dụng các framework tự động hóa, viết script kiểm thử API, giao diện người dùng và hiệu năng hệ thống. Kết thúc học phần, sinh viên có thể thiết kế và triển khai quy trình kiểm thử cho một ứng dụng phần mềm thực tế, biết cách báo cáo lỗi, đánh giá chất lượng sản phẩm, và phối hợp hiệu quả với nhóm phát triển để cải thiện độ tin cậy và hiệu năng phần mềm.",
+        "mo_ta_tom_tat_en": "This practice-oriented course utilizes popular testing tools and environments such as JUnit, Selenium, Postman, Jenkins, and JMeter, enabling students to understand and apply both manual and automated testing. Students will learn how to set up testing environments, use automation frameworks, and write test scripts for APIs, user interfaces, and system performance. Upon completion, students will be able to design and deploy testing processes for real-world software applications, report bugs, evaluate product quality, and collaborate effectively with development teams to improve software reliability and performance.",
+        "so_tin_chi_tong": null,
+        "ctdt_memberships": [
+          {
+            "ma_ctdt": "7480201",
+            "nhom_id": "II_4_KIEN_THUC_BAT_BUOC",
+            "loai_nhom": "BAT_BUOC"
+          }
+        ],
+        "source_hash": "21e82796b87b616841c8c1da06a51232"
+      },
+      "clo": [
+        {
+          "ma_cdr_goc": "L1",
+          "ma_clo": null,
+          "noi_dung": "Lựa chọn được quy trình, phương pháp và kỹ thuật kiểm thử phần mềm. Phân biệt được các loại kiểm thử và cấp độ kiểm thử trong vòng đời phát triển phần mềm.",
+          "noi_dung_en": "Select software testing processes, methods, and techniques. Distinguish between different types of testing and testing levels in the software development life cycle.",
+          "pi_so": [
+            "PI 5.3",
+            "PI 6.1",
+            "PI 6.2"
+          ],
+          "muc_do": "T",
+          "source_hash": null
+        },
+        {
+          "ma_cdr_goc": "L2",
+          "ma_clo": null,
+          "noi_dung": "Thực hiện được các kiểm tra phần mềm dựa trên công cụ phổ biến đồng thời thực hiện ghi nhận, phân tích và báo cáo kiểm thử.",
+          "noi_dung_en": "Execute software testing based on popular tools while performing test recording, analysis, and reporting.",
+          "pi_so": [
+            "PI 5.1",
+            "PI 5.3"
+          ],
+          "muc_do": null,
+          "source_hash": null
+        },
+        {
+          "ma_cdr_goc": "L3",
+          "ma_clo": null,
+          "noi_dung": "Vận dụng được các kỹ thuật kiểm thử vào bài toán thực tiễn; thực hiện đánh giá hiệu quả làm việc nhóm trong việc tuân thủ quy trình chất lượng.",
+          "noi_dung_en": "Apply testing techniques to practical problems; evaluate teamwork effectiveness in complying with quality processes.",
+          "pi_so": [
+            "PI 2.2",
+            "PI 5.3",
+            "PI 6.2",
+            "PI 6.3",
+            "PI 6.4"
+          ],
+          "muc_do": "TU",
+          "source_hash": null
+        }
+      ],
+      "bai_hoc": [
+        {
+          "ten_bai": "Tổng quan về Kiểm thử và vai trò kiểm thử trong phát triển phần mềm",
+          "ten_bai_en": "Overview of Testing and the Role of Testing in Software Development",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Quy trình kiểm thử và tài liệu kiểm thử theo chuẩn",
+          "ten_bai_en": "Testing Process and Standardized Testing Documentation",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kỹ thuật thiết kế kiểm thử - kiểm thử hộp đen",
+          "ten_bai_en": "Test Design Techniques - Black-Box Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử hộp trắng và kiểm thử mức đơn vị",
+          "ten_bai_en": "White-Box Testing and Unit Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử tích hợp và Kiểm thử hệ thống",
+          "ten_bai_en": "Integration Testing and System Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L1",
+            "L2"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử API",
+          "ten_bai_en": "API Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "dịch vụ web",
+          "ten_bai_en": "Web Services",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2",
+            "L3"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử tự động (Automation)",
+          "ten_bai_en": "Automation Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2",
+            "L3"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử hiệu năng, kiểm thử tải và kiểm thử bảo mật cơ bản",
+          "ten_bai_en": "Performance Testing, Load Testing, and Basic Security Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L3"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử trong DevOps và CI/CD",
+          "ten_bai_en": "Testing in DevOps and CI/CD",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L3"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Kiểm thử trên di động, đa nền tầng và kiểm thử khả dụng",
+          "ten_bai_en": "Mobile Testing, Cross-Platform Testing, and Usability Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L2",
+            "L3"
+          ],
+          "source_hash": null
+        },
+        {
+          "ten_bai": "Quản lý lỗi, đo lường chất lượng và các xu hướng mới trong kiểm thử",
+          "ten_bai_en": "Defect Management, Quality Metrics, and Emerging Trends in Testing",
+          "noi_dung_tom_tat": null,
+          "noi_dung_tom_tat_en": null,
+          "ma_clo": [
+            "L3"
+          ],
+          "source_hash": null
+        }
+      ],
+      "muc_tieu": [
+        {
+          "ma_muc_tieu": "G1",
+          "loai_muc_tieu": "KIEN_THUC",
+          "noi_dung": "Học phần trang bị cho sinh viên các kiến thức nền tảng và chuyên sâu về kiểm thử phần mềm, bao gồm quy trình kiểm thử, kỹ thuật thiết kế kiểm thử (hộp đen, hộp trắng), kiểm thử ở các mức độ khác nhau (đơn vị, tích hợp, hệ thống, API). Sinh viên hiểu vai trò của kiểm thử trong các mô hình phát triển phần mềm hiện đại như Agile, DevOps và CI/CD. Đồng thời, sinh viên nằm được các khái niệm cơ bản về tự động hóa, hiệu năng, bảo mật và quản lý chất lượng phần mềm.",
+          "noi_dung_en": "The course equips students with foundational and advanced knowledge of software testing, including the testing process, test design techniques (black-box, white-box), and testing at various levels (unit, integration, system, API). Students understand the role of testing in modern software development models such as Agile, DevOps, and CI/CD. Additionally, students grasp the basic concepts of test automation, performance, security, and software quality management.",
+          "so_ctdt": [],
+          "source_hash": null
+        },
+        {
+          "ma_muc_tieu": "G2",
+          "loai_muc_tieu": "KY_NANG",
+          "noi_dung": "Học phần giúp sinh viên phát triển kỹ năng phân tích yêu cầu, thiết kế và thực thi test case, ghi nhận và quản lý lỗi một cách có hệ thống. Sinh viên có khả năng sử dụng một số công cụ kiểm thử phổ biến (Postman, công cụ quản lý lỗi, công cụ kiểm thử tự động ở mức cơ bản). Bên cạnh đó, sinh viên biết đọc, phân tích kết quả kiểm thử và phối hợp hiệu quả với các vai trò khác trong nhóm phát triển phần mềm.",
+          "noi_dung_en": "The course helps students develop skills in requirements analysis, test case design and execution, and systematic bug tracking and management. Students gain the ability to use popular testing tools (Postman, bug tracking tools, and basic automated testing tools). Furthermore, students learn to read and analyze test results and collaborate effectively with other roles in the software development team.",
+          "so_ctdt": [],
+          "source_hash": null
+        }
+      ],
+      "source_hashes": {
+        "hoc_phan": "21e82796b87b616841c8c1da06a51232",
+        "clo": "31c08d7c0a50afcfc27b8ecf802ed240",
+        "bai_hoc": "fdae0a2837e3c99705ad41591c897412",
+        "muc_tieu": "43cd6e9a2473c3896c2ed436eaa0bf7c"
+      }
+    },
+    "validation": {
+      "course_code": "SC6241",
+      "is_valid": true,
+      "warnings": [
+        "source_hash mismatch: {'hoc_phan': '21e82796b87b616841c8c1da06a51232', 'clo': '31c08d7c0a50afcfc27b8ecf802ed240', 'bai_hoc': 'fdae0a2837e3c99705ad41591c897412', 'muc_tieu': '43cd6e9a2473c3896c2ed436eaa0bf7c'}"
+      ],
+      "errors": []
+    }
+  }
+}

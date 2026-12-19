@@ -1,0 +1,65 @@
+{
+  "course_code": "SC6218",
+  "concept_tags": [
+    {
+      "text": "C# programming",
+      "normalized": "c# programming",
+      "loai": "foundational"
+    },
+    {
+      "text": "Object-oriented programming",
+      "normalized": "object-oriented programming",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Vector mathematics",
+      "normalized": "vector mathematics",
+      "loai": "cognitive"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6218",
+      "concept_tag": "c# programming",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6218",
+      "concept_tag": "object-oriented programming",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6218",
+      "concept_tag": "vector mathematics",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+      "esco_label": "use object-oriented programming",
+      "confidence": 0.782914,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "c# programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+      "esco_label": "C#",
+      "confidence": 0.767828,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "object-oriented programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+      "esco_label": "C#",
+      "confidence": 0.767828,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 3
+  }
+}

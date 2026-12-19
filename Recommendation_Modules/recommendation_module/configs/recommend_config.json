@@ -1,0 +1,36 @@
+{
+    "description": "Siêu tham số tầng gợi ý (Mục 5). Chỉ tune trên dev careers.",
+    "K": 10,
+    "epsilon": 0.02,
+    "filter_mode": "rule+kg",
+    "rho_in_progress": 1.0,
+    "mmr_lambda": 0.7,
+    "use_mmr": true,
+    "bundle_beta": 0.5,
+    "max_prereq_depth": 2,
+    "hoc_truoc_penalty": 0.05,
+    "use_prereq_rule": true,
+    "edge_type_weights": {
+        "TEACHES_SKILL": 1.0,
+        "TEACHES_KNOWLEDGE": 0.8,
+        "SUPPORTS_SKILL": 0.6,
+        "SUPPORTS_KNOWLEDGE": 0.4
+    },
+    "career_level_weights": {
+        "essential": 1.0,
+        "optional": 0.5
+    },
+    "use_idf": false,
+    "use_skill_type_factor": false,
+    "predicted_edge_tau": 0.7,
+    "use_predicted_edges": true,
+    "gap_variant": "exact",
+    "embedding": {
+        "dir": null,
+        "center": true,
+        "strict_version": false
+    },
+    "sbert": {
+        "model": "paraphrase-multilingual-MiniLM-L12-v2"
+    }
+}

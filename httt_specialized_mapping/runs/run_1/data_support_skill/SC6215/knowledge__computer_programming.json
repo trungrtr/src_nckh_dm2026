@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+    "preferred_label": "computer programming",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6215",
+    "course_title": "Web programming with PHP"
+  },
+  "support_context": {
+    "support_concept_origin": "foundational programming",
+    "evidence_text": "The course builds upon foundational programming and data structures, and serves as a prerequisite for subsequent courses such as Advanced PHP Programming and E-commerce Application Development"
+  },
+  "scoring": {
+    "final_score": 0.81762,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course explicitly states that it builds upon foundational programming, which serves as a prerequisite knowledge base for the software development principles required for computer programming.",
+  "llm_evidence_quote": "The course builds upon foundational programming and data structures",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

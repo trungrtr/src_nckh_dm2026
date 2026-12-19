@@ -1,0 +1,319 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+    "preferred_label": "create software design",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "SC6218",
+    "course_title": "Game application development",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8136364795031591,
+    "cross_encoder_score": 0.9624741673469543,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course includes specific modules on game scripting, design, and prototyping, requiring students to translate game scripts into functional 2D game products, which constitutes creating a software design.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6218_MUCTIEU_G2",
+        "SC6218_BAIHOC_L10",
+        "SC6218_BAIHOC_L11"
+      ],
+      "quote": "Learners design and complete a 2D game product."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course provides students with knowledge and skills to analyze, design, and program video games. Students are equipped with foundational knowledge and workflows to build and develop 2D game applications, design prototypes according to game scripts, implement collision detection, audio, graphics, and finalize the deployment of a 2D game product on the Unity platform.\nVietnamese: Học phần cung cấp các kiến thức giúp sinh viên có kỹ năng phân tích, thiết kế và lập trình để tạo ra một trò chơi. Sinh viên được trang bị các kiến thức nền tảng và quy trình để xây dựng và phát triển ứng dụng game 2D, thiết kế nguyên mẫu theo kịch bản, lập trình xử lý va chạm, âm thanh, đồ họa và hoàn thiện xuất bản một sản phẩm game 2D trên nền tảng Unity.",
+      "meta": {
+        "matched_mention": "game prototypes"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: Equips learners with foundational knowledge of processes for building and developing game applications.\nVietnamese: Trang bị cho người học các kiến thức thực nền tảng quy trình để xây dựng và phát triển ứng dụng game",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "processes for building and developing game applications"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "English: Learners design and complete a 2D game product.\nVietnamese: Người học thiết kế và hoàn thiện một sản phẩm game 2D.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "2D game product"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Apply basic knowledge, techniques, and tools to the development of Game applications.\nVietnamese: Vận dụng được các kiến thức, kỹ thuật và công cụ cơ bản vào việc phát triển các ứng dụng Game.",
+      "meta": {
+        "pi_so": [
+          "PI 4.1",
+          "PI 4.2",
+          "PI 4.3",
+          "PI 6.2"
+        ],
+        "muc_do": "ITU",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "Game applications"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Deploy, evaluate, and launch game products into the real world.\nVietnamese: Triển khai, đánh giá và đưa được các sản phẩm game ra thực tế.",
+      "meta": {
+        "pi_so": [
+          "PI 4.1",
+          "PI 4.2",
+          "PI 4.3",
+          "PI 6.2"
+        ],
+        "muc_do": "TU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "game products"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of games, game applications, and the game application development process\nVietnamese: Tổng quan về game, ứng dụng game và quy trình phát triển ứng dụng game",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "game application development process"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Game Engines and the Unity Game Development Platform\nVietnamese: Game Engines và nền tảng phát triển game Unity",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Unity Game Development Platform"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Basic Unity Components and Scripting in Unity\nVietnamese: Các thành phần cơ bản của Unity và Lập trình Script trong Unity",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Scripting in Unity"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Handling coordinates, cameras, scene hierarchy structures, and Prefabs\nVietnamese: Xử lý tọa độ, camera, cấu trúc đối tượng trong một cảnh, và đối tượng dụng sẵn (Prefabs)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "scene hierarchy structures"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Practical: Using Unity Environment Components\nVietnamese: Thực hành sử dụng các thành phần của môi trường Unit",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Unity Environment Components"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Graphics, UI, special effects, and other related topics in game development\nVietnamese: Xử lý hình ảnh, giao diện, hiệu ứng trong game và một số vấn đề khác",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "game development"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Practical: Handling collisions, time, mouse, keyboard, graphics, and UI\nVietnamese: Thực hành xử lý va chạm, thời gian, chuột, bàn phím, hình ảnh và giao diện",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "UI"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Game Scripting and Design\nVietnamese: Xây dựng kích bản game",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Game Design"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: Prototyping games based on scripts\nVietnamese: Thiết kế nguyên mẫu cho game theo kích bản",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "prototyping games based on scripts"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Game programming based on scripts and prototypes\nVietnamese: Lập trình game theo kích bản và nguyên mẫu",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "game programming based on scripts and prototypes"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L13",
+      "text": "English: Building and Publishing Games\nVietnamese: Kết xuất và xuất bản game",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "building and publishing games"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L14",
+      "text": "English: Practical: Building a simple 2D game script\nVietnamese: Thực hành: Xây dựng một kích bản game 2D đơn giản",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "simple 2D game script building"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L15",
+      "text": "English: Practical: Programming a 2D game based on prepared scripts and building the application\nVietnamese: Thực hành: Lập trình game 2D theo kích bản đã chuẩn bị và kết xuất ứng dụng",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "application building"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Practical: Installation and Getting Started with Unity\nVietnamese: Thực hành: Cài đặt và làm quen với Unity",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Unity"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 15,
+      "dense_rank": 6,
+      "esco_extract_skill_rank": 5,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

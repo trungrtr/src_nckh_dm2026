@@ -1,0 +1,41 @@
+{
+  "course_code": "SC6210",
+  "concept_tags": [
+    {
+      "text": "SQL Server",
+      "normalized": "sql server",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Visual Studio",
+      "normalized": "visual studio",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6210",
+      "concept_tag": "sql server",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6210",
+      "concept_tag": "visual studio",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "visual studio",
+      "esco_uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+      "esco_label": "integrated development environment software",
+      "confidence": 0.792573,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 1
+  }
+}

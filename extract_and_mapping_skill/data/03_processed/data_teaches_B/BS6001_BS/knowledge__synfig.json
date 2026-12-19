@@ -1,0 +1,173 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/b0ac313d-de44-4344-ada6-76d2177b6d92",
+    "preferred_label": "Synfig",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "BS6001_BS",
+    "course_title": "Đại số tuyến tính",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.5266002916673767,
+    "cross_encoder_score": 0.6729234457015991,
+    "tier": "SECONDARY",
+    "confidence_level": "MED",
+    "decision_status": "REJECT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course content focuses on mathematical concepts such as matrices, vector spaces, and linear transformations, and does not include any instruction on the Synfig software or digital graphics editing."
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "Provides students with fundamental knowledge of Linear Algebra and how to apply what they have learned to engineering problems. Special attention is paid to the applications of linear algebra in solving practical problems, preparing students with sufficient foundational knowledge to effectively absorb and study specialized courses. The content of Linear Algebra includes: matrices, determinants, system of linear equations, vector spaces, linear transformations, eigenvalues, eigenvectors, quadratic forms.",
+      "meta": {
+        "matched_mention": "vector spaces; quadratic forms"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "Matrices and Determinants (Continued)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "vector spaces; linear transformations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "Systems of Linear Equations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "vector spaces"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "Selected Applications",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Vector Spaces"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L14",
+      "text": "Linear Transformations and Matrix Diagonalization (Continued)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Linear Transformations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L15",
+      "text": "Linearly Independent and Linearly Dependent Vector Systems",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Linear Transformations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L16",
+      "text": "Quadratic Forms",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Linearly Dependent Vector Systems; Linearly Independent Vectors"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L17",
+      "text": "Linear Transformations and Eigenvalues",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Quadratic Forms"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L18",
+      "text": "Eigenvectors",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Linear Transformations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Proficiently apply linear algebra methods and tools to solve engineering and practical problems, and apply them in specialized courses.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "linear algebra"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "Systems of Linear Equations and Selected Applications (Continued)",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "eigenvectors"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L19",
+      "text": "Matrix Diagonalization",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Eigenvectors"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 12,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

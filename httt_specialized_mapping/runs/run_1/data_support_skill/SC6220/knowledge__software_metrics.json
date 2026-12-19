@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+    "preferred_label": "software metrics",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6220",
+    "course_title": "Open Source Software"
+  },
+  "support_context": {
+    "support_concept_origin": "Technical documentation research",
+    "evidence_text": "Ability to research documentation, proficiency in planning, and application of acquired knowledge to deploy open-source software development solutions"
+  },
+  "scoring": {
+    "final_score": 0.643542,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course establishes a foundation for software metrics by requiring students to evaluate software against specific measurement requirements for open-source information systems.",
+  "llm_evidence_quote": "Publish and evaluate open-source software that meets the measurement and release requirements of open-source information systems.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,3147 @@
+{
+  "course_code": "IT6202_BS",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/20c920d4-7ff7-4676-ba61-3f04490d9416",
+      "preferred_label": "keep up with the latest information systems solutions",
+      "skill_type": "skill/competence",
+      "confidence": 0.8186633208934309,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "memory systems; hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems; input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 9,
+        "esco_extract_skill_rank": 17,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9791697263717651
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G3"
+        ],
+        "quote": "Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành."
+      },
+      "llm_reasoning": "The course explicitly includes an objective (G3) to develop the ability to proactively update knowledge on new hardware technologies, which directly aligns with the ESCO skill of keeping up with the latest information systems solutions in the context of hardware."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/11430d93-c835-48ed-8e70-285fa69c9ae6",
+      "preferred_label": "design cloud architecture",
+      "skill_type": "skill/competence",
+      "confidence": 0.8126098909733092,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "memory systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 9,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9680976867675781
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      },
+      "llm_reasoning": "The course focuses on foundational computer architecture (hardware, CPU, memory, RISC). It does not cover cloud-specific architecture, multi-tier cloud solutions, or cloud-based storage/database services, which are the core requirements of the ESCO skill."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3",
+      "preferred_label": "administer ICT system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8089792409377997,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies; computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "memory system structure; input/output systems"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology; central processing unit"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 7,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9684591293334961
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính."
+      },
+      "llm_reasoning": "The course teaches the theoretical analysis and evaluation of computer hardware components (architecture level). It does not teach the operational administration of ICT systems, such as managing users, performing backups, or installing software/hardware to comply with system requirements."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "preferred_label": "design information system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8063927588031413,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems; computer architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; computer architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "memory systems; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "memory system structure; computer architecture"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems; input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 22,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9628698825836182
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course focuses on the internal architecture of a single computer (CPU, memory, I/O), which is a foundational hardware topic. It does not teach the design of integrated information systems (which involves software, network, and organizational requirements) as defined by the ESCO competency."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/7adb8473-bcc6-4ff8-9850-76d945d40092",
+      "preferred_label": "analyse ICT system",
+      "skill_type": "skill/competence",
+      "confidence": 0.7871463092926176,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer instruction set architecture; input/output systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; input/output systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "memory systems; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; input/output systems"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology; central processing unit"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems; input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 12,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9304302930831909
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2",
+          "IT6202_BS_CLO_L2"
+        ],
+        "quote": "Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers."
+      },
+      "llm_reasoning": "The course explicitly teaches the analysis of hardware components (CPU, memory, I/O) and their performance (pipelining, RISC), which constitutes a core aspect of analyzing ICT system architecture at the hardware level."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/f7e2eb04-3e50-4561-bce1-7e51a1fec308",
+      "preferred_label": "define software architecture",
+      "skill_type": "skill/competence",
+      "confidence": 0.7844976161655682,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9252701997756958
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course teaches computer hardware architecture (CPU, memory, instruction sets), which is distinct from software architecture. Software architecture involves designing the structure of software products, components, and interfaces, which is not covered in this curriculum."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/6474fc36-67ae-436b-9d39-c14402c6a89b",
+      "preferred_label": "use ICT hardware",
+      "skill_type": "skill/competence",
+      "confidence": 0.7833126911579398,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 19,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9322683811187744
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính."
+      },
+      "llm_reasoning": "The course teaches the theoretical analysis and internal operation of hardware components (CPU, memory, I/O). This is fundamentally different from the skill of 'using ICT hardware' (e.g., operating peripherals like mice, keyboards, or printers), which is a basic digital literacy skill."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/71c2f41e-14de-4b23-82ad-5dbcd54ba5b0",
+      "preferred_label": "deploy ICT systems",
+      "skill_type": "skill/competence",
+      "confidence": 0.7741013871004868,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "reduced instruction set computers; hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computers; hardware systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "memory systems; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems; input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9277647137641907
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course focuses on the theoretical and architectural design of computer systems (instruction sets, CPU, memory, I/O). It does not cover the practical, operational skill of deploying, installing, or preparing ICT systems for use."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/ce354460-500e-4eaa-8e95-8f243fcea3db",
+      "preferred_label": "manage system testing",
+      "skill_type": "skill/competence",
+      "confidence": 0.7653963940642051,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; instruction set architecture"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "memory system structure; input/output systems; instruction set architecture"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "central processing unit"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 15,
+        "dense_rank": 11,
+        "esco_extract_skill_rank": 100,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.920441746711731
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2",
+          "IT6202_BS_CLO_L2"
+        ],
+        "quote": "Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers."
+      },
+      "llm_reasoning": "The course teaches analysis and evaluation of hardware operation and architecture, which is distinct from 'managing system testing' (the process of selecting, performing, and tracking tests to detect defects in software/hardware systems)."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/f5ac9226-0ace-4d34-a1c3-7b3845834a98",
+      "preferred_label": "maintain ICT server",
+      "skill_type": "skill/competence",
+      "confidence": 0.7552453533553914,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "central processing unit"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 9,
+        "dense_rank": 12,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9081810712814331
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course provides theoretical knowledge of computer architecture and hardware components. It does not teach the practical maintenance skills required for ICT servers, such as diagnosing/eliminating hardware faults, performing repairs, or updating server software."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/861cc783-6d4c-442e-9081-3a6e389be454",
+      "preferred_label": "install electronic communication equipment",
+      "skill_type": "skill/competence",
+      "confidence": 0.7395735570316396,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer instruction set architecture; hardware systems"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; hardware systems"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; input/output systems"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 18,
+        "dense_rank": 10,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8867967128753662
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course focuses on the theoretical architecture and internal operation of computer hardware components. It does not involve the practical installation, deployment, or physical setup of electronic communication equipment."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1fbdc3-1071-423c-9bb4-e3288ca6d1fe",
+      "preferred_label": "hardware components suppliers",
+      "skill_type": "knowledge",
+      "confidence": 0.843069450735026,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "central processing unit; reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": 1,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9907218217849731
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course covers the technical design and operation of computer hardware, not the supply chain, procurement, or identification of hardware component suppliers."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/e043aeeb-78f5-4049-afbf-12bba52225bc",
+      "preferred_label": "hardware architectures",
+      "skill_type": "knowledge",
+      "confidence": 0.8396066653300311,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems; computer architecture; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; computer architecture; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies; computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology; pipelining techniques"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9783086180686951
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course explicitly teaches the design and organization of computer hardware components, including instruction sets, memory hierarchy, and CPU architecture, which directly aligns with the definition of hardware architectures."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+      "preferred_label": "software architecture models",
+      "skill_type": "knowledge",
+      "confidence": 0.8394643494172153,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer instruction set architecture; computer architecture; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; computer architecture; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems; input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 11,
+        "esco_extract_skill_rank": 10,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9725514054298401
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      },
+      "llm_reasoning": "The course focuses on computer hardware architecture (CPU, memory, I/O, RISC), which is distinct from 'software architecture models' (the structural design of software systems). There is no evidence of teaching software design patterns, software components, or software system modeling."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+      "preferred_label": "ICT architectural frameworks",
+      "skill_type": "knowledge",
+      "confidence": 0.8342426564484099,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer instruction set architecture; computer architecture; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; computer architecture; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "instruction set architecture; computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 14,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 5,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9633965492248535
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      },
+      "llm_reasoning": "The course teaches computer hardware architecture (the physical machine level). 'ICT architectural frameworks' refers to enterprise or system-level frameworks (like TOGAF or Zachman) for organizing information systems, which are not covered in this curriculum."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+      "preferred_label": "digital systems",
+      "skill_type": "knowledge",
+      "confidence": 0.8280871130721524,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "memory systems; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "input/output systems; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "bus systems; input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 8,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 2,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9680410623550415
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      },
+      "llm_reasoning": "The course explicitly teaches the fundamental components of digital systems, including hardware, CPU, memory, and I/O systems, which are the core elements of digital systems as defined in the ESCO competency."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/4b51e76e-9e8a-455f-a289-5b48246345c4",
+      "preferred_label": "hardware components",
+      "skill_type": "knowledge",
+      "confidence": 0.8094985365743197,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology; central processing unit"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 7,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9382639527320862
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_MUCTIEU_G2"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course explicitly teaches the fundamental components of computer hardware systems, including CPUs, memory hierarchies, and I/O systems, which directly aligns with the ESCO knowledge definition of hardware components."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/3497ebe1-d417-4105-a68f-f7bbcac7ee5f",
+      "preferred_label": "ICT hardware specifications",
+      "skill_type": "knowledge",
+      "confidence": 0.8015524179123565,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "hardware systems; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9250827431678772
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course explicitly teaches the fundamental characteristics and operations of computer hardware components, including CPUs, memory, and I/O systems, which directly maps to the ESCO knowledge of ICT hardware specifications."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "preferred_label": "ICT software specifications",
+      "skill_type": "knowledge",
+      "confidence": 0.7393581048021507,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer architecture; reduced instruction set computers"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; reduced instruction set computers"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture; hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Instruction Set Architecture\nVietnamese: Kiến trúc tập lệnh",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "instruction set architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 19,
+        "dense_rank": 13,
+        "esco_extract_skill_rank": 7,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8665202856063843
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      },
+      "llm_reasoning": "The course focuses on hardware architecture and instruction set architecture (ISA). While ISA is the interface between software and hardware, the course does not teach the characteristics, use, or operations of software products or application software as defined in the ESCO competency."
+    },
+    {
+      "course_code": "IT6202_BS",
+      "course_title": "Kiến trúc máy tính",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/897b393f-e7e0-4248-a40d-d77119694e83",
+      "preferred_label": "distributed computing",
+      "skill_type": "knowledge",
+      "confidence": 0.7146919337518651,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course belongs to the foundational knowledge block in the training program and is taught over one semester. Its main objective is to introduce basic concepts related to computer architecture: Computer instruction set architecture. Hardware systems, central processing units, input/output systems. Computer memory hierarchy. Pipelining techniques and reduced instruction set computers.\nVietnamese: Học phần này thuộc khối kiến thức cơ sở trong chương trình đào tạo, được thực hiện giảng dạy trong một học kỳ. Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới kiến trúc máy tính : Kiến trúc tập lệnh của máy tính. Hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất. Cấu trúc bộ nhớ của máy tính. Kỹ thuật đường ống và các bộ lệnh thu gọn.",
+          "meta": {
+            "matched_mention": "computer architecture; central processing units"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC).\nVietnamese: Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC).",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; central processing units"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers.\nVietnamese: Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "hardware components; input/output systems"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G3",
+          "text": "English: Enhance the spirit of self-study, proactively update knowledge on new hardware technologies, and take responsibility for applying computer architecture knowledge to solve specialized problems.\nVietnamese: Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành.",
+          "meta": {
+            "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+            "matched_mention": "computer architecture; hardware technologies"
+          },
+          "evidence_weight": 0.15,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Present general concepts of computer architecture, instruction set architecture, memory system structure, and input/output systems.\nVietnamese: Trình bày được các khái niệm tổng quan về kiến trúc máy tính, kiến trúc tập lệnh, cấu trúc hệ thống nhớ và hệ thống vào/ra.",
+          "meta": {
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "computer architecture; memory system structure"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Analyze and explain the operation of pipelining techniques and reduced instruction set computer (RISC) technology in the central processing unit.\nVietnamese: Phân tích và giải thích được hoạt động của kỹ thuật đường ống và công nghệ bộ lệnh thu gọn (RISC) trong đơn vị xử lý trung tâm.",
+          "meta": {
+            "muc_do": "S",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "reduced instruction set computer technology"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Overview of Computer Architecture\nVietnamese: Tổng quan về Kiến trúc máy tính",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "computer architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Bus and Input/Output Systems\nVietnamese: Đường truyền và hệ thống vào/ra",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "input/output systems"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Memory System Architecture\nVietnamese: Kiến trúc hệ thống nhớ",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "memory system architecture"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: Pipelining and RISC Technology\nVietnamese: kỹ thuật đường ống và công nghệ RISC",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "RISC technology"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 18,
+        "dense_rank": 25,
+        "esco_extract_skill_rank": 19,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8449584245681763
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "WEAK",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_BAIHOC_L03"
+        ],
+        "quote": "Bus and Input/Output Systems"
+      },
+      "llm_reasoning": "The course covers hardware-level bus and I/O systems within a single computer architecture. Distributed computing involves network communication between multiple independent computer systems, which is outside the scope of this course."
+    }
+  ]
+}

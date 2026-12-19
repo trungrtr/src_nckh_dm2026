@@ -1,0 +1,230 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42",
+    "preferred_label": "ICT security legislation",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "SUPPORTS_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "SC6200",
+    "course_title": "Cryptography and Information Security",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.6841140677620368,
+    "cross_encoder_score": 0.7620852589607239,
+    "tier": "SECONDARY",
+    "confidence_level": "MED",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly includes the identification of legal and ethical responsibilities in cybersecurity practice within its learning outcomes, which directly supports the knowledge area of ICT security legislation.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6200_CLO_L1"
+      ],
+      "quote": "Recognize and explain the fundamental principles of cybersecurity, the role of teamwork, and identify professional, legal, and ethical responsibilities in cybersecurity practice."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course provides knowledge related to secure cryptography, digital signatures, and digital authentication. After completing the course, students understand data encryption algorithms, electronic signatures, and information authentication; students are capable of executing data encryption and decryption algorithms, and using electronic signatures to authenticate information transmitted and received over the network.\nVietnamese: Học phần này cung cấp các kiến thức liên quan đến mã hóa an toàn, chữ ký số và xác thực số. Sau khi học xong học phần, sinh viên hiểu được các thuật toán mã hóa dữ liệu, chữ ký điện tử và xác thực thông tin, sinh viên có khả năng thực hiện các thuật toán mã hóa và giải mã dữ liệu, có khả năng sử dụng chữ ký điện tử để xác thực thông tin truyền và nhận qua mạng.",
+      "meta": {
+        "matched_mention": "information authentication; secure cryptography; electronic signatures for information authentication"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: The course equips students with knowledge of secure encryption, digital signatures, and digital authentication.\nVietnamese: Học phần trang bị cho sinh viên các kiến thức về mã hóa an toàn, chữ ký số và xác thực số.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "secure encryption; digital signatures"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Trains students in skills for implementing encryption algorithms, data decryption, and electronic signatures.\nVietnamese: Rèn luyện cho sinh viên các kỹ năng cải đặt các thuật toán mã hóa, giải mã dữ liệu và chữ ký điện tử.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "encryption algorithms"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Recognize and explain the fundamental principles of cybersecurity, the role of teamwork, and identify professional, legal, and ethical responsibilities in cybersecurity practice.\nVietnamese: Nhận biết, giải thích được các nguyên lý cơ bản của an ninh mạng, vai trò của làm việc nhóm, đồng thời nhận định được trách nhiệm nghề nghiệp, pháp luật và đạo đức trong thực hành an ninh mạng.",
+      "meta": {
+        "pi_so": [
+          "PI 3.1",
+          "PI 4.1",
+          "PI 4.2",
+          "PI 4.3",
+          "PI 1.2",
+          "PI 8.1"
+        ],
+        "muc_do": "I, T",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "fundamental principles of cybersecurity; professional, legal, and ethical responsibilities in cybersecurity practice"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Apply cybersecurity knowledge to implement protective measures for information systems, computing systems, and computer networks; participate effectively in teamwork during the analysis, operation, and handling of cybersecurity incidents.\nVietnamese: Áp dụng kiến thức an ninh mạng để triển khai các biện pháp bảo vệ hệ thống thông tin, hệ thống điện toán và mạng máy tính, tham gia làm việc nhóm hiệu quả trong quá trình phân tích, vận hành và xử lý các tinh huống an ninh mạng.",
+      "meta": {
+        "pi_so": [
+          "PI 3.2",
+          "PI 6.3"
+        ],
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "protective measures for information systems, computing systems, and computer networks"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L3",
+      "text": "English: Analyze, evaluate, and propose comprehensive cybersecurity solutions for IT systems; coordinate teams, manage and safely operate computing systems/information systems to meet the requirements of users and organizations.\nVietnamese: Phân tích, đánh giá và đề xuất giải pháp an ninh mạng tổng thể cho các hệ thống CNTT; điều phối nhóm, quản trị và vận hành an toàn hệ thống điện toán/hệ thống thông tin đáp ứng yêu cầu của người sử dụng và tổ chức.",
+      "meta": {
+        "pi_so": [
+          "PI 3.3; PI 6.3",
+          "PI 6.5",
+          "PI 6.2"
+        ],
+        "muc_do": "T, U",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "computing systems/information systems; cybersecurity solutions for IT systems"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of Security\nVietnamese: Tổng quan về bảo mật.",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Security Overview"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Mathematical Foundations for Cryptography\nVietnamese: Cơ sở toán học cho mật mã",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Mathematical Foundations for Cryptography"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Hash Functions and Digital Signatures (KT TX2)\nVietnamese: Hàm băm và chữ ký số (KT TX2)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Hash Functions and Digital Signatures"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Key Management and Distribution in Cryptography\nVietnamese: Quản lý và phân phối khóa trong mật mã",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Key Management and Distribution in Cryptography"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Classical Cryptography\nVietnamese: Mật mã cổ diễn",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Classical Cryptography"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Symmetric-Key Cryptography (KT TX1)\nVietnamese: Mật mã khóa đối xứng (KT TX1)",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1",
+          "L2"
+        ],
+        "matched_mention": "Symmetric-Key Cryptography"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Public-Key Cryptography\nVietnamese: Mật mã khóa công khai",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Public-Key Cryptography"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 3,
+      "dense_rank": 4,
+      "esco_extract_skill_rank": 7,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+    "description": "Bộ lọc S2 (Mục 5.5). hard_*: không bao giờ là môn mục tiêu (vẫn được kéo vào với vai trò tiên quyết). soft_*: prior, chỉ giữ khi rel(j) >= soft_epsilon.",
+    "hard_excluded_course_prefixes": [
+        "PE",
+        "LS",
+        "DC",
+        "FL",
+        "SL",
+        "LP",
+        "ENG",
+        "BM"
+    ],
+    "hard_excluded_course_ids": [],
+    "hard_excluded_groups": [
+        "TCKHXH1",
+        "TCKHXH2",
+        "TCKHTN"
+    ],
+    "soft_excluded_groups": [],
+    "soft_epsilon": 0.05
+}

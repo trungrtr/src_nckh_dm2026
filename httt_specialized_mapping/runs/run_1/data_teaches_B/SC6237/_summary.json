@@ -1,0 +1,408 @@
+{
+  "course_code": "SC6237",
+  "course_title": "Big data Analysis",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 20,
+    "skill_count": 14,
+    "knowledge_count": 6,
+    "tier_distribution": {
+      "PRIMARY": 19,
+      "SECONDARY": 1,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "analyse big data",
+      "esco_uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+      "confidence": 0.8752292167872081,
+      "cross_encoder_score": 0.9933805465698242,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches big data analysis techniques (descriptive, predictive, network) and requires students to execute them using software tools, which aligns with the ESCO definition of collecting and evaluating large quantities of data to identify patterns.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L2",
+          "SC6237_MUCTIEU_MT1"
+        ],
+        "quote": "Execute certain big data analysis techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "perform data analysis",
+      "esco_uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
+      "confidence": 0.8741216218154813,
+      "cross_encoder_score": 0.9956880211830139,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course covers the full workflow of data analysis, including processing, interpretation, and proposing recommendations based on data, which directly supports the ESCO skill of performing data analysis for decision-making.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT2",
+          "SC6237_CLO_L3"
+        ],
+        "quote": "execute the data processing and analysis workflow using learned methods and tools; present and interpret analysis results; propose solutions or recommendations based on data."
+      }
+    },
+    {
+      "preferred_label": "use data processing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+      "confidence": 0.8664190930111378,
+      "cross_encoder_score": 0.9882466197013855,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course includes specific modules and learning outcomes focused on data collection and preprocessing techniques, which are core components of the ESCO skill 'use data processing techniques'.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1",
+          "SC6237_BAIHOC_L02"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "manage data collection systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+      "confidence": 0.8563836058849962,
+      "cross_encoder_score": 0.9933375120162964,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches the execution of big data collection techniques using software tools, but it does not cover the management of data collection systems, which involves developing strategies to maximize data quality and statistical efficiency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "apply statistical analysis techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+      "confidence": 0.8613491387667019,
+      "cross_encoder_score": 0.9943718910217285,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly teaches the execution of big data analysis techniques (descriptive, predictive, network analysis) and their application to practical problems, which aligns with the ESCO skill of applying statistical analysis techniques using ICT tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L2",
+          "SC6237_CLO_L3"
+        ],
+        "quote": "Execute certain big data analysis techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "collect ICT data",
+      "esco_uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+      "confidence": 0.859850847297724,
+      "cross_encoder_score": 0.9918083548545837,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course includes the execution of big data collection techniques using software tools, which directly supports the skill of collecting ICT data.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "perform data mining",
+      "esco_uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+      "confidence": 0.8492005996065438,
+      "cross_encoder_score": 0.9834023714065552,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches data analysis methods (descriptive, predictive, network) and requires students to apply these techniques to practical problems using software tools, which aligns with the core requirements of data mining.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT1",
+          "SC6237_CLO_L2",
+          "SC6237_CLO_L3"
+        ],
+        "quote": "compare data analysis methods and stages such as preprocessing, descriptive analytics, predictive analytics, and network data analysis; proficiently use appropriate data and big data analysis tools for specific problems."
+      }
+    },
+    {
+      "preferred_label": "process data",
+      "esco_uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+      "confidence": 0.8569249061588569,
+      "cross_encoder_score": 0.9922395944595337,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course includes specific modules on data preprocessing and requires students to execute data processing workflows, which directly supports the skill of processing data.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT2",
+          "SC6237_CLO_L1",
+          "SC6237_BAIHOC_L02"
+        ],
+        "quote": "execute the data processing and analysis workflow using learned methods and tools"
+      }
+    },
+    {
+      "preferred_label": "report analysis results",
+      "esco_uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+      "confidence": 0.8359007555327226,
+      "cross_encoder_score": 0.9932807087898254,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course objectives explicitly require students to present and interpret analysis results, which is the core component of reporting analysis results.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT2"
+        ],
+        "quote": "present and interpret analysis results; propose solutions or recommendations based on data."
+      }
+    },
+    {
+      "preferred_label": "digital data processing",
+      "esco_uri": "http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a",
+      "confidence": 0.8502035172330389,
+      "cross_encoder_score": 0.9917178153991699,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches and requires students to practice the collection, preprocessing, and analysis of digital data using software tools, which aligns with the core requirements of digital data processing.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1",
+          "SC6237_CLO_L2",
+          "SC6237_MUCTIEU_MT2"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "implement data quality processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+      "confidence": 0.8496135173244153,
+      "cross_encoder_score": 0.9955047965049744,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course includes modules on data preprocessing and explicitly mentions taking responsibility for the quality and accuracy of analysis results, which constitutes the application of data quality processes within the context of big data analysis.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1",
+          "SC6237_MUCTIEU_MT3",
+          "SC6237_BAIHOC_L02"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "implement data warehousing techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd",
+      "confidence": 0.8478743479845783,
+      "cross_encoder_score": 0.9888325929641724,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course focuses on big data analysis, preprocessing, and collection, but does not teach the specific architectural techniques of data warehousing (e.g., OLAP/OLTP, creating central historical repositories). The evidence provided relates to general data analysis workflows, not data warehousing.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1",
+          "SC6237_CLO_L2"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "integrate ICT data",
+      "esco_uri": "http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc",
+      "confidence": 0.8452428508948002,
+      "cross_encoder_score": 0.9889348149299622,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches data collection and preprocessing (L1, L02, L06), which are fundamental steps in integrating data from various sources to provide a unified view for analysis.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1",
+          "SC6237_BAIHOC_L02",
+          "SC6237_BAIHOC_L06"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    },
+    {
+      "preferred_label": "use spreadsheets software",
+      "esco_uri": "http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be",
+      "confidence": 0.7180007995630482,
+      "cross_encoder_score": 0.8414545655250549,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches the use of software tools for data analysis, preprocessing, and big data tasks. While the ESCO skill specifically mentions 'spreadsheets', the course's focus on 'appropriate data and big data analysis tools' provides a concrete, higher-level contribution to the skill of using software to organize and analyze tabular data.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT1",
+          "SC6237_CLO_L1",
+          "SC6237_CLO_L2"
+        ],
+        "quote": "proficiently use appropriate data and big data analysis tools for specific problems."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "data science",
+      "esco_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+      "confidence": 0.8938498695005037,
+      "cross_encoder_score": 0.9930517673492432,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly covers the core components of data science, including big data concepts, preprocessing, descriptive analytics, and predictive analytics, which aligns with the ESCO definition of the field.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MOTA_MAIN",
+          "SC6237_MUCTIEU_MT1",
+          "SC6237_BAIHOC_L03"
+        ],
+        "quote": "The course provides learners with basic concepts of data, big data, and big data analytics. Next, learners are introduced to data analysis methods such as: Data preprocessing, descriptive analysis, predictive analysis, and network data analysis."
+      }
+    },
+    {
+      "preferred_label": "business analytics",
+      "esco_uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+      "confidence": 0.8880224719702309,
+      "cross_encoder_score": 0.9973583817481995,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches the application of data analysis techniques to practical problems and specifically requires students to 'propose solutions or recommendations based on data', which is the core objective of business analytics.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT2",
+          "SC6237_CLO_L3"
+        ],
+        "quote": "propose solutions or recommendations based on data."
+      }
+    },
+    {
+      "preferred_label": "data engineering",
+      "esco_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+      "confidence": 0.883882781122119,
+      "cross_encoder_score": 0.9916794896125793,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches the methods and tools for big data collection, preprocessing, and analysis, which are the core components of data engineering knowledge as defined by ESCO.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT1",
+          "SC6237_CLO_L1",
+          "SC6237_CLO_L2"
+        ],
+        "quote": "compare data analysis methods and stages such as preprocessing, descriptive analytics, predictive analytics, and network data analysis; proficiently use appropriate data and big data analysis tools for specific problems."
+      }
+    },
+    {
+      "preferred_label": "business intelligence",
+      "esco_uri": "http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c",
+      "confidence": 0.8730169879590847,
+      "cross_encoder_score": 0.995265007019043,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course objectives explicitly cover the transformation of data into information through descriptive and predictive analytics, which are core components of business intelligence.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MUCTIEU_MT1",
+          "SC6237_MUCTIEU_MT2"
+        ],
+        "quote": "explain basic concepts of data, big data, and big data analytics; compare data analysis methods and stages such as preprocessing, descriptive analytics, predictive analytics, and network data analysis; proficiently use appropriate data and big data analysis tools for specific problems."
+      }
+    },
+    {
+      "preferred_label": "data mining",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "confidence": 0.8705580655756904,
+      "cross_encoder_score": 0.9794737696647644,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 17,
+      "llm_reasoning": "The course explicitly teaches data analysis methods including preprocessing, descriptive, and predictive analysis, which are core components of data mining as defined by ESCO.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_MOTA_MAIN",
+          "SC6237_MUCTIEU_MT1",
+          "SC6237_CLO_L2"
+        ],
+        "quote": "learners are introduced to data analysis methods such as: Data preprocessing, descriptive analysis, predictive analysis, and network data analysis."
+      }
+    },
+    {
+      "preferred_label": "data quality assessment",
+      "esco_uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+      "confidence": 0.8589899821906191,
+      "cross_encoder_score": 0.9945082068443298,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "Data preprocessing is a fundamental stage of data quality assessment. The course teaches techniques for preprocessing data, which is the primary method for revealing data issues and preparing data for analysis.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6237_CLO_L1",
+          "SC6237_BAIHOC_L02",
+          "SC6237_BAIHOC_L06"
+        ],
+        "quote": "Execute big data collection and preprocessing techniques/algorithms using software tools."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

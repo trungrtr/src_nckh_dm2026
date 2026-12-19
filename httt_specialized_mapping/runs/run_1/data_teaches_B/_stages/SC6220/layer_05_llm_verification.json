@@ -1,0 +1,3220 @@
+{
+  "course_code": "SC6220",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2b34764d-637c-48f5-aa70-31e15c965db6",
+          "skill_label": "operate open source software",
+          "skill_description": "Operate Open Source software, knowing the main Open Source models, licensing schemes, and the coding practices commonly adopted in the production of Open Source software.",
+          "concept_type": "skill",
+          "score_rrf": 0.5508454729085309,
+          "score_rerank": 0.983064591884613,
+          "combined_score": 0.8966207680893967,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software publishing",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques",
+              "open-source software publishing"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the principles, development models, and coding practices of open-source software, as well as licensing and community engagement, which directly maps to the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6220_MUCTIEU_MT1",
+          "SC6220_CLO_L1",
+          "SC6220_CLO_L2"
+        ],
+        "llm_evidence_quote": "apply modern methods, tools, and techniques to develop open-source software meeting user objectives; publish open-source software in compliance with legal principles and professional ethics."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/978db6a1-7297-4c89-819a-47605f2c3ba8",
+          "skill_label": "manage software releases",
+          "skill_description": "Examine and approve suggested software development releases. Manage further release process.",
+          "concept_type": "skill",
+          "score_rrf": 0.26646332682377477,
+          "score_rerank": 0.989959716796875,
+          "combined_score": 0.845260438802255,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes specific learning outcomes regarding the publication and evaluation of software, which covers the management of the release process within the context of open-source systems.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L3"
+        ],
+        "llm_evidence_quote": "Publish and evaluate open-source software that meets the measurement and release requirements of open-source information systems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+          "skill_label": "utilise computer-aided software engineering tools",
+          "skill_description": "Use software tools (CASE) to support the development lifecycle, design and implementation of software and applications of high-quality that can be easily maintained.",
+          "concept_type": "skill",
+          "score_rrf": 0.317037636669232,
+          "score_rerank": 0.9760041236877441,
+          "combined_score": 0.8442108262840418,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of modern tools and techniques for the design, construction, and development of software, which aligns with the use of CASE tools to support the development lifecycle.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L1",
+          "SC6220_CLO_L2"
+        ],
+        "llm_evidence_quote": "Select and apply methods, tools, and techniques to provide open-source software design and construction solutions."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+          "skill_label": "create software design",
+          "skill_description": "Transpose a series of requirements into a clear and organised software design.",
+          "concept_type": "skill",
+          "score_rrf": 0.24700488341016938,
+          "score_rerank": 0.9891459941864014,
+          "combined_score": 0.840717772031155,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes focused on selecting and applying methods and techniques for software design and construction within the context of open-source software.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L1"
+        ],
+        "llm_evidence_quote": "Select and apply methods, tools, and techniques to provide open-source software design and construction solutions."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9d2f77af-4307-4ac5-bc50-a9980cec7e83",
+          "skill_label": "develop reporting software",
+          "skill_description": "Create reporting software and applications used for creating reports on data.",
+          "concept_type": "skill",
+          "score_rrf": 0.24446512937595577,
+          "score_rerank": 0.989056408405304,
+          "combined_score": 0.8401381525994344,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 14,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general open-source software development, application development, and website development. There is no evidence of specific instruction or practice in developing software specifically for data reporting or business intelligence reporting.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9d1b08b3-ba1e-41f6-a466-1ac1e62eb5f0",
+          "skill_label": "conduct ICT code review",
+          "skill_description": "Examine and review systematically computer source code to identify errors in any stage of development and to improve the overall software quality.",
+          "concept_type": "skill",
+          "score_rrf": 0.23799060197885408,
+          "score_rerank": 0.9883193969726562,
+          "combined_score": 0.8382536379738958,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 10,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course mentions 'testing' and 'programming' in the description, it does not explicitly teach the systematic process of 'code review' (examining source code to identify errors and improve quality) as a distinct skill.",
+        "llm_evidence_ids": [
+          "SC6220_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides students with basic knowledge of open-source software, principles of use, open-source publishing, and principles in design, construction, testing, and open-source programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9",
+          "skill_label": "develop with cloud services",
+          "skill_description": "Write code that interacts with cloud services by using APIs, SDKs, and cloud CLI. Write code for serverless applications, translate functional requirements into application design, implement application design into application code.",
+          "concept_type": "skill",
+          "score_rrf": 0.21766501172329727,
+          "score_rerank": 0.9716874361038208,
+          "combined_score": 0.820882951227716,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on open-source software development, design, and construction. While it covers software development, there is no evidence of instruction in cloud-specific services, APIs, SDKs, or cloud CLI, which are central to the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6220_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: The course provides students with basic knowledge of open-source software, principles of use, open-source publishing, and principles in design, construction, testing, and open-source programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+          "skill_label": "oversee development of software",
+          "skill_description": "Organise, plan and supervise the development of the applications and frameworks in order to create a software product, from the earliest planning stages to the final product test.",
+          "concept_type": "skill",
+          "score_rrf": 0.22957804761537118,
+          "score_rerank": 0.9806728363037109,
+          "combined_score": 0.830453878566043,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 17,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course objectives and learning outcomes explicitly cover the planning, deployment, and development of software solutions, which aligns with the ESCO competency of overseeing the development of software products.",
+        "llm_evidence_ids": [
+          "SC6220_MUCTIEU_MT2",
+          "SC6220_CLO_L1"
+        ],
+        "llm_evidence_quote": "English: Ability to research documentation, proficiency in planning, and application of acquired knowledge to deploy open-source software development solutions; present and defend the results of assigned tasks."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7961413f-61d0-4722-9cd9-20a050a29899",
+          "skill_label": "perform software unit testing",
+          "skill_description": "Test single units of source code to determine whether or not they are suitable for use by creating short code fragments.",
+          "concept_type": "skill",
+          "score_rrf": 0.18718589887274248,
+          "score_rerank": 0.9885404706001282,
+          "combined_score": 0.8282695562546512,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 18,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course description explicitly mentions teaching principles of testing in the context of open-source programming, which supports the skill of performing software unit testing.",
+        "llm_evidence_ids": [
+          "SC6220_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: The course provides students with basic knowledge of open-source software, principles of use, open-source publishing, and principles in design, construction, testing, and open-source programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+          "skill_label": "develop software prototype",
+          "skill_description": "Create a first incomplete or preliminary version of a piece of software application to simulate some specific aspects of the final product.",
+          "concept_type": "skill",
+          "score_rrf": 0.19686591948077578,
+          "score_rerank": 0.985776960849762,
+          "combined_score": 0.8279947525759648,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 27,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the application of methods, tools, and techniques to develop open-source software, which encompasses the creation of software versions (prototypes) to meet user objectives.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L1",
+          "SC6220_CLO_L2",
+          "SC6220_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "apply modern methods, tools, and techniques to develop open-source software meeting user objectives"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+          "skill_label": "provide software testing documentation",
+          "skill_description": "Describe software testing procedures to technical team and analysis of test outcomes to users and clients in order to inform them about state and efficiency of software.",
+          "concept_type": "skill",
+          "score_rrf": 0.1859370645790393,
+          "score_rerank": 0.9849783182144165,
+          "combined_score": 0.8251700674873411,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 48,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course mentions 'testing' in the description and 'evaluation' in CLO L3, but there is no evidence of teaching the specific skill of documenting testing procedures or communicating test outcomes to stakeholders as defined in the ESCO competency.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f7e2eb04-3e50-4561-bce1-7e51a1fec308",
+          "skill_label": "define software architecture",
+          "skill_description": "Create and document the structure of software products including components, coupling and interfaces. Ensure feasibility, functionality and compatibility with existing platforms.",
+          "concept_type": "skill",
+          "score_rrf": 0.1906132029224346,
+          "score_rerank": 0.9740317463874817,
+          "combined_score": 0.8173480376944723,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 36,
+          "dense_rank": 11,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes learning outcomes focused on providing software design solutions, which inherently involves defining the structure, components, and interfaces of the software being constructed.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L1"
+        ],
+        "llm_evidence_quote": "Select and apply methods, tools, and techniques to provide open-source software design and construction solutions."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+          "skill_label": "use software design patterns",
+          "skill_description": "Utilise reusable solutions, formalised best practices, to solve common ICT development tasks in software development and design.",
+          "concept_type": "skill",
+          "score_rrf": 0.2942668062170646,
+          "score_rerank": 0.9319188594818115,
+          "combined_score": 0.8043884488288622,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general methods and tools for open-source software development, but there is no evidence of instruction in specific software design patterns (e.g., MVC, Singleton, Factory) as defined by the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L1"
+        ],
+        "llm_evidence_quote": "Select and apply methods, tools, and techniques to provide open-source software design and construction solutions."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5da73370-f6b9-417d-a94c-09bf01f84aa2",
+          "skill_label": "use access control software",
+          "skill_description": "Utilise software to define the roles and manage user authentication, privileges and access rights to ICT systems, data and services.",
+          "concept_type": "skill",
+          "score_rrf": 0.17249500765945253,
+          "score_rerank": 0.9668937921524048,
+          "combined_score": 0.8080140352538143,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Popular Open Source Software Systems",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming",
+              "open-source software"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 24,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers building systems using open-source tools, there is no evidence of instruction in access control software or the management of user authentication, privileges, and access rights.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L2"
+        ],
+        "llm_evidence_quote": "Use open-source tools to build systems that meet user requirements while adhering to professional ethics."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b16200f4-4f39-4b8b-aa9d-3568054d6bdb",
+          "skill_label": "Open source model",
+          "skill_description": "The open source model consists of principles and fundamentals of service-oriented modelling for business and software systems that allow the design and specification of service-oriented business systems within a variety of architectural styles, such as enterprise architecture.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5264825021138223,
+          "score_rerank": 0.9877383708953857,
+          "combined_score": 0.8954871971390731,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 15,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the principles and development models of open-source software (L03) and service-oriented software development (L10), which aligns with the knowledge requirements of the open-source model competency.",
+        "llm_evidence_ids": [
+          "SC6220_BAIHOC_L03",
+          "SC6220_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Principles and Development Models of Open Source Software"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.46772394634480435,
+          "score_rerank": 0.9853374361991882,
+          "combined_score": 0.8818147382283115,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems",
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes and objectives focused on applying methods, tools, and techniques for software design and construction within the context of open-source software, which directly maps to the knowledge of software design methodologies.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L1",
+          "SC6220_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "Select and apply methods, tools, and techniques to provide open-source software design and construction solutions."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17",
+          "skill_label": "software frameworks",
+          "skill_description": "The software development environments or tools used to improve the efficiency of new software development by providing specific features that support and guide the development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.47397833619737584,
+          "score_rerank": 0.9779072999954224,
+          "combined_score": 0.8771215072358132,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 8,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the use of open-source tools and frameworks for building systems, websites, and applications, which constitutes the practical application and knowledge of software frameworks.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L2",
+          "SC6220_BAIHOC_L06",
+          "SC6220_BAIHOC_L09"
+        ],
+        "llm_evidence_quote": "Use open-source tools to build systems that meet user requirements while adhering to professional ethics."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+          "skill_label": "DevOps",
+          "skill_description": "The DevOps development approach is a methodology to design software systems and applications focused on the collaboration and between software programmers and other ICT professionals and automation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.45395028790555836,
+          "score_rerank": 0.9749270677566528,
+          "combined_score": 0.870731711786434,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems",
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 12,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers open-source software development, there is no explicit evidence in the learning outcomes, objectives, or module titles that the course teaches the DevOps methodology (collaboration between programmers and ICT professionals, automation, CI/CD pipelines, etc.).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+          "skill_label": "Agile development",
+          "skill_description": "The agile development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3871825074151139,
+          "score_rerank": 0.982213020324707,
+          "combined_score": 0.8632069177427883,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software publishing",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques",
+              "open-source software publishing"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems",
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 8,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers 'Development Models of Open Source Software', which refers to community-based collaboration models (e.g., bazaar vs. cathedral), not the 'Agile development' methodology (e.g., Scrum, Kanban) used for software system design.",
+        "llm_evidence_ids": [
+          "SC6220_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "English: Principles and Development Models of Open Source Software\nVietnamese: Nguyên lý và mô hình phát triển MNM"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e6b8f934-7f35-4dc6-9a64-f6c43acdc00b",
+          "skill_label": "software components suppliers",
+          "skill_description": "The suppliers who can deliver the required software components.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.31416885515790877,
+          "score_rerank": 0.9913464188575745,
+          "combined_score": 0.8559109061176413,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source publishing",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming",
+              "open-source publishing"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 14,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on open-source software development and community engagement, but does not provide instruction on identifying, evaluating, or managing software component suppliers (e.g., vendor management, supply chain procurement).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8",
+          "skill_label": "software metrics",
+          "skill_description": "The metrics that measure a characteristic of the software system in order to determine the development of the software and evaluate it.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3358893524990733,
+          "score_rerank": 0.9858503937721252,
+          "combined_score": 0.8558581855175149,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming",
+              "open-source publishing"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 16,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes regarding the evaluation of software against measurement requirements, which constitutes the core knowledge of software metrics in the context of open-source systems.",
+        "llm_evidence_ids": [
+          "SC6220_CLO_L3"
+        ],
+        "llm_evidence_quote": "English: Publish and evaluate open-source software that meets the measurement and release requirements of open-source information systems.\nVietnamese: Xuất bản và đánh giá được phần mềm nguồn mở đáp ứng các yêu cầu đo lường và phát hành của hệ thống thông tin nguồn mở"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+          "skill_label": "Rapid application development",
+          "skill_description": "The rapid application development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3352064915352246,
+          "score_rerank": 0.983955442905426,
+          "combined_score": 0.8542056526313857,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software publishing",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques",
+              "open-source software publishing"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems",
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 10,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general open-source software development principles and models, but there is no specific evidence that it teaches the 'Rapid Application Development' (RAD) methodology as a distinct software development model.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3588304071452879,
+          "score_rerank": 0.972043514251709,
+          "combined_score": 0.8494008928304249,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 16,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general open-source software development principles and models, but there is no specific evidence that it teaches the 'Prototyping development' model as a distinct software development methodology.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d",
+          "skill_label": "levels of software testing",
+          "skill_description": "The levels of testing in the software development process, such as unit testing, integration testing, system testing and acceptance testing.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20920165077682124,
+          "score_rerank": 0.9868999123573303,
+          "combined_score": 0.8313602600412285,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming",
+              "open-source software"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 42,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course description mentions 'testing' (kiểm thử) as a general topic, it does not provide evidence of teaching the specific 'levels of software testing' (unit, integration, system, acceptance) as a structured body of knowledge.",
+        "llm_evidence_ids": [
+          "SC6220_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần cung cấp cho sinh viên các kiến thức cơ bản về phần mềm mã nguồn mở, nguyên tắc sử dụng, xuất bản nguồn mở và một số nguyên tắc trong thiết kế, xây dựng, kiểm thử lập trình mã nguồn mở."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05",
+          "skill_label": "KDevelop",
+          "skill_description": "The computer program KDevelop is a suite of software development tools for writing programs, such as compiler, debugger, code editor, code highlights, packaged in a unified user interface. It is developed by the software community KDE.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2850131471356946,
+          "score_rerank": 0.8291904330253601,
+          "combined_score": 0.7203549758474271,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 16,
+          "dense_rank": 44,
+          "esco_extract_rank": 10,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers open-source software development in a general sense, but there is no evidence that the specific KDevelop IDE is taught or used as part of the curriculum.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+          "skill_label": "SPARK",
+          "skill_description": "The Java micro framework software development environment which provide specific features and components that support and guide web applications development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3433552953272846,
+          "score_rerank": 0.8101171851158142,
+          "combined_score": 0.7167648071581083,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 33,
+          "dense_rank": 14,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general open-source software development and website development using open-source tools, but does not specifically teach the SPARK Java micro framework.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/baf1fadb-975a-42be-9744-d8ba02304d09",
+          "skill_label": "Samurai Web Testing Framework",
+          "skill_description": "The linux environment Samurai Web Testing Framework is a specialised penetration testing tool which tests security weaknesses of websites for potentially unauthorised access.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21513187819557758,
+          "score_rerank": 0.8361870646476746,
+          "combined_score": 0.7119760273572552,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming",
+              "open-source publishing"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 69,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course mentions testing in its description, it refers to general software testing within an open-source context. There is no evidence that the specific Samurai Web Testing Framework is taught or utilized.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+          "skill_label": "C#",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in C#.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1709330573473261,
+          "score_rerank": 0.8433501124382019,
+          "combined_score": 0.7088667014200268,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software design, construction, testing, and programming",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source software",
+            "Open Source Software (OSS)",
+            "Principles and Development Models of Open Source Software",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software design, construction, testing, and programming"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 13,
+          "esco_extract_rank": 40,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general open-source software principles and development methodologies. There is no evidence that the specific programming language C# is taught or utilized as a core component of the curriculum.",
+        "llm_evidence_ids": [
+          "SC6220_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: The course provides students with basic knowledge of open-source software, principles of use, open-source publishing, and principles in design, construction, testing, and open-source programming."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/43ec6db6-33f7-449b-a566-5779a7e8997a",
+          "skill_label": "OpenEdge Database",
+          "skill_description": "The computer program OpenEdge Database is a tool for creating, updating and managing databases, developed by the software company Progress Software Corporation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.333755804974281,
+          "score_rerank": 0.7532954812049866,
+          "combined_score": 0.6693875459588455,
+          "evidence_ids": [
+            "SC6220_MOTA_MAIN",
+            "SC6220_MUCTIEU_MT1",
+            "SC6220_MUCTIEU_MT2",
+            "SC6220_CLO_L1",
+            "SC6220_CLO_L2",
+            "SC6220_CLO_L3",
+            "SC6220_BAIHOC_L01",
+            "SC6220_BAIHOC_L02",
+            "SC6220_BAIHOC_L03",
+            "SC6220_BAIHOC_L04",
+            "SC6220_BAIHOC_L05",
+            "SC6220_BAIHOC_L06",
+            "SC6220_BAIHOC_L07",
+            "SC6220_BAIHOC_L08",
+            "SC6220_BAIHOC_L09",
+            "SC6220_BAIHOC_L10",
+            "SC6220_BAIHOC_L11"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "open-source software",
+            "open-source publishing",
+            "open-source software publishing",
+            "open-source software development methods, tools, and techniques",
+            "open-source software development solutions",
+            "open-source software design and construction solutions",
+            "open-source tools",
+            "open-source information systems",
+            "Open Source Software (OSS)",
+            "Intellectual Property Rights and Licensing",
+            "Principles and Development Models of Open Source Software",
+            "Open Source Community Engagement and Contribution",
+            "Evaluation and Selection Process for Open Source Software",
+            "Website Development Using Open Source Tools",
+            "Popular Open Source Software Systems",
+            "Open Source Databases",
+            "Application Development with Open Source Software",
+            "Open Source Service-Oriented Software Development",
+            "Practical Work"
+          ],
+          "evidence_mentions": {
+            "SC6220_MOTA_MAIN": [
+              "open-source software",
+              "open-source publishing"
+            ],
+            "SC6220_MUCTIEU_MT1": [
+              "open-source software publishing",
+              "open-source software development methods, tools, and techniques"
+            ],
+            "SC6220_MUCTIEU_MT2": [
+              "open-source software development solutions"
+            ],
+            "SC6220_CLO_L1": [
+              "open-source software design and construction solutions"
+            ],
+            "SC6220_CLO_L2": [
+              "open-source tools"
+            ],
+            "SC6220_CLO_L3": [
+              "open-source software",
+              "open-source information systems"
+            ],
+            "SC6220_BAIHOC_L01": [
+              "Open Source Software (OSS)"
+            ],
+            "SC6220_BAIHOC_L02": [
+              "Intellectual Property Rights and Licensing"
+            ],
+            "SC6220_BAIHOC_L03": [
+              "Principles and Development Models of Open Source Software"
+            ],
+            "SC6220_BAIHOC_L04": [
+              "Open Source Community Engagement and Contribution"
+            ],
+            "SC6220_BAIHOC_L05": [
+              "Evaluation and Selection Process for Open Source Software"
+            ],
+            "SC6220_BAIHOC_L06": [
+              "Website Development Using Open Source Tools"
+            ],
+            "SC6220_BAIHOC_L07": [
+              "Popular Open Source Software Systems"
+            ],
+            "SC6220_BAIHOC_L08": [
+              "Open Source Databases"
+            ],
+            "SC6220_BAIHOC_L09": [
+              "Application Development with Open Source Software"
+            ],
+            "SC6220_BAIHOC_L10": [
+              "Open Source Service-Oriented Software Development"
+            ],
+            "SC6220_BAIHOC_L11": [
+              "Practical Work"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 32,
+          "dense_rank": 1,
+          "esco_extract_rank": 14,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes a specific module on 'Open Source Databases' (L08). While it does not explicitly name OpenEdge, it provides the necessary instructional context for supporting knowledge of open-source database management systems, which is the category to which OpenEdge belongs.",
+        "llm_evidence_ids": [
+          "SC6220_BAIHOC_L08"
+        ],
+        "llm_evidence_quote": "English: Open Source Databases\nVietnamese: Cơ sở dữ liệu nguồn mở"
+      }
+    ]
+  }
+}

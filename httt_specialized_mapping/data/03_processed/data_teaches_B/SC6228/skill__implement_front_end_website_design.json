@@ -1,0 +1,288 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+    "preferred_label": "implement front-end website design",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "SC6228",
+    "course_title": "E-commerce Application Development",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8393323368468772,
+    "cross_encoder_score": 0.9741337895393372,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course teaches front-end design implementation through the use of Page Builders and theme customization to create layouts and enhance user experience, which directly supports the skill of implementing front-end website design.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6228_MUCTIEU_MT8",
+        "SC6228_MUCTIEU_MT6",
+        "SC6228_CLO_L2"
+      ],
+      "quote": "Sử dụng thành thạo các trình kéo thả (Page Builders) để tạo ra các trang Landing Page và trang chủ bắt mắt mà không cần can thiệp sâu vào code."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course provides students with in-depth knowledge and practical skills in developing e-commerce applications on the WordPress platform. The course content focuses on the design and construction process of popular website types: from professional news sites to fully featured online sales systems. Through the course, students can master the CMS system, independently customize professional interfaces, and set up commercial processes from inventory management to automated payment configuration with WooCommerce.\nVietnamese: Học phần này cung cấp cho sinh viên kiến thức và kỹ năng thực hành chuyên sâu trong việc phát triển ứng dụng thương mại điện tử trên nền tảng WordPress. Nội dung học phần tập trung vào quy trình thiết kế và xây dựng các loại hình website phổ biến: từ các trang tin tức chuyên nghiệp đến các hệ thống bán hàng trực tuyến tích hợp đầy đủ tính năng. Thông qua học phần, sinh viên có thể làm chủ hệ thống CMS, tự tay tùy biến giao diện chuyên nghiệp và thiết lập các quy trình thương mại từ quản lý kho hàng đến cấu hình thanh toán tự động với WooCommerce.",
+      "meta": {
+        "matched_mention": "website types"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT1",
+      "text": "English: The course equips students with advanced knowledge and practical skills on the WordPress platform to build popular types of websites in e-commerce. Students are capable of deploying everything from professional news sites to fully-featured integrated online sales systems.\nVietnamese: Học phần trang bị cho sinh viên kiến thức và kỹ năng thực hành chuyên sâu trên nền tảng WordPress để xây dựng các loại hình website phổ biến trong TMĐT. Sinh viên có khả năng triển khai từ các trang tin tức chuyên nghiệp đến các hệ thống bán hàng trực tuyến tích hợp đầy đủ tính năng.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "websites"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT2",
+      "text": "English: Understanding the WordPress ecosystem: Mastering the open-source code structure, and the operational mechanisms of Themes and Plugins.\nVietnamese: Hiểu về hệ sinh thái WordPress: Năm vững cấu trúc mã nguồn mở, cơ chế hoạt động của Theme (Giao diện) và Plugin (Tiện ích mở rộng).",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "WordPress ecosystem"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT3",
+      "text": "English: Mastering the design process: Understanding content presentation principles for news sites and the structure of an SEO-standard E-commerce website.\nVietnamese: Năm vững quy trình thiết kế: Hiểu các nguyên tắc trình bày nội dung cho trang tin tức và cấu trúc của một website bán hàng (E-commerce) chuẩn SEO.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "SEO-standard E-commerce website; design process"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT5",
+      "text": "English: Knowledge of security and optimization: Understanding basic website security methods and page load speed optimization techniques for e-commerce sites.\nVietnamese: Kiến thức về bảo mật & tối ưu: Hiểu các phương pháp bảo mật website cơ bản và kỹ thuật tối ưu hóa tốc độ tải trang cho trang TMĐT.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "website security; page load speed optimization"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT6",
+      "text": "English: Building news sites: Designing layouts, managing categories and articles, and integrating interactive features (comments, social media sharing).\nVietnamese: Xây dựng trang tin tức: Thiết kế bố cục, quản lý chuyên mục, bài viết và tích hợp các tính năng tương tác (bình luận, chia sẻ mạng xã hội).",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "layouts"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT8",
+      "text": "English: Interface Customization: Proficiently using Page Builders to create eye-catching Landing Pages and homepages without deep intervention in code.\nVietnamese: Tùy biến giao diện (Customization): Sử dụng thành thạo các trình kéo thả (Page Builders) để tạo ra các trang Landing Page và trang chủ bắt mắt mà không cần can thiệp sâu vào code.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "homepages"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT9",
+      "text": "English: Multi-channel integration: Connecting the website with analytics tools (Google Analytics), maps, and supporting sales affiliate tools.\nVietnamese: Tích hợp đa kênh: Kết nối website với các công cụ phân tích (Google Analytics), bản đồ, và các công liên kết hỗ trợ bán hàng.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "sales affiliate tools"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT10",
+      "text": "English: System Administration: Having the ability to deploy websites from a practice environment to the internet (Hosting/Domain) and manage data storage.\nVietnamese: Quản trị hệ thống: Có khả năng đưa website từ môi trường thực hành lên môi trường internet (Hosting/Domain) và quản lý lưu trữ dữ liệu.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "Hosting"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "MT12",
+      "text": "English: Complying with intellectual property regulations (interfaces, images), customer information security, and being responsible for posted content.\nVietnamese: Tuân thủ các quy định về sở hữu trí tuệ (giao diện, hình ảnh), bảo mật thông tin khách hàng và có trách nhiệm với nội dung đăng tải.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "posted content"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Apply technology knowledge and principles of content management systems to rapidly deploy e-commerce sales websites.\nVietnamese: Vận dụng kiến thức công nghệ và các nguyên lý của hệ thống quản lý nội dung để triển khai nhanh website bán hàng trên nền tăng thương mại điện tử.",
+      "meta": {
+        "pi_so": [
+          "PI 1.2"
+        ],
+        "muc_do": "T",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "content management systems"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Apply information technology principles to analyze, customize, and develop sales websites meeting the practical requirements of small businesses and individuals.\nVietnamese: Áp dụng các nguyên lý công nghệ thông tin để phân tích, tùy chính và phát triển website bán hàng đáp ứng yêu cầu thực tế của doanh nghiệp nhỏ và cá nhân.",
+      "meta": {
+        "pi_so": [
+          "PI 1.3"
+        ],
+        "muc_do": "ITU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "sales websites"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of E-commerce and WordPress Installation\nVietnamese: Tổng quan về TMĐT và cải đặt WordPress",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "WordPress Installation"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: WordPress Themes and Structure\nVietnamese: Theme và cấu trúc WordPress",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "WordPress Structure"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "English: Practice: Building a News Website with WordPress\nVietnamese: Thực hành: xây dựng website tin tức với WordPress",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "News Website Building"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Plugins and PHP Programming\nVietnamese: Plugin và lập trình PHP",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Plugins"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Building an E-commerce Website with WooCommerce\nVietnamese: Xây dựng website bán hàng với WooCommerce",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "E-commerce Website Building"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Practice: Interface Customization and News Integration\nVietnamese: Thực hành: tùy chính giao diện và tích hợp tin tức",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Interface Customization"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Website Optimization, Security, and Deployment\nVietnamese: Tôi ưu, bảo mật và triển khai website",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2"
+        ],
+        "matched_mention": "Website Optimization"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 1,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

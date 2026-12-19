@@ -1,0 +1,52 @@
+[Encoder]
+	Name=gcn_basis
+	DropoutKeepProbability=0.8
+	InternalEncoderDimension=50
+	NumberOfBasisFunctions=10
+	NumberOfLayers=2
+	UseInputTransform=Yes
+	UseOutputTransform=No
+	AddDiagonal=No
+	DiagonalCoefficients=No
+	SkipConnections=None
+	StoreEdgeData=No
+	RandomInput=No
+	PartiallyRandomInput=No
+	Concatenation=Yes
+
+[Decoder]
+	Name=bilinear-diag
+	RegularizationParameter=0.01
+
+[Shared]
+	CodeDimension=50
+
+[Optimizer]
+	MaxGradientNorm=1
+	ReportTrainLossEvery=10
+	MaxIterations=100
+	SaveEveryN=50
+
+	[EarlyStopping]
+		CheckEvery=50
+		BurninPhaseDuration=100
+
+	[Algorithm]
+		Name=Adam
+		learning_rate=0.01
+
+[General]
+	NegativeSampleRate=5
+	GraphSplitSize=0.5
+	ExperimentName=models/TestData/model
+	Seed=42
+	Threads=2
+	GraphBatchSize=512
+
+[Evaluation]
+	Metric=MRR
+	BatchSize=64
+	FinalEvaluation=Yes
+
+
+

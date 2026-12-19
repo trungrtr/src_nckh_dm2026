@@ -1,0 +1,3161 @@
+{
+  "course_code": "SC6236",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+          "skill_label": "perform data mining",
+          "skill_description": "Explore large datasets to reveal patterns using statistics, database systems or artificial intelligence and present the information in a comprehensible way.",
+          "concept_type": "skill",
+          "score_rrf": 0.46609713045386914,
+          "score_rerank": 0.9912918210029602,
+          "combined_score": 0.8862528828931421,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches data mining algorithms (classification, clustering, association rules) and requires students to apply these techniques to practical problems, which directly aligns with the ESCO definition of performing data mining.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT2",
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L1",
+          "SC6236_CLO_L2"
+        ],
+        "llm_evidence_quote": "Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+          "skill_label": "apply statistical analysis techniques",
+          "skill_description": "Use models (descriptive or inferential statistics) and techniques (data mining or machine learning) for statistical analysis and ICT tools to analyse data, uncover correlations and forecast trends.",
+          "concept_type": "skill",
+          "score_rrf": 0.36205535109704745,
+          "score_rerank": 0.9899898767471313,
+          "combined_score": 0.8644029716171147,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining methods",
+            "data prediction",
+            "data mining",
+            "data mining algorithms",
+            "data mining models",
+            "data analysis",
+            "data mining techniques",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining methods",
+              "data prediction"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers data mining techniques (classification, clustering) which are specific forms of statistical analysis and machine learning. The learning objectives explicitly mention developing skills in data analysis and method selection for real-world problems.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+          "skill_label": "use data processing techniques",
+          "skill_description": "Gather, process and analyse relevant data and information, properly store and update data and represent figures and data using charts and statistical diagrams.",
+          "concept_type": "skill",
+          "score_rrf": 0.37845892417421423,
+          "score_rerank": 0.9851014614105225,
+          "combined_score": 0.8637729539632608,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the transformation of raw data into useful information through data mining techniques, which is a core component of data processing. The curriculum includes practical modules on applying these techniques to solve problems.",
+        "llm_evidence_ids": [
+          "SC6236_MOTA_MAIN",
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Through this course, learners are exposed to modern techniques used to transform raw data into useful information."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+          "skill_label": "collect ICT data",
+          "skill_description": "Gather data by designing and applying search and sampling methods.",
+          "concept_type": "skill",
+          "score_rrf": 0.3523148505659356,
+          "score_rerank": 0.9905684590339661,
+          "combined_score": 0.86291773734036,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on data mining algorithms and techniques for analysis, not on the collection of data through search and sampling methods as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6236_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course provides learners with basic ideas and issues related to data prediction and description. Through this course, learners are exposed to modern techniques used to transform raw data into useful information."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5",
+          "skill_label": "analyse big data",
+          "skill_description": "Collect and evaluate numerical data in large quantities, especially for the purpose of identifying patterns between the data.",
+          "concept_type": "skill",
+          "score_rrf": 0.3102010492785049,
+          "score_rerank": 0.9829671382904053,
+          "combined_score": 0.8484139204880253,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 29,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches data mining techniques (classification, clustering, association rules) and requires students to apply these to practical problems, which constitutes the core of analyzing data to identify patterns.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L2"
+        ],
+        "llm_evidence_quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems. At the same time, learners develop skills in data analysis"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/03a74eee-2dc6-4147-8667-5cdeb65f122d",
+          "skill_label": "manage ICT data classification",
+          "skill_description": "Oversee the classification system an organisation uses to organise its data. Assign an owner to each data concept or bulk of concepts and determine the value of each item of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.2843966751715362,
+          "score_rerank": 0.9823448657989502,
+          "combined_score": 0.8427552276734674,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "classification",
+            "data mining",
+            "data mining models",
+            "data analysis",
+            "data mining techniques",
+            "data mining algorithms",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Probability Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "classification"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "classification"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Probability Classification",
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The ESCO competency refers to 'ICT data classification' as an organizational governance and security task (assigning owners, determining value). The course module 'Data Classification' refers to the algorithmic task of assigning data points to categories (supervised learning), which is a different domain.",
+        "llm_evidence_ids": [
+          "SC6236_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "Data Classification"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
+          "skill_label": "perform data analysis",
+          "skill_description": "Collect data and statistics to test and evaluate in order to generate assertions and pattern predictions, with the aim of discovering useful information in a decision-making process.",
+          "concept_type": "skill",
+          "score_rrf": 0.30001769207311707,
+          "score_rerank": 0.9963361024856567,
+          "combined_score": 0.8570724204031488,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining",
+            "data mining algorithms",
+            "data analysis",
+            "data mining techniques",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Probability Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Probability Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly states in MT3 that learners develop skills in data analysis and provides practical modules (L06-L10) where these techniques are applied to solve problems, fulfilling the requirement for performing data analysis.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L2"
+        ],
+        "llm_evidence_quote": "At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+          "skill_label": "manage data collection systems",
+          "skill_description": "Develop and manage methods and strategies used to maximise data quality and statistical efficiency in the collection of data, in order to ensure the gathered data are optimised for further processing.",
+          "concept_type": "skill",
+          "score_rrf": 0.3088347536575105,
+          "score_rerank": 0.9935500025749207,
+          "combined_score": 0.8566069527914386,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 7,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on data mining algorithms and models (classification, clustering, association rules) rather than the management of data collection systems, which involves data quality strategies, statistical efficiency, and collection procedures.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+          "skill_label": "handle data samples",
+          "skill_description": "Collect and select a set of data from a population by a statistical or other defined procedure.",
+          "concept_type": "skill",
+          "score_rrf": 0.29077825153820536,
+          "score_rerank": 0.9880067110061646,
+          "combined_score": 0.8485610191125728,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Probability Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Probability Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 24,
+          "dense_rank": 6,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches how to apply algorithms to existing datasets (data mining), but does not provide instruction on statistical procedures for sampling data from a population.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+          "skill_label": "utilise machine learning",
+          "skill_description": "Use techniques and algorithms that are able to extract mastery out of data, learn from it and make predictions, to be used for program optimisation, application adaptation, pattern recognition, filtering, search engines and computer vision.",
+          "concept_type": "skill",
+          "score_rrf": 0.29669006964990197,
+          "score_rerank": 0.9841319918632507,
+          "combined_score": 0.846643607420581,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 3,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches machine learning techniques (classification, clustering, association rules) and requires students to apply these algorithms to solve practical problems, which aligns with the ESCO definition of utilising machine learning.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT2",
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L1",
+          "SC6236_CLO_L2"
+        ],
+        "llm_evidence_quote": "Upon completing the course, learners are able to apply data mining algorithms to solve basic problems such as classification, clustering, and association rule mining, among others."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/be20d05c-f6b4-4580-9fcf-f00f4baab562",
+          "skill_label": "make data-driven decisions",
+          "skill_description": "Collect data such as Key Performance Indicators (KPIs) for an organisation and use the information to formulate actions and strategies.",
+          "concept_type": "skill",
+          "score_rrf": 0.218015925243444,
+          "score_rerank": 0.9902550578117371,
+          "combined_score": 0.8358072312980784,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining",
+            "data mining algorithms",
+            "data mining models",
+            "data analysis",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "K-Means Clustering Algorithm"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "K-Means Clustering Algorithm"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 72,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on technical data mining algorithms and model building. While it mentions applying these to practical problems, there is no evidence of teaching the organizational decision-making process, KPI management, or formulating business strategies based on data, which is the core of this ESCO skill.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd",
+          "skill_label": "implement data warehousing techniques",
+          "skill_description": "Apply models and tools such as online analytical processing (OLAP) and Online transaction processing (OLTP), to integrate structured or unstructured data from sources, in order to create a central depository of historical and current data.",
+          "concept_type": "skill",
+          "score_rrf": 0.2857491976319143,
+          "score_rerank": 0.9847328066825867,
+          "combined_score": 0.8449360848724522,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining models",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models",
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 7,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers data mining algorithms and models, but there is no evidence of teaching data warehousing techniques such as OLAP, OLTP, or the creation of central data depositories. Data mining and data warehousing are distinct fields.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT1"
+        ],
+        "llm_evidence_quote": "Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc",
+          "skill_label": "integrate ICT data",
+          "skill_description": "Combine data from sources to provide unified view of the set of these data.",
+          "concept_type": "skill",
+          "score_rrf": 0.2903783630388004,
+          "score_rerank": 0.9832229018211365,
+          "combined_score": 0.8446539940646692,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data description",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data description"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 17,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on data mining algorithms (classification, clustering, association rules) and their application to solve problems. It does not provide instruction or practice in the specific skill of integrating ICT data (combining data from disparate sources to create a unified view).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+          "skill_label": "perform data cleansing",
+          "skill_description": "Detect and correct corrupt records from data sets, ensure that the data become and remain structured according to guidelines.",
+          "concept_type": "skill",
+          "score_rrf": 0.3063380442561412,
+          "score_rerank": 0.9791975021362305,
+          "combined_score": 0.8446256105602127,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 15,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers data mining techniques and algorithms. While data mining often involves pre-processing, the provided evidence does not explicitly mention teaching data cleansing (detecting and correcting corrupt records to ensure data integrity).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+          "skill_label": "implement data quality processes",
+          "skill_description": "Apply quality analysis, validation and verification techniques on data to check data quality integrity.",
+          "concept_type": "skill",
+          "score_rrf": 0.24718289479577693,
+          "score_rerank": 0.9936531782150269,
+          "combined_score": 0.844359121531177,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Probability Classification"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Probability Classification"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 33,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on applying data mining models and algorithms. It does not provide instruction on implementing data quality processes, which involves specific techniques for validation, verification, and checking data quality integrity.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+          "skill_label": "establish data processes",
+          "skill_description": "Use ICT tools to apply mathematical, algorithmic or other data manipulation processes in order to create information.",
+          "concept_type": "skill",
+          "score_rrf": 0.3182243675178682,
+          "score_rerank": 0.8908237218856812,
+          "combined_score": 0.7763038510121186,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "software tools",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "software tools",
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "software tools",
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 23,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the application of data mining techniques and software tools to transform data into information, which directly supports the process of establishing data processes as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_CLO_L2"
+        ],
+        "llm_evidence_quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+          "skill_label": "data mining",
+          "skill_description": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.6568643982550864,
+          "score_rerank": 0.9862493276596069,
+          "combined_score": 0.9203723417787029,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining methods",
+            "data mining algorithms",
+            "data mining",
+            "data mining techniques",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms",
+            "K-Means Clustering Algorithm"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining methods",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms",
+              "K-Means Clustering Algorithm"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course curriculum is entirely focused on data mining, covering its concepts, algorithms (classification, clustering, association rules), and practical applications, which aligns perfectly with the ESCO knowledge definition.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT1",
+          "SC6236_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4795671273247115,
+          "score_rerank": 0.9893484115600586,
+          "combined_score": 0.8873921547129893,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data description",
+            "data mining algorithms",
+            "data mining",
+            "data mining techniques",
+            "data analysis",
+            "data mining models",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "K-Means Clustering Algorithm"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data description",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis",
+              "data mining models"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "K-Means Clustering Algorithm"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 8,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on data mining algorithms and techniques for analysis. There is no evidence in the syllabus or learning outcomes that the course teaches the architecture, design, or management of data warehouse systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fc94266b-322d-4f1d-87a0-03f999e72344",
+          "skill_label": "blockchain mining principles",
+          "skill_description": "Essential blockchain and cryptocurrency mining types and principles include ASIC mining, GPU mining, CPU mining, Cloud mining, and Mining pools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4823801735534329,
+          "score_rerank": 0.9738823771476746,
+          "combined_score": 0.8755819364288262,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining methods",
+            "data mining algorithms",
+            "data mining",
+            "data mining techniques",
+            "data mining models",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Clustering",
+            "Data Mining Applications",
+            "K-Means Clustering Algorithm"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining methods",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data mining models"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "K-Means Clustering Algorithm"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general data mining techniques (classification, clustering, association rules). There is no mention of blockchain technology or cryptocurrency mining principles in the course objectives or modules.",
+        "llm_evidence_ids": [
+          "SC6236_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The techniques and theories covered include: classification, clustering, association rules, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+          "skill_label": "data models",
+          "skill_description": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3980713382932232,
+          "score_rerank": 0.9942033886909485,
+          "combined_score": 0.8749769786114034,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining methods",
+            "data description",
+            "data mining algorithms",
+            "data mining",
+            "data mining models",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining methods",
+              "data description",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 1,
+          "esco_extract_rank": 40,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the construction, deployment, and evaluation of data mining models, which are specific types of data models used to structure and interpret data relationships in the context of data mining.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+          "skill_label": "data science",
+          "skill_description": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4461432978777929,
+          "score_rerank": 0.9911739230155945,
+          "combined_score": 0.8821677979880342,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining algorithms",
+            "data prediction",
+            "data mining",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Probability Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining algorithms",
+              "data prediction"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining algorithms",
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification",
+              "Probability Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 3,
+          "esco_extract_rank": 30,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers core data science methodologies, including machine learning-based classification and clustering algorithms, to transform raw data into actionable information, aligning with the ESCO definition of data science.",
+        "llm_evidence_ids": [
+          "SC6236_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Through this course, learners are exposed to modern techniques used to transform raw data into useful information. The techniques and theories covered include: classification, clustering, association rules, etc."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639",
+          "skill_label": "data engineering",
+          "skill_description": "The process of developing and constructing systems for implementing data collection and analysis at large scale.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3550612141464478,
+          "score_rerank": 0.9849987626075745,
+          "combined_score": 0.8590112529153492,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "data analysis",
+            "data mining techniques",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the systematic process of data mining, including model building, deployment, and evaluation for real-world problems, which constitutes the core knowledge of data engineering as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3",
+          "SC6236_MUCTIEU_MT4"
+        ],
+        "llm_evidence_quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+          "skill_label": "resource description framework query language",
+          "skill_description": "The query languages such as SPARQL which are used to retrieve and manipulate data stored in Resource Description Framework format (RDF).",
+          "concept_type": "knowledge",
+          "score_rrf": 0.3032697139431253,
+          "score_rerank": 0.9879108667373657,
+          "combined_score": 0.8509826361785177,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data description",
+            "data mining algorithms",
+            "data mining",
+            "data mining models",
+            "data mining techniques",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms",
+            "K-Means Clustering Algorithm"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data description",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining",
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models",
+              "data mining techniques"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms",
+              "K-Means Clustering Algorithm"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 34,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general data mining algorithms (classification, clustering, association rules) and does not provide instruction on the Resource Description Framework (RDF) or its specific query language (SPARQL).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+          "skill_label": "algorithms",
+          "skill_description": "The self-contained step-by-step sets of operations that carry out calculations, data processing and automated reasoning, usually to solve problems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2839007430888866,
+          "score_rerank": 0.9914292693138123,
+          "combined_score": 0.8499235640688272,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_CLO_L1",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data mining algorithms",
+            "association rules",
+            "classification",
+            "data mining models",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "Agglomerative Clustering Algorithms"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data mining algorithms",
+              "association rules"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms",
+              "classification"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining models"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "Agglomerative Clustering Algorithms"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 4,
+          "esco_extract_rank": 16,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches various data mining algorithms (e.g., K-Means, Decision Trees, Neural Networks) and their application to solve problems, which directly aligns with the knowledge of algorithms.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT1",
+          "SC6236_MUCTIEU_MT2"
+        ],
+        "llm_evidence_quote": "Equips learners with basic and systematic knowledge of data mining, including concepts, processes, and popular data mining algorithms."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700",
+          "skill_label": "data quality assessment",
+          "skill_description": "The process of revealing data issues using ​quality indicators, measures and metrics in order to plan data cleansing and data enrichment strategies according to data quality criteria.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.30182947128474047,
+          "score_rerank": 0.991534411907196,
+          "combined_score": 0.853593423782705,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data description",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data description"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 10,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches data mining model evaluation (performance metrics for classification/clustering), but it does not teach 'data quality assessment' as defined by ESCO (revealing data issues using quality indicators to plan cleansing/enrichment). The evidence focuses on model performance, not data quality management.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "Learners can apply data mining techniques and software tools to build, deploy, and evaluate data mining models for real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666",
+          "skill_label": "unstructured data",
+          "skill_description": "The information that is not arranged in a pre-defined manner or does not have a pre-defined data model and is difficult to understand and find patterns in without using techniques such as data mining.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.32397028296599434,
+          "score_rerank": 0.9929947257041931,
+          "combined_score": 0.8591898371565534,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L02",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L06",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L09",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data description",
+            "classification",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Association Rule Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification",
+            "K-Means Clustering Algorithm"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data description",
+              "classification"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms",
+              "classification"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L02": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L06": [
+              "Association Rule Mining"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L09": [
+              "K-Means Clustering Algorithm"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 13,
+          "esco_extract_rank": 6,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches data mining algorithms and techniques for structured data (classification, clustering, association rules). There is no evidence that the course covers the knowledge of 'unstructured data' (e.g., text, images, audio) or the specific challenges associated with mining such data.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47",
+          "skill_label": "SAS Data Management",
+          "skill_description": "The computer program SAS Data Management is a tool for integration of information from multiple applications, created and maintained by organisations, into one consistent and transparent data structure, developed by the software company SAS.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.20148687330152812,
+          "score_rerank": 0.831337034702301,
+          "combined_score": 0.7053670024221464,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data description",
+            "data mining",
+            "data mining algorithms",
+            "data mining techniques",
+            "data analysis",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data description"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 30,
+          "dense_rank": 26,
+          "esco_extract_rank": 79,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course mentions the use of 'supporting software' for data mining, but there is no evidence that it teaches the specific 'SAS Data Management' software or its proprietary integration and data structure methodologies.",
+        "llm_evidence_ids": [
+          "SC6236_MUCTIEU_MT3"
+        ],
+        "llm_evidence_quote": "At the same time, learners develop skills in data analysis, method selection, and the use of supporting software during problem-solving."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+          "skill_label": "data ethics",
+          "skill_description": "The subfield of ethics that assess whether data practices are considerable ethical. It assesses processes such as collecting, analysing and disseminating structured and unstructured data that might negatively impact the society.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2636631793044492,
+          "score_rerank": 0.764015257358551,
+          "combined_score": 0.6639448417477307,
+          "evidence_ids": [
+            "SC6236_MOTA_MAIN",
+            "SC6236_MUCTIEU_MT1",
+            "SC6236_MUCTIEU_MT2",
+            "SC6236_MUCTIEU_MT3",
+            "SC6236_MUCTIEU_MT4",
+            "SC6236_CLO_L1",
+            "SC6236_CLO_L2",
+            "SC6236_BAIHOC_L01",
+            "SC6236_BAIHOC_L03",
+            "SC6236_BAIHOC_L04",
+            "SC6236_BAIHOC_L05",
+            "SC6236_BAIHOC_L07",
+            "SC6236_BAIHOC_L08",
+            "SC6236_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "data prediction",
+            "data description",
+            "data mining methods",
+            "data mining",
+            "data mining algorithms",
+            "association rule mining",
+            "data mining techniques",
+            "data analysis",
+            "data mining models",
+            "Data Mining",
+            "Data Classification",
+            "Data Clustering",
+            "Data Mining Applications",
+            "Decision Tree-Based Classification",
+            "Neural Network-Based Classification"
+          ],
+          "evidence_mentions": {
+            "SC6236_MOTA_MAIN": [
+              "data prediction",
+              "data description",
+              "data mining methods"
+            ],
+            "SC6236_MUCTIEU_MT1": [
+              "data mining"
+            ],
+            "SC6236_MUCTIEU_MT2": [
+              "data mining algorithms",
+              "association rule mining"
+            ],
+            "SC6236_MUCTIEU_MT3": [
+              "data mining techniques",
+              "data analysis",
+              "data mining models"
+            ],
+            "SC6236_MUCTIEU_MT4": [
+              "data mining techniques"
+            ],
+            "SC6236_CLO_L1": [
+              "data mining algorithms"
+            ],
+            "SC6236_CLO_L2": [
+              "data mining techniques"
+            ],
+            "SC6236_BAIHOC_L01": [
+              "Data Mining"
+            ],
+            "SC6236_BAIHOC_L03": [
+              "Data Classification"
+            ],
+            "SC6236_BAIHOC_L04": [
+              "Data Clustering"
+            ],
+            "SC6236_BAIHOC_L05": [
+              "Data Mining Applications"
+            ],
+            "SC6236_BAIHOC_L07": [
+              "Decision Tree-Based Classification"
+            ],
+            "SC6236_BAIHOC_L08": [
+              "Neural Network-Based Classification"
+            ],
+            "SC6236_BAIHOC_L10": [
+              "Data Mining"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 22,
+          "dense_rank": 42,
+          "esco_extract_rank": 22,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on the technical implementation of data mining algorithms (classification, clustering, association rules) and their practical application. There is no evidence in the course objectives, learning outcomes, or module titles that addresses the ethical assessment of data practices, societal impact, or data governance/ethics.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      }
+    ]
+  }
+}

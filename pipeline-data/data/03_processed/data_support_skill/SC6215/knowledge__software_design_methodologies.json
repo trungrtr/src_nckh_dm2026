@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+    "preferred_label": "software design methodologies",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6215",
+    "course_title": "Web programming with PHP"
+  },
+  "support_context": {
+    "support_concept_origin": "systems thinking; user-centric design perspective",
+    "evidence_text": "Proactively propose ideas, design interfaces, and functional structures of websites"
+  },
+  "scoring": {
+    "final_score": 0.625866,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers three-tier web development architecture and functional structure design, which provides foundational exposure to software design concepts necessary for implementing specific methodologies.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

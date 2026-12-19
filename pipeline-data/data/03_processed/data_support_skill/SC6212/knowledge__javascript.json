@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+    "preferred_label": "JavaScript",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6212",
+    "course_title": "Java Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "professional coding ethics; systematic problem decomposition",
+    "evidence_text": "Has a sense of compliance with coding standards, writing clean, readable, and maintainable code"
+  },
+  "scoring": {
+    "final_score": 0.570894,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "While the course focuses on Java, it teaches core programming concepts such as control structures, object-oriented programming, and algorithmic thinking, which provide a strong foundational basis for learning and applying JavaScript.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

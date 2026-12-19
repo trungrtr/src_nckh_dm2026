@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+    "preferred_label": "query languages",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6213",
+    "course_title": "Advanced Java Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "Basic Java programming; Computer networking; Databases",
+    "evidence_text": "Course: Advanced Java Programming"
+  },
+  "scoring": {
+    "final_score": 0.611685,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course covers HQL (Hibernate Query Language), which provides a foundational understanding of query languages used for database interaction within the Java ecosystem.",
+  "llm_evidence_quote": "database connectivity programming (JPA, Hibernate, HQL)",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

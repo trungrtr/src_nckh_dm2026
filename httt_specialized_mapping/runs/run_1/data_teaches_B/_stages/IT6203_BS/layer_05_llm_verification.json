@@ -1,0 +1,2405 @@
+{
+  "course_code": "IT6203_BS",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a",
+          "skill_label": "plan product management",
+          "skill_description": "Manage the scheduling of procedures which aim to maximise sales objectives, such as forecasting market trends, product placement, and sales planning.",
+          "concept_type": "skill",
+          "score_rrf": 0.20667990016310464,
+          "score_rerank": 0.9875338077545166,
+          "combined_score": 0.8313630262362343,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "CPU scheduling issues",
+            "process management",
+            "CPU scheduling",
+            "CPU scheduling algorithms",
+            "process and thread management",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "CPU scheduling issues",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "CPU scheduling",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on operating system principles (CPU scheduling, memory management, process management). 'Plan product management' refers to business/sales strategy and market forecasting, which is entirely unrelated to the technical domain of operating systems.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1",
+          "IT6203_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0e1fe34b-f4e7-4642-8c8b-5a05ac3438e5",
+          "skill_label": "manage schedule of tasks",
+          "skill_description": "Maintain an overview of all the incoming tasks in order to prioritise the tasks, plan their execution, and integrate new tasks as they present themselves.",
+          "concept_type": "skill",
+          "score_rrf": 0.1415484067832312,
+          "score_rerank": 0.9881076216697693,
+          "combined_score": 0.8187957786924617,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "CPU scheduling algorithms",
+            "process and thread management",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches CPU scheduling and process management, which are fundamental forms of task scheduling within a computing system. While the ESCO skill is often used in a business context, the technical ability to manage and prioritize system tasks (processes) via scheduling algorithms is a direct application of the course content.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G2",
+          "IT6203_BS_CLO_L2"
+        ],
+        "llm_evidence_quote": "Phân tích và tính toán được các thuật toán lập lịch CPU, giải pháp phòng ngừa và xử lý bế tắc, cũng như các kỹ thuật quản lý bộ nhớ chính, bộ nhớ ngoài và thiết bị ngoại vi."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081",
+          "skill_label": "manage standard enterprise resource planning system",
+          "skill_description": "Collect, manage and interpret data relevant for companies related to shipping, payment, inventory, resources and manufacturing using specific business management software. Such software as Microsoft Dynamics​, SAP ERP, Oracle ERP.",
+          "concept_type": "skill",
+          "score_rrf": 0.17718502194781682,
+          "score_rerank": 0.9736984372138977,
+          "combined_score": 0.8143957541606816,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management algorithms",
+            "system resource management principles",
+            "main memory management techniques",
+            "peripheral device management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches operating system resource management (memory, CPU, I/O). This is distinct from 'Enterprise Resource Planning' (ERP) systems, which are business software applications for managing organizational data like inventory, shipping, and payments. There is no evidence of teaching ERP software.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1",
+          "IT6203_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Giải thích được các khái niệm cơ bản, kiến trúc và cơ chế hoạt động của hệ điều hành, quản lý tiến trình, luồng và các nguyên lý quản lý tài nguyên hệ thống."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c241f5a5-e23f-47bf-ad24-d83ea0010166",
+          "skill_label": "ensure proper document management",
+          "skill_description": "Guarantee that the tracking and recording standards and rules for document management are followed, such as ensuring that changes are identified, that documents remain readable and that obsoleted documents are not used.",
+          "concept_type": "skill",
+          "score_rrf": 0.18704902566151377,
+          "score_rerank": 0.9884992241859436,
+          "combined_score": 0.8282091844810576,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management algorithms",
+            "process and thread management",
+            "main memory management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "System Protection",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management",
+              "System Protection"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 23,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on computer operating system resource management (CPU, memory, processes). It does not cover document management, which refers to the systematic control of organizational records and documents.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4918ec9a-0204-4935-8b09-b0112370daa8",
+          "skill_label": "establish an Information Security Management System",
+          "skill_description": "Design, apply, monitor and review an Information Security Management System (ISMS) that preserves the confidentiality, integrity and availability of information by applying a risk management process, and gives confidence to interested parties regarding the adequate management of such cybersecurity-related risks.",
+          "concept_type": "skill",
+          "score_rrf": 0.16760018571891733,
+          "score_rerank": 0.9933397173881531,
+          "combined_score": 0.828191811054306,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "Operating System principles",
+            "operating system principles",
+            "memory management algorithms",
+            "system resource management principles",
+            "main memory management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "System Protection"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "Operating System principles"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "operating system principles"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management",
+              "System Protection"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers 'system protection' in the context of OS-level access control and resource isolation. This is distinct from establishing an Information Security Management System (ISMS), which involves organizational risk management, policy frameworks, and compliance standards.",
+        "llm_evidence_ids": [
+          "IT6203_BS_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "I/O Device Management and System Protection"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/772a9c72-abef-4333-9788-f4cb48ad8e08",
+          "skill_label": "identify software for warehouse management",
+          "skill_description": "Identify relevant software and applications used for warehouse management systems, their characteristics and value added to warehouse management operations.",
+          "concept_type": "skill",
+          "score_rrf": 0.18722675320318688,
+          "score_rerank": 0.9855022430419922,
+          "combined_score": 0.8258471450742312,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management",
+            "memory management algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "operating system architecture",
+            "main memory management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "memory management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles",
+              "operating system architecture"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 6,
+          "esco_extract_rank": 80,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers computer memory and storage management at the hardware/OS level. It does not cover warehouse management systems (WMS), which are business software applications for inventory and logistics.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50",
+          "skill_label": "process data",
+          "skill_description": "Enter information into a data storage and data retrieval system via processes such as scanning, manual keying or electronic data transfer in order to process large amounts of data.",
+          "concept_type": "skill",
+          "score_rrf": 0.1623225841451905,
+          "score_rerank": 0.9840615391731262,
+          "combined_score": 0.8197137481675391,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "secondary storage",
+            "memory management algorithms",
+            "process and thread management",
+            "secondary memory management techniques",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "System Protection"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "secondary storage",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "secondary memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "System Protection"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches operating system principles, including process management and resource management, but it does not teach the skill of 'processing data' as defined by ESCO (entering information into a data storage/retrieval system via scanning, manual keying, or electronic transfer).",
+        "llm_evidence_ids": [
+          "IT6203_BS_CLO_L1",
+          "IT6203_BS_CLO_L2"
+        ],
+        "llm_evidence_quote": "Giải thích được các khái niệm cơ bản, kiến trúc và cơ chế hoạt động của hệ điều hành, quản lý tiến trình, luồng và các nguyên lý quản lý tài nguyên hệ thống."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+          "skill_label": "operate relational database management system",
+          "skill_description": "Extract, store and verify information using database management systems based on the relational database model, which arranges data into tables of rows and columns, such as Oracle Database, Microsoft SQL Server and MySQL.",
+          "concept_type": "skill",
+          "score_rrf": 0.16658470310450774,
+          "score_rerank": 0.9729059338569641,
+          "combined_score": 0.8116416877064728,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management",
+            "main memory management",
+            "memory management algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "operating system architecture",
+            "main memory management techniques",
+            "secondary memory management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "memory management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "main memory management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles",
+              "operating system architecture"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "secondary memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 25,
+          "esco_extract_rank": 37,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers operating system memory management and storage management, but it does not teach the operation of relational database management systems (RDBMS) such as Oracle, SQL Server, or MySQL.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Với mục tiêu chính là giới thiệu một số khái niệm cơ bản liên quan tới nguyên lý Hệ điều hành: Quản lý tiến trình (process), vấn đề lập lịch cho CPU, xử lý bế tắc, quản lý bộ nhớ, và quản lý thiết bị ngoại vi ..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/85616cc4-98bf-4355-9cf1-72ff11752848",
+          "skill_label": "develop ICT device driver",
+          "skill_description": "Create a software program that controls the working of an ICT device and its interaction with other applications.",
+          "concept_type": "skill",
+          "score_rrf": 0.16477022505597833,
+          "score_rerank": 0.9528815746307373,
+          "combined_score": 0.7952593047157855,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "peripheral device management",
+            "input/output device management",
+            "CPU scheduling algorithms",
+            "operating mechanisms of operating systems",
+            "peripheral device management techniques",
+            "Operating Systems Overview",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "peripheral device management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating mechanisms of operating systems"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers the principles of I/O device management within an operating system, but it does not teach the software development skill of creating ICT device drivers.",
+        "llm_evidence_ids": [
+          "IT6203_BS_CLO_L2"
+        ],
+        "llm_evidence_quote": "Phân tích và tính toán được các thuật toán lập lịch CPU, giải pháp phòng ngừa và xử lý bế tắc, cũng như các kỹ thuật quản lý bộ nhớ chính, bộ nhớ ngoài và thiết bị ngoại vi."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+          "skill_label": "manage database",
+          "skill_description": "Apply database design schemes and models, define data dependencies, use query languages and database management systems (DBMS) to develop and manage databases.",
+          "concept_type": "skill",
+          "score_rrf": 0.1511593895062179,
+          "score_rerank": 0.9693910479545593,
+          "combined_score": 0.8057447162648911,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management",
+            "main memory management",
+            "memory management algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "main memory management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "memory management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "main memory management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 20,
+          "dense_rank": 16,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "WEAK",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on operating system principles (process, memory, and device management). It does not teach database design, query languages, or database management systems (DBMS), which are the core components of the 'manage database' competency.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3",
+          "skill_label": "administer ICT system",
+          "skill_description": "Handle components of ICT system by maintaining configuration, managing users, monitoring resource use, performing backups and installing hardware or software to comply with the set requirements.",
+          "concept_type": "skill",
+          "score_rrf": 0.1660716077508963,
+          "score_rerank": 0.9497025012969971,
+          "combined_score": 0.792976322587777,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Operating System principles",
+            "peripheral device management",
+            "operating system principles",
+            "input/output device management",
+            "CPU scheduling algorithms",
+            "system resource management principles",
+            "peripheral device management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "System Protection",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "Operating System principles",
+              "peripheral device management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "operating system principles",
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "System Protection",
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 3,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the theoretical principles of how an operating system manages resources (CPU, memory, I/O). It does not provide instruction on the practical administration of ICT systems, such as user management, system configuration, or hardware/software installation.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1e7ed56a-6d6b-422f-962e-38543d150755",
+          "skill_label": "manage changes in ICT system",
+          "skill_description": "Plan, realise and monitor system changes and upgrades. Maintain earlier system versions. Revert, if necessary, to a safe older system version.",
+          "concept_type": "skill",
+          "score_rrf": 0.14572775394466572,
+          "score_rerank": 0.9004864692687988,
+          "combined_score": 0.7495347262039722,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Operating System principles",
+            "process management",
+            "operating system principles",
+            "memory management algorithms",
+            "operating system architecture",
+            "system resource management principles",
+            "peripheral device management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "System Protection",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "Operating System principles",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "operating system principles",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating system architecture",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "System Protection",
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 10,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers operating system theory and resource management algorithms. It does not teach the professional skill of managing changes in an ICT system, such as planning upgrades, version control, or system rollback procedures.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Trình bày được các kiến thức nền tảng về nguyên lý hệ điều hành, bao gồm tổng quan hệ điều hành, quản lý tiến trình, lập lịch CPU, xử lý bế tắc, quản lý bộ nhớ chính, bộ nhớ ngoài và quản lý thiết bị nhập/xuất."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5",
+          "skill_label": "maintain ICT system",
+          "skill_description": "Select and apply system and network monitoring techniques. Identify and fix operational problems. Ensure that system's capabilities and efficiency match company specifications.",
+          "concept_type": "skill",
+          "score_rrf": 0.1618540850536379,
+          "score_rerank": 0.8630693554878235,
+          "combined_score": 0.7228263014009864,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Operating System principles",
+            "process management",
+            "operating system principles",
+            "CPU scheduling algorithms",
+            "operating system architecture",
+            "system resource management principles",
+            "deadlock prevention and handling solutions",
+            "peripheral device management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "System Protection",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "Operating System principles",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "operating system principles",
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating system architecture",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "deadlock prevention and handling solutions",
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "System Protection",
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 17,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers fundamental aspects of operating system resource management, including process, memory, and I/O device management. This provides the necessary technical foundation for maintaining and monitoring the operational efficiency of an ICT system.",
+        "llm_evidence_ids": [
+          "IT6203_BS_CLO_L1",
+          "IT6203_BS_CLO_L2",
+          "IT6203_BS_BAIHOC_L07"
+        ],
+        "llm_evidence_quote": "Explain basic concepts, architecture, and operating mechanisms of operating systems, process and thread management, and system resource management principles."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d5a59ca8-2e91-472e-8571-d12ce4478679",
+          "skill_label": "Process-based management",
+          "skill_description": "The process-based management approach is a methodology for planning, managing and overseeing of ICT resources in order to meet specific goals and using project management ICT tools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21770315769349924,
+          "score_rerank": 0.9911113381385803,
+          "combined_score": 0.8364297020495641,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management algorithms",
+            "process and thread management",
+            "main memory management techniques",
+            "peripheral device management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches 'process management' in the context of Operating Systems (CPU scheduling, thread management), which refers to the OS kernel's management of execution units. This is distinct from the ESCO competency 'Process-based management', which refers to a business/ICT methodology for planning and overseeing resources to meet organizational goals.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN",
+          "IT6203_BS_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Quản lý tiến trình (process)"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7d35602d-bc94-4975-aa7c-f4e8e05ce8e0",
+          "skill_label": "cost management",
+          "skill_description": "The process of planning, monitoring and adjusting the expenses and revenues of a business in order to achieve cost efficiency and capability.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.18704458513608604,
+          "score_rerank": 0.9934718608856201,
+          "combined_score": 0.8321864057357133,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "main memory management techniques",
+            "peripheral device management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on technical operating system principles such as CPU scheduling, memory management, and deadlock handling. There is no evidence that the course teaches cost management, which is a business and financial planning competency.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272",
+          "skill_label": "operating systems",
+          "skill_description": "The features, restrictions, architectures and other characteristics of operating systems such Linux, Windows, MacOS, etc.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.25440971582365784,
+          "score_rerank": 0.9726328253746033,
+          "combined_score": 0.8289882034644143,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Operating System principles",
+            "operating system principles",
+            "CPU scheduling algorithms",
+            "operating mechanisms of operating systems",
+            "operating system architecture",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "Operating System principles"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "operating system principles"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating mechanisms of operating systems",
+              "operating system architecture"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly covers the core architecture, principles, and management mechanisms of operating systems as defined in the ESCO competency, supported by multiple learning outcomes and syllabus modules.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1",
+          "IT6203_BS_CLO_L1"
+        ],
+        "llm_evidence_quote": "Demonstrate foundational knowledge of operating system principles, including an overview of operating systems, process management, CPU scheduling, deadlock handling, main memory management, secondary storage, and input/output device management."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/cf532795-a1fd-43bd-8407-6e43f877e6e3",
+          "skill_label": "mobile device management",
+          "skill_description": "The methods for managing the use of mobile devices within an organisation, while ensuring security.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1985347604012452,
+          "score_rerank": 0.9821537733078003,
+          "combined_score": 0.8254299707264894,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "peripheral device management",
+            "input/output device management",
+            "memory management algorithms",
+            "process and thread management",
+            "peripheral device management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "peripheral device management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on general operating system principles (process, memory, CPU scheduling) and does not contain any instructional content related to mobile device management or mobile-specific security methods.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccb2e5f2-4279-48fd-9d85-a1db42ff1e13",
+          "skill_label": "project configuration management",
+          "skill_description": "The process for the effective management of the key project artefacts and deliverables, ensuring that the correct versions are delivered to the project requestor and allowing project managers to identify the latest state of project artefacts and be able to gather all sources, documents, and other information for the project, prevent unauthorised changes, guarantee artefacts traceability and return to previous versions. It comprises the identification of project configuration items (CIs), their attributes and status codes, the establishment of baselines, the definition of roles and responsibilities for authorised changes to CIs, and the maintenance and control of a project repository.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1751389914288013,
+          "score_rerank": 0.9930500984191895,
+          "combined_score": 0.8294678770211119,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "peripheral device management techniques",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 15,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers operating system resource management and system protection, which are distinct from project configuration management (the management of project artifacts, versioning, and baselines).",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
+          "skill_label": "business process modelling",
+          "skill_description": "The tools, methods and notations such as Business Process Model and Notation (BPMN) and Business Process Execution Language (BPEL), used to describe and analyse the characteristics of a business process and model its further development.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17410581446757045,
+          "score_rerank": 0.9899851083755493,
+          "combined_score": 0.8268092495939536,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "CPU scheduling issues",
+            "operating system principles",
+            "CPU scheduling algorithms",
+            "process and thread management",
+            "operating mechanisms of operating systems",
+            "deadlock prevention and handling solutions",
+            "Operating Systems Overview",
+            "Process Management",
+            "Main Memory Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "CPU scheduling issues"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "operating system principles"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "operating mechanisms of operating systems"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "deadlock prevention and handling solutions",
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 6,
+          "esco_extract_rank": 15,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on computer operating system principles (process, memory, and resource management). Business process modelling refers to organizational business workflows and notations like BPMN, which are unrelated to the technical management of computer system resources.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/778ca7ad-6c5d-4868-9b96-a7777dca799c",
+          "skill_label": "ICT help platforms",
+          "skill_description": "The platforms for delivering help systems for operating systems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2722506388843638,
+          "score_rerank": 0.9776970148086548,
+          "combined_score": 0.8366077396237966,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Operating System principles",
+            "CPU scheduling issues",
+            "operating system principles",
+            "input/output device management",
+            "CPU scheduling algorithms",
+            "operating mechanisms of operating systems",
+            "operating system architecture",
+            "peripheral device management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "Operating System principles",
+              "CPU scheduling issues"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "operating system principles",
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating mechanisms of operating systems",
+              "operating system architecture"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques",
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 5,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the internal architecture and resource management of operating systems. It does not cover ICT help platforms, which are user-facing support systems or help-desk software for troubleshooting OS issues.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Demonstrate foundational knowledge of operating system principles, including an overview of operating systems, process management, CPU scheduling, deadlock handling, main memory management, secondary storage, and input/output device management."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2d140a3a-45a6-4248-80dd-b3760ebc9cc6",
+          "skill_label": "operations management",
+          "skill_description": "The backend business functions that are implemented with the aim of achieving the high efficiency and profitability within an organisation.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23147229600518354,
+          "score_rerank": 0.9865617156028748,
+          "combined_score": 0.8355438316833366,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "peripheral device management",
+            "input/output device management",
+            "memory management algorithms",
+            "deadlock resolution algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "main memory management techniques",
+            "deadlock prevention and handling solutions",
+            "Operating Systems Overview",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "peripheral device management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms",
+              "deadlock resolution algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "deadlock prevention and handling solutions"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 18,
+          "dense_rank": 13,
+          "esco_extract_rank": 22,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "Operations management in the ESCO context refers to business functions aimed at organizational efficiency and profitability. While the course uses the word 'management' (e.g., process management, memory management), these refer to technical resource allocation within a computer system, not business operations management.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+          "skill_label": "ICT project management methodologies",
+          "skill_description": "The methodologies or models for planning, managing and overseeing of ICT resources in order to meet specific goals, such methodologies are Waterfall, Incremental, V-Model, Scrum or Agile and using project management ICT tools.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.22827890096153733,
+          "score_rerank": 0.9870928525924683,
+          "combined_score": 0.835330062266282,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "CPU scheduling issues",
+            "operating system principles",
+            "memory management algorithms",
+            "CPU scheduling algorithms",
+            "process and thread management",
+            "system resource management principles",
+            "main memory management techniques",
+            "peripheral device management techniques",
+            "secondary memory management techniques",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "CPU scheduling issues"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "operating system principles"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms",
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management",
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "peripheral device management techniques",
+              "secondary memory management techniques"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 16,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental operating system principles (process management, memory, scheduling). It does not cover ICT project management methodologies such as Waterfall, Agile, or Scrum.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea",
+          "skill_label": "mobile operating systems",
+          "skill_description": "The features, restrictions, architectures and other characteristics of operating systems designed to run on mobile devices, such as Android or iOS.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.21061493178060112,
+          "score_rerank": 0.9749583601951599,
+          "combined_score": 0.8220896745122482,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "Operating System principles",
+            "operating system principles",
+            "CPU scheduling algorithms",
+            "operating mechanisms of operating systems",
+            "operating system architecture",
+            "peripheral device management techniques",
+            "Operating Systems Overview",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "Operating System principles"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "operating system principles"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating mechanisms of operating systems",
+              "operating system architecture"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "peripheral device management techniques",
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general operating system principles. There is no evidence that it addresses the specific architectures, restrictions, or characteristics of mobile operating systems like Android or iOS.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47",
+          "skill_label": "SAS Data Management",
+          "skill_description": "The computer program SAS Data Management is a tool for integration of information from multiple applications, created and maintained by organisations, into one consistent and transparent data structure, developed by the software company SAS.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17875134878724502,
+          "score_rerank": 0.8526376485824585,
+          "combined_score": 0.7178603886234158,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "process management",
+            "memory management",
+            "main memory management",
+            "input/output device management",
+            "memory management algorithms",
+            "process and thread management",
+            "main memory management techniques",
+            "deadlock prevention and handling solutions",
+            "Operating Systems Overview",
+            "Process Management",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "process management",
+              "memory management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "process management",
+              "main memory management",
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "memory management algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "process and thread management"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "main memory management techniques",
+              "deadlock prevention and handling solutions"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 11,
+          "dense_rank": 27,
+          "esco_extract_rank": 18,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general operating system resource management. It does not teach or support the use of the specific SAS Data Management software tool.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+          "skill_label": "computer vision",
+          "skill_description": "The definition and functioning of computer vision. Computer vision tools to allow computers to extract information from digital images such as photographs or video. Areas of application to solve real-world problems like security, autonomous driving, robotic manufacturing and inspection, digital image classification, medical image processing and diagnosis, and others.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.1495691314839192,
+          "score_rerank": 0.8460811972618103,
+          "combined_score": 0.7067787841062322,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L02",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "peripheral device management",
+            "input/output device management",
+            "CPU scheduling algorithms",
+            "operating mechanisms of operating systems",
+            "deadlock prevention and handling solutions",
+            "Operating Systems Overview",
+            "Process Management",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "peripheral device management"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "input/output device management"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "operating mechanisms of operating systems"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "deadlock prevention and handling solutions"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L02": [
+              "Process Management"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 89,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on operating system principles such as process management, CPU scheduling, and memory management. There is no evidence of instruction or support for computer vision, which is a distinct field of artificial intelligence and image processing.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4e6d2538-a48e-48a7-8dad-14b067cfcb8b",
+          "skill_label": "TripleStore",
+          "skill_description": "The RDF store or TripleStore is a database used for storage and retrieval of Resource Description Framework triples (subject-predicate-object data entities) which can be accessed by semantic queries.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.15348256410770267,
+          "score_rerank": 0.8419846296310425,
+          "combined_score": 0.7042842165263745,
+          "evidence_ids": [
+            "IT6203_BS_MOTA_MAIN",
+            "IT6203_BS_MUCTIEU_G1",
+            "IT6203_BS_MUCTIEU_G2",
+            "IT6203_BS_CLO_L1",
+            "IT6203_BS_CLO_L2",
+            "IT6203_BS_BAIHOC_L01",
+            "IT6203_BS_BAIHOC_L03",
+            "IT6203_BS_BAIHOC_L05",
+            "IT6203_BS_BAIHOC_L06",
+            "IT6203_BS_BAIHOC_L07",
+            "IT6203_BS_BAIHOC_L04"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "memory management",
+            "CPU scheduling issues",
+            "secondary storage",
+            "operating system principles",
+            "CPU scheduling algorithms",
+            "system resource management principles",
+            "secondary memory management techniques",
+            "Operating Systems Overview",
+            "CPU Scheduling",
+            "Main Memory Management",
+            "Secondary Storage Management",
+            "I/O Device Management",
+            "Deadlock"
+          ],
+          "evidence_mentions": {
+            "IT6203_BS_MOTA_MAIN": [
+              "memory management",
+              "CPU scheduling issues"
+            ],
+            "IT6203_BS_MUCTIEU_G1": [
+              "secondary storage",
+              "operating system principles"
+            ],
+            "IT6203_BS_MUCTIEU_G2": [
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_CLO_L1": [
+              "system resource management principles"
+            ],
+            "IT6203_BS_CLO_L2": [
+              "secondary memory management techniques",
+              "CPU scheduling algorithms"
+            ],
+            "IT6203_BS_BAIHOC_L01": [
+              "Operating Systems Overview"
+            ],
+            "IT6203_BS_BAIHOC_L03": [
+              "CPU Scheduling"
+            ],
+            "IT6203_BS_BAIHOC_L05": [
+              "Main Memory Management"
+            ],
+            "IT6203_BS_BAIHOC_L06": [
+              "Secondary Storage Management"
+            ],
+            "IT6203_BS_BAIHOC_L07": [
+              "I/O Device Management"
+            ],
+            "IT6203_BS_BAIHOC_L04": [
+              "Deadlock"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 8,
+          "esco_extract_rank": 29,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general operating system resource management (memory, CPU, I/O). It does not cover database systems, RDF stores, or TripleStore technologies.",
+        "llm_evidence_ids": [
+          "IT6203_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "With the main objective of introducing basic concepts related to Operating System principles: process management, CPU scheduling issues, deadlock handling, memory management, and peripheral device management..."
+      }
+    ]
+  }
+}

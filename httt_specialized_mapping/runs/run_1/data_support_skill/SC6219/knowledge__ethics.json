@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d",
+    "preferred_label": "ethics",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6219",
+    "course_title": "Mobile application development"
+  },
+  "support_context": {
+    "support_concept_origin": "Software engineering ethics",
+    "evidence_text": "Recognize professional responsibility and ethics in software construction and production"
+  },
+  "scoring": {
+    "final_score": 0.945338,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundational introduction to professional ethics within the specific context of software development, which serves as a basis for understanding broader ethical concepts.",
+  "llm_evidence_quote": "Recognize professional responsibility and ethics in software construction and production.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

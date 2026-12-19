@@ -1,0 +1,172 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/71717c33-dd63-4acf-b052-a5fd5d9fc490",
+    "preferred_label": "ensure information privacy",
+    "skill_type": "skill/competence",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "IT6217_BS",
+    "course_title": "Nhập môn về kỹ thuật",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8051299464073318,
+    "cross_encoder_score": 0.9687850475311279,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 0,
+    "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "While the course teaches compliance with ethical and legal rules (CLO3), this is a general professional responsibility requirement and does not constitute teaching the design and implementation of technical solutions for data privacy as defined in the ESCO skill.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "IT6217_BS_CLO_CLO3"
+      ],
+      "quote": "Comply with ethical and legal rules when performing professional tasks and major course projects."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: An introductory course for students in Computing and Information Technology, covering fundamental knowledge related to the major and basic computer science. Furthermore, the course focuses on teaching soft skills such as: time management and planning skills; writing, presentation, and technical report delivery skills; teamwork skills, as well as the ability to determine professional responsibilities based on ethics and law. Upon completion of the course, students can explain issues related to the field of study, apply basic computer science knowledge in subsequent courses, and acquire the soft skills necessary for their studies.\nVietnamese: Học phần giới thiệu cho các sinh viên thuộc nhóm ngành Máy tính và công nghệ thông tin về các kiến thức cơ bản liên quan tới ngành học, tin học cơ bản. Hơn nữa, học phần chú trọng giảng dạy các kỹ năng mềm như: Kỹ năng quản lý thời gian, lập kế hoạch; Kỹ năng viết, thuyết trình, trình bầy báo cáo kỹ thuật; kỹ năng làm việc nhóm cũng như khả năng xác định trách nhiệm nghề nghiệp dựa trên đạo đức và pháp luật. Sau khi học xong học phần, sinh viên có thể giải thích các vấn đề liên quan tới ngành học, vận dụng một số kiến thức cơ bản của tin học trong các học phần tiếp theo cũng như có các kỹ năng mềm cần thiết cho quá trình học tập.",
+      "meta": {
+        "matched_mention": "writing, presentation, and technical report delivery skills; professional responsibilities based on ethics and law"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: Equip foundational knowledge of Computer Science and Information Technology, curriculum frameworks, hardware, software, information representation, and programming.\nVietnamese: Trang bị kiến thức cơ bản về ngành Máy tính và công nghệ thông tin, khung chương trình, phần cứng, phần mềm, biểu diễn thông tin và lập trình.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "Computer Science and Information Technology; information representation"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "English: Develop essential soft skills including time management, planning, effective study methods, documentation writing, presentation, and teamwork.\nVietnamese: Phát triển các kỹ năng mềm cần thiết bao gồm quản lý thời gian, lập kế hoạch, phương pháp học tập hiệu quả, kỹ năng viết tài liệu, thuyết trình và làm việc nhóm.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "planning"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G3",
+      "text": "English: Clearly define professional responsibilities based on ethical and legal standards in the field of information technology.\nVietnamese: Xác định rõ trách nhiệm nghề nghiệp dựa trên các chuẩn mực về đạo đức và pháp luật trong lĩnh vực công nghệ thông tin.",
+      "meta": {
+        "loai_muc_tieu": "TU_CHU_TRACH_NHIEM",
+        "matched_mention": "professional responsibilities based on ethical and legal standards in the field of information technology"
+      },
+      "evidence_weight": 0.15,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "CLO1",
+      "text": "English: Explain general issues regarding the field of study, hardware and software structure, information representation in computers, and basic programming foundations.\nVietnamese: Giải thích được các vấn đề tổng quan về ngành học, cấu trúc phần cứng, phần mềm, cách biểu diễn thông tin trong máy tính và nền tảng lập trình cơ bản.",
+      "meta": {
+        "muc_do": "T",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "information representation in computers"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "CLO2",
+      "text": "English: Proficiently apply soft skills in studying and teamwork, including time management, technical report writing, and public speaking.\nVietnamese: Vận dụng thành thạo các kỹ năng mềm trong học tập và làm việc nhóm, bao gồm quản lý thời gian, viết báo cáo kỹ thuật và thuyết trình trước đám đông.",
+      "meta": {
+        "muc_do": "S",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "public speaking"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "CLO3",
+      "text": "English: Comply with ethical and legal rules when performing professional tasks and major course projects.\nVietnamese: Tuân thủ các quy tắc đạo đức và pháp luật khi thực hiện các nhiệm vụ chuyên môn và bài tập lớn của ngành.",
+      "meta": {
+        "muc_do": "U",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "ethical and legal rules when performing professional tasks and major course projects"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "English: Majors and Curriculum Framework\nVietnamese: Ngành học và khung chương trình",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Majors and Curriculum Framework"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "English: Information Representation in Computers\nVietnamese: Biểu diễn thông tin trong máy tính",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Information Representation in Computers"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "English: Documentation and Presentation Skills\nVietnamese: Kỹ năng viết tài liệu và thuyết trình",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Documentation and Presentation Skills"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Professional Responsibility\nVietnamese: Trách nhiệm nghề nghiệp",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "Professional Responsibility"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 4,
+      "dense_rank": 5,
+      "esco_extract_skill_rank": 36,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

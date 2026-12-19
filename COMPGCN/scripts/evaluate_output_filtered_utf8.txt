@@ -1,0 +1,462 @@
+﻿Using device: cuda
+Config: num_layers=2, encoders=['hetero_sage', 'compgcn', 'rgcn']
+
+############################################################
+# EVALUATING: SBERT ZERO-SHOT BASELINE (5 folds)
+############################################################
+  Fold 1 done.
+  Fold 2 done.
+  Fold 3 done.
+  Fold 4 done.
+  Fold 5 done.
+
+  SBERT Zero-Shot Summary (Mean ┬▒ Std over 5 folds):
+    TEACHES_SKILL:
+      AUC-ROC: 0.8712 ┬▒ 0.0303
+      AUC-PR: 0.6583 ┬▒ 0.0805
+      MRR: 0.1992 ┬▒ 0.0231
+      Hits@1: 0.1112 ┬▒ 0.0267
+      Hits@3: 0.2076 ┬▒ 0.0426
+      Hits@10: 0.3546 ┬▒ 0.0525
+    TEACHES_KNOWLEDGE:
+      AUC-ROC: 0.8885 ┬▒ 0.0364
+      AUC-PR: 0.7388 ┬▒ 0.0683
+      MRR: 0.3291 ┬▒ 0.0429
+      Hits@1: 0.2211 ┬▒ 0.0532
+      Hits@3: 0.3735 ┬▒ 0.0281
+      Hits@10: 0.5368 ┬▒ 0.0774
+    SUPPORTS_SKILL:
+      AUC-ROC: 0.7689 ┬▒ 0.1674
+      AUC-PR: 0.4773 ┬▒ 0.2927
+      MRR: 0.0462 ┬▒ 0.0237
+      Hits@1: 0.0000 ┬▒ 0.0000
+      Hits@3: 0.0250 ┬▒ 0.0500
+      Hits@10: 0.0900 ┬▒ 0.1114
+    SUPPORTS_KNOWLEDGE:
+      AUC-ROC: 0.7091 ┬▒ 0.0501
+      AUC-PR: 0.3906 ┬▒ 0.0593
+      MRR: 0.1090 ┬▒ 0.0462
+      Hits@1: 0.0495 ┬▒ 0.0386
+      Hits@3: 0.1165 ┬▒ 0.0696
+      Hits@10: 0.2194 ┬▒ 0.0426
+
+############################################################
+# EVALUATING: HETERO_SAGE
+############################################################
+
+==================================================
+Evaluating Fold 1/5 [hetero_sage]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.5847 | AUC-PR: 0.1932
+    MRR: 0.0020 | Hits@10: 0.0000
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.4628 | AUC-PR: 0.1599
+    MRR: 0.0018 | Hits@10: 0.0000
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.3156 | AUC-PR: 0.1144
+    MRR: 0.0016 | Hits@10: 0.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.5257 | AUC-PR: 0.1898
+    MRR: 0.0024 | Hits@10: 0.0000
+
+==================================================
+Evaluating Fold 2/5 [hetero_sage]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.6356 | AUC-PR: 0.2416
+    MRR: 0.0024 | Hits@10: 0.0000
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.5247 | AUC-PR: 0.2116
+    MRR: 0.0030 | Hits@10: 0.0000
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.7633 | AUC-PR: 0.2846
+    MRR: 0.0050 | Hits@10: 0.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.5514 | AUC-PR: 0.1994
+    MRR: 0.0037 | Hits@10: 0.0000
+
+==================================================
+Evaluating Fold 3/5 [hetero_sage]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.5335 | AUC-PR: 0.2334
+    MRR: 0.0018 | Hits@10: 0.0000
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.6238 | AUC-PR: 0.2411
+    MRR: 0.0020 | Hits@10: 0.0000
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.3120 | AUC-PR: 0.1150
+    MRR: 0.0019 | Hits@10: 0.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.4958 | AUC-PR: 0.1557
+    MRR: 0.0023 | Hits@10: 0.0000
+
+==================================================
+Evaluating Fold 4/5 [hetero_sage]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.6311 | AUC-PR: 0.2988
+    MRR: 0.0020 | Hits@10: 0.0000
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.6171 | AUC-PR: 0.2606
+    MRR: 0.0020 | Hits@10: 0.0000
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.4000 | AUC-PR: 0.1250
+    MRR: 0.0030 | Hits@10: 0.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.5253 | AUC-PR: 0.1929
+    MRR: 0.0024 | Hits@10: 0.0000
+
+==================================================
+Evaluating Fold 5/5 [hetero_sage]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.5616 | AUC-PR: 0.2236
+    MRR: 0.0021 | Hits@10: 0.0000
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.6117 | AUC-PR: 0.3333
+    MRR: 0.0020 | Hits@10: 0.0000
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.5224 | AUC-PR: 0.1586
+    MRR: 0.0017 | Hits@10: 0.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6223 | AUC-PR: 0.2420
+    MRR: 0.0024 | Hits@10: 0.0000
+
+==================================================
+HETERO_SAGE SUMMARY (Mean ┬▒ Std over 5 folds)
+==================================================
+
+  Relation: TEACHES_SKILL
+    AUC-ROC   : 0.5893 ┬▒ 0.0395
+    AUC-PR    : 0.2381 ┬▒ 0.0345
+    MRR       : 0.0021 ┬▒ 0.0002
+    Hits@1    : 0.0000 ┬▒ 0.0000
+    Hits@3    : 0.0000 ┬▒ 0.0000
+    Hits@10   : 0.0000 ┬▒ 0.0000
+
+  Relation: TEACHES_KNOWLEDGE
+    AUC-ROC   : 0.5680 ┬▒ 0.0638
+    AUC-PR    : 0.2413 ┬▒ 0.0572
+    MRR       : 0.0022 ┬▒ 0.0004
+    Hits@1    : 0.0000 ┬▒ 0.0000
+    Hits@3    : 0.0000 ┬▒ 0.0000
+    Hits@10   : 0.0000 ┬▒ 0.0000
+
+  Relation: SUPPORTS_SKILL
+    AUC-ROC   : 0.4627 ┬▒ 0.1686
+    AUC-PR    : 0.1595 ┬▒ 0.0646
+    MRR       : 0.0027 ┬▒ 0.0013
+    Hits@1    : 0.0000 ┬▒ 0.0000
+    Hits@3    : 0.0000 ┬▒ 0.0000
+    Hits@10   : 0.0000 ┬▒ 0.0000
+
+  Relation: SUPPORTS_KNOWLEDGE
+    AUC-ROC   : 0.5441 ┬▒ 0.0429
+    AUC-PR    : 0.1960 ┬▒ 0.0276
+    MRR       : 0.0026 ┬▒ 0.0006
+    Hits@1    : 0.0000 ┬▒ 0.0000
+    Hits@3    : 0.0000 ┬▒ 0.0000
+    Hits@10   : 0.0000 ┬▒ 0.0000
+
+############################################################
+# EVALUATING: COMPGCN
+############################################################
+
+==================================================
+Evaluating Fold 1/5 [compgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.9316 | AUC-PR: 0.7912
+    MRR: 0.3068 | Hits@10: 0.7436
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.8670 | AUC-PR: 0.5201
+    MRR: 0.1989 | Hits@10: 0.4583
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.5719 | AUC-PR: 0.2029
+    MRR: 0.1489 | Hits@10: 0.2500
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.7396 | AUC-PR: 0.3598
+    MRR: 0.1234 | Hits@10: 0.2692
+
+==================================================
+Evaluating Fold 2/5 [compgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.9447 | AUC-PR: 0.7904
+    MRR: 0.2628 | Hits@10: 0.6061
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.9166 | AUC-PR: 0.7720
+    MRR: 0.5073 | Hits@10: 0.7500
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.9837 | AUC-PR: 0.9180
+    MRR: 0.2286 | Hits@10: 0.7143
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.7133 | AUC-PR: 0.4913
+    MRR: 0.1286 | Hits@10: 0.3200
+
+==================================================
+Evaluating Fold 3/5 [compgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.8920 | AUC-PR: 0.6263
+    MRR: 0.2270 | Hits@10: 0.3636
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.9457 | AUC-PR: 0.8077
+    MRR: 0.3994 | Hits@10: 0.7568
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.5200 | AUC-PR: 0.1720
+    MRR: 0.0723 | Hits@10: 0.2000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6616 | AUC-PR: 0.3764
+    MRR: 0.1696 | Hits@10: 0.3529
+
+==================================================
+Evaluating Fold 4/5 [compgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.9295 | AUC-PR: 0.6598
+    MRR: 0.3745 | Hits@10: 0.5652
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.9305 | AUC-PR: 0.7472
+    MRR: 0.3272 | Hits@10: 0.5676
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.8000 | AUC-PR: 0.2500
+    MRR: 0.2000 | Hits@10: 1.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6778 | AUC-PR: 0.3155
+    MRR: 0.1003 | Hits@10: 0.2258
+
+==================================================
+Evaluating Fold 5/5 [compgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.9073 | AUC-PR: 0.6325
+    MRR: 0.3636 | Hits@10: 0.6279
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.9486 | AUC-PR: 0.7275
+    MRR: 0.2329 | Hits@10: 0.5806
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.9265 | AUC-PR: 0.6416
+    MRR: 0.2776 | Hits@10: 0.4286
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.7648 | AUC-PR: 0.4307
+    MRR: 0.2024 | Hits@10: 0.3438
+
+==================================================
+COMPGCN SUMMARY (Mean ┬▒ Std over 5 folds)
+==================================================
+
+  Relation: TEACHES_SKILL
+    AUC-ROC   : 0.9210 ┬▒ 0.0188
+    AUC-PR    : 0.7001 ┬▒ 0.0750
+    MRR       : 0.3069 ┬▒ 0.0568
+    Hits@1    : 0.1921 ┬▒ 0.0697
+    Hits@3    : 0.3116 ┬▒ 0.0821
+    Hits@10   : 0.5813 ┬▒ 0.1239
+
+  Relation: TEACHES_KNOWLEDGE
+    AUC-ROC   : 0.9217 ┬▒ 0.0296
+    AUC-PR    : 0.7149 ┬▒ 0.1010
+    MRR       : 0.3331 ┬▒ 0.1121
+    Hits@1    : 0.2119 ┬▒ 0.1149
+    Hits@3    : 0.3662 ┬▒ 0.1264
+    Hits@10   : 0.6227 ┬▒ 0.1149
+
+  Relation: SUPPORTS_SKILL
+    AUC-ROC   : 0.7604 ┬▒ 0.1857
+    AUC-PR    : 0.4369 ┬▒ 0.2943
+    MRR       : 0.1855 ┬▒ 0.0703
+    Hits@1    : 0.0536 ┬▒ 0.0659
+    Hits@3    : 0.2079 ┬▒ 0.1449
+    Hits@10   : 0.5186 ┬▒ 0.3006
+
+  Relation: SUPPORTS_KNOWLEDGE
+    AUC-ROC   : 0.7114 ┬▒ 0.0381
+    AUC-PR    : 0.3947 ┬▒ 0.0607
+    MRR       : 0.1449 ┬▒ 0.0364
+    Hits@1    : 0.0589 ┬▒ 0.0342
+    Hits@3    : 0.1590 ┬▒ 0.0498
+    Hits@10   : 0.3023 ┬▒ 0.0480
+
+############################################################
+# EVALUATING: RGCN
+############################################################
+
+==================================================
+Evaluating Fold 1/5 [rgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.8220 | AUC-PR: 0.5907
+    MRR: 0.1867 | Hits@10: 0.3590
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.7861 | AUC-PR: 0.4093
+    MRR: 0.1162 | Hits@10: 0.2083
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.5156 | AUC-PR: 0.2986
+    MRR: 0.1288 | Hits@10: 0.1250
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6314 | AUC-PR: 0.2166
+    MRR: 0.0154 | Hits@10: 0.0385
+
+==================================================
+Evaluating Fold 2/5 [rgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.8584 | AUC-PR: 0.6026
+    MRR: 0.2242 | Hits@10: 0.3636
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.7967 | AUC-PR: 0.4707
+    MRR: 0.2491 | Hits@10: 0.3929
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.8980 | AUC-PR: 0.6513
+    MRR: 0.2077 | Hits@10: 0.4286
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6557 | AUC-PR: 0.2904
+    MRR: 0.0290 | Hits@10: 0.1600
+
+==================================================
+Evaluating Fold 3/5 [rgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.7331 | AUC-PR: 0.4303
+    MRR: 0.0886 | Hits@10: 0.2424
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.7582 | AUC-PR: 0.3537
+    MRR: 0.0972 | Hits@10: 0.1081
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.3280 | AUC-PR: 0.1197
+    MRR: 0.0299 | Hits@10: 0.2000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.5898 | AUC-PR: 0.2773
+    MRR: 0.1060 | Hits@10: 0.1471
+
+==================================================
+Evaluating Fold 4/5 [rgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.8368 | AUC-PR: 0.5601
+    MRR: 0.1479 | Hits@10: 0.1957
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.7268 | AUC-PR: 0.3900
+    MRR: 0.0934 | Hits@10: 0.1892
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.6000 | AUC-PR: 0.1667
+    MRR: 0.0213 | Hits@10: 0.0000
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6137 | AUC-PR: 0.2610
+    MRR: 0.0660 | Hits@10: 0.1290
+
+==================================================
+Evaluating Fold 5/5 [rgcn]
+==================================================
+  TEACHES_SKILL:
+    AUC-ROC: 0.7068 | AUC-PR: 0.3257
+    MRR: 0.0696 | Hits@10: 0.1860
+  TEACHES_KNOWLEDGE:
+    AUC-ROC: 0.8231 | AUC-PR: 0.5212
+    MRR: 0.0984 | Hits@10: 0.1613
+  SUPPORTS_SKILL:
+    AUC-ROC: 0.7551 | AUC-PR: 0.2837
+    MRR: 0.1470 | Hits@10: 0.1429
+  SUPPORTS_KNOWLEDGE:
+    AUC-ROC: 0.6900 | AUC-PR: 0.2613
+    MRR: 0.1250 | Hits@10: 0.1875
+
+==================================================
+RGCN SUMMARY (Mean ┬▒ Std over 5 folds)
+==================================================
+
+  Relation: TEACHES_SKILL
+    AUC-ROC   : 0.7914 ┬▒ 0.0601
+    AUC-PR    : 0.5019 ┬▒ 0.1073
+    MRR       : 0.1434 ┬▒ 0.0581
+    Hits@1    : 0.0893 ┬▒ 0.0582
+    Hits@3    : 0.1521 ┬▒ 0.0532
+    Hits@10   : 0.2693 ┬▒ 0.0775
+
+  Relation: TEACHES_KNOWLEDGE
+    AUC-ROC   : 0.7782 ┬▒ 0.0330
+    AUC-PR    : 0.4290 ┬▒ 0.0597
+    MRR       : 0.1309 ┬▒ 0.0597
+    Hits@1    : 0.0923 ┬▒ 0.0445
+    Hits@3    : 0.1310 ┬▒ 0.0780
+    Hits@10   : 0.2120 ┬▒ 0.0965
+
+  Relation: SUPPORTS_SKILL
+    AUC-ROC   : 0.6193 ┬▒ 0.1960
+    AUC-PR    : 0.3040 ┬▒ 0.1865
+    MRR       : 0.1069 ┬▒ 0.0714
+    Hits@1    : 0.0821 ┬▒ 0.0674
+    Hits@3    : 0.1107 ┬▒ 0.1062
+    Hits@10   : 0.1793 ┬▒ 0.1407
+
+  Relation: SUPPORTS_KNOWLEDGE
+    AUC-ROC   : 0.6361 ┬▒ 0.0345
+    AUC-PR    : 0.2613 ┬▒ 0.0249
+    MRR       : 0.0683 ┬▒ 0.0424
+    Hits@1    : 0.0428 ┬▒ 0.0411
+    Hits@3    : 0.0614 ┬▒ 0.0543
+    Hits@10   : 0.1324 ┬▒ 0.0507
+
+====================================================================================================
+4-WAY COMPARISON: SBERT (ZS) vs HeteroSAGE vs COMPGCN vs RGCN
+====================================================================================================
+
+  Relation: TEACHES_SKILL
+  Metric       |       SBERT (ZS) |       HeteroSAGE |          COMPGCN |             RGCN
+  -------------+------------------+------------------+------------------+-----------------
+  AUC-ROC      |    0.8712┬▒0.0303 |    0.5893┬▒0.0395 |   *0.9210┬▒0.0188 |    0.7914┬▒0.0601
+  AUC-PR       |    0.6583┬▒0.0805 |    0.2381┬▒0.0345 |   *0.7001┬▒0.0750 |    0.5019┬▒0.1073
+  MRR          |    0.1992┬▒0.0231 |    0.0021┬▒0.0002 |   *0.3069┬▒0.0568 |    0.1434┬▒0.0581
+  Hits@1       |    0.1112┬▒0.0267 |    0.0000┬▒0.0000 |   *0.1921┬▒0.0697 |    0.0893┬▒0.0582
+  Hits@3       |    0.2076┬▒0.0426 |    0.0000┬▒0.0000 |   *0.3116┬▒0.0821 |    0.1521┬▒0.0532
+  Hits@10      |    0.3546┬▒0.0525 |    0.0000┬▒0.0000 |   *0.5813┬▒0.1239 |    0.2693┬▒0.0775
+
+  Relation: TEACHES_KNOWLEDGE
+  Metric       |       SBERT (ZS) |       HeteroSAGE |          COMPGCN |             RGCN
+  -------------+------------------+------------------+------------------+-----------------
+  AUC-ROC      |    0.8885┬▒0.0364 |    0.5680┬▒0.0638 |   *0.9217┬▒0.0296 |    0.7782┬▒0.0330
+  AUC-PR       |   *0.7388┬▒0.0683 |    0.2413┬▒0.0572 |    0.7149┬▒0.1010 |    0.4290┬▒0.0597
+  MRR          |    0.3291┬▒0.0429 |    0.0022┬▒0.0004 |   *0.3331┬▒0.1121 |    0.1309┬▒0.0597
+  Hits@1       |   *0.2211┬▒0.0532 |    0.0000┬▒0.0000 |    0.2119┬▒0.1149 |    0.0923┬▒0.0445
+  Hits@3       |   *0.3735┬▒0.0281 |    0.0000┬▒0.0000 |    0.3662┬▒0.1264 |    0.1310┬▒0.0780
+  Hits@10      |    0.5368┬▒0.0774 |    0.0000┬▒0.0000 |   *0.6227┬▒0.1149 |    0.2120┬▒0.0965
+
+  Relation: SUPPORTS_SKILL
+  Metric       |       SBERT (ZS) |       HeteroSAGE |          COMPGCN |             RGCN
+  -------------+------------------+------------------+------------------+-----------------
+  AUC-ROC      |   *0.7689┬▒0.1674 |    0.4627┬▒0.1686 |    0.7604┬▒0.1857 |    0.6193┬▒0.1960
+  AUC-PR       |   *0.4773┬▒0.2927 |    0.1595┬▒0.0646 |    0.4369┬▒0.2943 |    0.3040┬▒0.1865
+  MRR          |    0.0462┬▒0.0237 |    0.0027┬▒0.0013 |   *0.1855┬▒0.0703 |    0.1069┬▒0.0714
+  Hits@1       |    0.0000┬▒0.0000 |    0.0000┬▒0.0000 |    0.0536┬▒0.0659 |   *0.0821┬▒0.0674
+  Hits@3       |    0.0250┬▒0.0500 |    0.0000┬▒0.0000 |   *0.2079┬▒0.1449 |    0.1107┬▒0.1062
+  Hits@10      |    0.0900┬▒0.1114 |    0.0000┬▒0.0000 |   *0.5186┬▒0.3006 |    0.1793┬▒0.1407
+
+  Relation: SUPPORTS_KNOWLEDGE
+  Metric       |       SBERT (ZS) |       HeteroSAGE |          COMPGCN |             RGCN
+  -------------+------------------+------------------+------------------+-----------------
+  AUC-ROC      |    0.7091┬▒0.0501 |    0.5441┬▒0.0429 |   *0.7114┬▒0.0381 |    0.6361┬▒0.0345
+  AUC-PR       |    0.3906┬▒0.0593 |    0.1960┬▒0.0276 |   *0.3947┬▒0.0607 |    0.2613┬▒0.0249
+  MRR          |    0.1090┬▒0.0462 |    0.0026┬▒0.0006 |   *0.1449┬▒0.0364 |    0.0683┬▒0.0424
+  Hits@1       |    0.0495┬▒0.0386 |    0.0000┬▒0.0000 |   *0.0589┬▒0.0342 |    0.0428┬▒0.0411
+  Hits@3       |    0.1165┬▒0.0696 |    0.0000┬▒0.0000 |   *0.1590┬▒0.0498 |    0.0614┬▒0.0543
+  Hits@10      |    0.2194┬▒0.0426 |    0.0000┬▒0.0000 |   *0.3023┬▒0.0480 |    0.1324┬▒0.0507
+
+============================================================
+COMPGCN LEARNED ALPHA (Residual Weight, after sigmoid)
+============================================================
+  Fold 1: Bai: 0.5498 | CLO: 0.5498 | ConceptTag: 0.5498 | HocPhan: 0.5538 | KyNangESCO: 0.5476 | MucTieuHocPhan: 0.5498
+  Fold 2: Bai: 0.5498 | CLO: 0.5498 | ConceptTag: 0.5498 | HocPhan: 0.5550 | KyNangESCO: 0.5475 | MucTieuHocPhan: 0.5498
+  Fold 3: Bai: 0.5498 | CLO: 0.5498 | ConceptTag: 0.5498 | HocPhan: 0.5549 | KyNangESCO: 0.5480 | MucTieuHocPhan: 0.5498
+  Fold 4: Bai: 0.5498 | CLO: 0.5498 | ConceptTag: 0.5498 | HocPhan: 0.5539 | KyNangESCO: 0.5476 | MucTieuHocPhan: 0.5498
+  Fold 5: Bai: 0.5498 | CLO: 0.5498 | ConceptTag: 0.5498 | HocPhan: 0.5525 | KyNangESCO: 0.5477 | MucTieuHocPhan: 0.5498
+
+  Mean alpha across folds:
+    Bai: 0.5498 ┬▒ 0.0000
+    CLO: 0.5498 ┬▒ 0.0000
+    ConceptTag: 0.5498 ┬▒ 0.0000
+    HocPhan: 0.5540 ┬▒ 0.0009
+    KyNangESCO: 0.5477 ┬▒ 0.0002
+    MucTieuHocPhan: 0.5498 ┬▒ 0.0000

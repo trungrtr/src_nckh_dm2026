@@ -1,0 +1,415 @@
+{
+  "course_code": "IT6218",
+  "course_title": "Database Management System (DBMS)",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 21,
+    "skill_count": 12,
+    "knowledge_count": 9,
+    "tier_distribution": {
+      "PRIMARY": 17,
+      "SECONDARY": 4,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "operate relational database management system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec",
+      "confidence": 0.8928207626171949,
+      "cross_encoder_score": 0.9875103235244751,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly covers the relational data model, database construction, and DBMS administration, which aligns with the ESCO definition of operating a relational database management system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L1"
+        ],
+        "quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      }
+    },
+    {
+      "preferred_label": "manage database",
+      "esco_uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+      "confidence": 0.8642163764123691,
+      "cross_encoder_score": 0.9875497221946716,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course curriculum covers the full lifecycle of database management, including design, construction, programming (views, functions, procedures), and maintenance (backup, recovery, security), fulfilling the requirements for managing databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L1"
+        ],
+        "quote": "Students can practice building, designing, and maintaining a complete database."
+      }
+    },
+    {
+      "preferred_label": "use databases",
+      "esco_uri": "http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1",
+      "confidence": 0.8594626905107947,
+      "cross_encoder_score": 0.9820161461830139,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course teaches students how to use SQL Server to build databases and query/modify data through views, functions, and stored procedures, which directly maps to the skill of using databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L1",
+          "IT6218_CLO_L2"
+        ],
+        "quote": "Program views, functions, and query procedures with databases on a Database Management System."
+      }
+    },
+    {
+      "preferred_label": "use query languages",
+      "esco_uri": "http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d",
+      "confidence": 0.8512275749248294,
+      "cross_encoder_score": 0.9878572225570679,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly teaches programming of query procedures, functions, and views within a DBMS, which directly maps to the skill of using query languages to retrieve and manipulate data.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L2"
+        ],
+        "quote": "Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL."
+      }
+    },
+    {
+      "preferred_label": "design database scheme",
+      "esco_uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+      "confidence": 0.8469737581230751,
+      "cross_encoder_score": 0.9855959415435791,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course objectives and learning outcomes explicitly state that students will practice designing and building a complete database, which covers the core aspects of designing a database scheme.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L1"
+        ],
+        "quote": "Sinh viên có thể thực hành xây dựng, thiết kế, bảo trì một CSDL hoàn chỉnh."
+      }
+    },
+    {
+      "preferred_label": "maintain database security",
+      "esco_uri": "http://data.europa.eu/esco/skill/ec85cc63-4e24-4631-bf92-8789db2605c0",
+      "confidence": 0.8450039623163406,
+      "cross_encoder_score": 0.9843820929527283,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly includes learning outcomes and modules (L08, L09) focused on information security and user administration within a DBMS, which directly maps to maintaining database security.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      }
+    },
+    {
+      "preferred_label": "maintain database performance",
+      "esco_uri": "http://data.europa.eu/esco/skill/d6cdef49-b669-4507-91d1-3f959cf98e47",
+      "confidence": 0.8366410470367878,
+      "cross_encoder_score": 0.9663042426109314,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers database maintenance tasks such as backup, recovery, and troubleshooting, which are core components of maintaining database performance and operational stability.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT2",
+          "IT6218_CLO_L3"
+        ],
+        "quote": "Students can practice building, designing, and maintaining a complete database. Students can troubleshoot, resolve certain database issues, and operate database systems."
+      }
+    },
+    {
+      "preferred_label": "design database backup specifications",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212",
+      "confidence": 0.8378951863358801,
+      "cross_encoder_score": 0.9674221873283386,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly includes learning outcomes and modules (L08, L09) focused on data backup and recovery within a DBMS, which directly supports the skill of specifying and performing backup procedures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      }
+    },
+    {
+      "preferred_label": "perform backups",
+      "esco_uri": "http://data.europa.eu/esco/skill/cf3e976d-2c3e-495c-a874-f9e8a66d3b48",
+      "confidence": 0.8273525027879002,
+      "cross_encoder_score": 0.9884588122367859,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 9,
+      "llm_reasoning": "The course curriculum includes specific modules (L08, L09) dedicated to data backup and recovery, and the learning outcome L3 confirms that students are taught to use the DBMS for these purposes.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      }
+    },
+    {
+      "preferred_label": "implement ICT recovery system",
+      "esco_uri": "http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53",
+      "confidence": 0.8193320409612762,
+      "cross_encoder_score": 0.980708658695221,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course explicitly teaches database backup and recovery procedures within the context of a DBMS (SQL Server), which is a core component of implementing ICT recovery systems for data persistence.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L3",
+          "IT6218_BAIHOC_L08"
+        ],
+        "quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      }
+    },
+    {
+      "preferred_label": "design database in the cloud",
+      "esco_uri": "http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15",
+      "confidence": 0.8286154036211812,
+      "cross_encoder_score": 0.9703181385993958,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers general database design and construction using SQL Server in a standard environment. There is no evidence of instruction regarding cloud-specific infrastructure, distributed database design, or cloud-native database principles.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_BAIHOC_L01"
+        ],
+        "quote": "Overview of DBMS and Database Construction in SQL Server"
+      }
+    },
+    {
+      "preferred_label": "ICT safety",
+      "esco_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+      "confidence": 0.715427422269892,
+      "cross_encoder_score": 0.8514112830162048,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 9,
+      "llm_reasoning": "The course explicitly teaches database security, user administration, and data recovery as part of its learning outcomes (L3) and syllabus modules (L08, L09), which directly supports the 'data protection' and 'security measures' aspects of ICT safety.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L3"
+        ],
+        "quote": "Use a Database Management System for information security, user administration, data backup, and recovery."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "database management systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f",
+      "confidence": 0.896312447883443,
+      "cross_encoder_score": 0.9859148263931274,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course is entirely focused on the theory and practice of Database Management Systems (DBMS), specifically using SQL Server. It covers the full scope of creating, managing, and administering databases, which aligns perfectly with the definition of the knowledge area.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L1"
+        ],
+        "quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      }
+    },
+    {
+      "preferred_label": "database development tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe",
+      "confidence": 0.8459916106612165,
+      "cross_encoder_score": 0.9838705062866211,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course teaches the relational data model and the practical tools (SQL Server) for building and designing databases, which constitutes the core knowledge of database development tools and methodologies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_MUCTIEU_MT2"
+        ],
+        "quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      }
+    },
+    {
+      "preferred_label": "database",
+      "esco_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+      "confidence": 0.8427391815021451,
+      "cross_encoder_score": 0.978804349899292,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers the fundamental knowledge and practical application of relational database management systems, including data modeling, query languages, and administrative tasks like security and backup, which aligns with the ESCO knowledge definition of databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1",
+          "IT6218_CLO_L1",
+          "IT6218_CLO_L2",
+          "IT6218_CLO_L3"
+        ],
+        "quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      }
+    },
+    {
+      "preferred_label": "resource description framework query language",
+      "esco_uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+      "confidence": 0.8420878574783422,
+      "cross_encoder_score": 0.981227695941925,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course focuses exclusively on relational database management systems (SQL Server) and relational data models. There is no evidence of instruction regarding Resource Description Framework (RDF) or SPARQL query languages.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1"
+        ],
+        "quote": "After completing this course, students will master the relational data model, proficiently execute functional programming, data query procedures, and administer DBMS."
+      }
+    },
+    {
+      "preferred_label": "NoSQL",
+      "esco_uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+      "confidence": 0.8433645973730641,
+      "cross_encoder_score": 0.9578182697296143,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course curriculum is explicitly centered on relational database management systems (SQL Server). No content related to NoSQL or non-relational database technologies is mentioned.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_MUCTIEU_MT1"
+        ],
+        "quote": "After completing this course, students will master the relational data model"
+      }
+    },
+    {
+      "preferred_label": "Oracle WebLogic",
+      "esco_uri": "http://data.europa.eu/esco/skill/70de94f5-9575-4edd-bca7-c797b023b9d6",
+      "confidence": 0.8343765874300909,
+      "cross_encoder_score": 0.964177131652832,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches Database Management Systems using SQL Server. Oracle WebLogic is a specific Java EE application server, which is not covered in the curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_BAIHOC_L01"
+        ],
+        "quote": "Overview of DBMS and Database Construction in SQL Server"
+      }
+    },
+    {
+      "preferred_label": "Teradata Database",
+      "esco_uri": "http://data.europa.eu/esco/skill/d9eaf831-9348-4330-a83e-b7c099cdc8f6",
+      "confidence": 0.7382889114831499,
+      "cross_encoder_score": 0.8692816495895386,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches database management using SQL Server. Teradata Database is a distinct, specific database management system not included in the course syllabus.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_BAIHOC_L01"
+        ],
+        "quote": "Overview of DBMS and Database Construction in SQL Server"
+      }
+    },
+    {
+      "preferred_label": "IBM WebSphere",
+      "esco_uri": "http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b",
+      "confidence": 0.6860761146291952,
+      "cross_encoder_score": 0.7963286638259888,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course focuses on general Database Management Systems and specifically SQL Server. There is no evidence of instruction or support for IBM WebSphere, which is an application server, not a database management system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_BAIHOC_L01",
+          "IT6218_BAIHOC_L02"
+        ],
+        "quote": "Tổng quan về Hệ quản trị CSDL và xây dựng CSDL trên hệ quản trị CSDL SQL Server"
+      }
+    },
+    {
+      "preferred_label": "computer programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "confidence": 0.6385087909934171,
+      "cross_encoder_score": 0.7493936419487,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course explicitly teaches programming techniques within a database context, including functional programming, stored procedures, and triggers. This provides a concrete, partial contribution to the broader knowledge of computer programming principles and paradigms.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6218_CLO_L2",
+          "IT6218_MUCTIEU_MT1"
+        ],
+        "quote": "Lập trình được khung nhìn, hàm, thủ tục truy vấn với CSDL trên Hệ quản trị CSDL."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

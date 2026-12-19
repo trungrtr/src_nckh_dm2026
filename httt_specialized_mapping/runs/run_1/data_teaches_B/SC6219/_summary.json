@@ -1,0 +1,279 @@
+{
+  "course_code": "SC6219",
+  "course_title": "Mobile application development",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 13,
+    "skill_count": 6,
+    "knowledge_count": 7,
+    "tier_distribution": {
+      "PRIMARY": 10,
+      "SECONDARY": 3,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "design application interfaces",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "confidence": 0.8189148955883149,
+      "cross_encoder_score": 0.9801068305969238,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches UI design and development for Android applications through modules L01 and L02, and objective MT2, which covers the application of interface building tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MUCTIEU_MT2",
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02"
+        ],
+        "quote": "Vận dụng được các công cụ xây dựng giao diện, chương trình và tạo lập máy áo trong triển khai thử nghiệm chương trình di động trên Android."
+      }
+    },
+    {
+      "preferred_label": "design user interface",
+      "esco_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+      "confidence": 0.817456466367736,
+      "cross_encoder_score": 0.9791867733001709,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 12,
+      "llm_reasoning": "The course covers the creation of user interfaces for mobile applications, which is a specific application of user interface design within the context of Android development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MUCTIEU_MT2",
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02"
+        ],
+        "quote": "Vận dụng được các công cụ xây dựng giao diện, chương trình và tạo lập máy áo trong triển khai thử nghiệm chương trình di động trên Android."
+      }
+    },
+    {
+      "preferred_label": "design interaction model",
+      "esco_uri": "http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd",
+      "confidence": 0.7983446782153296,
+      "cross_encoder_score": 0.9506782293319702,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 12,
+      "llm_reasoning": "The course teaches Android UI design and event handling, which are technical implementation tasks. It does not cover the design of interaction models, multi-turn conversations, or multi-modal service interfaces as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02",
+          "SC6219_BAIHOC_L03",
+          "SC6219_BAIHOC_L04",
+          "SC6219_BAIHOC_L05",
+          "SC6219_BAIHOC_L06"
+        ],
+        "quote": "English: Introduction to Mobile Programming and Android UI Design"
+      }
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.7952860965540148,
+      "cross_encoder_score": 0.9451967477798462,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course teaches students to implement software solutions on Android, specifically covering data storage (files) and database interaction (SQLite), which constitutes the development of data processing applications within the mobile context.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_CLO_L1",
+          "SC6219_CLO_L2",
+          "SC6219_BAIHOC_L07",
+          "SC6219_BAIHOC_L08",
+          "SC6219_BAIHOC_L09",
+          "SC6219_BAIHOC_L10"
+        ],
+        "quote": "English: Implement simple problems using the core components of mobile programming on the Android platform."
+      }
+    },
+    {
+      "preferred_label": "ICT safety",
+      "esco_uri": "http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2",
+      "confidence": 0.7796567786697531,
+      "cross_encoder_score": 0.9206395745277405,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "While the course mentions compliance with laws and professional ethics, it does not teach ICT safety (personal protection, data protection, digital identity protection, or security measures). The evidence refers to professional conduct rather than technical ICT safety protocols.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_CLO_L3",
+          "SC6219_MUCTIEU_MT3"
+        ],
+        "quote": "English: Apply a systems approach to deploy software solutions on the Android platform ensuring user goals, compliance with laws, and professional ethics."
+      }
+    },
+    {
+      "preferred_label": "maintain responsive design",
+      "esco_uri": "http://data.europa.eu/esco/skill/6ad40ca3-dc34-4442-b23f-0b1b28936f56",
+      "confidence": 0.698571659346555,
+      "cross_encoder_score": 0.8268960118293762,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course supports responsive design by teaching Android UI design and development practices, which are essential for creating mobile-friendly interfaces on the Android platform.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_BAIHOC_L01",
+          "SC6219_BAIHOC_L02"
+        ],
+        "quote": "English: A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform: - Mobile device programming fundamentals; - UI design and event handling"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "mobile device software frameworks",
+      "esco_uri": "http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5",
+      "confidence": 0.8655810974181818,
+      "cross_encoder_score": 0.9789386987686157,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches mobile programming on the Android platform, which is a primary example of a mobile device software framework as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_MUCTIEU_MT1",
+          "SC6219_CLO_L1"
+        ],
+        "quote": "English: A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      }
+    },
+    {
+      "preferred_label": "mobile operating systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea",
+      "confidence": 0.8509944254992735,
+      "cross_encoder_score": 0.9781087636947632,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches the architecture, programming fundamentals, and characteristics of the Android mobile operating system, which is a primary example of a mobile operating system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_MUCTIEU_MT1"
+        ],
+        "quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      }
+    },
+    {
+      "preferred_label": "Android (mobile operating systems)",
+      "esco_uri": "http://data.europa.eu/esco/skill/d8829a1d-dbde-435b-b921-29d6462f35c9",
+      "confidence": 0.8398404294402355,
+      "cross_encoder_score": 0.9672004580497742,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 9,
+      "llm_reasoning": "The course curriculum is entirely focused on Android development, covering its features, UI design, and programming characteristics as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_MUCTIEU_MT1"
+        ],
+        "quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      }
+    },
+    {
+      "preferred_label": "software design methodologies",
+      "esco_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+      "confidence": 0.8344422101734732,
+      "cross_encoder_score": 0.9678338766098022,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "While the course mentions a 'systems approach' in CLO L3, this refers to the deployment of software solutions on Android, not the teaching of formal software design methodologies like Scrum, V-model, or Waterfall as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_CLO_L3"
+        ],
+        "quote": "Vận dụng phương pháp tiếp cận hệ thống để triển khai giải pháp phần mềm trên nền tầng Android"
+      }
+    },
+    {
+      "preferred_label": "business ICT systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+      "confidence": 0.8090905752185149,
+      "cross_encoder_score": 0.9684865474700928,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches mobile programming, which is explicitly listed as a business ICT system technology in the ESCO description. By teaching the development of mobile applications on Android, the course provides knowledge of this specific business ICT system.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_MOTA_MAIN",
+          "SC6219_CLO_L3"
+        ],
+        "quote": "A specialized course designed to provide students with fundamental knowledge of mobile programming on the Android operating system platform"
+      }
+    },
+    {
+      "preferred_label": "product data management",
+      "esco_uri": "http://data.europa.eu/esco/skill/e2d0daae-2aa1-40cc-99e2-b340b02f97d3",
+      "confidence": 0.7379282217446596,
+      "cross_encoder_score": 0.8677167296409607,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers database interaction (SQLite) for mobile applications, which is a technical implementation task. Product data management refers to the use of software to track product specifications, drawings, and production costs throughout a lifecycle, which is not covered by this course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_BAIHOC_L09",
+          "SC6219_BAIHOC_L10"
+        ],
+        "quote": "Interacting with SQLite Databases"
+      }
+    },
+    {
+      "preferred_label": "TripleStore",
+      "esco_uri": "http://data.europa.eu/esco/skill/4e6d2538-a48e-48a7-8dad-14b067cfcb8b",
+      "confidence": 0.7149796056606769,
+      "cross_encoder_score": 0.8502985835075378,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course teaches interaction with SQLite, which is a relational database management system. It does not cover RDF stores, TripleStores, or semantic web technologies.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6219_BAIHOC_L09",
+          "SC6219_BAIHOC_L10"
+        ],
+        "quote": "Interacting with SQLite Databases"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

@@ -1,0 +1,270 @@
+{
+  "course_code": "SC6218",
+  "course_title": "Game application development",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 13,
+    "skill_count": 5,
+    "knowledge_count": 8,
+    "tier_distribution": {
+      "PRIMARY": 8,
+      "SECONDARY": 5,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "develop virtual game engine",
+      "esco_uri": "http://data.europa.eu/esco/skill/7d5ff73e-7bea-436d-974f-3a51ce24a138",
+      "confidence": 0.8675395901049037,
+      "cross_encoder_score": 0.9670915007591248,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 19,
+      "llm_reasoning": "The course teaches how to use an existing game engine (Unity) to develop games, but it does not teach the skill of developing/creating the game engine software framework itself.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L02"
+        ],
+        "quote": "English: Game Engines and the Unity Game Development Platform\nVietnamese: Game Engines và nền tảng phát triển game Unity"
+      }
+    },
+    {
+      "preferred_label": "oversee development of software",
+      "esco_uri": "http://data.europa.eu/esco/skill/83b33952-3872-46ec-9a2e-b28f91303a7e",
+      "confidence": 0.8152529468058229,
+      "cross_encoder_score": 0.9669460654258728,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly teaches the process of building and developing game applications, covering the lifecycle from scripting and prototyping to programming and publishing, which aligns with the scope of overseeing software development.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_MUCTIEU_G1",
+          "SC6218_CLO_L1",
+          "SC6218_BAIHOC_L01"
+        ],
+        "quote": "Equips learners with foundational knowledge of processes for building and developing game applications."
+      }
+    },
+    {
+      "preferred_label": "create software design",
+      "esco_uri": "http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba",
+      "confidence": 0.8136364795031591,
+      "cross_encoder_score": 0.9624741673469543,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 19,
+      "llm_reasoning": "The course includes specific modules on game scripting, design, and prototyping, requiring students to translate game scripts into functional 2D game products, which constitutes creating a software design.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_MUCTIEU_G2",
+          "SC6218_BAIHOC_L10",
+          "SC6218_BAIHOC_L11"
+        ],
+        "quote": "Learners design and complete a 2D game product."
+      }
+    },
+    {
+      "preferred_label": "develop ICT device driver",
+      "esco_uri": "http://data.europa.eu/esco/skill/85616cc4-98bf-4355-9cf1-72ff11752848",
+      "confidence": 0.7986318979975466,
+      "cross_encoder_score": 0.9439919590950012,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 18,
+      "llm_reasoning": "The course teaches handling user inputs (mouse/keyboard) within a game engine context, which is application-level event handling, not the development of low-level ICT device drivers.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L07"
+        ],
+        "quote": "Collision detection, time management, mouse and keyboard input handling"
+      }
+    },
+    {
+      "preferred_label": "develop data processing applications",
+      "esco_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+      "confidence": 0.7272078058550684,
+      "cross_encoder_score": 0.8529388308525085,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course teaches the development of game applications, which involves programming, scripting, and data processing (e.g., handling inputs, collisions, and game logic). This provides a concrete, partial contribution to the skill of developing data processing applications within the context of game software.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_MOTA_MAIN",
+          "SC6218_BAIHOC_L04",
+          "SC6218_BAIHOC_L12"
+        ],
+        "quote": "English: This course provides students with knowledge and skills to analyze, design, and program video games. Students are equipped with foundational knowledge and workflows to build and develop 2D game applications"
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "digital game genres",
+      "esco_uri": "http://data.europa.eu/esco/skill/0e361e34-c563-4892-b9d3-873a6a4fef8a",
+      "confidence": 0.871793888485459,
+      "cross_encoder_score": 0.9620802998542786,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "While the course provides an overview of games and game development, there is no evidence that it teaches the classification of digital game genres (e.g., simulation, strategy, adventure, arcade). The syllabus focuses on the technical process of building a game, not the theoretical taxonomy of game genres.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L01"
+        ],
+        "quote": "English: Overview of games, game applications, and the game application development process"
+      }
+    },
+    {
+      "preferred_label": "application usability",
+      "esco_uri": "http://data.europa.eu/esco/skill/c4b626c1-e71c-44ec-9f88-042766f37fcc",
+      "confidence": 0.822528281468586,
+      "cross_encoder_score": 0.9726948738098145,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course supports the knowledge of application usability through the inclusion of UI design (L08), practical implementation of UI (L09), and the explicit requirement to 'evaluate' game products (L2), which is a core component of measuring application usability.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_CLO_L2",
+          "SC6218_BAIHOC_L08",
+          "SC6218_BAIHOC_L09"
+        ],
+        "quote": "Triển khai, đánh giá và đưa được các sản phẩm game ra thực tế."
+      }
+    },
+    {
+      "preferred_label": "iterative development",
+      "esco_uri": "http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb",
+      "confidence": 0.8374396470275414,
+      "cross_encoder_score": 0.970643937587738,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly teaches the process of building and developing game applications through modules covering game scripting, prototyping, and programming based on scripts, which constitutes an iterative development methodology in the context of game design.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_MUCTIEU_G1",
+          "SC6218_BAIHOC_L01",
+          "SC6218_BAIHOC_L11",
+          "SC6218_BAIHOC_L12"
+        ],
+        "quote": "Equips learners with foundational knowledge of processes for building and developing game applications."
+      }
+    },
+    {
+      "preferred_label": "graphics editor software",
+      "esco_uri": "http://data.europa.eu/esco/skill/a71577b2-7550-4222-88ee-dcbd2d881516",
+      "confidence": 0.8329452447087657,
+      "cross_encoder_score": 0.9641559720039368,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "While the course covers graphics and UI within the context of game development, it focuses on the application of these elements within the Unity engine rather than teaching the use of graphics editor software (e.g., Photoshop, GIMP) for digital editing and composition.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L08"
+        ],
+        "quote": "Graphics, UI, special effects, and other related topics in game development"
+      }
+    },
+    {
+      "preferred_label": "content development processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/e74f4f21-8d45-412c-b5c3-652e6167ee32",
+      "confidence": 0.7277360342872126,
+      "cross_encoder_score": 0.840717077255249,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 16,
+      "llm_reasoning": "The course explicitly covers the processes for building and developing game applications, which constitutes a core aspect of content development processes within the context of game design and scripting.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_MUCTIEU_G1",
+          "SC6218_BAIHOC_L01",
+          "SC6218_BAIHOC_L10",
+          "SC6218_BAIHOC_L11"
+        ],
+        "quote": "Equips learners with foundational knowledge of processes for building and developing game applications."
+      }
+    },
+    {
+      "preferred_label": "SPARK",
+      "esco_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+      "confidence": 0.7195905641601078,
+      "cross_encoder_score": 0.8336167931556702,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 15,
+      "llm_reasoning": "The course focuses on the Unity game engine and C# scripting. SPARK is a Java micro-framework for web applications, which is unrelated to the game development technologies taught in this course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L02"
+        ],
+        "quote": "Game Engines and the Unity Game Development Platform"
+      }
+    },
+    {
+      "preferred_label": "JavaScript Framework",
+      "esco_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+      "confidence": 0.7265862126445826,
+      "cross_encoder_score": 0.8446308374404907,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 17,
+      "llm_reasoning": "The course teaches game development using the Unity platform and C# scripting. It does not cover JavaScript frameworks or web application development environments.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L02"
+        ],
+        "quote": "Game Engines and the Unity Game Development Platform"
+      }
+    },
+    {
+      "preferred_label": "ICT debugging tools",
+      "esco_uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+      "confidence": 0.6674570979019957,
+      "cross_encoder_score": 0.7758647203445435,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 16,
+      "llm_reasoning": "The course focuses on game development using the Unity platform, including scripting and programming. While Unity includes built-in debugging tools, the provided curriculum does not explicitly mention instruction or practice in the use of ICT debugging tools as a distinct knowledge area. The evidence is insufficient to establish that the course supports the specific knowledge of ICT debugging tools.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6218_BAIHOC_L04",
+          "SC6218_BAIHOC_L15"
+        ],
+        "quote": "Basic Unity Components and Scripting in Unity"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

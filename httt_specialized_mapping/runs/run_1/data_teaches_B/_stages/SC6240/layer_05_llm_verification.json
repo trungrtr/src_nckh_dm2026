@@ -1,0 +1,4221 @@
+{
+  "course_code": "SC6240",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2164e860-7f20-48bc-b98c-5d9f8a561550",
+          "skill_label": "design computer network",
+          "skill_description": "Develop and plan ICT networks, such as wide area network and local area network, that connect computers using cable or wireless connections and allow them to exchange data and assess their capacity requirements.",
+          "concept_type": "skill",
+          "score_rrf": 0.5338496765066297,
+          "score_rerank": 0.9925534129142761,
+          "combined_score": 0.9008126656327469,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "local area networks",
+            "network system design processes",
+            "network standards",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Cable Crimping Techniques",
+            "Network Devices",
+            "Network System Design",
+            "Windows Server Installation",
+            "DNS Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "local area networks",
+              "network system design processes",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Cable Crimping Techniques",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 62,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes learning outcomes and practical modules focused on designing network topologies and network systems, which directly aligns with the ESCO skill of developing and planning ICT networks.",
+        "llm_evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/545c80e8-7ab2-42fe-af64-242211e94709",
+          "skill_label": "analyse network configuration and performance",
+          "skill_description": "Analyse essential network data (e.g., router configuration files, routing protocols), network traffic capacity and performance characteristics of ICT networks, such as wide area network and local area network, that connect computers using cable or wireless connections and allow them to exchange data.",
+          "concept_type": "skill",
+          "score_rrf": 0.5311035974985482,
+          "score_rerank": 0.986739993095398,
+          "combined_score": 0.895612713976028,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "local area networks",
+            "network system design processes",
+            "network standards",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Cable Crimping Techniques",
+            "Network System Design",
+            "Windows Server Installation",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "local area networks",
+              "network system design processes",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network standards",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Cable Crimping Techniques",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 30,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network fundamentals, design, and administration, but there is no evidence of instruction in analyzing network traffic, performance characteristics, or interpreting configuration files, which are central to this ESCO skill.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/da042121-959d-451b-b4d0-3bbf07c1bc67",
+          "skill_label": "analyse network bandwidth requirements",
+          "skill_description": "Study the requirements on the transmission capacity of an ICT network or other telecommunication system.",
+          "concept_type": "skill",
+          "score_rrf": 0.45841891606066026,
+          "score_rerank": 0.9754717350006104,
+          "combined_score": 0.8720611712126203,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "transmission media",
+            "network standards",
+            "sharing network resources",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network system design processes",
+            "computer network knowledge",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "transmission media",
+              "network standards",
+              "sharing network resources"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge",
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers network design, there is no specific evidence that it teaches the analysis of transmission capacity or bandwidth requirements for ICT networks.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/4da4587a-fd0b-4ca2-886c-c42a1562d432",
+          "skill_label": "design cloud networks",
+          "skill_description": "Apply cloud networking concepts and implement connectivity services of cloud. Given customer requirements, define network architectures on cloud, propose optimized designs based on the evaluation of an existing implementation. Evaluate and optimize cost allocations given a network design, its cloud resources, and application data flow.",
+          "concept_type": "skill",
+          "score_rrf": 0.4455024321642893,
+          "score_rerank": 0.9839571714401245,
+          "combined_score": 0.8762662235849575,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "building a network system",
+            "computer networks",
+            "network architectures",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Devices",
+            "Network System Design",
+            "Active Directory Services",
+            "Windows Server Installation",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "building a network system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Active Directory Services",
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 9,
+          "esco_extract_rank": 59,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general computer network design and local area network (LAN) administration. It does not include any instruction, practice, or assessment related to cloud-specific networking, cloud connectivity services, or cloud resource optimization.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L07",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Network devices and network system design processes"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/90be83d9-56f1-46a4-a6bc-96c51f6c9025",
+          "skill_label": "acquire system component",
+          "skill_description": "Obtain hardware, software or network components which match other system components in order to expand it and perform necessary tasks.",
+          "concept_type": "skill",
+          "score_rrf": 0.3734405431131888,
+          "score_rerank": 0.9891465902328491,
+          "combined_score": 0.8660053808089171,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "building a network system",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Devices",
+            "Network System Design",
+            "Windows Server Installation",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "building a network system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 8,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the acquisition and installation of physical network components (cables, devices) and software components (Windows Server, Active Directory, DHCP, DNS services) to build and expand a network system, which directly aligns with the skill of acquiring system components.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L09",
+          "SC6240_BAIHOC_L11",
+          "SC6240_BAIHOC_L12"
+        ],
+        "llm_evidence_quote": "Practical Exploration of Network Devices and Network Cable Crimping Techniques"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/20c920d4-7ff7-4676-ba61-3f04490d9416",
+          "skill_label": "keep up with the latest information systems solutions",
+          "skill_description": "Gather the latest information on existing information systems solutions which integrate software and hardware, as well as network components.",
+          "concept_type": "skill",
+          "score_rrf": 0.3572669733523629,
+          "score_rerank": 0.9900578856468201,
+          "combined_score": 0.8634997031879287,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network topologies",
+            "network system design processes",
+            "network standards",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network topologies",
+              "network system design processes",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network devices",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 11,
+          "esco_extract_rank": 61,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on foundational computer network principles and standard administrative tasks (Windows Server). There is no evidence that the course teaches students how to research, gather, or keep up with the latest information systems solutions or emerging technologies.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/acf0a78c-f4e3-4bd9-a5cc-9cf4791b3b95",
+          "skill_label": "implement a virtual private network",
+          "skill_description": "Create an encrypted connection between private networks, such as different local networks of a company, over the internet to ensure that only authorized users can access it and that the data cannot be intercepted.",
+          "concept_type": "skill",
+          "score_rrf": 0.3985941770215629,
+          "score_rerank": 0.9757559299468994,
+          "combined_score": 0.8603235793618321,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "local area networks",
+            "network protocols",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Media Access Methods",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "DHCP Services",
+            "Access Control Management",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "local area networks",
+              "network protocols"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Media Access Methods",
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management",
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 5,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers fundamental computer network architecture, design, and administration, but there is no evidence of instruction or practice regarding the implementation of Virtual Private Networks (VPNs).",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_BAIHOC_L01",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8fa840f7-e66a-4370-8e6d-7d554260c31c",
+          "skill_label": "forecast future ICT network needs",
+          "skill_description": "Identify current data traffic and estimate how growth will affect the ICT network.",
+          "concept_type": "skill",
+          "score_rrf": 0.3419834766312131,
+          "score_rerank": 0.9854668378829956,
+          "combined_score": 0.8567701656326391,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network topologies",
+            "building a network system",
+            "sharing network resources",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network system design processes",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "DNS Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network topologies",
+              "building a network system",
+              "sharing network resources"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 12,
+          "dense_rank": 7,
+          "esco_extract_rank": 75,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches network design for small and medium-sized enterprises, but it does not cover the specific skill of forecasting future ICT network needs, such as traffic analysis or growth estimation.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L1"
+        ],
+        "llm_evidence_quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/418a56a2-7cfc-4b6d-8cf5-5c2add99a849",
+          "skill_label": "provide ICT system training",
+          "skill_description": "Plan and conduct training of staff on system and network issues. Utilise training material, evaluate and report on the learning progress of trainees.",
+          "concept_type": "skill",
+          "score_rrf": 0.3583756332276061,
+          "score_rerank": 0.9797722101211548,
+          "combined_score": 0.855492894742445,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "building a network system",
+            "computer networks",
+            "network models",
+            "network standards",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Devices",
+            "Network System Design",
+            "Windows Server Installation",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "building a network system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 11,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on technical network administration and design skills for students. There is no evidence that the course teaches students how to plan, conduct, or evaluate training for staff on ICT systems.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần cung cấp cho sinh viên các kiến thức cơ bản về mạng máy tính"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b1604a2d-c26a-427d-bda9-b8073a319fe9",
+          "skill_label": "adjust ICT system capacity",
+          "skill_description": "Change the scope of an ICT system by adding or reallocating additional ICT system components, such as network components, servers or storage to meet capacity or volume demands.",
+          "concept_type": "skill",
+          "score_rrf": 0.2948045666636835,
+          "score_rerank": 0.9924875497817993,
+          "combined_score": 0.8529509531581762,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "installing and managing user accounts on Windows Server",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "computer network knowledge",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Devices",
+            "Network System Design",
+            "Windows Server Installation",
+            "DNS Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "installing and managing user accounts on Windows Server"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge",
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 30,
+          "esco_extract_rank": 94,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network design and administration, but there is no evidence of teaching the specific skill of adjusting ICT system capacity (e.g., scaling, reallocating servers, or storage to meet volume demands).",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "English: This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model; information on key network protocols; general knowledge of local area networks (LAN) and network system design processes; and practical skills in installing and managing user accounts on the Windows Server network operating system."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b9aad733-959a-4178-984f-53e4bd05b420",
+          "skill_label": "maintain internet protocol configuration",
+          "skill_description": "Apply Internet Protocol Configuration (ipconfig) to gather data on Transmission Control Protocol/Internet Protocol (TCP/IP) configuration values in order to identify devices and their IP addresses.",
+          "concept_type": "skill",
+          "score_rrf": 0.3262247965295589,
+          "score_rerank": 0.9630528092384338,
+          "combined_score": 0.8356872066966589,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "transmission media",
+            "network protocols",
+            "computer networks",
+            "network devices",
+            "computer network knowledge",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "DHCP Services",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "transmission media",
+              "network protocols"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course includes specific instruction on IPv4 addressing and subnetting, which is the core knowledge and skill required to maintain and configure IP settings on network devices.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L04"
+        ],
+        "llm_evidence_quote": "English: IPv4 Addressing and Subnetting\nVietnamese: Địa chỉ IPV4 và quy định chia Subnet"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+          "skill_label": "design information system",
+          "skill_description": "Define the architecture, composition, components, modules, interfaces and data for integrated information systems (hardware, software and network), based on system requirements and specifications.",
+          "concept_type": "skill",
+          "score_rrf": 0.24738148647784627,
+          "score_rerank": 0.9883003234863281,
+          "combined_score": 0.8401165560846318,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "building a network system",
+            "computer networks",
+            "network architectures",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "OSI Model",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Devices",
+            "Network System Design"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "building a network system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "OSI Model"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 2,
+          "esco_extract_rank": 71,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches the design of network topologies and network systems, which is a fundamental component of designing the network infrastructure layer of an information system.",
+        "llm_evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "English: Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5",
+          "skill_label": "maintain ICT system",
+          "skill_description": "Select and apply system and network monitoring techniques. Identify and fix operational problems. Ensure that system's capabilities and efficiency match company specifications.",
+          "concept_type": "skill",
+          "score_rrf": 0.39038206640498646,
+          "score_rerank": 0.9627810120582581,
+          "combined_score": 0.8483012229276037,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "building a network system",
+            "computer networks",
+            "network models",
+            "network standards",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network Devices",
+            "Network System Design",
+            "Windows Server Installation",
+            "User Accounts Management",
+            "Network Resource Sharing",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "building a network system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "User Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing",
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 13,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the administration of network systems, specifically covering user account management, resource sharing, and Windows Server administration, which are core components of maintaining an ICT system.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L2",
+          "SC6240_BAIHOC_L13",
+          "SC6240_BAIHOC_L14"
+        ],
+        "llm_evidence_quote": "trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server. Sau khi học xong học phần Mạng máy tính, sinh viên có thể hiểu rõ quy trình xây dựng một hệ thống mạng, quản lý tài khoản người dùng và chia sẻ tài nguyên trên mạng."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/054f26ab-cfdc-4077-883c-1c4c9e9b310a",
+          "skill_label": "define firewall rules",
+          "skill_description": "Specify rules to govern a set of components aiming to limit access between groups of networks or a particular network and the internet.",
+          "concept_type": "skill",
+          "score_rrf": 0.326199605275882,
+          "score_rerank": 0.9715269804000854,
+          "combined_score": 0.8424615053752448,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "computer networks",
+            "network standards",
+            "sharing network resources",
+            "network models",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Media Access Methods",
+            "Network System Design",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "computer networks",
+              "network standards",
+              "sharing network resources"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Media Access Methods"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 13,
+          "esco_extract_rank": 62,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network design, protocols, and basic resource sharing/access control, but there is no evidence of instruction on firewall configuration or defining specific firewall rules.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/dad7e408-162f-46a4-8567-db560e19e2fc",
+          "skill_label": "identify ICT system weaknesses",
+          "skill_description": "Analyse the system and network architecture, hardware and software components and data in order to identify weaknesses and vulnerability to intrusions or attacks. Execute diagnostic operations on cyber infrastructure including research, identification, interpretation and categorization of vulnerabilities, associated attacks and malicious code (e.g. malware forensics and malicious network activity). Compare indicators or observables with requirements and review logs to identify evidence of past intrusions.",
+          "concept_type": "skill",
+          "score_rrf": 0.27170223462671006,
+          "score_rerank": 0.9793828725814819,
+          "combined_score": 0.8378467449905276,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "computer networks",
+            "sharing network resources",
+            "network models",
+            "network architectures",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "computer networks",
+              "sharing network resources"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 13,
+          "dense_rank": 26,
+          "esco_extract_rank": 64,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on network design, installation, and administration. While it covers network architecture, there is no evidence of teaching vulnerability assessment, intrusion detection, or forensic analysis of ICT systems.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0ab03c6c-281b-48f4-83e0-10eeb27a1bae",
+          "skill_label": "network management system tools",
+          "skill_description": "The software or hardware tools which enable monitoring, analysis and supervision of individual network components or network parts within a larger network system.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.52410549727676,
+          "score_rerank": 0.9882185459136963,
+          "combined_score": 0.8953959361863091,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "building a network system",
+            "network system design processes",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "DHCP Services",
+            "User Accounts Management",
+            "Network Resource Sharing",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "building a network system",
+              "network system design processes"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "User Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing",
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 65,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the management of network resources and user accounts on Windows Server, which constitutes a fundamental aspect of network management system tools for monitoring and supervising network components.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_BAIHOC_L13",
+          "SC6240_BAIHOC_L14"
+        ],
+        "llm_evidence_quote": "trang bị cho sinh viên kiến thức kỹ năng cài đặt và quản lý tài khoản người dùng trên hệ điều hành mạng Windows Server"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/0da6cab1-0ee9-4391-a299-f71fbf21db56",
+          "skill_label": "ICT network routing",
+          "skill_description": "The processes and techniques for choosing the best paths within an ICT network through which a packet can travel.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5220310438737915,
+          "score_rerank": 0.9870831966400146,
+          "combined_score": 0.89407276608677,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "network protocols",
+            "network topologies",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network Cable Crimping Techniques",
+            "Network System Design",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "network protocols",
+              "network topologies"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures",
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing",
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Cable Crimping Techniques",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 2,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers IPv4 addressing, subnetting, and DHCP/DNS services, which are core components of ICT network routing processes and path determination within a network.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_BAIHOC_L04",
+          "SC6240_BAIHOC_L12"
+        ],
+        "llm_evidence_quote": "Địa chỉ IPV4 và quy định chia Subnet"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/02058de6-4b98-449f-8a45-8588b0eb2446",
+          "skill_label": "network engineering",
+          "skill_description": "The subfield of computer technology that concerns the managing the connectivity of networks through data, voice, calls and wireless network services.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5183708435585612,
+          "score_rerank": 0.9767783880233765,
+          "combined_score": 0.8850968791304135,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network devices",
+            "network system design processes",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "DNS Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches network system design processes, network topologies, and the deployment of network services, which are central to the field of network engineering.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d78dedfc-21d2-45fd-ba05-e56b7a8865e6",
+          "skill_label": "network standards",
+          "skill_description": "Regulated standards that provide the technical guidelines, specifications, and requirements to ensure safe and efficient interoperability between devices, software, equipment, and organisations. Networking standards govern the software and hardware which uses them.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4487372148069333,
+          "score_rerank": 0.9919101595878601,
+          "combined_score": 0.8832755706316748,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network standards",
+            "network topologies",
+            "computer networks",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network standards",
+              "network topologies"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network standards",
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes 'Network Standards' in its objectives (MT2) and dedicates a specific module (L02) to 'Network Standards and the OSI Model', confirming it teaches this knowledge.",
+        "llm_evidence_ids": [
+          "SC6240_MUCTIEU_MT2",
+          "SC6240_BAIHOC_L02"
+        ],
+        "llm_evidence_quote": "Train students in skills to recognize network models, network architectures, network standards, and network devices."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/897b393f-e7e0-4248-a40d-d77119694e83",
+          "skill_label": "distributed computing",
+          "skill_description": "The software process in which computer components interact over a network and send messages to communicate on their actions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.49321842261171567,
+          "score_rerank": 0.9728134274482727,
+          "combined_score": 0.8768944264809614,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "building a network system",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network devices",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "building a network system",
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures",
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing",
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental computer networking, network administration, and local area network (LAN) design. It does not cover the specific concepts of distributed computing, such as distributed software processes, message passing, or distributed system architecture.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
+          "skill_label": "business ICT systems",
+          "skill_description": "The software packages, hardware devices and new technologies used in supporting business processes such as enterprise resource planning (ERP), customer relationship management (CRM), mobile devices and network solutions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4368498053553061,
+          "score_rerank": 0.9799169898033142,
+          "combined_score": 0.8713035529137126,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network system design processes",
+            "local area networks",
+            "computer networks",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "OSI Model",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "Active Directory Services",
+            "DNS Services",
+            "DHCP Services",
+            "User Accounts Management",
+            "Group Accounts Management",
+            "Network Resource Sharing",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network system design processes",
+              "local area networks"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards",
+              "OSI Model"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation",
+              "Active Directory Services"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services",
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "User Accounts Management",
+              "Group Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing",
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 17,
+          "esco_extract_rank": 18,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches the design and administration of network systems (a core component of business ICT systems) specifically for small and medium-sized enterprises, which directly supports the knowledge of business ICT network solutions.",
+        "llm_evidence_ids": [
+          "SC6240_CLO_L1",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Apply basic computer network knowledge to design network topologies for small and medium-sized enterprises."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f6424ebb-8401-446b-9f7e-10d7c854da02",
+          "skill_label": "ICT network simulation",
+          "skill_description": "The methods and tools which enable modelling of the ICT network behaviour by calculating the data exchange among entities or capturing and reproducing characteristics from a functioning network.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4155847790552276,
+          "score_rerank": 0.9846746921539307,
+          "combined_score": 0.87085670953419,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "building a network system",
+            "network system design processes",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "Subnetting",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "Windows Server Installation",
+            "DNS Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "building a network system",
+              "network system design processes"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems",
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 8,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network design and topology identification, but there is no evidence of teaching network simulation methods or tools for modeling network behavior.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/6e4f75b4-c60f-4623-a9ba-760c8245753b",
+          "skill_label": "ICT communications protocols",
+          "skill_description": "The system of rules which allow the exchange of information between computers or other devices via computer networks.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.4251721120491918,
+          "score_rerank": 0.98200523853302,
+          "combined_score": 0.8706386132362545,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "protocols",
+            "network protocols",
+            "network operating system",
+            "computer networks",
+            "network devices",
+            "network standards",
+            "computer network knowledge",
+            "administering basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network System Design",
+            "DHCP Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "protocols",
+              "network protocols",
+              "network operating system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network devices",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "administering basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": 36,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly includes modules on network protocols and provides foundational knowledge regarding the rules for information exchange in computer networks.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN",
+          "SC6240_BAIHOC_L03"
+        ],
+        "llm_evidence_quote": "cung cấp thông tin về một số giao thức mạng"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/32428b21-514b-42c2-81b5-244a7804ea74",
+          "skill_label": "procurement of ICT network equipment",
+          "skill_description": "The products available from network equipment providers and methods for selecting and procuring the equipment.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.5245430482702514,
+          "score_rerank": 0.9617575407028198,
+          "combined_score": 0.8743146422163062,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "network topologies",
+            "network system design processes",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network architectures",
+            "network topologies for small and medium-sized enterprises",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network Devices",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Media Access Methods",
+            "Network System Design",
+            "Windows Server Installation",
+            "DNS Services",
+            "Network Resource Sharing"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "network topologies",
+              "network system design processes"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network devices",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises",
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network devices",
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network Devices",
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System",
+              "Media Access Methods"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 9,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "While the course covers network devices and design processes, it does not teach the procurement, selection, or purchasing methods for ICT network equipment.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+          "skill_label": "ICT architectural frameworks",
+          "skill_description": "The set of requirements that describe an information system's architecture.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.43331205811753803,
+          "score_rerank": 0.96920245885849,
+          "combined_score": 0.8620243787102997,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "architecture",
+            "local area networks",
+            "computer networks",
+            "network architectures",
+            "network standards",
+            "network system design processes",
+            "computer network knowledge",
+            "network topologies for small and medium-sized enterprises",
+            "designing basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Windows Server Network Operating System",
+            "Media Access Methods",
+            "Network Devices",
+            "Network System Design",
+            "Active Directory Services",
+            "DHCP Services",
+            "Group Accounts Management",
+            "Network Resource Sharing",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "architecture",
+              "local area networks"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network architectures",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge",
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "designing basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System",
+              "Media Access Methods"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Active Directory Services"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "Group Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Network Resource Sharing",
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": null,
+          "dense_rank": 1,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "SINGLE_RETRIEVER",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches computer network architecture (e.g., OSI model, LAN architecture), which is distinct from 'ICT architectural frameworks' (the set of requirements that describe an information system's architecture, such as TOGAF or Zachman). The evidence refers to network-level topology and protocols, not enterprise-level ICT architectural frameworks.",
+        "llm_evidence_ids": [
+          "SC6240_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "This course provides students with fundamental knowledge of computer networks (architecture, network topologies, protocols, transmission media...); network standards and the OSI model"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+          "skill_label": "Prototyping development",
+          "skill_description": "The prototyping development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.28553558029814474,
+          "score_rerank": 0.8644324541091919,
+          "combined_score": 0.7486530793469824,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "OSI model",
+            "architecture",
+            "network system design processes",
+            "computer networks",
+            "network architectures",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "Computer Networks",
+            "OSI Model",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Media Access Methods",
+            "Network System Design",
+            "Active Directory Services",
+            "DHCP Services",
+            "Group Accounts Management",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "OSI model",
+              "architecture",
+              "network system design processes"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "OSI Model",
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Media Access Methods"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Active Directory Services"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "Group Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 10,
+          "dense_rank": 52,
+          "esco_extract_rank": 4,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network system design, but there is no evidence that it teaches or supports 'prototyping development' as a software development methodology. Prototyping in software engineering is a specific iterative design process for applications, which is outside the scope of this network infrastructure course.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Practical Network System Design"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876",
+          "skill_label": "incremental development",
+          "skill_description": "The incremental development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2715407786505795,
+          "score_rerank": 0.8429824113845825,
+          "combined_score": 0.728694084837782,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "OSI model",
+            "network standards",
+            "computer networks",
+            "network models",
+            "network architectures",
+            "network system design processes",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "Computer Networks",
+            "OSI Model",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Network System Design",
+            "Windows Server Installation",
+            "DNS Services",
+            "User Accounts Management",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "OSI model",
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "OSI Model",
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Windows Server Installation"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DNS Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "User Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 58,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network system design, but there is no evidence that it teaches or supports 'incremental development' as a software development methodology. Incremental development is a specific software lifecycle model, which is not addressed in the provided curriculum.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Practical Network System Design"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/a4346013-a967-4a58-a533-6b32ad1364c5",
+          "skill_label": "data protection",
+          "skill_description": "The principles, ethical issues, regulations and protocols of data protection.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.24861085499121896,
+          "score_rerank": 0.8244408965110779,
+          "combined_score": 0.7092748882071062,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "protocols",
+            "local area networks",
+            "computer networks",
+            "network standards",
+            "network architectures",
+            "network system design processes",
+            "Computer Networks",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Network Topologies",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Media Access Methods",
+            "Network System Design",
+            "DHCP Services",
+            "User Accounts Management",
+            "Group Accounts Management",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "protocols",
+              "local area networks"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network standards",
+              "network architectures"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Media Access Methods"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "User Accounts Management",
+              "Group Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 12,
+          "esco_extract_rank": 24,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers professional ethics and legal compliance in network administration, but it does not provide instruction on the specific principles, regulations, or protocols of data protection (e.g., GDPR, privacy laws, data encryption standards).",
+        "llm_evidence_ids": [
+          "SC6240_CLO_L2"
+        ],
+        "llm_evidence_quote": "Demonstrate professional responsibility and ethics in deploying, designing, and administering basic network systems in compliance with legal principles."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221",
+          "skill_label": "Agile development",
+          "skill_description": "The agile development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2900980411786668,
+          "score_rerank": 0.8274787664413452,
+          "combined_score": 0.7200026213888095,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L06",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L11",
+            "SC6240_BAIHOC_L12",
+            "SC6240_BAIHOC_L13",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "OSI model",
+            "architecture",
+            "local area networks",
+            "computer networks",
+            "network standards",
+            "network system design processes",
+            "network topologies for small and medium-sized enterprises",
+            "deploying basic network systems",
+            "Computer Networks",
+            "OSI Model",
+            "Network Standards",
+            "Network Protocols",
+            "IPv4 Addressing",
+            "Characteristics and Basic Architecture of Local Area Networks",
+            "Network System Design Processes",
+            "Media Access Methods",
+            "Network System Design",
+            "Active Directory Services",
+            "DHCP Services",
+            "Group Accounts Management",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "OSI model",
+              "architecture",
+              "local area networks"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network standards"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes"
+            ],
+            "SC6240_CLO_L1": [
+              "network topologies for small and medium-sized enterprises"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "OSI Model",
+              "Network Standards"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "IPv4 Addressing"
+            ],
+            "SC6240_BAIHOC_L06": [
+              "Characteristics and Basic Architecture of Local Area Networks"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Media Access Methods"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L11": [
+              "Active Directory Services"
+            ],
+            "SC6240_BAIHOC_L12": [
+              "DHCP Services"
+            ],
+            "SC6240_BAIHOC_L13": [
+              "Group Accounts Management"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 62,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on traditional network design processes and Windows Server administration. There is no evidence of teaching Agile development methodologies or software development lifecycles.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L07",
+          "SC6240_BAIHOC_L10"
+        ],
+        "llm_evidence_quote": "Network devices and Network System Design Processes"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2891f0dc-4426-4a9a-8fbb-db4fb0a66f91",
+          "skill_label": "Nessus",
+          "skill_description": "The computer program Nessus is a specialised ICT tool which tests security weaknesses of the system for potentially unauthorised access to system information, developed by the software company Tenable Network Security.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.2419857329528745,
+          "score_rerank": 0.8052305579185486,
+          "combined_score": 0.6925815929254139,
+          "evidence_ids": [
+            "SC6240_MOTA_MAIN",
+            "SC6240_MUCTIEU_MT1",
+            "SC6240_MUCTIEU_MT2",
+            "SC6240_MUCTIEU_MT3",
+            "SC6240_CLO_L1",
+            "SC6240_CLO_L2",
+            "SC6240_CLO_None",
+            "SC6240_BAIHOC_L01",
+            "SC6240_BAIHOC_L02",
+            "SC6240_BAIHOC_L03",
+            "SC6240_BAIHOC_L04",
+            "SC6240_BAIHOC_L05",
+            "SC6240_BAIHOC_L07",
+            "SC6240_BAIHOC_L08",
+            "SC6240_BAIHOC_L09",
+            "SC6240_BAIHOC_L10",
+            "SC6240_BAIHOC_L14"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "building a network system",
+            "OSI model",
+            "network operating system",
+            "computer networks",
+            "network models",
+            "network devices",
+            "network system design processes",
+            "computer network knowledge",
+            "deploying basic network systems",
+            "Computer Networks",
+            "Network Standards",
+            "OSI Model",
+            "Network Protocols",
+            "Subnetting",
+            "Network Topologies",
+            "Network System Design Processes",
+            "Network Devices",
+            "Windows Server Network Operating System",
+            "Network Cable Crimping Techniques",
+            "Network System Design",
+            "Access Control Management"
+          ],
+          "evidence_mentions": {
+            "SC6240_MOTA_MAIN": [
+              "building a network system",
+              "OSI model",
+              "network operating system"
+            ],
+            "SC6240_MUCTIEU_MT1": [
+              "computer networks"
+            ],
+            "SC6240_MUCTIEU_MT2": [
+              "network models",
+              "network devices"
+            ],
+            "SC6240_MUCTIEU_MT3": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_CLO_L1": [
+              "computer network knowledge"
+            ],
+            "SC6240_CLO_L2": [
+              "deploying basic network systems"
+            ],
+            "SC6240_CLO_None": [
+              "network system design processes",
+              "network devices"
+            ],
+            "SC6240_BAIHOC_L01": [
+              "Computer Networks"
+            ],
+            "SC6240_BAIHOC_L02": [
+              "Network Standards",
+              "OSI Model"
+            ],
+            "SC6240_BAIHOC_L03": [
+              "Network Protocols"
+            ],
+            "SC6240_BAIHOC_L04": [
+              "Subnetting"
+            ],
+            "SC6240_BAIHOC_L05": [
+              "Network Topologies"
+            ],
+            "SC6240_BAIHOC_L07": [
+              "Network System Design Processes",
+              "Network Devices"
+            ],
+            "SC6240_BAIHOC_L08": [
+              "Windows Server Network Operating System"
+            ],
+            "SC6240_BAIHOC_L09": [
+              "Network Devices",
+              "Network Cable Crimping Techniques"
+            ],
+            "SC6240_BAIHOC_L10": [
+              "Network System Design"
+            ],
+            "SC6240_BAIHOC_L14": [
+              "Access Control Management"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 10,
+          "esco_extract_rank": 8,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers network hardware and basic administration, but there is no mention of Nessus or any specific vulnerability scanning tools used for security testing.",
+        "llm_evidence_ids": [
+          "SC6240_BAIHOC_L09",
+          "SC6240_BAIHOC_L14"
+        ],
+        "llm_evidence_quote": "Practical Exploration of Network Devices and Network Cable Crimping Techniques"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a",
+    "preferred_label": "digital data processing",
+    "skill_type": "",
+    "concept_type": "skill",
+    "relation_type": "TEACHES_SKILL"
+  },
+  "course": {
+    "course_code": "SC6205",
+    "course_title": "Data Structures and Algorithms",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.8229461844496179,
+    "cross_encoder_score": 0.9791699647903442,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "mapping_result": 1,
+    "reject_reason": null,
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course teaches the organization and manipulation of digital information through the implementation of data structures (lists, trees, vectors) and algorithms (searching, sorting), which constitutes a core aspect of digital data processing.",
+    "decision_evidence": {
+      "evidence_ids": [
+        "SC6205_CLO_L2",
+        "SC6205_CLO_L3"
+      ],
+      "quote": "Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản."
+    }
+  },
+  "evidence": [
+    {
+      "source_type": "MO_TA",
+      "source_id": "M",
+      "text": "English: This course provides students with foundational knowledge of data structures (linear lists, trees, binary trees, etc.), algorithms (sorting, searching, etc.), algorithm design strategies (recursion, greedy algorithms, divide and conquer, etc.), and methods for selecting and constructing data structures for specific problems, thereby serving as a basis for selecting and developing corresponding algorithms to solve problems.\nVietnamese: Học phần này cung cấp cho sinh viên các kiến thức cơ bản về các cấu trúc dữ liệu (danh sách tuyến tính, cây và cây nhi phân,...), các giải thuật (sắp xếp, tìm kiếm,...), các chiến lược thiết kế thuật toán (đệ quy, tham lam, chia đề trị...), cách thức lựa chọn, xây dụng các cấu trúc dữ liệu cho mỗi bài toán, từ đó làm cơ sở để lựa chọn và xây dựng các giải thuật tương ứng để giải quyết bài toán.",
+      "meta": {
+        "matched_mention": "data structures"
+      },
+      "evidence_weight": 0.25,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "English: The course provides knowledge of data structures, algorithms, analysis, algorithmic evaluation, and the application of algorithmic design strategies; the ability to select and apply appropriate data structures and algorithms to specific problems.\nVietnamese: Môn học trang bị các kiến thức về cấu trúc dữ liệu, giải thuật, phân tích, đánh giá giải thuật, sử dụng chiến lược thiết kế giải thuật; Vận dụng lựa chọn, sử dụng được cấu trúc dữ liệu và giải thuật cho các bài toán cụ thể.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "data structures; algorithmic evaluation"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L1",
+      "text": "English: Explain the concepts of data structures and algorithms, analysis and evaluation of algorithms, and algorithmic design strategies such as recursion, divide and conquer, and greedy algorithms.\nVietnamese: Giải thích được khái niệm cấu trúc dữ liệu, giải thuật, khái niệm phân tích, đánh giá giải thuật, chiến lược thiết kế giải thuật để quy, chia để trị, tham lam.",
+      "meta": {
+        "pi_so": [
+          "PI1.2",
+          "PI2.1",
+          "PI2.3",
+          "PI1.3"
+        ],
+        "muc_do": "I",
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "data structures"
+      },
+      "evidence_weight": 0.9,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L2",
+      "text": "English: Implement several fundamental data structures and algorithms.\nVietnamese: Cài đặt được một số cấu trúc dữ liệu và giải thuật căn bản.",
+      "meta": {
+        "pi_so": [
+          "PI1.2",
+          "PI2.1",
+          "PI2.3",
+          "PI4.1",
+          "PI4.2",
+          "PI4.3",
+          "PI5.1",
+          "PI5.2",
+          "PI8.1"
+        ],
+        "muc_do": "ITU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "fundamental data structures"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "CLO",
+      "source_id": "L3",
+      "text": "English: Select and apply data structures and algorithms to specific problems.\nVietnamese: Lựa chọn, áp dụng được cấu trúc dữ liệu và giải thuật cho bài toán cụ thể.",
+      "meta": {
+        "pi_so": [
+          "PI1.2",
+          "PI2.1",
+          "PI2.3",
+          "PI1.3",
+          "PI5.1",
+          "PI5.2",
+          "PI6.1",
+          "PI6.2",
+          "PI8.1"
+        ],
+        "muc_do": "IU",
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "data structures"
+      },
+      "evidence_weight": 0.85,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "English: Overview of Data Structures and Algorithms\nVietnamese: Tổng quan về cấu trúc dữ liệu và giải thuật",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Data Structures"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "English: Searching and Sorting Methods\nVietnamese: Các phương pháp tìm kiếm, sắp xếp",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1"
+        ],
+        "matched_mention": "Sorting Methods"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "English: Recursion and Divide and Conquer Strategies\nVietnamese: Chiến lược để quy, chia để trị",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1 L3"
+        ],
+        "matched_mention": "Recursion; Divide and Conquer Strategies"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L08",
+      "text": "English: Search Algorithms\nVietnamese: Giải thuật tìm kiếm",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1 L3"
+        ],
+        "matched_mention": "Search Algorithms"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L09",
+      "text": "English: Basic Sorting Algorithms\nVietnamese: Giải thuật sắp xếp cơ bản",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L1 L3"
+        ],
+        "matched_mention": "Basic Sorting Algorithms"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L10",
+      "text": "English: Vector Data Structure\nVietnamese: Cấu trúc dữ liệu vecto",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2L3"
+        ],
+        "matched_mention": "Vector Data Structure"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L11",
+      "text": "English: List Data Structure\nVietnamese: Cấu trúc dữ liệu list",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2L3"
+        ],
+        "matched_mention": "List Data Structure"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L12",
+      "text": "English: Binary Tree Data Structure\nVietnamese: Cấu trúc dữ liệu cây nhi phân",
+      "meta": {
+        "content_richness": "title_only",
+        "linked_clo": [
+          "L2L3"
+        ],
+        "matched_mention": "Binary Tree Data Structure"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": 59,
+      "dense_rank": 6,
+      "esco_extract_skill_rank": 2,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.1"
+  }
+}

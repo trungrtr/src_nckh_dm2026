@@ -1,0 +1,2549 @@
+{
+  "course_code": "SC6208_BS",
+  "stage": "layer_05_llm_verification",
+  "data": {
+    "verified_candidates": [
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+          "skill_label": "design application interfaces",
+          "skill_description": "Create and program application interfaces, their operations, inputs and outputs and underlying types.",
+          "concept_type": "skill",
+          "score_rrf": 0.17356414388057773,
+          "score_rerank": 0.9809576272964478,
+          "combined_score": 0.8194789306132738,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "application programming",
+            "algorithm flowchart design",
+            "modular programming techniques",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Control Structures",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "Pointers",
+            "Input"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "algorithm flowchart design",
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "Pointers"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "Pointers"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general programming techniques, algorithm design, and application programming. However, 'design application interfaces' specifically refers to the creation of UI/UX components, inputs, and outputs for software. The course evidence focuses on backend logic, data structures, and file handling, not the design of application interfaces.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "llm_evidence_quote": "Develops skills in algorithm analysis, design, and application programming to solve practical problems; proficiency in using functions, arrays, pointers, strings, and file operations."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+          "skill_label": "develop data processing applications",
+          "skill_description": "Create a customised software for processing data by selecting and using the appropriate computer programming language in order for an ICT system to produce demanded output based on expected input.",
+          "concept_type": "skill",
+          "score_rrf": 0.27465600607492113,
+          "score_rerank": 0.9463267922401428,
+          "combined_score": 0.8119926350070985,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "application programming",
+            "modular programming techniques",
+            "data types",
+            "algorithm flowchart design",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Output",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Output"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches students to write programs to solve practical problems using various programming constructs, which aligns with the ESCO definition of creating customized software for processing data to produce demanded output.",
+        "llm_evidence_ids": [
+          "SC6208_BS_CLO_CLO2",
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "llm_evidence_quote": "Proficiently apply programming techniques to write programs that solve practical problems using control statements, functions, arrays, pointers, and files."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522",
+          "skill_label": "use data processing techniques",
+          "skill_description": "Gather, process and analyse relevant data and information, properly store and update data and represent figures and data using charts and statistical diagrams.",
+          "concept_type": "skill",
+          "score_rrf": 0.16408881639490583,
+          "score_rerank": 0.9755492210388184,
+          "combined_score": 0.8132571401100358,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "basic data structures",
+            "algorithm analysis",
+            "data types",
+            "programming techniques",
+            "arrays",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "File Handling Techniques",
+            "Output",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques",
+              "arrays"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing",
+              "File Handling Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Output"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing",
+              "File Handling Techniques"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The ESCO skill 'use data processing techniques' refers to gathering, storing, updating, and representing data using charts and statistical diagrams. While the course teaches data structures (arrays, strings) and file handling, it does not cover data gathering, statistical representation, or the broader data processing lifecycle described in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+          "skill_label": "establish data processes",
+          "skill_description": "Use ICT tools to apply mathematical, algorithmic or other data manipulation processes in order to create information.",
+          "concept_type": "skill",
+          "score_rrf": 0.16002078775280168,
+          "score_rerank": 0.9546441435813904,
+          "combined_score": 0.7957194724156726,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithmic flowchart design",
+            "basic data structures",
+            "algorithm analysis",
+            "data types",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "algorithmic flowchart design",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches algorithmic design and programming techniques (functions, arrays, pointers, files) to solve practical problems, which directly maps to the ESCO skill of using algorithmic processes to create information.",
+        "llm_evidence_ids": [
+          "SC6208_BS_CLO_CLO2",
+          "SC6208_BS_MUCTIEU_G2"
+        ],
+        "llm_evidence_quote": "Vận dụng thành thạo các kỹ thuật lập trình để viết chương trình giải quyết các bài toán thực tế thông qua việc sử dụng câu lệnh điều khiển, hàm, mảng, con trỏ và tệp tin."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+          "skill_label": "use object-oriented programming",
+          "skill_description": "Utilise specialised ICT tools for programming paradigm based on the concept of objects, which can contain data in the form of fields and code in the form of procedures. Use programming languages which support this method such as JAVA and C++.",
+          "concept_type": "skill",
+          "score_rrf": 0.3235291899173883,
+          "score_rerank": 0.8882067203521729,
+          "combined_score": 0.775271214265216,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "application programming",
+            "modular programming techniques",
+            "data types",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 2,
+          "dense_rank": 2,
+          "esco_extract_rank": 18,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on procedural and modular programming (functions, pointers, arrays) rather than object-oriented programming (classes, objects, inheritance, polymorphism). There is no evidence of teaching OOP paradigms.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15",
+          "skill_label": "use functional programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code which treats computation as the evaluation of mathematical functions and seeks to avoid state and mutable data. Use programming languages which support this method such as LISP, PROLOG and Haskell.",
+          "concept_type": "skill",
+          "score_rrf": 0.37086864939944697,
+          "score_rerank": 0.8694665431976318,
+          "combined_score": 0.7697469644379948,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "application programming",
+            "modular programming techniques",
+            "functions",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Control Structures",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Variables",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "functions",
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "functions",
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Variables"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 1,
+          "esco_extract_rank": 30,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches procedural programming techniques (control structures, pointers, file handling, mutable arrays). It does not teach functional programming paradigms (immutability, higher-order functions, recursion as a primary state-less mechanism) as defined in the ESCO skill.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+          "skill_label": "use logic programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code composed of series of sentences in logical form, expressing rules and facts about some problem domain. Use programming languages which support this method such as Prolog, Answer Set Programming and Datalog.",
+          "concept_type": "skill",
+          "score_rrf": 0.31198245261568497,
+          "score_rerank": 0.8792725801467896,
+          "combined_score": 0.7658145546405687,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "application programming",
+            "modular programming techniques",
+            "algorithm flowchart design",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Input",
+            "Output",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input",
+              "Output"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 3,
+          "esco_extract_rank": 25,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on imperative/procedural programming fundamentals (arrays, pointers, functions, files). There is no evidence of teaching logic programming paradigms or languages like Prolog or Datalog.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333",
+          "skill_label": "use scripting programming",
+          "skill_description": "Utilise specialised ICT tools to create computer code that is interpreted by the corresponding run-time environments in order to extend applications and automate common computer operations. Use programming languages which support this method such as Unix Shell scripts, JavaScript, Python and Ruby.",
+          "concept_type": "skill",
+          "score_rrf": 0.28843722141816297,
+          "score_rerank": 0.8879261612892151,
+          "combined_score": 0.7680283733150047,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "application programming",
+            "modular programming techniques",
+            "files",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "Expressions",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "files"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Expressions"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 5,
+          "esco_extract_rank": 19,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers general programming techniques and data structures. It does not explicitly teach scripting languages or the specific skill of automating operations via interpreted scripting environments.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109",
+          "skill_label": "use concurrent programming",
+          "skill_description": "Utilise specialised ICT tools to create programs that can execute concurrent operations by splitting programs into parallel processes and, once computed, combining the outcomes together.",
+          "concept_type": "skill",
+          "score_rrf": 0.2059991569587345,
+          "score_rerank": 0.9016014337539673,
+          "combined_score": 0.7624809783949208,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "application programming",
+            "modular programming techniques",
+            "file operations",
+            "functions",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "Output",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "application programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "file operations",
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Output"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 9,
+          "dense_rank": 4,
+          "esco_extract_rank": null,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers sequential programming techniques (control structures, functions, arrays). There is no evidence of teaching concurrent programming, parallel processes, or thread management.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+          "skill_label": "utilise machine learning",
+          "skill_description": "Use techniques and algorithms that are able to extract mastery out of data, learn from it and make predictions, to be used for program optimisation, application adaptation, pattern recognition, filtering, search engines and computer vision.",
+          "concept_type": "skill",
+          "score_rrf": 0.1754461540428503,
+          "score_rerank": 0.870857834815979,
+          "combined_score": 0.7317754986613533,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "application programming",
+            "algorithmic flowchart design",
+            "modular programming techniques",
+            "algorithm flowchart design",
+            "algorithm analysis",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "String Processing",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "application programming",
+              "algorithmic flowchart design"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming",
+              "algorithm analysis"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 27,
+          "dense_rank": 2,
+          "esco_extract_rank": 11,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental programming techniques (control structures, arrays, pointers, functions). It does not cover machine learning techniques, algorithms, or their application for pattern recognition, prediction, or data extraction.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN",
+          "SC6208_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+          "skill_label": "data models",
+          "skill_description": "The techniques and existing systems used for structuring data elements and showing relationships between them, as well as methods for interpreting the data structures and relationships.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23668603824764692,
+          "score_rerank": 0.9907822012901306,
+          "combined_score": 0.839962968681634,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data structures",
+            "algorithm analysis",
+            "functions",
+            "control structures",
+            "data types",
+            "programming techniques",
+            "control statements",
+            "Control Structures",
+            "File Handling Techniques",
+            "String Processing",
+            "Variables",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis",
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "control structures",
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques",
+              "control statements"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Control Structures",
+              "Variables",
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 19,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches fundamental data structures (arrays, strings, pointers) and how to structure data elements within a programming context, which constitutes the core knowledge of data modeling at a foundational level.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f",
+          "skill_label": "documentation types",
+          "skill_description": "The characteristics of internal and external documentation types aligned with the product life cycle and their specific content types.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17759627720681023,
+          "score_rerank": 0.9702264666557312,
+          "combined_score": 0.8117004287659471,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "control structures",
+            "basic data structures",
+            "functions",
+            "data types",
+            "control statements",
+            "Control Structures",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "Pointers",
+            "Variables"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "control structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "control structures"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "control statements",
+              "functions"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "Pointers"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Variables",
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "Pointers"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 3,
+          "esco_extract_rank": 2,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers programming techniques and algorithm design but does not include instruction on documentation types, product life cycles, or the characteristics of internal/external documentation.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN",
+          "SC6208_BS_MUCTIEU_G1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+          "skill_label": "algorithms",
+          "skill_description": "The self-contained step-by-step sets of operations that carry out calculations, data processing and automated reasoning, usually to solve problems.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.25789078866586507,
+          "score_rerank": 0.9298959374427795,
+          "combined_score": 0.7954949076873966,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "algorithmic flowchart design",
+            "basic statements",
+            "basic data structures",
+            "algorithm flowchart design",
+            "file operations",
+            "algorithm analysis",
+            "data types",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Control Structures",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Output",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "algorithmic flowchart design",
+              "basic statements"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "file operations",
+              "algorithm analysis"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Output",
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 1,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches algorithm flowchart design and fundamental programming techniques, which are core components of the knowledge of algorithms.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
+          "skill_label": "Rapid application development",
+          "skill_description": "The rapid application development model is a methodology to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19323812413504687,
+          "score_rerank": 0.961256742477417,
+          "combined_score": 0.807653018808943,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "application programming",
+            "basic data structures",
+            "algorithm flowchart design",
+            "modular programming techniques",
+            "functions",
+            "control structures",
+            "Programming Fundamentals",
+            "String Processing",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "application programming",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "algorithm flowchart design",
+              "modular programming techniques",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming",
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design",
+              "control structures"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "functions"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 3,
+          "dense_rank": 14,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental programming techniques (control structures, functions, arrays, pointers) and basic algorithm design. It does not cover Rapid Application Development (RAD) methodologies or software development life cycle models.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de",
+          "skill_label": "data warehouse",
+          "skill_description": "The data storage system that analyses and reports on data such as a data mart.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16244426798183687,
+          "score_rerank": 0.9673395752906799,
+          "combined_score": 0.8063605138289113,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "basic data structures",
+            "arrays",
+            "functions",
+            "data types",
+            "control structures",
+            "files",
+            "control statements",
+            "Control Structures",
+            "File Handling Techniques",
+            "String Processing"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "arrays",
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "control structures"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "files",
+              "control statements"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 13,
+          "esco_extract_rank": 5,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REJECT",
+        "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers basic file handling and data structures, but it does not teach data warehouse concepts, architectures, or analytical reporting systems.",
+        "llm_evidence_ids": [
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Present fundamental knowledge of algorithm flowchart design, data types, control structures, functions, arrays, pointers, strings, and files."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/7482a123-e801-48de-9733-262125671410",
+          "skill_label": "task algorithmisation",
+          "skill_description": "The techniques to convert unstructured descriptions of a process into step-by-step sequence of actions of a finite number of steps.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17788771712260593,
+          "score_rerank": 0.9628550410270691,
+          "combined_score": 0.8058615762461765,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithmic flowchart design",
+            "modular programming techniques",
+            "algorithm flowchart design",
+            "algorithm analysis",
+            "programming techniques",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "String Processing",
+            "Output",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "algorithmic flowchart design"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Output"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 35,
+          "dense_rank": 3,
+          "esco_extract_rank": 61,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches algorithm flowchart design as a core component of its curriculum, which is the fundamental technique for converting process descriptions into step-by-step sequences.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design"
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+          "skill_label": "object-oriented modelling",
+          "skill_description": "The object-oriented paradigm, which is based on classes, objects, methods and interfaces and their application in software design and analysis, programming organisation and techniques.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16822585988176764,
+          "score_rerank": 0.9443178772926331,
+          "combined_score": 0.78909947381046,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "application programming",
+            "programming languages",
+            "basic data structures",
+            "modular programming techniques",
+            "pointers",
+            "algorithm flowchart design",
+            "data types",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "Expressions",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "application programming",
+              "programming languages",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming",
+              "pointers"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design",
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques",
+              "pointers"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Expressions"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 55,
+          "esco_extract_rank": 51,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on procedural programming (functions, arrays, pointers, files) and does not cover object-oriented programming concepts such as classes, objects, or inheritance.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+          "skill_label": "data science",
+          "skill_description": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16183332118638621,
+          "score_rerank": 0.9442048668861389,
+          "combined_score": 0.7877305577461884,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "basic data structures",
+            "algorithm analysis",
+            "file operations",
+            "data types",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "String Processing",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis",
+              "file operations"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 42,
+          "dense_rank": 4,
+          "esco_extract_rank": 40,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course covers fundamental programming techniques and basic data structures. It does not include data science, machine learning, or big data analysis techniques.",
+        "llm_evidence_ids": [],
+        "llm_evidence_quote": ""
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/b0a3bb25-a02f-43ed-ab1f-994fa66a424a",
+          "skill_label": "online analytical processing",
+          "skill_description": "The online tools which analyse, aggregate and present multi-dimensional data enabling users to interactively and selectively extract and view data from specific points of view.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.16444748111663673,
+          "score_rerank": 0.9380396604537964,
+          "combined_score": 0.7833212245863646,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "algorithmic flowchart design",
+            "basic data structures",
+            "algorithm flowchart design",
+            "algorithm analysis",
+            "functions",
+            "data types",
+            "control statements",
+            "String Processing",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "algorithmic flowchart design",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis",
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "control statements"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 7,
+          "dense_rank": 6,
+          "esco_extract_rank": 22,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental programming techniques, algorithm design, and basic data structures. It does not cover Online Analytical Processing (OLAP), which involves multi-dimensional data aggregation and interactive data analysis tools.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Học phần Kỹ thuật lập trình cung cấp cho sinh viên kiến thức nền tảng quan trọng về lập trình. Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e",
+          "skill_label": "software design methodologies",
+          "skill_description": "The methodologies such as Scrum, V-model and Waterfall to design software systems and applications.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.26134744153959255,
+          "score_rerank": 0.9090513586997986,
+          "combined_score": 0.7795105752677575,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "algorithmic flowchart design",
+            "application programming",
+            "basic data structures",
+            "algorithm flowchart design",
+            "modular programming techniques",
+            "algorithm design",
+            "functions",
+            "control structures",
+            "programming techniques",
+            "control statements",
+            "Programming Fundamentals",
+            "Control Structures",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "algorithmic flowchart design",
+              "application programming",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "algorithm flowchart design",
+              "modular programming techniques",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm design",
+              "application programming",
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design",
+              "control structures"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques",
+              "control statements"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 4,
+          "dense_rank": 12,
+          "esco_extract_rank": 9,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "PRIMARY",
+        "confidence_level": "HIGH",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches fundamental programming and modular programming techniques. It does not cover software design methodologies such as Scrum, V-model, or Waterfall, which are high-level project management and system design frameworks.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "Nội dung học phần bao gồm: thiết kế lưu đồ thuật toán, ngôn ngữ lập trình (các kiểu dữ liệu cơ bản, các câu lệnh cơ bản, các cấu trúc điều khiển, lập trình theo mô đun), các cấu trúc dữ liệu cơ bản và lập trình ứng dụng để giải quyết các bài toán trong thực tế."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+          "skill_label": "computer programming",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms (e.g. object oriented programming, functional programming) and of programming languages.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.38062639615227123,
+          "score_rerank": 0.8270617723464966,
+          "combined_score": 0.7377746971076515,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "modular programming techniques",
+            "basic data structures",
+            "application programming",
+            "functions",
+            "algorithm flowchart design",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "String Processing",
+            "Expressions",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "functions",
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Expressions"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 1,
+          "dense_rank": 1,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "STRONG",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course explicitly teaches core computer programming principles, including algorithm design, data structures (arrays, pointers, strings), and application programming, which are fundamental components of the computer programming knowledge area.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G2",
+          "SC6208_BS_CLO_CLO2"
+        ],
+        "llm_evidence_quote": "Phát triển kỹ năng phân tích, thiết kế giải thuật và lập trình ứng dụng để giải quyết các bài toán thực tế; thành thạo việc sử dụng hàm, mảng, con trỏ, xâu ký tự và thao tác với tệp tin."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+          "skill_label": "data mining",
+          "skill_description": "The methods of artificial intelligence, machine learning, statistics and databases used to extract content from a dataset.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.17745440709812332,
+          "score_rerank": 0.8681271076202393,
+          "combined_score": 0.7299925675158161,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "basic data types",
+            "basic data structures",
+            "algorithm analysis",
+            "data types",
+            "control structures",
+            "control statements",
+            "Programming Fundamentals",
+            "String Processing",
+            "Input",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "basic data types",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "algorithm analysis"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "control structures"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "control statements"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Input"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 65,
+          "dense_rank": 7,
+          "esco_extract_rank": 1,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course focuses on fundamental programming techniques (algorithms, data structures, control flow). It does not cover data mining methods such as machine learning, statistical analysis, or database-driven knowledge extraction.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+          "skill_label": "web programming",
+          "skill_description": "The programming paradigm that is based on combining markup (which adds context and structure to text) and other web programming code, such as AJAX, javascript and PHP, in order to carry out appropriate actions and visualise the content.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.23177370459533855,
+          "score_rerank": 0.8537204265594482,
+          "combined_score": 0.7293310821666263,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "modular programming",
+            "modular programming techniques",
+            "application programming",
+            "algorithm flowchart design",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "String Processing",
+            "Expressions",
+            "Variables",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages",
+              "modular programming"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "algorithm flowchart design"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Expressions",
+              "Variables"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 6,
+          "dense_rank": 22,
+          "esco_extract_rank": 7,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general-purpose programming fundamentals (C/C++ style). It does not cover web-specific technologies, markup languages (HTML/CSS), or web-specific paradigms like AJAX or server-side web scripting.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+          "skill_label": "SAS language",
+          "skill_description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in SAS language.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.27440923615484586,
+          "score_rerank": 0.840006411075592,
+          "combined_score": 0.7268869760914429,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L04",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "programming languages",
+            "modular programming techniques",
+            "application programming",
+            "strings",
+            "data types",
+            "programming techniques",
+            "Programming Fundamentals",
+            "Programming Techniques with Functions",
+            "Programming Techniques with Arrays",
+            "File Handling Techniques",
+            "String Processing",
+            "Expressions",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "programming languages"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "application programming",
+              "strings"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "strings",
+              "data types"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L04": [
+              "Programming Techniques with Arrays"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "String Processing"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Expressions"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "String Processing"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 23,
+          "dense_rank": 7,
+          "esco_extract_rank": 12,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "REVIEW",
+        "reject_reason": "LLM_VERIFICATION_INSUFFICIENT_OR_INVALID_EVIDENCE",
+        "over_soft_cap": false,
+        "llm_reasoning": "The course teaches general programming principles. There is no evidence that the SAS language or its specific software development environment is taught.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MOTA_MAIN"
+        ],
+        "llm_evidence_quote": "The Programming Techniques course provides students with essential foundational knowledge in programming. The course content includes: algorithmic flowchart design, programming languages (basic data types, basic statements, control structures, modular programming), basic data structures, and application programming to solve real-world problems."
+      },
+      {
+        "candidate": {
+          "skill_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+          "skill_label": "ICT software specifications",
+          "skill_description": "The characteristics, use and operations of various software products such as computer programmes and application software.",
+          "concept_type": "knowledge",
+          "score_rrf": 0.19674157161878192,
+          "score_rerank": 0.8322718739509583,
+          "combined_score": 0.705165813484523,
+          "evidence_ids": [
+            "SC6208_BS_MOTA_MAIN",
+            "SC6208_BS_MUCTIEU_G1",
+            "SC6208_BS_MUCTIEU_G2",
+            "SC6208_BS_CLO_CLO1",
+            "SC6208_BS_CLO_CLO2",
+            "SC6208_BS_BAIHOC_L01",
+            "SC6208_BS_BAIHOC_L02",
+            "SC6208_BS_BAIHOC_L03",
+            "SC6208_BS_BAIHOC_L05",
+            "SC6208_BS_BAIHOC_L06",
+            "SC6208_BS_BAIHOC_L07",
+            "SC6208_BS_BAIHOC_L09",
+            "SC6208_BS_BAIHOC_L10"
+          ],
+          "source_texts": [],
+          "mention_texts": [
+            "application programming",
+            "basic data structures",
+            "modular programming techniques",
+            "file operations",
+            "functions",
+            "data types",
+            "control structures",
+            "programming techniques",
+            "control statements",
+            "Programming Fundamentals",
+            "Control Structures",
+            "Programming Techniques with Functions",
+            "File Handling Techniques",
+            "Pointers",
+            "Variables",
+            "Array Processing Techniques"
+          ],
+          "evidence_mentions": {
+            "SC6208_BS_MOTA_MAIN": [
+              "application programming",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G1": [
+              "modular programming techniques",
+              "basic data structures"
+            ],
+            "SC6208_BS_MUCTIEU_G2": [
+              "file operations",
+              "application programming",
+              "functions"
+            ],
+            "SC6208_BS_CLO_CLO1": [
+              "data types",
+              "control structures"
+            ],
+            "SC6208_BS_CLO_CLO2": [
+              "programming techniques",
+              "control statements"
+            ],
+            "SC6208_BS_BAIHOC_L01": [
+              "Programming Fundamentals"
+            ],
+            "SC6208_BS_BAIHOC_L02": [
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L03": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L05": [
+              "File Handling Techniques",
+              "Pointers"
+            ],
+            "SC6208_BS_BAIHOC_L06": [
+              "Variables",
+              "Control Structures"
+            ],
+            "SC6208_BS_BAIHOC_L07": [
+              "Programming Techniques with Functions"
+            ],
+            "SC6208_BS_BAIHOC_L09": [
+              "Array Processing Techniques"
+            ],
+            "SC6208_BS_BAIHOC_L10": [
+              "File Handling Techniques",
+              "Pointers"
+            ]
+          },
+          "extraction_sources": [
+            "llm_extraction"
+          ],
+          "head_types": [],
+          "bm25_rank": 5,
+          "dense_rank": 18,
+          "esco_extract_rank": 3,
+          "retrieval_agreement": "PARTIAL",
+          "low_evidence_quality": false
+        },
+        "tier": "SECONDARY",
+        "confidence_level": "MED",
+        "decision": "ACCEPT",
+        "reject_reason": null,
+        "over_soft_cap": false,
+        "llm_reasoning": "The course provides foundational knowledge on the characteristics and operations of software components (data types, control structures, functions, arrays, pointers, files), which directly supports the understanding of ICT software specifications as defined in the ESCO competency.",
+        "llm_evidence_ids": [
+          "SC6208_BS_MUCTIEU_G1",
+          "SC6208_BS_CLO_CLO1"
+        ],
+        "llm_evidence_quote": "Provides foundational knowledge on algorithm flowchart design, basic data structures (arrays, strings, pointers), files, and modular programming techniques using a programming language."
+      }
+    ]
+  }
+}

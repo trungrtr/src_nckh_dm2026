@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+    "preferred_label": "use object-oriented programming",
+    "skill_type": "skill/competence",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6214",
+    "course_title": "Web Programming in ASP.NET"
+  },
+  "support_context": {
+    "support_concept_origin": "CSS3",
+    "evidence_text": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling"
+  },
+  "scoring": {
+    "final_score": 0.766477,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course requires the application of the MVC pattern and ORM (Entity Framework Core), which are fundamental implementations of object-oriented programming principles in the .NET environment.",
+  "llm_evidence_quote": "Analyze and proficiently apply the Model-View-Controller pattern to organize source code scientifically. Gain a deep understanding of Entity Framework Core to perform Object-Relational Mapping (ORM) operations",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

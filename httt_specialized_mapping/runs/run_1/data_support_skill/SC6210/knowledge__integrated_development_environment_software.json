@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+    "preferred_label": "integrated development environment software",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6210",
+    "course_title": ".NET Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "Visual Studio",
+    "evidence_text": "Description: This course equips students with knowledge and skills to develop applications on the Microsoft"
+  },
+  "scoring": {
+    "final_score": 0.792573,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides foundational experience in using Visual Studio, which is a primary example of an integrated development environment (IDE) as defined in the skill description.",
+  "llm_evidence_quote": "applying professional development tools (Visual Studio, SQL Server)",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

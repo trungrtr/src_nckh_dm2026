@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/9889b795-d755-41b2-8afd-2e3c87a65a38",
+    "preferred_label": "use customer relationship management software",
+    "skill_type": "skill/competence",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6229",
+    "course_title": "Enterprise resource planning software"
+  },
+  "support_context": {
+    "support_concept_origin": "Customer Relationship Management",
+    "evidence_text": "The ability to operate, manage, and develop enterprise management functions on e-business enterprise management information systems"
+  },
+  "scoring": {
+    "final_score": 0.353748,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "The course provides a foundational understanding of the role and integration of CRM within the broader ERP ecosystem, which is a prerequisite for effectively using specialized CRM software.",
+  "llm_evidence_quote": "Students will understand the role of ERP in supporting real-time decision making, as well as network connectivity between enterprises, customers, and partners through SCM and CRM.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70",
+    "preferred_label": "WildFly",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6213",
+    "course_title": "Advanced Java Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "Basic Java programming; Databases",
+    "evidence_text": "Course: Advanced Java Programming"
+  },
+  "scoring": {
+    "final_score": 0.630544,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "WildFly is a Java application server. The course covers modern Java enterprise frameworks (Spring, Quarkus), which provide the necessary environment and architectural context for deploying applications on Java-based servers like WildFly.",
+  "llm_evidence_quote": "modern Java programming techniques using frameworks such as Spring, Quarkus, etc.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

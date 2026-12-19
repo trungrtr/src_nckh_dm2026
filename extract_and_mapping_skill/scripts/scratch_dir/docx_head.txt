@@ -1,0 +1,95 @@
+﻿
+T├┤i sß║╜ ─æß╗ìc file docx tr╞░ß╗¢c, v├¼ nß╗Öi dung cß╗ºa n├│ ch╞░a c├│ trong ngß╗» cß║únh.C├│ mß╗Öt l╞░u ├╜ tr╞░ß╗¢c: file bao1_rut_gon_bo_sung_KG.docx thß╗▒c ra l├á bß║ún thß║úo WasteWise-IoT, chß╗º ─æß╗ü kh├íc hß║│n. T├┤i coi n├│ l├á khu├┤n cß║Ñu tr├║c v├á v─ân phong cß╗ºa nh├│m: kh├┤ng claim &quot;─æß║ºu ti├¬n&quot;, ─æo tß╗½ng lß╗¢p ri├¬ng, ghi r├╡ giß╗¢i hß║ín, ─æ├ính dß║Ñu [Cß║ªN Bß╗ö SUNG]. Nß║┐u n├│ kh├┤ng phß║úi khu├┤n mß║½u th├¼ bß║úo t├┤i.
+1. B├ái b├ío n├¬n viß║┐t vß╗ü g├¼
+C├│ hai h╞░ß╗¢ng, v├á chß╗ìn mß╗Öt. T├┤i chß╗ìn h╞░ß╗¢ng A.
+H╞░ß╗¢ng A (n├¬n chß╗ìn): x├óy KG ch╞░╞íng tr├¼nh ─æ├áo tß║ío li├¬n kß║┐t ESCO, ─æ├ính gi├í chß║Ñt l╞░ß╗úng ├ính xß║í hß╗ìc phß║ºn ΓåÆ kß╗╣ n─âng, v├á d├╣ng KG ─æß╗â ph├ón t├¡ch ─æß╗Ö phß╗º n─âng lß╗▒c theo 30 nghß╗ü.
+H╞░ß╗¢ng B (kh├┤ng n├¬n): l├ám th├¬m student model initialization nh╞░ b├ái Grubi┼íi─ç. H╞░ß╗¢ng n├áy cß║ºn dß╗» liß╗çu sinh vi├¬n m├á m├áy kh├┤ng c├│.
+Luß║¡n ─æiß╗âm trung t├óm: LLM ─æß╗ü xuß║Ñt kh├íi niß╗çm v├á ß╗⌐ng vi├¬n, c├▓n quyß║┐t ─æß╗ïnh cuß╗æi (x├íc nhß║¡n cß║ính, ph├ón tß║ºng, ─æß╗Ö phß╗º) do c├íc b╞░ß╗¢c xß║┐p hß║íng, ng╞░ß╗íng v├á quy tß║»c Cypher kiß╗âm so├ít ─æ╞░ß╗úc v├á truy vß║┐t ─æ╞░ß╗úc. ─É├óy l├á c├╣ng tinh thß║ºn &quot;─æß╗â logic cho tß║ºng h├¼nh thß╗⌐c&quot; cß╗ºa b├ái legal.
+T├¬n gß╗úi ├╜: X├óy dß╗▒ng ─æß╗ô thß╗ï tri thß╗⌐c ch╞░╞íng tr├¼nh ─æ├áo tß║ío li├¬n kß║┐t chuß║⌐n kß╗╣ n─âng ESCO bß║▒ng LLM v├á truy xuß║Ñt lai: ├ính xß║í hß╗ìc phß║ºnΓÇôkß╗╣ n─âng v├á ph├ón t├¡ch ─æß╗Ö phß╗º nghß╗ü nghiß╗çp (tr╞░ß╗¥ng hß╗úp ng├ánh HTTT).
+Ba ─æ├│ng g├│p, ß╗ƒ mß╗⌐c hß╗ç thß╗æng:
+Pipeline ├ính xß║í c├│ bß║▒ng chß╗⌐ng: CLO/b├ái hß╗ìc ΓåÆ concept ΓåÆ ESCO, gß╗ôm hybrid retrieval, CrossEncoder rerank v├á x├íc thß╗▒c. Mß╗ùi cß║ính TEACHES_* mang theo evidence_sources, matched_mentions v├á ─æiß╗âm.
+L╞░ß╗úc ─æß╗ô KG t├ích ba tß║ºng: cß║Ñu tr├║c CT─ÉT, chuß║⌐n ESCO, v├á tß║ºng cß║ºu nß╗æi ConceptTag/EVIDENCE_FOR. Tß║ºng cß║ºu nß╗æi cho ph├⌐p truy vß║┐t CLO ΓåÆ b├ái ΓåÆ concept ΓåÆ kß╗╣ n─âng.
+Lß╗¢p quy tß║»c Cypher cho ph├ón tß║ºng cß║ính, ─æß╗Ö phß╗º v├á khoß║úng trß╗æng kß╗╣ n─âng cß╗ºa 30 nghß╗ü, c├╣ng ─æ├ính gi├í ri├¬ng tß╗½ng lß╗¢p.
+Kh├┤ng claim: thuß║¡t to├ín retrieval mß╗¢i, &quot;─æß╗Ö ch├¡nh x├íc tuyß╗çt ─æß╗æi&quot;, suy diß╗àn Description Logic (Neo4j kh├┤ng c├│ HermiT), hay &quot;─æß║ºu ti├¬n tr├¬n thß║┐ giß╗¢i&quot;.
+2. Hai b├ái tham khß║úo ─æ├│ng vai tr├▓ kh├íc nhau
+B├ái legal (HUST) l├á khu├┤n ph╞░╞íng ph├íp, v├á c├│ thß╗â m╞░ß╗ún gß║ºn nh╞░ nguy├¬n cß║Ñu tr├║c:
+Chuß╗ùi LLM extraction ΓåÆ populate KG ΓåÆ tß║ºng quy tß║»c h├¼nh thß╗⌐c ΓåÆ ─æ├ính gi├í so vß╗¢i baseline rule-based v├á LLM thuß║ºn.
+C├ích chunk c├│ ngß╗» cß║únh (prefix) v├á gold standard hai ng╞░ß╗¥i ch├║ th├¡ch k├¿m Cohen's ╬║.
+Phß║ºn limitations trung thß╗▒c.
+Chß╗ù phß║úi l├ám kh├íc: b├ái legal d├╣ng DL equivalent-class axioms tr├¬n OWL, c├▓n m├áy d├╣ng property graph. Gß╗ìi lß╗¢p cß╗ºa m├áy l├á &quot;quy tß║»c suy diß╗àn bß║▒ng Cypher&quot;. M├áy c├▓n yß║┐u h╞ín ß╗ƒ ─æiß╗âm gold standard, n├¬n phß║úi l├ám chß║╖t h╞ín: hß╗ì chß╗ë c├│ 290 mß╗çnh ─æß╗ü v├á 2 sinh vi├¬n ch├║ th├¡ch, m├á multi-label ╬║ chß╗ë 0,577.
+B├ái student model (Grubi┼íi─ç) kh├┤ng phß║úi l├╡i. N├│ hß╗úp ─æß╗â:
+─Éß║╖t trong Related Work: ─æß╗ô thß╗ï miß╗ün kiß║┐n thß╗⌐c, &quot;representative subset&quot; bß║▒ng longest path trong tß╗½ng graph unit.
+─Éß║╖t trong Future Work: tß╗½ KG cß╗ºa m├áy (─æß╗ô thß╗ï TIEN_QUYET + kß╗╣ n─âng) chß╗ìn tß║¡p kß╗╣ n─âng ─æß║íi diß╗çn cho b├ái test ─æß║ºu v├áo.
+─Éß╗½ng tr├¡ch n├│ nh╞░ bß║▒ng chß╗⌐ng ─æ├ú kiß╗âm chß╗⌐ng. Bß║úng 2 cß╗ºa hß╗ì cho thß║Ñy ph├ón bß╗æ AC-ware (6,1,5,3,4) v├á giß║úng vi├¬n (0,1,11,6,1) lß╗çch nhau kh├í nhiß╗üu. Hß╗ì kß║┐t luß║¡n &quot;kh├┤ng kh├íc biß╗çt&quot; tß╗½ p = 0,1518 vß╗¢i n = 33, n├¬n kiß╗âm ─æß╗ïnh thiß║┐u power. Kh├┤ng b├íc bß╗Å ─æ╞░ß╗úc H0 kh├┤ng c├│ ngh─⌐a l├á hai c├ích t╞░╞íng ─æ╞░╞íng.
+3. Cß║ºn sß╗¡a trong t├ái liß╗çu pipeline tr╞░ß╗¢c khi viß║┐t
+Layer 5 m├óu thuß║½n: phß║ºn Purpose n├│i LLM cross-check, phß║ºn Components ghi &quot;Chuy├¬n gia / LLM Queue&quot;, c├▓n t├¬n layer l├á Human-in-the-loop. Trong b├ái phß║úi chß╗æt mß╗Öt trong ba: LLM-judge, ng╞░ß╗¥i, hay lai. Nß║┐u l├á lai th├¼ b├ío c├ío tß╗╖ lß╗ç mß║½u do ng╞░ß╗¥i duyß╗çt.
+Gemini vß╗½a tr├¡ch xuß║Ñt vß╗½a x├íc thß╗▒c n├¬n c├│ nguy c╞í tß╗▒ x├íc nhß║¡n. D├╣ng model kh├íc cho verification, hoß║╖c b├ío c├ío bß║▒ng ng╞░ß╗¥i tr├¬n mß║½u.
+C├óu overclaim (&quot;chß║Ñt l╞░ß╗úng tuyß╗çt ─æß╗æi&quot;, &quot;v├┤ c├╣ng ß╗òn ─æß╗ïnh&quot;) phß║úi bß╗Å. Chß╗» &quot;kß║┐t lai&quot; l├á lß╗ùi g├╡, sß╗¡a th├ánh &quot;kß║┐t hß╗úp&quot;.
+&quot;Phß╗àu 5 lß╗¢p&quot; kh├┤ng khß╗¢p Layer 00ΓÇô10. Trong b├ái m├┤ tß║ú lß║íi th├ánh 6 giai ─æoß║ín sß║ích (xem 4.2).
+ESCO l├á tiß║┐ng Anh, ─æß╗ü c╞░╞íng l├á tiß║┐ng Viß╗çt: b╞░ß╗¢c dß╗ïch ß╗ƒ luß╗ông M2/M3 l├á nguß╗ôn lß╗ùi lan truyß╗ün. Phß║úi ─æo ri├¬ng, hoß║╖c ─æß╗æi chiß║┐u vß╗¢i embedding ─æa ngß╗».
+Gi├í trß╗ï RERANK_THRESHOLD_*, RRF_K, Top-K ch╞░a c├│ sß╗æ. Phß║úi tune tr├¬n tß║¡p dev, kh├┤ng d├╣ng tß║¡p test.
+Ti├¬u ch├¡ chß╗ìn 30 nghß╗ü ch╞░a n├¬u. Phß║úi c├│ (v├¡ dß╗Ñ nh├│m nghß╗ü ICT li├¬n quan HTTT) v├á n├│i r├╡ c├ích xß╗¡ l├╜ essential v├á optional.
+4. D├án ├╜ tiß║┐ng Viß╗çt, chi tiß║┐t tß╗½ phß║ºn ph╞░╞íng ph├íp
+4.1 B├ái to├ín v├á k├╜ hiß╗çu. CT─ÉT gß╗ôm tß║¡p hß╗ìc phß║ºn C. Mß╗ùi hß╗ìc phß║ºn c c├│ tß║¡p ─æ╞ín vß╗ï bß║▒ng chß╗⌐ng E(c), gß╗ôm CLO, b├ái hß╗ìc v├á mß╗Ñc ti├¬u. ESCO gß╗ôm kß╗╣ n─âng S v├á 30 nghß╗ü O, mß╗ùi nghß╗ü o c├│ Ess(o) Γèå S v├á Opt(o) Γèå S. Mß╗Ñc ti├¬u l├á t├¼m tß║¡p cß║ính c├│ trß╗ìng sß╗æ T Γèå C ├ù S, rß╗ôi t├¡nh ─æß╗Ö phß╗º:
+Cov(o) = |{s Γêê Ess(o) : Γêâc, (c,s) Γêê T, tier(c,s) ΓëÑ ╧ä}| / |Ess(o)|
+4.2 Pipeline s├íu giai ─æoß║ín.
+(1) Kiß╗âm tra ─æß║ºu v├áo v├á tß║ío evidence unit, c├│ prefix ngß╗» cß║únh (t├¬n m├┤n, mß╗Ñc ti├¬u).
+(2) Tr├¡ch xuß║Ñt concept: LLM trß║ú JSON {text, normalized, loai Γêê {teach, support}}. Quy tß║»c: kh├┤ng bß╗ïa, giß╗» thuß║¡t ngß╗» gß╗æc, t├ích c├íc ├╜.
+(3) Hybrid retrieval: BM25 v├á FAISS tr├¬n preferred_label + alternative_labels (+ description), hß╗úp nhß║Ñt bß║▒ng RRF: score(k) = ╬ú_r 1/(RRF_K + rank_r(k)).
+(4) Rerank bß║▒ng CrossEncoder. Hai ng╞░ß╗íng ╧ä_acc v├á ╧ä_rej chia ba v├╣ng: chß║Ñp nhß║¡n, loß║íi, v├╣ng x├ím. V├╣ng x├ím chuyß╗ân sang b╞░ß╗¢c 5.
+(5) X├íc thß╗▒c ch├⌐o: LLM-judge (model kh├íc) trß║ú {valid, confidence, reasoning}. Ng╞░ß╗¥i duyß╗çt mß╗Öt mß║½u ph├ón tß║ºng.
+(6) Hß║¡u xß╗¡ l├╜: gß╗Öp bß║▒ng chß╗⌐ng vß╗ü cß║ính (c, s) v├á t├¡nh ─æiß╗âm cuß╗æi final = ╬▒┬╖rerank + ╬▓┬╖validation_conf + ╬│┬╖─æa dß║íng nguß╗ôn (CLO v├á B├ái c├╣ng ß╗ºng hß╗Ö th├¼ cao h╞ín). Cß║ính TEACHES_SKILL hay TEACHES_KNOWLEDGE ─æ╞░ß╗úc quyß║┐t ─æß╗ïnh tß║Ñt ─æß╗ïnh bß║▒ng skill_type cß╗ºa ESCO, kh├┤ng do LLM chß╗ìn.
+4.3 L╞░ß╗úc ─æß╗ô KG. Chß╗ë cß║ºn mß╗Öt bß║úng ba nh├│m thay v├¼ liß╗çt k├¬ hß║┐t:
+Cß║Ñu tr├║c CT─ÉT: ChuongTrinhDaoTao, NhomHocPhan, HocPhan, MucTieuHocPhan, CLO, Bai.
+Chuß║⌐n ESCO: KyNangESCO, NgheNghiepESCO, REQUIRES_SKILL.
+Cß║ºu nß╗æi: ConceptTag, HAS_CONCEPT, EVIDENCE_FOR, TEACHES_*.
+Nhß║Ñn mß║ính provenance: mß╗ùi cß║ính TEACHES_* mang retrieval_score, rerank_score, validation_confidence, evidence_sources, matched_mentions, llm_reasoning, tier. N├│i thß║│ng rß║▒ng SUPPORTS_* (luß╗ông M5) nß║▒m ngo├ái phß║ím vi ─æ├ính gi├í ch├¡nh, nß║┐u ─æ├║ng nh╞░ vß║¡y.
+4.4 Lß╗¢p quy tß║»c Cypher (─æß╗æi ß╗⌐ng tß║ºng DL cß╗ºa b├ái legal):
+R1 ph├ón tß║ºng cß║ính theo ─æiß╗âm v├á sß╗æ nguß╗ôn bß║▒ng chß╗⌐ng.
+R2 ─æß╗Ö phß╗º theo nghß╗ü.
+R3 khoß║úng trß╗æng (kß╗╣ n─âng essential ch╞░a c├│ hß╗ìc phß║ºn n├áo dß║íy).
+R4 kiß╗âm tra nhß║Ñt qu├ín, v├¡ dß╗Ñ cß║ính chß╗ë c├│ bß║▒ng chß╗⌐ng tß╗½ concept support th├¼ kh├┤ng ─æ╞░ß╗úc l├¬n tß║ºng cao.
+V├¡ dß╗Ñ R2 (t├¬n gi├í trß╗ï tier v├á importance_type cß║ºn ─æß╗æi chiß║┐u dß╗» liß╗çu thß║¡t):
+MATCH (o:NgheNghiepESCO {occupation_uri:$o})-[r:REQUIRES_SKILL]-&gt;(s:KyNangESCO)
+WHERE r.importance_type = 'essential'
+OPTIONAL MATCH (h:HocPhan)-[t:TEACHES_SKILL|TEACHES_KNOWLEDGE]-&gt;(s)
+WHERE t.tier IN $acceptedTiers
+WITH s, count(h) AS n
+RETURN sum(CASE WHEN n&gt;0 THEN 1 ELSE 0 END)*1.0/count(s) AS coverage
+
+Mß╗Öt giß╗¢i hß║ín phß║úi ghi: Neo4j theo closed-world, n├¬n &quot;kh├┤ng c├│ cß║ính&quot; bß╗ï hiß╗âu l├á &quot;kh├┤ng dß║íy&quot;. B├ái legal c├│ b├án open-world, m├áy cß║ºn b├án ng╞░ß╗úc lß║íi.
+5. Thß╗▒c nghiß╗çm v├á c├íc phß║ºn sau
+5.1 Thiß║┐t lß║¡p
+Dß╗» liß╗çu: bß║úng thß╗æng k├¬ sß╗æ hß╗ìc phß║ºn, CLO, b├ái, concept, cß║ính, nghß╗ü v├á kß╗╣ n─âng ESCO.
+Gold standard: mß║½u ph├ón tß║ºng theo hß╗ìc phß║ºn, ├¡t nhß║Ñt hai ng╞░ß╗¥i ch├║ th├¡ch ─æß╗Öc lß║¡p, mß╗Öt giß║úng vi├¬n ph├ón xß╗¡, b├ío c├ío Cohen's ╬║. Cß╗í mß║½u n├¬n cß╗æ gß║»ng v├ái tr─âm cß║╖p, v├¼ b├ái legal chß╗ë 290 l├á bß╗ï ch├¡nh hß╗ì gß╗ìi l├á pilot.
+Baseline: B1 LLM-only (cho thß║│ng danh s├ích ESCO hoß║╖c ─æß╗â tß╗▒ gß╗úi ├╜), B2 BM25, B3 FAISS, B4 hybrid RRF, B5 hybrid + CrossEncoder, B6 full (th├¬m x├íc thß╗▒c).
+Chß╗ë sß╗æ: Recall@K v├á MRR cho retrieval. Precision, Recall, F1 ß╗ƒ mß╗⌐c cß║ính. Chi ph├¡ duyß╗çt tay. Khoß║úng tin cß║¡y bß║▒ng bootstrap.
+Chia tß║¡p: tune ng╞░ß╗íng tr├¬n tß║¡p dev, kh├│a cß║Ñu h├¼nh rß╗ôi mß╗¢i chß║íy test. Chia theo hß╗ìc phß║ºn ─æß╗â tr├ính r├▓ rß╗ë giß╗»a b├ái cß╗ºa c├╣ng mß╗Öt m├┤n.
+5.2 Kß║┐t quß║ú (mß╗ùi mß╗Ñc mß╗Öt bß║úng hoß║╖c h├¼nh)
+Retrieval: Recall@K cß╗ºa BM25, FAISS, hybrid.
+Ablation B1ΓåÆB6.
+T├íc ─æß╗Öng cß╗ºa b╞░ß╗¢c x├íc thß╗▒c: sß╗æ cß║ính bß╗ï loß║íi, tß╗╖ lß╗ç cß╗⌐u ─æ├║ng v├á tß╗╖ lß╗ç loß║íi nhß║ºm.
+Thß╗æng k├¬ KG sau khi dß╗▒ng.
+─Éß╗Ö phß╗º 30 nghß╗ü: heatmap nghß╗ü ├ù nh├│m kß╗╣ n─âng, k├¿m danh s├ích khoß║úng trß╗æng lß╗¢n nhß║Ñt.
+Case study truy vß║┐t: mß╗Öt ca xuß║Ñt thß║¡t tß╗½ Neo4j (CLO ΓåÆ B├ái ΓåÆ ConceptTag ΓåÆ KyNangESCO), k├¿m c├óu Cypher.
+Ph├ón t├¡ch lß╗ùi: dß╗ïch sai, thuß║¡t ngß╗» ─æa ngh─⌐a, kh├íc mß╗⌐c ─æß╗Ö tß╗òng qu├ít (concept qu├í rß╗Öng so vß╗¢i kß╗╣ n─âng ESCO).
+5.3 Thß║úo luß║¡n v├á giß╗¢i hß║ín. Cß║ºn n├│i ─æß║┐n:
+Kß║┐t quß║ú chß╗ë ─æ├║ng cho mß╗Öt CT─ÉT v├á 30 nghß╗ü, ch╞░a kh├íi qu├ít ─æ╞░ß╗úc.
+Phß╗Ñ thuß╗Öc chß║Ñt l╞░ß╗úng ─æß╗ü c╞░╞íng v├á b╞░ß╗¢c dß╗ïch.
+Hai c├íi &quot;thß║⌐m ─æß╗ïnh&quot; (LLM-judge v├á gold) ch╞░a ─æß╗Öc lß║¡p ho├án to├án.
+─Éß╗Ö phß╗º t├¡nh theo bß║▒ng chß╗⌐ng v─ân bß║ún, kh├┤ng ─æo n─âng lß╗▒c thß║¡t cß╗ºa sinh vi├¬n.
+Kiß╗âm ─æß╗ïnh thß╗æng k├¬ v├á chi ph├¡ API.
+5.4 Kß║┐t luß║¡n v├á h╞░ß╗¢ng ph├ít triß╗ân. Mß╗ƒ rß╗Öng sang nhiß╗üu CT─ÉT, t├¡ch hß╗úp chß╗ìn kß╗╣ n─âng ─æß║íi diß╗çn cho test ─æß║ºu v├áo (h╞░ß╗¢ng Grubi┼íi─ç) khi c├│ dß╗» liß╗çu sinh vi├¬n, v├á so s├ính vß╗¢i ─æ├ính gi├í cß╗ºa nh├á tuyß╗ân dß╗Ñng.
+6. Viß╗çc cß║ºn l├ám ngay
+Chß╗æt Layer 5 l├á ng╞░ß╗¥i, LLM hay lai.
+Lß║Ñy c├íc gi├í trß╗ï RERANK_THRESHOLD_*, RRF_K, Top-K, t├¬n model v├á phi├¬n bß║ún.
+Viß║┐t ti├¬u ch├¡ chß╗ìn 30 nghß╗ü.
+Tß║ío gold standard v├á ─æo ╬║.
+Chß║íy ablation B1ΓÇôB6 v├á xuß║Ñt ─æß╗Ö phß╗º bß║▒ng Cypher.
+T├┤i c├│ thß╗â viß║┐t trß╗ìn v─ân bß║ún tiß║┐ng Viß╗çt cho Mß╗Ñc 3 trß╗ƒ ─æi (ph╞░╞íng ph├íp, thß╗▒c nghiß╗çm, thß║úo luß║¡n, kß║┐t luß║¡n) theo v─ân phong cß╗ºa bß║ún WasteWise, ─æß╗â trß╗æng c├íc ├┤ sß╗æ liß╗çu bß║▒ng [Cß║ªN Bß╗ö SUNG]. M├áy muß╗æn t├┤i viß║┐t phß║ºn ─æ├│ lu├┤n kh├┤ng?
+
+Bß╗æ cß╗Ñc, t├¬n ─æß╗ü xuß║Ñt v├á Abstract
+1. T├¬n ─æß╗ü xuß║Ñt
+T├┤i xß║┐p theo thß╗⌐ tß╗▒ ╞░u ti├¬n. T├¬n n├¬n n├¬u ph╞░╞íng ph├íp v├á ─æß╗æi t╞░ß╗úng, tr├ính nhß╗»ng tß╗½ kh├┤ng chß╗⌐ng minh ─æ╞░ß╗úc nh╞░ &quot;tß╗▒ ─æß╗Öng ho├án to├án&quot; hay &quot;ch├¡nh x├íc cao&quot;.
+─Éß╗ô thß╗ï tri thß╗⌐c ch╞░╞íng tr├¼nh ─æ├áo tß║ío li├¬n kß║┐t ESCO bß║▒ng m├┤ h├¼nh ng├┤n ngß╗» lß╗¢n v├á truy xuß║Ñt lai: ├ính xß║í hß╗ìc phß║ºnΓÇôkß╗╣ n─âng v├á ph├ón t├¡ch ─æß╗Ö phß╗º nghß╗ü nghiß╗çp (tr╞░ß╗¥ng hß╗úp ng├ánh Hß╗ç thß╗æng th├┤ng tin) EN: LLM-Assisted Knowledge Graph of a Curriculum Aligned with ESCO via Hybrid Retrieval: CourseΓÇôSkill Mapping and Occupational Coverage Analysis for Information Systems.
+├ünh xß║í c├│ bß║▒ng chß╗⌐ng tß╗½ chuß║⌐n ─æß║ºu ra hß╗ìc phß║ºn ─æß║┐n kß╗╣ n─âng ESCO bß║▒ng truy xuß║Ñt lai, xß║┐p hß║íng lß║íi v├á x├íc thß╗▒c ch├⌐o: x├óy dß╗▒ng ─æß╗ô thß╗ï tri thß╗⌐c tr├¬n Neo4j

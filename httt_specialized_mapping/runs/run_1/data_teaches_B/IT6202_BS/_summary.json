@@ -1,0 +1,390 @@
+{
+  "course_code": "IT6202_BS",
+  "course_title": "Kiến trúc máy tính",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 20,
+    "skill_count": 11,
+    "knowledge_count": 9,
+    "tier_distribution": {
+      "PRIMARY": 17,
+      "SECONDARY": 3,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "keep up with the latest information systems solutions",
+      "esco_uri": "http://data.europa.eu/esco/skill/20c920d4-7ff7-4676-ba61-3f04490d9416",
+      "confidence": 0.8186633208934309,
+      "cross_encoder_score": 0.9791697263717651,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 10,
+      "llm_reasoning": "The course explicitly includes an objective (G3) to develop the ability to proactively update knowledge on new hardware technologies, which directly aligns with the ESCO skill of keeping up with the latest information systems solutions in the context of hardware.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G3"
+        ],
+        "quote": "Nâng cao tinh thần tự học, chủ động cập nhật kiến thức công nghệ phần cứng mới và có trách nhiệm trong việc ứng dụng kiến thức kiến trúc máy tính vào giải quyết các vấn đề chuyên ngành."
+      }
+    },
+    {
+      "preferred_label": "design cloud architecture",
+      "esco_uri": "http://data.europa.eu/esco/skill/11430d93-c835-48ed-8e70-285fa69c9ae6",
+      "confidence": 0.8126098909733092,
+      "cross_encoder_score": 0.9680976867675781,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course focuses on foundational computer architecture (hardware, CPU, memory, RISC). It does not cover cloud-specific architecture, multi-tier cloud solutions, or cloud-based storage/database services, which are the core requirements of the ESCO skill.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      }
+    },
+    {
+      "preferred_label": "administer ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3",
+      "confidence": 0.8089792409377997,
+      "cross_encoder_score": 0.9684591293334961,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course teaches the theoretical analysis and evaluation of computer hardware components (architecture level). It does not teach the operational administration of ICT systems, such as managing users, performing backups, or installing software/hardware to comply with system requirements.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính."
+      }
+    },
+    {
+      "preferred_label": "design information system",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "confidence": 0.8063927588031413,
+      "cross_encoder_score": 0.9628698825836182,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "The course focuses on the internal architecture of a single computer (CPU, memory, I/O), which is a foundational hardware topic. It does not teach the design of integrated information systems (which involves software, network, and organizational requirements) as defined by the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "analyse ICT system",
+      "esco_uri": "http://data.europa.eu/esco/skill/7adb8473-bcc6-4ff8-9850-76d945d40092",
+      "confidence": 0.7871463092926176,
+      "cross_encoder_score": 0.9304302930831909,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches the analysis of hardware components (CPU, memory, I/O) and their performance (pipelining, RISC), which constitutes a core aspect of analyzing ICT system architecture at the hardware level.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2",
+          "IT6202_BS_CLO_L2"
+        ],
+        "quote": "Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers."
+      }
+    },
+    {
+      "preferred_label": "define software architecture",
+      "esco_uri": "http://data.europa.eu/esco/skill/f7e2eb04-3e50-4561-bce1-7e51a1fec308",
+      "confidence": 0.7844976161655682,
+      "cross_encoder_score": 0.9252701997756958,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course teaches computer hardware architecture (CPU, memory, instruction sets), which is distinct from software architecture. Software architecture involves designing the structure of software products, components, and interfaces, which is not covered in this curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "use ICT hardware",
+      "esco_uri": "http://data.europa.eu/esco/skill/6474fc36-67ae-436b-9d39-c14402c6a89b",
+      "confidence": 0.7833126911579398,
+      "cross_encoder_score": 0.9322683811187744,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course teaches the theoretical analysis and internal operation of hardware components (CPU, memory, I/O). This is fundamentally different from the skill of 'using ICT hardware' (e.g., operating peripherals like mice, keyboards, or printers), which is a basic digital literacy skill.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2"
+        ],
+        "quote": "Phát triển kỹ năng phân tích, đánh giá hoạt động của các thành phần phần cứng, hệ thống nhớ và hệ thống vào/ra trong máy tính."
+      }
+    },
+    {
+      "preferred_label": "deploy ICT systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/71c2f41e-14de-4b23-82ad-5dbcd54ba5b0",
+      "confidence": 0.7741013871004868,
+      "cross_encoder_score": 0.9277647137641907,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course focuses on the theoretical and architectural design of computer systems (instruction sets, CPU, memory, I/O). It does not cover the practical, operational skill of deploying, installing, or preparing ICT systems for use.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "manage system testing",
+      "esco_uri": "http://data.europa.eu/esco/skill/ce354460-500e-4eaa-8e95-8f243fcea3db",
+      "confidence": 0.7653963940642051,
+      "cross_encoder_score": 0.920441746711731,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 9,
+      "llm_reasoning": "The course teaches analysis and evaluation of hardware operation and architecture, which is distinct from 'managing system testing' (the process of selecting, performing, and tracking tests to detect defects in software/hardware systems).",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G2",
+          "IT6202_BS_CLO_L2"
+        ],
+        "quote": "Develop skills in analyzing and evaluating the operation of hardware components, memory systems, and input/output systems in computers."
+      }
+    },
+    {
+      "preferred_label": "maintain ICT server",
+      "esco_uri": "http://data.europa.eu/esco/skill/f5ac9226-0ace-4d34-a1c3-7b3845834a98",
+      "confidence": 0.7552453533553914,
+      "cross_encoder_score": 0.9081810712814331,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course provides theoretical knowledge of computer architecture and hardware components. It does not teach the practical maintenance skills required for ICT servers, such as diagnosing/eliminating hardware faults, performing repairs, or updating server software.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "install electronic communication equipment",
+      "esco_uri": "http://data.europa.eu/esco/skill/861cc783-6d4c-442e-9081-3a6e389be454",
+      "confidence": 0.7395735570316396,
+      "cross_encoder_score": 0.8867967128753662,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on the theoretical architecture and internal operation of computer hardware components. It does not involve the practical installation, deployment, or physical setup of electronic communication equipment.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "hardware components suppliers",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1fbdc3-1071-423c-9bb4-e3288ca6d1fe",
+      "confidence": 0.843069450735026,
+      "cross_encoder_score": 0.9907218217849731,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers the technical design and operation of computer hardware, not the supply chain, procurement, or identification of hardware component suppliers.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "hardware architectures",
+      "esco_uri": "http://data.europa.eu/esco/skill/e043aeeb-78f5-4049-afbf-12bba52225bc",
+      "confidence": 0.8396066653300311,
+      "cross_encoder_score": 0.9783086180686951,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches the design and organization of computer hardware components, including instruction sets, memory hierarchy, and CPU architecture, which directly aligns with the definition of hardware architectures.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "software architecture models",
+      "esco_uri": "http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc",
+      "confidence": 0.8394643494172153,
+      "cross_encoder_score": 0.9725514054298401,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on computer hardware architecture (CPU, memory, I/O, RISC), which is distinct from 'software architecture models' (the structural design of software systems). There is no evidence of teaching software design patterns, software components, or software system modeling.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      }
+    },
+    {
+      "preferred_label": "ICT architectural frameworks",
+      "esco_uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
+      "confidence": 0.8342426564484099,
+      "cross_encoder_score": 0.9633965492248535,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "The course teaches computer hardware architecture (the physical machine level). 'ICT architectural frameworks' refers to enterprise or system-level frameworks (like TOGAF or Zachman) for organizing information systems, which are not covered in this curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      }
+    },
+    {
+      "preferred_label": "digital systems",
+      "esco_uri": "http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb",
+      "confidence": 0.8280871130721524,
+      "cross_encoder_score": 0.9680410623550415,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches the fundamental components of digital systems, including hardware, CPU, memory, and I/O systems, which are the core elements of digital systems as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Trang bị các kiến thức cơ bản về kiến trúc máy tính, bao gồm kiến trúc tập lệnh, hệ thống phần cứng, đơn vị xử lý trung tâm, hệ thống nhập xuất, cấu trúc bộ nhớ, kỹ thuật đường ống và các bộ lệnh thu gọn (RISC)."
+      }
+    },
+    {
+      "preferred_label": "hardware components",
+      "esco_uri": "http://data.europa.eu/esco/skill/4b51e76e-9e8a-455f-a289-5b48246345c4",
+      "confidence": 0.8094985365743197,
+      "cross_encoder_score": 0.9382639527320862,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches the fundamental components of computer hardware systems, including CPUs, memory hierarchies, and I/O systems, which directly aligns with the ESCO knowledge definition of hardware components.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_MUCTIEU_G2"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "ICT hardware specifications",
+      "esco_uri": "http://data.europa.eu/esco/skill/3497ebe1-d417-4105-a68f-f7bbcac7ee5f",
+      "confidence": 0.8015524179123565,
+      "cross_encoder_score": 0.9250827431678772,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 11,
+      "llm_reasoning": "The course explicitly teaches the fundamental characteristics and operations of computer hardware components, including CPUs, memory, and I/O systems, which directly maps to the ESCO knowledge of ICT hardware specifications.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1",
+          "IT6202_BS_CLO_L1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "ICT software specifications",
+      "esco_uri": "http://data.europa.eu/esco/skill/9ce670ec-318c-4a91-9179-03437db728dc",
+      "confidence": 0.7393581048021507,
+      "cross_encoder_score": 0.8665202856063843,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course focuses on hardware architecture and instruction set architecture (ISA). While ISA is the interface between software and hardware, the course does not teach the characteristics, use, or operations of software products or application software as defined in the ESCO competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_MUCTIEU_G1"
+        ],
+        "quote": "Equip foundational knowledge of computer architecture, including instruction set architecture, hardware systems, central processing units, input/output systems, memory hierarchy, pipelining techniques, and reduced instruction set computers (RISC)."
+      }
+    },
+    {
+      "preferred_label": "distributed computing",
+      "esco_uri": "http://data.europa.eu/esco/skill/897b393f-e7e0-4248-a40d-d77119694e83",
+      "confidence": 0.7146919337518651,
+      "cross_encoder_score": 0.8449584245681763,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers hardware-level bus and I/O systems within a single computer architecture. Distributed computing involves network communication between multiple independent computer systems, which is outside the scope of this course.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "IT6202_BS_BAIHOC_L03"
+        ],
+        "quote": "Bus and Input/Output Systems"
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

@@ -1,0 +1,141 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/6360a934-cc87-4954-9656-b32db20592e3",
+    "preferred_label": "quantitative analysis",
+    "skill_type": "knowledge",
+    "concept_type": "knowledge",
+    "relation_type": "TEACHES_KNOWLEDGE"
+  },
+  "course": {
+    "course_code": "BS6002_BS",
+    "course_title": "Giải tích",
+    "course_type": "SPECIALIZED"
+  },
+  "decision": {
+    "confidence": 0.6413908587879881,
+    "cross_encoder_score": 0.8723112344741821,
+    "tier": "PRIMARY",
+    "confidence_level": "HIGH",
+    "decision_status": "ACCEPT",
+    "over_soft_cap": false,
+    "mismatch_flagged": false,
+    "mismatch_penalty_applied": false,
+    "llm_reasoning": "The course explicitly covers numerical methods, mathematical modeling, and analytical tools to solve problems, which are core components of quantitative analysis."
+  },
+  "evidence": [
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G1",
+      "text": "Provide students with foundational and systematic knowledge of limits, derivatives, differentials, integrals of functions of one and several variables, as well as basic concepts of series and differential equations.",
+      "meta": {
+        "loai_muc_tieu": "KIEN_THUC",
+        "matched_mention": "derivatives and differentials"
+      },
+      "evidence_weight": 0.7,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "MUC_TIEU",
+      "source_id": "G2",
+      "text": "Develop calculation skills, logical thinking, calculus problem-solving abilities, and application of analytical tools to model and solve practical problems in science and engineering.",
+      "meta": {
+        "loai_muc_tieu": "KY_NANG",
+        "matched_mention": "scientific approaches"
+      },
+      "evidence_weight": 0.65,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L01",
+      "text": "AN OVERVIEW OF NUMERICAL METHODS",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "numerical methods"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L02",
+      "text": "Polynomials and Functions",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "polynomials"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L03",
+      "text": "Approximate Solution of Equations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "approximate solution of equations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L04",
+      "text": "Matrices and Systems of Linear Equations",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "systems of linear equations"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L06",
+      "text": "Interpolation and the Method of Least Squares",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "interpolation"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L07",
+      "text": "Numerical Differentiation and Definite Integration",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "numerical differentiation"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    },
+    {
+      "source_type": "BAI_HOC",
+      "source_id": "L05",
+      "text": "Eigenvalues and Eigenvectors",
+      "meta": {
+        "content_richness": "title_only",
+        "matched_mention": "eigenvalues"
+      },
+      "evidence_weight": 0.3,
+      "is_boilerplate": false
+    }
+  ],
+  "pipeline_provenance": {
+    "extraction": {
+      "source": "llm_extraction",
+      "matched_head_type": null,
+      "esco_type_agrees": true
+    },
+    "retrieval": {
+      "bm25_rank": null,
+      "dense_rank": 1,
+      "esco_extract_skill_rank": null,
+      "rrf_rank": null
+    },
+    "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+    "schema_version": "3.0"
+  }
+}

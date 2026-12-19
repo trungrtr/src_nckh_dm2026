@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/8b0f73ff-d36b-4196-bb83-464c3a6ef07d",
+    "preferred_label": "game theory",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6221",
+    "course_title": "Numerical Methods for Programming"
+  },
+  "support_context": {
+    "support_concept_origin": "mathematical modeling mindset; quantitative reasoning; trade-off analysis",
+    "evidence_text": "Effectively apply numerical methods in practice"
+  },
+  "scoring": {
+    "final_score": 0.671418,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "Game theory relies heavily on mathematical modeling and the calculation of equilibrium points, which often require the numerical approximation techniques taught in this course to solve complex systems.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

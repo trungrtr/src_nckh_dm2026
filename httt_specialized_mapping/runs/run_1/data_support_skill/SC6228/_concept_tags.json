@@ -1,0 +1,65 @@
+{
+  "course_code": "SC6228",
+  "concept_tags": [
+    {
+      "text": "Web hosting and domain management",
+      "normalized": "web hosting and domain management",
+      "loai": "foundational"
+    },
+    {
+      "text": "Search engine optimization",
+      "normalized": "search engine optimization",
+      "loai": "cognitive"
+    },
+    {
+      "text": "Data analytics",
+      "normalized": "data analytics",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6228",
+      "concept_tag": "web hosting and domain management",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6228",
+      "concept_tag": "search engine optimization",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6228",
+      "concept_tag": "data analytics",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "data analytics",
+      "esco_uri": "http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9",
+      "esco_label": "business analytics",
+      "confidence": 0.821118,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "data analytics",
+      "esco_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+      "esco_label": "data ethics",
+      "confidence": 0.581857,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "web hosting and domain management",
+      "esco_uri": "http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92",
+      "esco_label": "data ethics",
+      "confidence": 0.581857,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 3,
+    "total_has_concept_edges": 3,
+    "total_evidence_for_edges": 3
+  }
+}

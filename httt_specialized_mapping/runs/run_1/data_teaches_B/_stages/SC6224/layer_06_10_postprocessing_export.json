@@ -1,0 +1,3893 @@
+{
+  "course_code": "SC6224",
+  "stage": "layer_06_10_postprocessing_export",
+  "data": [
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb",
+      "preferred_label": "implement front-end website design",
+      "skill_type": "skill/competence",
+      "confidence": 0.8527111765447777,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "interactions and effects on web pages; web page design"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "images"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9885072708129883
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L1",
+          "SC6224_CLO_L5",
+          "SC6224_MUCTIEU_G2"
+        ],
+        "quote": "Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces."
+      },
+      "llm_reasoning": "The course explicitly teaches the core technologies (HTML, CSS, JavaScript) and requires students to apply them to design and build web page interfaces, which directly maps to implementing front-end website design."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/6ad40ca3-dc34-4442-b23f-0b1b28936f56",
+      "preferred_label": "maintain responsive design",
+      "skill_type": "skill/competence",
+      "confidence": 0.8401432732491394,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "interactions and effects on web pages; web page design"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "hyperlinks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9789724946022034
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_BAIHOC_L04"
+        ],
+        "quote": "Box model và CSS nâng cao"
+      },
+      "llm_reasoning": "While the course covers 'advanced CSS' and the 'box model', which are foundational to responsive design, there is no explicit evidence that the course teaches the maintenance of responsive design or multi-platform compatibility."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968",
+      "preferred_label": "design application interfaces",
+      "skill_type": "skill/competence",
+      "confidence": 0.8414914954476931,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development; web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "images"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 5,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9863826036453247
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_MUCTIEU_G2",
+          "SC6224_CLO_L5"
+        ],
+        "quote": "Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces."
+      },
+      "llm_reasoning": "The course explicitly teaches the design and construction of web interfaces using HTML, CSS, and JavaScript, which directly maps to the ESCO skill of creating and programming application interfaces."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/062320e5-79d1-45e8-8b7e-5deeb53279a2",
+      "preferred_label": "perform online data analysis",
+      "skill_type": "skill/competence",
+      "confidence": 0.8252870733948388,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "interactions and effects on web pages"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "hyperlinks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 53,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9892433881759644
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L3",
+          "SC6224_CLO_L4"
+        ],
+        "quote": "Identify errors arising in web page design."
+      },
+      "llm_reasoning": "The course teaches debugging and error handling in the context of web development (coding), which is distinct from 'online data analysis' aimed at understanding user behavior or optimizing exposure."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a",
+      "preferred_label": "translate requirements into visual design",
+      "skill_type": "skill/competence",
+      "confidence": 0.8374920412080943,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "interactions and effects on web pages; web page design"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "images"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 10,
+        "dense_rank": 6,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9792782068252563
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L2",
+          "SC6224_CLO_L5"
+        ],
+        "quote": "Determine requirements when designing website interfaces."
+      },
+      "llm_reasoning": "The course explicitly includes determining requirements for website interfaces and applying knowledge to design practical website interfaces, which constitutes translating requirements into visual design."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+      "preferred_label": "use markup languages",
+      "skill_type": "skill/competence",
+      "confidence": 0.8108430008844464,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "HTML hyperText markup language; CSS"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces; CSS"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "HTML; CSS"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "hyperlinks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Event handling, regular expressions\nVietnamese: Xử lý sự kiện, biểu thức chính quy (regular expression)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "regular expressions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 57,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9626287817955017
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L1",
+          "SC6224_BAIHOC_L01",
+          "SC6224_BAIHOC_L02"
+        ],
+        "quote": "Apply basic knowledge of HTML, CSS, and Javascript to web page design."
+      },
+      "llm_reasoning": "The course explicitly teaches HTML and CSS as core components of web design, covering elements, tags, and formatting, which directly aligns with the ESCO definition of utilizing markup languages."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e",
+      "preferred_label": "design information system",
+      "skill_type": "skill/competence",
+      "confidence": 0.8246634749864571,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development; web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "forms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Box model"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 9,
+        "dense_rank": 14,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9826233983039856
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_MUCTIEU_G1"
+        ],
+        "quote": "Equips learners with foundational knowledge of website design and development, along with web interface design principles."
+      },
+      "llm_reasoning": "The course focuses on web page interface design, not the architecture, composition, or integration of full-scale information systems (hardware, software, and network)."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
+      "preferred_label": "design user interface",
+      "skill_type": "skill/competence",
+      "confidence": 0.8225331699207244,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "web page design; web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "images"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 3,
+        "esco_extract_skill_rank": null,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9823169112205505
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L5",
+          "SC6224_MUCTIEU_G1"
+        ],
+        "quote": "Apply knowledge to design practical website interfaces."
+      },
+      "llm_reasoning": "The course objectives and learning outcomes explicitly state the application of knowledge to design website interfaces, which is a direct match for the ESCO skill of designing user interfaces."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9",
+      "preferred_label": "use an application-specific interface",
+      "skill_type": "skill/competence",
+      "confidence": 0.8213604681986039,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web interface design principles; website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "embedding"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Event handling, regular expressions\nVietnamese: Xử lý sự kiện, biểu thức chính quy (regular expression)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "regular expressions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 4,
+        "dense_rank": 15,
+        "esco_extract_skill_rank": 93,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9813084006309509
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L5",
+          "SC6224_MUCTIEU_G2"
+        ],
+        "quote": "Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế."
+      },
+      "llm_reasoning": "The course explicitly teaches the design and construction of web interfaces using HTML, CSS, and JavaScript, which constitutes the application-specific interface for web development."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_SKILL",
+      "concept_type": "skill",
+      "esco_uri": "http://data.europa.eu/esco/skill/37a438f3-e28c-4e32-83c5-299f047c1dc9",
+      "preferred_label": "apply tools for content development",
+      "skill_type": "skill/competence",
+      "confidence": 0.6981305694500244,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "HTML hyperText markup language; web page design; CSS"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces; CSS"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design; CSS"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements; embedding"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "hyperlinks; forms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Event handling, regular expressions\nVietnamese: Xử lý sự kiện, biểu thức chính quy (regular expression)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "regular expressions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 18,
+        "dense_rank": 9,
+        "esco_extract_skill_rank": 16,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8231911659240723
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_CLO_L1",
+          "SC6224_BAIHOC_L01",
+          "SC6224_BAIHOC_L03"
+        ],
+        "quote": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design."
+      },
+      "llm_reasoning": "The course teaches the use of HTML, CSS, and JavaScript as tools for content development (web page design). This supports the ESCO competency by providing instruction in the technical tools used to generate and structure web content."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067",
+      "preferred_label": "JavaScript Framework",
+      "skill_type": "knowledge",
+      "confidence": 0.8721102096455869,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "Javascript; web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development; web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "JavaScript; web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Javascript; web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "forms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript; strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 16,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9802558422088623
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_BAIHOC_L05",
+          "SC6224_BAIHOC_L06",
+          "SC6224_BAIHOC_L08"
+        ],
+        "quote": "English: JavaScript basics"
+      },
+      "llm_reasoning": "The course teaches basic JavaScript language syntax and objects. It does not teach JavaScript frameworks (e.g., React, Angular, Vue), which are distinct from the core language and are the specific subject of this ESCO knowledge competency."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28",
+      "preferred_label": "web programming",
+      "skill_type": "knowledge",
+      "confidence": 0.8447067293256497,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "interactions and effects on web pages; web page design; HTML hyperText markup language"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "JavaScript; HTML"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Javascript; web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "hyperlinks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript; strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 3,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 3,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9622507691383362
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_MOTA_MAIN",
+          "SC6224_CLO_L1"
+        ],
+        "quote": "Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web."
+      },
+      "llm_reasoning": "The course explicitly teaches the core components of web programming (HTML, CSS, and JavaScript) and their application in building web interfaces, which aligns with the definition of web programming."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b",
+      "preferred_label": "Ajax Framework",
+      "skill_type": "knowledge",
+      "confidence": 0.8557241233754775,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "interactions and effects on web pages; web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development; web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "forms"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Event handling, regular expressions\nVietnamese: Xử lý sự kiện, biểu thức chính quy (regular expression)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "regular expressions"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 14,
+        "dense_rank": 4,
+        "esco_extract_skill_rank": 13,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.96412593126297
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_BAIHOC_L05",
+          "SC6224_BAIHOC_L06",
+          "SC6224_BAIHOC_L07",
+          "SC6224_BAIHOC_L08"
+        ],
+        "quote": "Cơ bản về javascript"
+      },
+      "llm_reasoning": "While the course teaches JavaScript, there is no evidence that it teaches the Ajax framework or its specific features and components for web application development."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a",
+      "preferred_label": "interfacing techniques",
+      "skill_type": "knowledge",
+      "confidence": 0.8354176093484147,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "HTML; web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "embedding; Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "forms; hyperlinks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Box model"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L07",
+          "text": "English: Event handling, regular expressions\nVietnamese: Xử lý sự kiện, biểu thức chính quy (regular expression)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "Event handling"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 1,
+        "dense_rank": 2,
+        "esco_extract_skill_rank": 4,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9695306420326233
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_MUCTIEU_G1",
+          "SC6224_CLO_L5"
+        ],
+        "quote": "Equips learners with foundational knowledge of website design and development, along with web interface design principles."
+      },
+      "llm_reasoning": "The course teaches the principles and techniques for designing web interfaces, which are the primary interfaces between the user and the web application components."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "TEACHES_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c",
+      "preferred_label": "object-oriented modelling",
+      "skill_type": "knowledge",
+      "confidence": 0.8308156199794461,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website design and development; web interface design principles"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page interfaces"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L2",
+          "text": "English: Determine requirements when designing website interfaces.\nVietnamese: Xác định được các yêu cầu khi thiết kế các giao diện website.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L5",
+          "text": "English: Apply knowledge to design practical website interfaces.\nVietnamese: Vận dụng được kiến thức vào thiết kế các giao diện website được ứng dụng trong thực tế.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1; PI 5.2"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "website interfaces"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L02",
+          "text": "English: Tags for inserting images, hyperlinks, and forms\nVietnamese: Thẻ chèn hình ảnh, siêu liên kết và mẫu biểu (FORM)",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "hyperlinks"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Box model; advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 8,
+        "dense_rank": 7,
+        "esco_extract_skill_rank": 9,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.9807039499282837
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "PARTIAL",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_BAIHOC_L06"
+        ],
+        "quote": "English: Objects in JavaScript"
+      },
+      "llm_reasoning": "While the course covers 'Objects in JavaScript' (a language feature), it does not teach 'Object-oriented modelling' as a paradigm for software design, analysis, or architectural organization."
+    },
+    {
+      "course_code": "SC6224",
+      "course_title": "Web design",
+      "course_type": "SPECIALIZED",
+      "relation_type": "SUPPORTS_KNOWLEDGE",
+      "concept_type": "knowledge",
+      "esco_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+      "preferred_label": "JavaScript",
+      "skill_type": "knowledge",
+      "confidence": 0.7262057084394373,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "evidence": [
+        {
+          "source_type": "MO_TA",
+          "source_id": "M",
+          "text": "English: This course provides knowledge of HTML hyperText markup language, CSS, and Javascript used in web page design. Upon completion, learners can design and build web page interfaces, and create interactions and effects on web pages.\nVietnamese: Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web. Sau khi học xong người học có thể thiết kế và xây dựng được giao diện trang web, tạo các tương tác, hiệu ứng trên trang web.",
+          "meta": {
+            "matched_mention": "Javascript; HTML hyperText markup language"
+          },
+          "evidence_weight": 0.25,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G1",
+          "text": "English: Equips learners with foundational knowledge of website design and development, along with web interface design principles.\nVietnamese: Trang bị cho người học các kiến thức cơ bản về thiết kế và phát triển website, các nguyên tắc thiết kế giao diện web.",
+          "meta": {
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "web interface design principles; website design and development"
+          },
+          "evidence_weight": 0.7,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "MUC_TIEU",
+          "source_id": "G2",
+          "text": "English: Learners apply foundational knowledge of HTML, CSS, and JavaScript languages to design and build web page interfaces.\nVietnamese: Người học vận dụng kiến thức cơ bản về các ngôn ngữ HTML, CSS, JavaScript để thiết kế và xây dựng giao diện trang web.",
+          "meta": {
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "JavaScript; CSS"
+          },
+          "evidence_weight": 0.65,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L1",
+          "text": "English: Apply basic knowledge of HTML, CSS, and Javascript to web page design.\nVietnamese: Áp dụng được các kiến thức cơ bản về ngôn ngữ HTML, CSS, Javascript vào thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1",
+              "PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KIEN_THUC",
+            "matched_mention": "Javascript; CSS"
+          },
+          "evidence_weight": 0.9,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L3",
+          "text": "English: Identify errors arising in web page design.\nVietnamese: Xác định được các lỗi này sinh trong thiết kế các trang web.",
+          "meta": {
+            "pi_so": [
+              "null"
+            ],
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "CLO",
+          "source_id": "L4",
+          "text": "English: Propose solutions to handle errors arising during web page design.\nVietnamese: Đề xuất được phương án xử lý các lỗi này sinh khi thiết kế trang web.",
+          "meta": {
+            "pi_so": [
+              "PI 5.1; PI 6.1"
+            ],
+            "muc_do": "T",
+            "loai_muc_tieu": "KY_NANG",
+            "matched_mention": "web page design"
+          },
+          "evidence_weight": 0.85,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L01",
+          "text": "English: Basic HTML elements, embedding\nVietnamese: Các thể HTML cơ bản, chèn bằng",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic HTML elements"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L03",
+          "text": "English: Basic CSS formatting\nVietnamese: Các định dạng CSS cơ bản",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "Basic CSS formatting"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L04",
+          "text": "English: Box model and advanced CSS\nVietnamese: Box model và CSS nâng cao",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1 ;L2;L5"
+            ],
+            "matched_mention": "advanced CSS"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L05",
+          "text": "English: JavaScript basics\nVietnamese: Cơ bản về javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "JavaScript basics"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L06",
+          "text": "English: Objects in JavaScript\nVietnamese: Đối tượng trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "matched_mention": "Objects in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        },
+        {
+          "source_type": "BAI_HOC",
+          "source_id": "L08",
+          "text": "English: Arrays and strings in JavaScript\nVietnamese: Măng, chuỗi trong javascript",
+          "meta": {
+            "content_richness": "title_only",
+            "linked_clo": [
+              "L1",
+              "L3",
+              "L4",
+              "L5"
+            ],
+            "matched_mention": "arrays in JavaScript; strings in JavaScript"
+          },
+          "evidence_weight": 0.3,
+          "is_boilerplate": false
+        }
+      ],
+      "extraction": {
+        "source": "llm_extraction",
+        "matched_head_type": null,
+        "esco_type_agrees": true
+      },
+      "retrieval": {
+        "bm25_rank": 2,
+        "dense_rank": 1,
+        "esco_extract_skill_rank": 34,
+        "rrf_rank": null
+      },
+      "model": {
+        "cross_encoder_score": 0.8365673422813416
+      },
+      "over_soft_cap": false,
+      "mismatch_flagged": false,
+      "mismatch_penalty_applied": false,
+      "retrieval_agreement": "STRONG",
+      "low_evidence_quality": false,
+      "method": "LLM_Extraction+FAISS_BM25_RRF+UniSkill",
+      "schema_version": "3.1",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6224_MOTA_MAIN",
+          "SC6224_BAIHOC_L05",
+          "SC6224_BAIHOC_L06",
+          "SC6224_BAIHOC_L08"
+        ],
+        "quote": "Học phần này cung cấp các kiến thức về ngôn ngữ đánh dấu siêu văn bản HTML, CSS, ngôn ngữ Javascript sử dụng trong thiết kế trang web."
+      },
+      "llm_reasoning": "The course explicitly includes modules on JavaScript basics, objects, and arrays/strings, and the course description confirms that JavaScript is taught as a core component for web design."
+    }
+  ]
+}

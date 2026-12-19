@@ -1,0 +1,48 @@
+{
+  "course_code": "SC6266",
+  "concept_tags": [
+    {
+      "text": "Relational Database Management",
+      "normalized": "relational database management",
+      "loai": "foundational"
+    },
+    {
+      "text": "Software Development Lifecycle",
+      "normalized": "software development lifecycle",
+      "loai": "foundational"
+    }
+  ],
+  "has_concept_edges": [
+    {
+      "course_code": "SC6266",
+      "concept_tag": "relational database management",
+      "role": "support"
+    },
+    {
+      "course_code": "SC6266",
+      "concept_tag": "software development lifecycle",
+      "role": "support"
+    }
+  ],
+  "evidence_for_edges": [
+    {
+      "concept_tag": "relational database management",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "esco_label": "Prototyping development",
+      "confidence": 0.809237,
+      "pipeline_source": "supports_M5"
+    },
+    {
+      "concept_tag": "software development lifecycle",
+      "esco_uri": "http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c",
+      "esco_label": "Prototyping development",
+      "confidence": 0.809237,
+      "pipeline_source": "supports_M5"
+    }
+  ],
+  "statistics": {
+    "total_concept_tags": 2,
+    "total_has_concept_edges": 2,
+    "total_evidence_for_edges": 2
+  }
+}

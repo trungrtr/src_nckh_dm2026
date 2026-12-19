@@ -1,0 +1,353 @@
+{
+  "course_code": "SC6244",
+  "course_title": "Artificial Intelligence",
+  "course_type": "SPECIALIZED",
+  "statistics": {
+    "total_records": 17,
+    "skill_count": 7,
+    "knowledge_count": 10,
+    "tier_distribution": {
+      "PRIMARY": 13,
+      "SECONDARY": 4,
+      "OPTIONAL": 0,
+      "low_confidence": 0
+    }
+  },
+  "skills": [
+    {
+      "preferred_label": "utilise machine learning",
+      "esco_uri": "http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433",
+      "confidence": 0.8231435599051807,
+      "cross_encoder_score": 0.934942901134491,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly teaches machine learning concepts (L04, L05, L06, L08) and requires students to perform experiments with these algorithms (L13, L14), which directly aligns with the ESCO skill of utilising machine learning techniques for problem-solving and prediction.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_CLO_L1",
+          "SC6244_BAIHOC_L13",
+          "SC6244_BAIHOC_L14"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+      }
+    },
+    {
+      "preferred_label": "build predictive models",
+      "esco_uri": "http://data.europa.eu/esco/skill/38d49d88-9069-467b-b29e-3cae739bdd4d",
+      "confidence": 0.822359609002011,
+      "cross_encoder_score": 0.9818830490112305,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course covers linear and logistic regression (L05) and basic machine learning (L04, L13), which are fundamental techniques for building predictive models. The course objectives (MT1) confirm that students are taught to apply these algorithms to solve specific problems.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_BAIHOC_L05",
+          "SC6244_BAIHOC_L13"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron"
+      }
+    },
+    {
+      "preferred_label": "synthesise information",
+      "esco_uri": "http://data.europa.eu/esco/skill/f715be1d-5fc4-49d3-82a5-0b8090d12849",
+      "confidence": 0.8085731969186201,
+      "cross_encoder_score": 0.9717777371406555,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches technical AI and machine learning skills. Synthesising information (critically reading and summarising complex information from diverse sources) is a general academic/analytical skill not explicitly taught or assessed in this technical curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1"
+        ],
+        "quote": "The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks; applying, selecting, and experimenting with algorithms for specific problems."
+      }
+    },
+    {
+      "preferred_label": "perform data mining",
+      "esco_uri": "http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278",
+      "confidence": 0.7927435623477227,
+      "cross_encoder_score": 0.9343392252922058,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers fundamental machine learning techniques (regression, neural networks) and includes practical experiments (L13), which are core components of data mining. This supports the skill of exploring datasets to reveal patterns using AI.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_BAIHOC_L04",
+          "SC6244_BAIHOC_L05",
+          "SC6244_BAIHOC_L13"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+      }
+    },
+    {
+      "preferred_label": "use logic programming",
+      "esco_uri": "http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424",
+      "confidence": 0.8018047713153751,
+      "cross_encoder_score": 0.9565497040748596,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 11,
+      "llm_reasoning": "While the course covers 'Knowledge Representation and Processing Using Logic' (L03, L12), this refers to the theoretical study of logic in AI (e.g., predicate logic, inference). There is no evidence that the course teaches 'logic programming' as a paradigm or the use of specific logic programming languages like Prolog or Datalog.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_BAIHOC_L03",
+          "SC6244_BAIHOC_L12"
+        ],
+        "quote": "Biểu diễn và xử lý tri thức bằng logic"
+      }
+    },
+    {
+      "preferred_label": "establish data processes",
+      "esco_uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+      "confidence": 0.785933719466437,
+      "cross_encoder_score": 0.9330713152885437,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course teaches students to apply AI algorithms and perform experiments (e.g., L12, L13) to process data and solve specific problems, which aligns with the skill of establishing data processes through algorithmic manipulation.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_CLO_L1",
+          "SC6244_BAIHOC_L12",
+          "SC6244_BAIHOC_L13"
+        ],
+        "quote": "Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+      }
+    },
+    {
+      "preferred_label": "apply statistical analysis techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+      "confidence": 0.7334991153867744,
+      "cross_encoder_score": 0.8662324547767639,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 13,
+      "llm_reasoning": "The course explicitly teaches and requires students to apply, select, and experiment with AI algorithms (including regression and machine learning models) to solve specific problems, which directly supports the ESCO skill of using models and techniques for statistical analysis and data forecasting.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_CLO_L1"
+        ],
+        "quote": "The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks; applying, selecting, and experimenting with algorithms for specific problems."
+      }
+    }
+  ],
+  "knowledges": [
+    {
+      "preferred_label": "data mining",
+      "esco_uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+      "confidence": 0.873348951172152,
+      "cross_encoder_score": 0.9841517210006714,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course covers machine learning and regression, which are core components of data mining as defined by ESCO. The inclusion of 'Basic Machine Learning' and 'Experiments' confirms the teaching of these methods for extracting content/patterns from data.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_BAIHOC_L04",
+          "SC6244_BAIHOC_L13"
+        ],
+        "quote": "The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks"
+      }
+    },
+    {
+      "preferred_label": "deep learning",
+      "esco_uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+      "confidence": 0.8646444697749296,
+      "cross_encoder_score": 0.9776895642280579,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly includes modules on single-layer and multi-layer neural networks, which are the fundamental building blocks of deep learning. The curriculum covers the principles and methods required to understand this subfield of AI.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_BAIHOC_L06",
+          "SC6244_BAIHOC_L07",
+          "SC6244_BAIHOC_L08"
+        ],
+        "quote": "The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks"
+      }
+    },
+    {
+      "preferred_label": "artificial neural networks",
+      "esco_uri": "http://data.europa.eu/esco/skill/5608d5a0-6d5e-43b7-be37-616501729bb4",
+      "confidence": 0.8558275329076211,
+      "cross_encoder_score": 0.9875169396400452,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course explicitly includes modules on single-layer and multi-layer neural networks and includes neural network experiments, fulfilling the requirement to teach the general model and elements of artificial neural networks.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_BAIHOC_L06",
+          "SC6244_BAIHOC_L08",
+          "SC6244_BAIHOC_L14"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron"
+      }
+    },
+    {
+      "preferred_label": "principles of artificial intelligence",
+      "esco_uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+      "confidence": 0.8593713605407118,
+      "cross_encoder_score": 0.9850918650627136,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course covers core AI principles including search strategies, knowledge representation, and machine learning, which are fundamental components of the ESCO definition for principles of artificial intelligence.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MOTA_MAIN",
+          "SC6244_MUCTIEU_MT1"
+        ],
+        "quote": "The Artificial Intelligence course provides foundational methodologies and techniques enabling computers to solve problems that humans can solve based on knowledge engineering and heuristic programming."
+      }
+    },
+    {
+      "preferred_label": "mathematical modelling",
+      "esco_uri": "http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8",
+      "confidence": 0.8402907758583348,
+      "cross_encoder_score": 0.9889732003211975,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 14,
+      "llm_reasoning": "The course teaches fundamental AI techniques including search strategies, knowledge representation, and machine learning models (regression, neural networks), which are core components of mathematical modelling in the context of AI problem-solving.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MOTA_MAIN",
+          "SC6244_MUCTIEU_MT1"
+        ],
+        "quote": "The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks; applying, selecting, and experimenting with algorithms for specific problems."
+      }
+    },
+    {
+      "preferred_label": "algorithms",
+      "esco_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+      "confidence": 0.824649443606365,
+      "cross_encoder_score": 0.9590891599655151,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly covers the design and application of various AI algorithms (search, regression, neural networks) and requires students to apply these to specific problems, fulfilling the requirement for teaching algorithmic knowledge.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_CLO_L1"
+        ],
+        "quote": "The course equips students with knowledge of search strategies, knowledge representation, regression, basic machine learning, and neural networks; applying, selecting, and experimenting with algorithms for specific problems."
+      }
+    },
+    {
+      "preferred_label": "data models",
+      "esco_uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+      "confidence": 0.8259996833867823,
+      "cross_encoder_score": 0.9737547636032104,
+      "tier": "PRIMARY",
+      "confidence_level": "HIGH",
+      "mapping_result": 1,
+      "reject_reason": null,
+      "evidence_count": 15,
+      "llm_reasoning": "The course explicitly teaches knowledge representation (L03) and state space representation (L10), which are fundamental techniques for structuring data elements and defining relationships within AI systems, satisfying the knowledge requirement for data models.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1",
+          "SC6244_BAIHOC_L03",
+          "SC6244_BAIHOC_L10"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron"
+      }
+    },
+    {
+      "preferred_label": "N1QL",
+      "esco_uri": "http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794",
+      "confidence": 0.7163300417838168,
+      "cross_encoder_score": 0.8586342930793762,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 13,
+      "llm_reasoning": "The course focuses on general artificial intelligence algorithms, search strategies, and machine learning. There is no evidence of instruction or support for N1QL, which is a specific query language for Couchbase databases.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+      }
+    },
+    {
+      "preferred_label": "visual presentation techniques",
+      "esco_uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+      "confidence": 0.7011836178804454,
+      "cross_encoder_score": 0.8410084247589111,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 8,
+      "llm_reasoning": "The course covers AI algorithms and machine learning models. While these fields often involve data visualization, the provided curriculum does not explicitly teach visual presentation techniques (e.g., histograms, scatter plots, tree maps) as a competency.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+      }
+    },
+    {
+      "preferred_label": "Nexpose",
+      "esco_uri": "http://data.europa.eu/esco/skill/f0010b93-5552-45cb-ad26-168c8168f319",
+      "confidence": 0.6615723529207617,
+      "cross_encoder_score": 0.7916545867919922,
+      "tier": "SECONDARY",
+      "confidence_level": "MED",
+      "mapping_result": 0,
+      "reject_reason": "LLM_VERIFICATION_CLEAR_MISMATCH",
+      "evidence_count": 10,
+      "llm_reasoning": "The course covers AI and machine learning algorithms. Nexpose is a specific ICT security vulnerability scanning tool. There is no evidence of instruction or support for this security tool in the curriculum.",
+      "decision_evidence": {
+        "evidence_ids": [
+          "SC6244_MUCTIEU_MT1"
+        ],
+        "quote": "Môn học trang bị các kiến thức về tìm kiếm lời giải, biểu diễn tri thức, hồi quy, học máy cơ bản và mạng noron; Vận dụng lựa chọn, thực nghiệm được các thuật toán cho các bài toán cụ thể."
+      }
+    }
+  ],
+  "schema_version": "3.1"
+}

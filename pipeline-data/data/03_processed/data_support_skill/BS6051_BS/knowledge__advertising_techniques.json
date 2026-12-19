@@ -1,0 +1,33 @@
+{
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/aba1f05b-f312-47d8-be71-7c574134de8f",
+    "preferred_label": "advertising techniques",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "BS6051_BS",
+    "course_title": "Nghệ thuật học"
+  },
+  "support_context": {
+    "support_concept_origin": "critical thinking; effective communication",
+    "evidence_text": "apply this to the appreciation, perception, and criticism of artwork"
+  },
+  "scoring": {
+    "final_score": 0.75771,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "review_status": "accepted",
+  "llm_reasoning": "The course covers artistic imagery, the relationship between content and form, and the language of various art forms (cinema, literature, etc.), which provides a foundational understanding of visual and narrative communication essential for advertising techniques.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}

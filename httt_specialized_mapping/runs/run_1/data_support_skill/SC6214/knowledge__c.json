@@ -1,0 +1,34 @@
+{
+  "mapping_result": 1,
+  "esco_concept": {
+    "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+    "preferred_label": "C#",
+    "skill_type": "knowledge",
+    "relation_type": "SUPPORTS_SKILL"
+  },
+  "course": {
+    "course_code": "SC6214",
+    "course_title": "Web Programming in ASP.NET"
+  },
+  "support_context": {
+    "support_concept_origin": "CSS3",
+    "evidence_text": "Build flexible, highly interactive web interfaces using Razor Pages, HTML5, CSS3, and professional form handling"
+  },
+  "scoring": {
+    "final_score": 0.720533,
+    "rrf_score": 0.0,
+    "escoxlmr_score": 0.0,
+    "evidence_score": 0.0,
+    "candidate_rank": 0
+  },
+  "retrieval": {
+    "bm25_rank": null,
+    "faiss_rank": null,
+    "escoxlmr_rank": null
+  },
+  "evidence": [],
+  "llm_reasoning": "ASP.NET Core is a framework built on the C# language. Learning to develop applications within this framework provides a foundational capability for C# programming.",
+  "llm_evidence_quote": "This course provides knowledge and skills for developing dynamic web applications using ASP.NET Core MVC.",
+  "method": "LLM-Concept+BM25+FAISS+ESCOXLMR+RRF+MultiSignal",
+  "schema_version": "1.0"
+}
